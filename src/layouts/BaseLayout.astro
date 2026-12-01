@@ -7,10 +7,10 @@ import { getCampaignDocumentAttributes } from '../campaigns';
 import CampaignGuard from '../components/CampaignGuard.astro';
 import montserratLatinUrl from '../assets/fonts/montserrat-latin.woff2?url';
 import rubikLatinUrl from '../assets/fonts/rubik-latin.woff2?url';
-// The analytics snippets are inlined at build time so the browser does not wait for two
+// The GTM and PostHog snippets are inlined at build time so the browser does not wait for two
 // extra blocking requests before it can render; the code and its run order are unchanged.
-import gtmSnippet from '../../public/scripts/gtm.js?raw';
-import posthogSnippet from '../../public/scripts/posthog.js?raw';
+import gtmSnippet from '../scripts/gtm-snippet.js?raw';
+import posthogSnippet from '../scripts/posthog-snippet.js?raw';
 import '../styles/fonts.css';
 import '../styles/umso.css';
 import '../styles/site.css';
