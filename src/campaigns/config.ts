@@ -1,0 +1,128 @@
+import { planPrice } from '../content/product-facts';
+import { registrationHref } from '../lib/app-links';
+import type { CampaignDefinition } from './types';
+
+/**
+ * Master switch. Set to `false` to turn every campaign off (banner, theme,
+ * hero changes and offers) on the next build.
+ */
+export const CAMPAIGNS_ENABLED = true;
+
+const giftHref = {
+  en: registrationHref({ locale: 'en', product: 'standard', gift: true }),
+  fr: registrationHref({ locale: 'fr', product: 'standard', gift: true }),
+};
+const forMeHref = {
+  en: registrationHref({ locale: 'en', product: 'standard' }),
+  fr: registrationHref({ locale: 'fr', product: 'standard' }),
+};
+const authorPrice = { en: planPrice('author', 'en'), fr: planPrice('author', 'fr') };
+
+/**
+ * Seasonal campaigns. The first entry whose window contains the build time is
+ * active. To add one, append an entry; to style it, set theme tokens here and,
+ * if needed, add rules under `[data-campaign-theme='<name>']` in
+ * src/styles/campaign-themes.css.
+ */
+export const campaigns: CampaignDefinition[] = [
+  {
+    id: 'christmas-2026',
+    startsAt: '2026-12-01T00:00:00Z',
+    // Morning of 26 December in Europe, night of the 25th in the Americas.
+    endsAt: '2026-12-26T08:00:00Z',
+    theme: {
+      name: 'christmas',
+      tokens: {
+        '--campaign-bar-bg': '#1f4a3a',
+        '--campaign-bar-fg': '#fdf8ef',
+        '--campaign-hero-bg': 'linear-gradient(180deg, #fbf5ec 0%, #ffffff 100%)',
+        '--campaign-highlight': 'rgba(222, 178, 82, 0.55)',
+        '--campaign-badge-bg': '#1f4a3a',
+      },
+    },
+    offer: {
+      // The app cannot accept promo codes yet: keep this false until it can.
+      enabled: false,
+      percentOff: 20,
+      codes: { en: 'XMAS20', fr: 'NOEL20' },
+    },
+    copy: {
+      en: {
+        announcement: {
+          text: 'Last-minute Christmas gift? The printable gift card arrives by email right after checkout. Nothing to ship before the 25th.',
+          shortText: 'Christmas gift? Printable card by email right after checkout.',
+          link: { label: 'Give Life Story', href: '/gift' },
+        },
+        offerAnnouncement: {
+          text: 'Christmas offer: {percent}% off with code {code} until {date}. Printable gift card by email right after checkout.',
+          shortText: '{percent}% off with code {code} until {date}',
+          link: { label: 'Give Life Story', href: '/gift' },
+        },
+        offerNotice: 'Christmas offer: {percent}% off with code {code}, until {date}.',
+        offerEndLabel: '25 December',
+        pages: {
+          home: {
+            hero: {
+              titleHtml: "Give them <span class='highlight'>the book of their life</span>",
+              description:
+                'Each week your parent answers one question, by voice or text. Lisa, our AI biographer, turns the answers into chapters, and they receive a printed book with their photos.',
+              cta: { label: `Give Life Story – ${authorPrice.en}`, href: giftHref.en, primary: true },
+              secondaryCta: { label: "It's for me", href: forMeHref.en },
+              info: 'Printable gift card by email right after checkout · Nothing to ship before Christmas · 30-day money-back guarantee',
+            },
+            finalCta: {
+              title: 'Still looking for a Christmas gift?',
+              description: 'Give a parent or grandparent the book of their life. The printable gift card reaches your inbox right after checkout.',
+              cta: { label: `Give Life Story – ${authorPrice.en}`, href: giftHref.en, primary: true },
+              secondaryCta: { label: "It's for me", href: forMeHref.en },
+            },
+            buyCta: { label: `Give Life Story – ${authorPrice.en}`, href: giftHref.en, primary: true },
+          },
+          gift: {
+            hero: {
+              info: 'Printable gift card by email right after checkout · Nothing to ship before Christmas',
+            },
+          },
+        },
+      },
+      fr: {
+        announcement: {
+          text: 'Un cadeau de Noël de dernière minute ? La carte cadeau à imprimer arrive par e-mail dès le paiement. Rien à expédier avant le 25.',
+          shortText: 'Cadeau de Noël ? Carte à imprimer reçue par e-mail dès le paiement.',
+          link: { label: 'Offrir Life Story', href: '/fr-cadeau-biographie' },
+        },
+        offerAnnouncement: {
+          text: 'Offre de Noël : -{percent} % avec le code {code} jusqu’au {date}. Carte cadeau à imprimer reçue par e-mail dès le paiement.',
+          shortText: '-{percent} % avec le code {code} jusqu’au {date}',
+          link: { label: 'Offrir Life Story', href: '/fr-cadeau-biographie' },
+        },
+        offerNotice: 'Offre de Noël : -{percent} % avec le code {code}, jusqu’au {date}.',
+        offerEndLabel: '25 décembre',
+        pages: {
+          home: {
+            hero: {
+              titleHtml: "Offrez-lui <span class='highlight'>le livre de sa vie</span>",
+              description:
+                'Chaque semaine, votre parent répond à une question, à l’oral ou par écrit. Lisa, notre biographe IA, en fait des chapitres, et il reçoit un livre imprimé avec ses photos.',
+              cta: { label: `Offrir Life Story – ${authorPrice.fr}`, href: giftHref.fr, primary: true },
+              secondaryCta: { label: 'C’est pour moi', href: forMeHref.fr },
+              info: 'Carte cadeau à imprimer, reçue par e-mail dès le paiement · Rien à expédier avant Noël · Satisfait ou remboursé 30 jours',
+            },
+            finalCta: {
+              title: 'Encore un cadeau de Noël à trouver ?',
+              description: 'Offrez à un parent ou un grand-parent le livre de sa vie. La carte cadeau à imprimer arrive dans votre boîte mail dès le paiement.',
+              cta: { label: `Offrir Life Story – ${authorPrice.fr}`, href: giftHref.fr, primary: true },
+              secondaryCta: { label: 'C’est pour moi', href: forMeHref.fr },
+            },
+            buyCta: { label: `Offrir Life Story – ${authorPrice.fr}`, href: giftHref.fr, primary: true },
+          },
+          gift: {
+            hero: {
+              info: 'Carte cadeau à imprimer, reçue par e-mail dès le paiement · Rien à expédier avant Noël',
+            },
+          },
+        },
+      },
+    },
+  },
+];

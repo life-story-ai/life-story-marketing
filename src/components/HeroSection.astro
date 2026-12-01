@@ -1,6 +1,6 @@
 ---
 import { Image } from 'astro:assets';
-import type { ImageKey, LandingPageContent } from '../content/types';
+import type { CtaItem, ImageKey, LandingPageContent } from '../content/types';
 import { imageManifest } from '../content/images';
 import CtaButton from './CtaButton.astro';
 
@@ -10,7 +10,8 @@ interface Props {
     | {
         title: string;
         description: string;
-        cta: { href: string; label: string; primary?: boolean };
+        cta: CtaItem;
+        secondaryCta?: CtaItem;
         info: string;
         titleHtml?: string;
         image?: ImageKey;
@@ -24,10 +25,11 @@ const { content, id = 'hero', centered = false } = Astro.props;
 const titleHtml = 'titleHtml' in content ? content.titleHtml : undefined;
 const plainTitle = 'title' in content ? content.title : '';
 const HeadingTag = id === 'final-cta' ? 'h2' : 'h1';
+const image = 'image' in content ? content.image : undefined;
 ---
 
 <section id={id} class:list={['section', 'section--hero', 'section--noPadding', centered ? 'section--center' : 'section--left', 'dark']}>
-  <div class:list={['ft', centered ? 'ft--center ft--noPdx' : 'ft--left']} style={centered ? '--pdx-pt:200;--pdx-pb:-100' : '--pdx-pt:100;--pdx-pb:-100'}>
+  <div class:list={['ft', centered ? 'ft--center ft--noPdx' : 'ft--left']} style={centered ? '--pdx-pt:100;--pdx-pb:-100' : '--pdx-pt:0;--pdx-pb:-100'}>
     <div class="ft__half">
       <div class="ft__wrapper" style="max-width:690px">
         <div class="ft__content">
@@ -37,8 +39,9 @@ const HeadingTag = id === 'final-cta' ? 'h2' : 'h1';
             <HeadingTag class="hero__title color-1 weight-title-h font-title">{plainTitle}</HeadingTag>
           )}
           <p class="hero__subtitle weight-text">{content.description}</p>
-          <div class="ctas">
+          <div class="ctas hero__ctas">
             <CtaButton href={content.cta.href} label={content.cta.label} primary large />
+            {content.secondaryCta && <CtaButton href={content.secondaryCta.href} label={content.secondaryCta.label} large class="hero__secondaryCta" />}
           </div>
           <div class="hero__ctaInfo">
             <p>{content.info}</p>
@@ -46,10 +49,10 @@ const HeadingTag = id === 'final-cta' ? 'h2' : 'h1';
         </div>
       </div>
     </div>
-    {!centered && content.image && (
+    {!centered && image && (
       <div class="ft__half pdx pdxParent--img-transparent" style="--pdx-maxheight:2">
         <div class="pdxItem pdxItem--img-transparent">
-          <Image src={imageManifest[content.image]} alt={content.alt ?? ''} />
+          <Image src={imageManifest[image]} alt={content.alt ?? ''} />
         </div>
       </div>
     )}

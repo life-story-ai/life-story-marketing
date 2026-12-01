@@ -1,5 +1,6 @@
 ---
 import type { LandingPageContent } from '../content/types';
+import CampaignSwap from './CampaignSwap.astro';
 import CtaButton from './CtaButton.astro';
 import UiIcon from './UiIcon.astro';
 
@@ -8,75 +9,94 @@ interface Props {
 }
 
 const { content } = Astro.props;
+// Phones show plans as stacked cards, featured plan first.
+const cardOrder = content.plans
+  .map((plan, index) => ({ plan, index }))
+  .sort((a, b) => Number(Boolean(b.plan.featured)) - Number(Boolean(a.plan.featured)));
 ---
 
-<section id="new-pricing" class="section section--pricing section--center dark" style="padding-bottom:36px;padding-top:60px;min-height:100vh;--pdx-min-height:0px;--wr-max:1440px">
+<section id="new-pricing" class="section section--pricing section--center dark pricing" style="--pdx-min-height:0px;--wr-max:1440px">
   <div class="wr">
     <h2 class="color-1 weight-title-h font-title section__title center">{content.title}</h2>
-    <p class="weight-text section__subtitle center" style="margin-bottom:50px">{content.description}</p>
-    <div>
-      <div class="pricingTableWrapper">
-        <table id="pricingTable_tfjobqln0xd" class="pricingTable active-a" style="--pricing-border-color:rgba(123, 123, 123, 0.2)">
-          <tbody>
-            <tr>
-              <th></th>
-              {content.plans.map((plan) => (
-                <th class="color-1 weight-text-m">
-                  <h2>{plan.name}</h2>
-                </th>
-              ))}
-            </tr>
-            <tr class="description">
-              <th></th>
-              {content.plans.map((plan) => (
-                <th class="weight-text">{plan.description}</th>
-              ))}
-            </tr>
-            <tr class="price color-1">
-              <td></td>
-              {content.plans.map((plan) => (
-                <td>
-                  <span class="a">
-                    <h3>{plan.price}</h3>
-                  </span>
-                </td>
-              ))}
-            </tr>
-            <tr class="interval">
-              <td></td>
-              {content.plans.map(() => (
-                <td>
-                  <span class="a"></span>
-                </td>
-              ))}
-            </tr>
-            {content.rows.map((row) => (
-              <tr>
-                <td>
-                  {row.label}
-                  {row.tooltip && (
-                    <span class="tooltip tooltip--right">
-                      <UiIcon name="info" />
-                      <span>{row.tooltip}</span>
-                    </span>
-                  )}
-                </td>
-                {row.values.map((value) => (
-                  <td set:html={value}></td>
-                ))}
-              </tr>
+    <p class="weight-text section__subtitle center pricing__subtitle">{content.description}</p>
+    {content.notice && (
+      <CampaignSwap until={content.notice.until}>
+        <p class="pricing__notice">{content.notice.text}</p>
+      </CampaignSwap>
+    )}
+    <div class="pricingTableWrapper pricing__table">
+      <table id="pricingTable_tfjobqln0xd" class="pricingTable active-a" style="--pricing-border-color:rgba(123, 123, 123, 0.2)">
+        <tbody>
+          <tr>
+            <th></th>
+            {content.plans.map((plan) => (
+              <th class:list={['color-1 weight-text-m', plan.featured && 'pricing__featuredCell']}>
+                {plan.featured && <span class="pricing__badge">{content.featuredBadge}</span>}
+                <h2>{plan.name}</h2>
+              </th>
             ))}
-            <tr class="pricingTableCtas">
-              <td></td>
-              {content.plans.map((plan) => (
-                <td>
-                  <CtaButton href={plan.cta.href} label={plan.cta.label} primary={!!plan.cta.primary} />
-                </td>
+          </tr>
+          <tr class="description">
+            <th></th>
+            {content.plans.map((plan) => (
+              <th class:list={['weight-text', plan.featured && 'pricing__featuredCell']}>{plan.description}</th>
+            ))}
+          </tr>
+          <tr class="price color-1">
+            <td></td>
+            {content.plans.map((plan) => (
+              <td class:list={[plan.featured && 'pricing__featuredCell']}>
+                <span class="a">
+                  <h3>{plan.price}</h3>
+                </span>
+              </td>
+            ))}
+          </tr>
+          {content.rows.map((row) => (
+            <tr>
+              <td>
+                {row.label}
+                {row.tooltip && (
+                  <span class="tooltip tooltip--right">
+                    <UiIcon name="info" />
+                    <span>{row.tooltip}</span>
+                  </span>
+                )}
+              </td>
+              {row.values.map((value, index) => (
+                <td class:list={[content.plans[index]?.featured && 'pricing__featuredCell']} set:html={value}></td>
               ))}
             </tr>
-          </tbody>
-        </table>
-      </div>
+          ))}
+          <tr class="pricingTableCtas">
+            <td></td>
+            {content.plans.map((plan) => (
+              <td class:list={[plan.featured && 'pricing__featuredCell']}>
+                <CtaButton href={plan.cta.href} label={plan.cta.label} primary={!!plan.cta.primary} />
+              </td>
+            ))}
+          </tr>
+        </tbody>
+      </table>
     </div>
+    <ul class="pricing__cards">
+      {cardOrder.map(({ plan, index }) => (
+        <li class:list={['pricing__card', plan.featured && 'pricing__card--featured']}>
+          {plan.featured && <span class="pricing__badge">{content.featuredBadge}</span>}
+          <h3 class="pricing__cardName color-1">{plan.name}</h3>
+          <p class="pricing__cardPrice color-1">{plan.price}</p>
+          <p class="pricing__cardDescription">{plan.description}</p>
+          <dl class="pricing__cardRows">
+            {content.rows.map((row) => (
+              <div class="pricing__cardRow">
+                <dt>{row.label}</dt>
+                <dd set:html={row.values[index]}></dd>
+              </div>
+            ))}
+          </dl>
+          <CtaButton href={plan.cta.href} label={plan.cta.label} primary={!!plan.cta.primary} class="pricing__cardCta" />
+        </li>
+      ))}
+    </ul>
   </div>
 </section>

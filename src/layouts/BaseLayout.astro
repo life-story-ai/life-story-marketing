@@ -3,6 +3,8 @@ import { imageManifest } from '../content/images';
 import { productFacts } from '../content/product-facts';
 import type { AlternateLink, Locale } from '../content/types';
 import { absoluteSiteUrl, localePath, withSitePath } from '../lib/i18n';
+import { getCampaignDocumentAttributes } from '../campaigns';
+import CampaignGuard from '../components/CampaignGuard.astro';
 import '../styles/umso.css';
 import '../styles/site.css';
 
@@ -35,6 +37,8 @@ const resolvedAlternateLinks =
     { hreflang: 'fr', href: absoluteSiteUrl(localePath('fr')) },
     { hreflang: 'x-default', href: absoluteSiteUrl(localePath('en')) },
   ];
+// Campaign theme (data-campaign-theme + CSS custom properties) and end dates for the date guard.
+const campaignAttributes = getCampaignDocumentAttributes(locale);
 const structuredDataItems = [
   {
     '@context': 'https://schema.org',
@@ -52,7 +56,7 @@ const structuredDataItems = [
 ---
 
 <!doctype html>
-<html lang={locale}>
+<html lang={locale} {...campaignAttributes}>
   <head>
     <meta charset="utf-8" />
     <meta http-equiv="x-ua-compatible" content="ie=edge" />
@@ -83,6 +87,7 @@ const structuredDataItems = [
   </head>
   <body>
     <slot />
+    <CampaignGuard />
     <script is:inline src={trackingLinksScriptSrc}></script>
     <script is:inline src={languagePickerScriptSrc}></script>
     <script is:inline src={headerDrawerScriptSrc}></script>

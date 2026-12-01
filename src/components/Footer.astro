@@ -17,6 +17,15 @@ const [companyLine = '', addressLine = '', emailLine = '', ...detailLines] = con
 function resolveHref(href: string) {
   return normalizeSiteHref(locale, href, { anchorHrefPrefix });
 }
+
+/** Third-party sites (e.g. Trustpilot) open in a new tab; our site and app do not. */
+function isThirdParty(href: string) {
+  try {
+    return !new URL(href).hostname.endsWith('life-story.ai');
+  } catch {
+    return false;
+  }
+}
 ---
 
 <footer id="footer" class="section section--footer section--center dark" style="background-color:#fff;padding-bottom:15px;padding-top:15px;--pdx-min-height:0px;--wr-max:1440px">
@@ -64,9 +73,13 @@ function resolveHref(href: string) {
         {content.legalLinks.map((group) => (
           <ul class="footer__linkGroup">
             <li class="weight-text">{group.title ?? ''}</li>
-            {group.links.map((link) => (
-              <a href={resolveHref(link.href)}>{link.label}</a>
-            ))}
+            {group.links.map((link) =>
+              isThirdParty(link.href) ? (
+                <a href={link.href} target="_blank" rel="noopener noreferrer">{link.label}</a>
+              ) : (
+                <a href={resolveHref(link.href)}>{link.label}</a>
+              ),
+            )}
           </ul>
         ))}
       </div>

@@ -1,10 +1,12 @@
 ---
 import type { LandingPageContent } from '../content/types';
 import { localePath, withSitePath } from '../lib/i18n';
+import CampaignSwap from './CampaignSwap.astro';
 import Header from './Header.astro';
 import HeroSection from './HeroSection.astro';
 import TrustpilotSection from './TrustpilotSection.astro';
 import TestimonialsSection from './TestimonialsSection.astro';
+import HowItWorksSection from './HowItWorksSection.astro';
 import GalleryCardsSection from './GalleryCardsSection.astro';
 import FeatureSplitSection from './FeatureSplitSection.astro';
 import ZigzagSection from './ZigzagSection.astro';
@@ -13,6 +15,7 @@ import StripeSection from './StripeSection.astro';
 import TitleBandSection from './TitleBandSection.astro';
 import ExampleGallerySection from './ExampleGallerySection.astro';
 import FaqSection from './FaqSection.astro';
+import StickyCta from './StickyCta.astro';
 import Footer from './Footer.astro';
 
 interface Props {
@@ -20,21 +23,23 @@ interface Props {
 }
 
 const { content } = Astro.props;
+// Set when a campaign replaced the hero and final CTA: lets the date guard restore them.
+const campaign = content.campaign;
 ---
 
 <Header content={content.nav} locale={content.locale} homeHref={withSitePath(localePath(content.locale))} />
-<main>
-  <HeroSection content={content.hero} />
-  <TrustpilotSection narrow />
+<main class="landing">
+  <CampaignSwap until={campaign?.until}>
+    <HeroSection content={content.hero} />
+    {campaign && <HeroSection slot="fallback" content={campaign.fallback.hero} />}
+  </CampaignSwap>
+  <TrustpilotSection content={content.trustpilot} narrow />
   <TestimonialsSection content={content.testimonials} />
-  <GalleryCardsSection
-    id="ways-to-use"
-    titleHtml={content.roles.titleHtml}
-    description={content.roles.description}
-    items={content.roles.items}
-    background="#fafafa"
-    waveTop
-  />
+  <ExampleGallerySection content={content.examples} />
+  <HowItWorksSection content={content.howItWorks} />
+  <PricingSection content={content.pricing} />
+  <TitleBandSection id="guarantee" title={content.guarantee.title} description={content.guarantee.description} waveTop />
+  <StripeSection id="stripe-top" topPadding="36px" />
   <FeatureSplitSection
     id="feature"
     titleHtml={content.assistantFeatures.titleHtml}
@@ -46,13 +51,21 @@ const { content } = Astro.props;
     centered
     iconStyle="hexagon"
   />
+  <ZigzagSection id="zigzag" content={content.weeklyFlow} />
+  <GalleryCardsSection
+    id="ways-to-use"
+    titleHtml={content.roles.titleHtml}
+    description={content.roles.description}
+    items={content.roles.items}
+    background="#fafafa"
+    waveTop
+  />
   <GalleryCardsSection
     id="gallery-types"
     title={content.bookTypes.title}
     description={content.bookTypes.description}
     items={content.bookTypes.items}
   />
-  <ZigzagSection id="zigzag" content={content.weeklyFlow} />
   <FeatureSplitSection
     id="feature-customization"
     titleHtml={content.customization.titleHtml}
@@ -62,14 +75,14 @@ const { content } = Astro.props;
     alt={content.customization.alt}
     iconStyle="circle"
   />
-  <PricingSection content={content.pricing} />
-  <StripeSection id="stripe-top" />
-  <TitleBandSection id="guarantee" title={content.guarantee.title} description={content.guarantee.description} waveTop />
-  <ExampleGallerySection content={content.examples} />
   <TitleBandSection id="privacy" title={content.privacy.title} description={content.privacy.description} waveTop />
-  <HeroSection content={content.finalCta} id="final-cta" centered />
-  <TrustpilotSection id="trustpilot-bottom" />
+  <CampaignSwap until={campaign?.until}>
+    <HeroSection content={content.finalCta} id="final-cta" centered />
+    {campaign && <HeroSection slot="fallback" content={campaign.fallback.finalCta} id="final-cta" centered />}
+  </CampaignSwap>
+  <TrustpilotSection content={content.trustpilot} id="trustpilot-bottom" />
   <FaqSection content={content.faq} />
   <StripeSection id="stripe-bottom" topPadding="48px" />
+  <StickyCta cta={content.hero.cta} fallbackCta={campaign?.fallback.hero.cta} until={campaign?.until} />
 </main>
 <Footer content={content.footer} locale={content.locale} />

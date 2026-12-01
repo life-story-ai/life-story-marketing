@@ -1,0 +1,33 @@
+---
+/**
+ * The active campaign's announcement bar, if any. While an offer runs, the
+ * offer wording is shown and falls back to the regular wording when the offer
+ * ends; the whole bar disappears when the campaign ends.
+ */
+import type { Locale } from '../content/types';
+import { getCampaignView } from '../campaigns';
+import AnnouncementBar from './AnnouncementBar.astro';
+import CampaignSwap from './CampaignSwap.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const view = getCampaignView(locale);
+---
+
+{view && (
+  <CampaignSwap until={view.endsAt}>
+    <aside class="announcement" aria-label={locale === 'fr' ? 'Annonce' : 'Announcement'}>
+      {view.offerAnnouncement && view.offer ? (
+        <CampaignSwap until={view.offer.endsAt}>
+          <AnnouncementBar content={view.offerAnnouncement} locale={locale} />
+          <AnnouncementBar slot="fallback" content={view.announcement} locale={locale} />
+        </CampaignSwap>
+      ) : (
+        <AnnouncementBar content={view.announcement} locale={locale} />
+      )}
+    </aside>
+  </CampaignSwap>
+)}

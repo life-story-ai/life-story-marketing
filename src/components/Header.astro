@@ -4,6 +4,7 @@ import type { LandingPageContent, Locale } from '../content/types';
 import { imageManifest } from '../content/images';
 import { withSitePath } from '../lib/i18n';
 import { normalizeSiteHref, withConfiguredSiteHref } from '../lib/site-links.js';
+import CampaignAnnouncement from './CampaignAnnouncement.astro';
 import CtaButton from './CtaButton.astro';
 import UiIcon from './UiIcon.astro';
 
@@ -22,6 +23,7 @@ function resolveHref(href: string) {
 }
 ---
 
+<CampaignAnnouncement locale={locale} />
 <header id="header" class="section header dark section--vkx0t873ze2vd995">
   <div class="wr color-1 header__inner" style="margin-top:10px;margin-bottom:10px;--wr-max:1440px">
     <div id="headerNav">
@@ -89,6 +91,12 @@ function resolveHref(href: string) {
               <UiIcon name="arrow-right" />
             </a>
           </div>
+        </li>
+        <li>
+          <a href={alternateLanguageHref} class="drawerLink drawerLink--language" hreflang={locale === 'fr' ? 'en' : 'fr'}>
+            <UiIcon name="globe" />
+            <span>{content.alternateLanguage.label}</span>
+          </a>
         </li>
       </ul>
     </div>

@@ -1,3 +1,18 @@
+@import './campaign-themes.css';
+
+/*
+ * Campaign theme tokens. These are the regular (no campaign) values; an active
+ * campaign overrides them on <html> (see src/campaigns/config.ts).
+ */
+:root {
+  --campaign-bar-bg: #1d1d1f;
+  --campaign-bar-fg: #ffffff;
+  --campaign-hero-bg: transparent;
+  --campaign-highlight: rgba(255, 225, 0, 0.7);
+  --campaign-badge-bg: rgb(214, 32, 44);
+  --campaign-badge-fg: #ffffff;
+}
+
 body {
   font-family: 'Montserrat', sans-serif;
   font-size: 14px;
@@ -161,7 +176,7 @@ a:not(.btn):hover {
   padding: 0.1em 0.4em;
   border-radius: 0.8em 0.3em;
   background: transparent;
-  background-image: linear-gradient(to right, rgba(255, 225, 0, 0.1), rgba(255, 225, 0, 0.7) 4%, rgba(255, 225, 0, 0.3));
+  background-image: linear-gradient(to right, rgba(255, 225, 0, 0.1), var(--campaign-highlight) 4%, rgba(255, 225, 0, 0.3));
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
@@ -224,6 +239,19 @@ a:not(.btn):hover {
 
 #header.header--withDrawer .burger {
   display: block;
+}
+
+/* Same breakpoint as header-drawer.js, so narrow screens never overflow even before or without JavaScript. */
+@media only screen and (max-width: 1139px) {
+  #header .headerNav__links,
+  #header .header__navCtas,
+  #header .headerLP {
+    display: none;
+  }
+
+  #header .burger {
+    display: block;
+  }
 }
 
 .gallery-cards {
@@ -562,5 +590,450 @@ a:not(.btn):hover {
 @media only screen and (max-width: 900px) {
   .team-section__grid .team__member {
     width: calc(100% - 40px);
+  }
+}
+
+/* ---------- Campaign: announcement bar and swaps ---------- */
+
+.campaign-swap {
+  display: contents;
+}
+
+.announcement {
+  background: var(--campaign-bar-bg);
+  color: var(--campaign-bar-fg);
+}
+
+.announcement-bar {
+  margin: 0 auto;
+  max-width: 1440px;
+  padding: 9px 18px;
+  font-size: 15px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.announcement-bar__text--short {
+  display: none;
+}
+
+.announcement-bar a.announcement-bar__link {
+  color: inherit;
+  font-weight: 600;
+  margin-left: 0.6em;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+/* ---------- Hero ---------- */
+
+#hero {
+  background: var(--campaign-hero-bg);
+}
+
+.hero__ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 14px;
+  align-items: center;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.hero__title {
+  text-wrap: balance;
+}
+
+.section--center .hero__ctas {
+  justify-content: center;
+}
+
+.hero__ctas .btn {
+  margin: 0;
+}
+
+.hero__ctaInfo {
+  display: block;
+  max-width: 560px;
+  margin-top: 14px;
+  font-size: 15px;
+  line-height: 1.5;
+  opacity: 0.85;
+}
+
+.section--center .hero__ctaInfo {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media only screen and (min-width: 751px) {
+  #hero .ft__half:first-child {
+    padding-bottom: 50px;
+  }
+
+  #hero .hero__title {
+    font-size: 3.3em;
+  }
+}
+
+/* ---------- Trustpilot ---------- */
+
+.trustpilot {
+  padding: 24px 0;
+}
+
+.trustpilot--narrow {
+  padding: 0 0 24px;
+}
+
+.trustpilot .wr {
+  display: flex;
+  justify-content: center;
+}
+
+.trustpilot a.trustpilot__link {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 14px;
+  color: #191919;
+  font-weight: 400;
+  text-align: center;
+}
+
+.trustpilot__stars {
+  display: block;
+  width: 118px;
+  height: auto;
+}
+
+.trustpilot__text {
+  font-size: 16px;
+}
+
+.trustpilot__reviews {
+  margin-left: 6px;
+  white-space: nowrap;
+}
+
+.trustpilot a.trustpilot__link:hover .trustpilot__text {
+  text-decoration: underline;
+}
+
+/* ---------- How it works ---------- */
+
+.how-it-works {
+  padding: 60px 0;
+  background: #fafafa;
+}
+
+.how-it-works__steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  margin: 40px auto 0;
+  max-width: 1100px;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.how-it-works__step {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+}
+
+.how-it-works__number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgb(214, 32, 44);
+  color: #fff;
+  font-family: 'Rubik', sans-serif;
+  font-weight: 700;
+}
+
+.how-it-works__title {
+  font-size: 1.45em;
+  line-height: 1.3;
+  margin: 14px 0 8px;
+}
+
+.how-it-works__text {
+  font-size: 16px;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* ---------- Pricing ---------- */
+
+.pricing {
+  padding: 60px 0 36px;
+}
+
+.pricing__subtitle {
+  margin-bottom: 40px;
+}
+
+.pricing__table {
+  padding-top: 16px;
+}
+
+#hero .ft--left .ft__wrapper {
+  width: 100%;
+}
+
+.pricing__notice {
+  display: table;
+  margin: -16px auto 28px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: var(--campaign-bar-bg);
+  color: var(--campaign-bar-fg);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.pricing__badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--campaign-badge-bg);
+  color: var(--campaign-badge-fg);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.pricingTable th.pricing__featuredCell {
+  position: relative;
+}
+
+.pricingTable th .pricing__badge {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#header .btn.primary {
+  gap: 6px;
+}
+
+.pricingTable .pricing__featuredCell {
+  background: rgba(214, 32, 44, 0.045);
+}
+
+.pricing__cards {
+  display: none;
+}
+
+@media only screen and (max-width: 750px) {
+  .pricing__table {
+    display: none;
+  }
+
+  .pricing__cards {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-align: left;
+  }
+
+  .pricing__card {
+    position: relative;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 14px;
+    padding: 22px 18px 20px;
+    background: #fff;
+  }
+
+  .pricing__card--featured {
+    border: 2px solid var(--campaign-badge-bg);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  }
+
+  .pricing__card .pricing__badge {
+    position: absolute;
+    top: -13px;
+    left: 18px;
+  }
+
+  .pricing__cardName {
+    font-size: 17px;
+    letter-spacing: 0.04em;
+    margin: 0;
+  }
+
+  .pricing__cardPrice {
+    font-family: 'Rubik', sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    margin: 4px 0 2px;
+  }
+
+  .pricing__cardDescription {
+    font-size: 16px;
+    margin: 0 0 12px;
+  }
+
+  .pricing__cardRows {
+    margin: 0 0 18px;
+  }
+
+  .pricing__cardRow {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    font-size: 15px;
+  }
+
+  .pricing__cardRow dt {
+    color: #555;
+    flex: 0 0 40%;
+  }
+
+  .pricing__cardRow dd {
+    margin: 0;
+    text-align: right;
+  }
+
+  .pricing__card .btn.pricing__cardCta {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* ---------- Sticky call to action (phones) ---------- */
+
+.sticky-cta {
+  display: none;
+}
+
+@media only screen and (max-width: 750px) {
+  .sticky-cta {
+    display: block;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 40;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(255, 255, 255, 0.97);
+    box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.12);
+    transition: transform 0.2s ease;
+  }
+
+  .sticky-cta--hidden {
+    transform: translateY(110%);
+  }
+
+  .sticky-cta .btn.sticky-cta__button {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 18px;
+  }
+
+  main.landing ~ #footer {
+    padding-bottom: 90px !important;
+  }
+}
+
+/* ---------- Header drawer ---------- */
+
+#header a.drawerLink--language {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#header a.drawerLink--language svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* ---------- Phones: compact hero, readable text ---------- */
+
+@media only screen and (max-width: 750px) {
+  .announcement-bar {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+
+  .announcement-bar__text--long {
+    display: none;
+  }
+
+  .announcement-bar__text--short {
+    display: inline;
+  }
+
+  #hero .ft__half:first-child {
+    padding-top: 24px;
+  }
+
+  #hero .hero__title {
+    font-size: 30px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+  }
+
+  .hero__subtitle {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .ft .ctas.hero__ctas {
+    margin-top: 18px;
+  }
+
+  .hero__ctas .btn--large {
+    font-size: 17px;
+    padding: 0.8em 1em;
+    white-space: nowrap;
+  }
+
+  .hero__ctaInfo {
+    font-size: 14px;
+  }
+
+  .how-it-works__steps {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 28px;
+  }
+
+  .section__subtitle,
+  .gallery__description,
+  .zigzagItem__text,
+  .faq.expandable .faqItem__answer,
+  .testimonial__quote,
+  .ftPoint__description,
+  .ft__description,
+  .static-page__prose {
+    font-size: 16px;
+  }
+
+  .faqItem__question {
+    font-size: 17px;
   }
 }

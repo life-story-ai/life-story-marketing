@@ -1,0 +1,41 @@
+---
+/**
+ * Bottom call to action on phones (hidden from 751px). Without JavaScript it is
+ * always visible; with JavaScript it hides while the hero buttons are on screen.
+ */
+import type { CtaItem } from '../content/types';
+import CampaignSwap from './CampaignSwap.astro';
+import CtaButton from './CtaButton.astro';
+
+interface Props {
+  cta: CtaItem;
+  /** Regular button restored by the campaign date guard after `until`. */
+  fallbackCta?: CtaItem;
+  until?: string;
+  /** Element whose visibility hides the bar (the hero buttons). */
+  watchSelector?: string;
+}
+
+const { cta, fallbackCta, until, watchSelector = '#hero .hero__ctas' } = Astro.props;
+---
+
+<div class="sticky-cta" data-sticky-cta data-watch={watchSelector}>
+  <CampaignSwap until={fallbackCta ? until : undefined}>
+    <CtaButton href={cta.href} label={cta.label} primary class="sticky-cta__button" />
+    {fallbackCta && <CtaButton slot="fallback" href={fallbackCta.href} label={fallbackCta.label} primary class="sticky-cta__button" />}
+  </CampaignSwap>
+</div>
+<script is:inline>
+  (function () {
+    if (!('IntersectionObserver' in window)) return;
+    // Wait for the whole page: the campaign date guard may replace the hero.
+    document.addEventListener('DOMContentLoaded', function () {
+      var bar = document.querySelector('[data-sticky-cta]');
+      var watched = bar && document.querySelector(bar.getAttribute('data-watch'));
+      if (!watched) return;
+      new IntersectionObserver(function (entries) {
+        bar.classList.toggle('sticky-cta--hidden', entries[0].isIntersecting);
+      }).observe(watched);
+    });
+  })();
+</script>

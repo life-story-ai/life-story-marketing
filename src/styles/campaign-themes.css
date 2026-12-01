@@ -1,0 +1,14 @@
+/*
+ * Optional per-theme rules for seasonal campaigns. Colours belong in the
+ * theme tokens of src/campaigns/config.ts; use this file only for what tokens
+ * cannot express. Each block is scoped to its theme name, so it does nothing
+ * while that campaign is not running.
+ */
+
+[data-campaign-theme='christmas'] .highlight {
+  background-image: linear-gradient(to right, rgba(222, 178, 82, 0.1), var(--campaign-highlight) 4%, rgba(222, 178, 82, 0.25));
+}
+
+[data-campaign-theme='christmas'] .announcement-bar {
+  border-bottom: 2px solid rgb(214, 32, 44);
+}

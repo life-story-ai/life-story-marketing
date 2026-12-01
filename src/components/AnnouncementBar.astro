@@ -1,0 +1,23 @@
+---
+/** A one-line announcement above the header. Colours come from the --campaign-bar-* tokens. */
+import type { AnnouncementContent, Locale } from '../content/types';
+import { normalizeSiteHref } from '../lib/site-links.js';
+
+interface Props {
+  content: AnnouncementContent;
+  locale: Locale;
+}
+
+const { content, locale } = Astro.props;
+const href = content.link ? normalizeSiteHref(locale, content.link.href) : undefined;
+---
+
+<p class="announcement-bar">
+  <span class:list={['announcement-bar__text', content.shortText && 'announcement-bar__text--long']}>{content.text}</span>
+  {content.shortText && <span class="announcement-bar__text announcement-bar__text--short">{content.shortText}</span>}
+  {content.link && href && (
+    <a class="announcement-bar__link" href={href}>
+      {content.link.label}&nbsp;→
+    </a>
+  )}
+</p>
