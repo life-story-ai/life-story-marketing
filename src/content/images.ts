@@ -17,6 +17,7 @@ import impactIntergenerationalUnderstanding from '../assets/impact/benefit-inter
 import impactPsychologicalWellBeing from '../assets/impact/benefit-psychological-well-being.png';
 import impactSocialConnection from '../assets/impact/benefit-social-connection.png';
 import lisaBrowser from '../assets/landing/lisa-browser.png';
+import lisaBrowserEn from '../assets/landing/lisa-browser-en.png';
 import logo from '../assets/landing/logo.png';
 import ogCover from '../assets/landing/og-cover.jpg';
 import rewriteExample from '../assets/landing/rewrite-example.png';
@@ -27,6 +28,7 @@ import roleSubscriber from '../assets/landing/role-subscriber.png';
 import stripePayment from '../assets/landing/stripe-payment.jpg';
 import voiceDemo from '../assets/landing/voice-demo.mp4';
 import weeklyQuestion from '../assets/landing/weekly-question.png';
+import weeklyQuestionEn from '../assets/landing/weekly-question-en.png';
 
 export const imageManifest = {
   logo,
@@ -42,6 +44,7 @@ export const imageManifest = {
   roleInterviewer,
   roleSubscriber,
   lisaBrowser,
+  lisaBrowserEn,
   bookLifeStory,
   bookFamilyHistory,
   bookBirthBook,
@@ -49,6 +52,7 @@ export const imageManifest = {
   bookTravelBook,
   bookGiftCard,
   weeklyQuestion,
+  weeklyQuestionEn,
   rewriteExample,
   bookCoverEditor,
   stripePayment,
