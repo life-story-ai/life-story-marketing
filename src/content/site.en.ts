@@ -151,7 +151,7 @@ export const enContent: LandingPageContent = {
       },
     ],
     checks: ['Personalized questions', 'Fast and easy answers', 'No writing skills needed'],
-    image: 'lisaBrowser',
+    image: 'lisaBrowserEn',
     alt: 'Life Story AI app preview',
   },
   bookTypes: {
@@ -210,7 +210,7 @@ export const enContent: LandingPageContent = {
         title: 'One question from Lisa every week by email',
         description:
           'Lisa sends a new question every week by email. All you have to do is answer it. If you want, you can answer more questions.',
-        image: 'weeklyQuestion',
+        image: 'weeklyQuestionEn',
         alt: 'Weekly question example',
       },
       {
