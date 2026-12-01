@@ -7,6 +7,12 @@
 :root {
   --campaign-bar-bg: #1d1d1f;
   --campaign-bar-fg: #ffffff;
+  --campaign-bar-pattern: none;
+  --campaign-bar-visual: none;
+  --campaign-bar-visual-display: none;
+  --campaign-chip-bg: #ffffff;
+  --campaign-chip-fg: #1d1d1f;
+  --campaign-chip-border: rgba(0, 0, 0, 0.25);
   --campaign-hero-bg: transparent;
   --campaign-highlight: rgba(255, 225, 0, 0.7);
   --campaign-badge-bg: rgb(214, 32, 44);
@@ -599,18 +605,100 @@ a:not(.btn):hover {
   display: contents;
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/*
+ * The bar's look comes from theme tokens: colours, a repeating background
+ * pattern (--campaign-bar-pattern) and an illustration (--campaign-bar-visual,
+ * shown when --campaign-bar-visual-display is not none).
+ */
 .announcement {
-  background: var(--campaign-bar-bg);
+  background-color: var(--campaign-bar-bg);
+  background-image: var(--campaign-bar-pattern);
+  background-size: 240px 96px;
   color: var(--campaign-bar-fg);
+  animation: campaign-bar-drift 90s linear infinite;
+}
+
+@keyframes campaign-bar-drift {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 240px 96px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .announcement {
+    animation: none;
+  }
 }
 
 .announcement-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 20px;
   margin: 0 auto;
   max-width: 1440px;
-  padding: 9px 18px;
-  font-size: 15px;
+  padding: 10px 18px;
+  font-size: 16px;
   line-height: 1.4;
   text-align: center;
+}
+
+.announcement-bar--offer {
+  padding-top: 18px;
+  padding-bottom: 18px;
+  font-size: 17px;
+}
+
+/* Wide screens: one row; the message wraps inside its column rather than pushing the offer to a second row. */
+@media only screen and (min-width: 1000px) {
+  .announcement-bar--offer {
+    flex-wrap: nowrap;
+    gap: 16px;
+    padding-top: 14px;
+    padding-bottom: 14px;
+  }
+
+  .announcement-bar--offer .announcement-bar__message {
+    flex: 0 1 auto;
+    min-width: 0;
+    text-align: left;
+  }
+
+  .announcement-bar--offer .announcement-offer {
+    flex: 0 0 auto;
+    flex-wrap: nowrap;
+  }
+}
+
+.announcement-bar__message,
+.announcement-offer__until {
+  /* Keeps text crisp over a decorated background. */
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+
+.announcement-bar__visual {
+  display: var(--campaign-bar-visual-display);
+  flex: 0 0 auto;
+  width: 84px;
+  height: 58px;
+  background: var(--campaign-bar-visual) center / contain no-repeat;
+}
+
+.announcement-bar__message {
+  margin: 0;
 }
 
 .announcement-bar__text--short {
@@ -623,6 +711,69 @@ a:not(.btn):hover {
   margin-left: 0.6em;
   text-decoration: underline;
   text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+.announcement-offer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 10px;
+  margin: 0;
+}
+
+.announcement-offer__chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 2px dashed var(--campaign-chip-border);
+  border-radius: 8px;
+  background: var(--campaign-chip-bg);
+  color: var(--campaign-chip-fg);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.announcement-offer__code {
+  font-family: 'Rubik', sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.announcement-offer__copy {
+  min-width: 8.5em;
+  padding: 7px 12px;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  /* Keeps its space without JavaScript (no layout shift); shown once it can work. */
+  visibility: hidden;
+}
+
+.announcement-offer__copy.is-ready {
+  visibility: visible;
+}
+
+.announcement-offer__copy:hover,
+.announcement-offer__copy:focus-visible {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.announcement-offer__copy:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.announcement-offer__until {
+  font-weight: 600;
   white-space: nowrap;
 }
 
@@ -1043,7 +1194,38 @@ a:not(.btn):hover {
 
 @media only screen and (max-width: 750px) {
   .announcement-bar {
+    gap: 6px 12px;
     padding: 8px 14px;
+    font-size: 14px;
+  }
+
+  .announcement-bar--offer {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .announcement-bar__visual {
+    width: 44px;
+    height: 30px;
+  }
+
+  .announcement-bar__message {
+    flex: 1 1 0;
+    min-width: 0;
+    text-align: left;
+  }
+
+  .announcement-offer {
+    flex: 1 1 100%;
+  }
+
+  .announcement-offer__code {
+    font-size: 17px;
+  }
+
+  .announcement-offer__copy {
+    min-width: 0;
+    padding: 5px 10px;
     font-size: 14px;
   }
 

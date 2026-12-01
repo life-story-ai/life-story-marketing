@@ -31,3 +31,28 @@ const view = getCampaignView(locale);
     </aside>
   </CampaignSwap>
 )}
+{view?.offerAnnouncement?.offer && (
+  <script is:inline>
+    // Copy-to-clipboard for promo codes. The button keeps its space without
+    // JavaScript (no layout shift) but only becomes visible once it can work.
+    (function () {
+      var buttons = document.querySelectorAll('[data-copy-code]');
+      if (!navigator.clipboard) return;
+      buttons.forEach(function (button) {
+        var label = button.textContent;
+        button.classList.add('is-ready');
+        button.addEventListener('click', function () {
+          navigator.clipboard.writeText(button.getAttribute('data-copy-code')).then(function () {
+            var status = button.parentElement.querySelector('[data-copy-status]');
+            button.textContent = button.getAttribute('data-copied-label');
+            if (status) status.textContent = button.textContent;
+            setTimeout(function () {
+              button.textContent = label;
+              if (status) status.textContent = '';
+            }, 2000);
+          });
+        });
+      });
+    })();
+  </script>
+)}

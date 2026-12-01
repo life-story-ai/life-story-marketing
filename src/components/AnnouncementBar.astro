@@ -1,5 +1,9 @@
 ---
-/** A one-line announcement above the header. Colours come from the --campaign-bar-* tokens. */
+/**
+ * The announcement above the header. Colours, background pattern and the
+ * illustration come from the --campaign-bar-* tokens of the active theme, so
+ * this component knows nothing about any particular campaign.
+ */
 import type { AnnouncementContent, Locale } from '../content/types';
 import { normalizeSiteHref } from '../lib/site-links.js';
 
@@ -10,14 +14,31 @@ interface Props {
 
 const { content, locale } = Astro.props;
 const href = content.link ? normalizeSiteHref(locale, content.link.href) : undefined;
+const offer = content.offer;
 ---
 
-<p class="announcement-bar">
-  <span class:list={['announcement-bar__text', content.shortText && 'announcement-bar__text--long']}>{content.text}</span>
-  {content.shortText && <span class="announcement-bar__text announcement-bar__text--short">{content.shortText}</span>}
-  {content.link && href && (
-    <a class="announcement-bar__link" href={href}>
-      {content.link.label}&nbsp;→
-    </a>
+<div class:list={['announcement-bar', offer && 'announcement-bar--offer']}>
+  <span class="announcement-bar__visual" aria-hidden="true"></span>
+  <p class="announcement-bar__message">
+    <span class:list={['announcement-bar__text', content.shortText && 'announcement-bar__text--long']}>{content.text}</span>
+    {content.shortText && <span class="announcement-bar__text announcement-bar__text--short">{content.shortText}</span>}
+    {content.link && href && (
+      <a class="announcement-bar__link" href={href}>
+        {content.link.label}&nbsp;→
+      </a>
+    )}
+  </p>
+  {offer && (
+    <p class="announcement-offer">
+      <span class="announcement-offer__chip">
+        <span class="announcement-offer__code">{offer.code}</span>
+        <span class="announcement-offer__label">— {offer.label}</span>
+      </span>
+      <button type="button" class="announcement-offer__copy" data-copy-code={offer.code} data-copied-label={offer.copiedLabel}>
+        {offer.copyLabel}
+      </button>
+      <span class="announcement-offer__until">{offer.until}</span>
+      <span class="visually-hidden" role="status" data-copy-status></span>
+    </p>
   )}
-</p>
+</div>

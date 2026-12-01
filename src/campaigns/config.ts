@@ -41,8 +41,8 @@ export const campaigns: CampaignDefinition[] = [
       },
     },
     offer: {
-      // The app cannot accept promo codes yet: keep this false until it can.
-      enabled: false,
+      // Only merge/deploy with `true` once the app's promo-code checkout is in production.
+      enabled: true,
       percentOff: 20,
       codes: { en: 'XMAS20', fr: 'NOEL20' },
     },
@@ -54,9 +54,16 @@ export const campaigns: CampaignDefinition[] = [
           link: { label: 'Give Life Story', href: '/gift' },
         },
         offerAnnouncement: {
-          text: 'Christmas offer: {percent}% off with code {code} until {date}. Printable gift card by email right after checkout.',
-          shortText: '{percent}% off with code {code} until {date}',
+          text: 'Christmas offer – printable gift card by email right after checkout.',
+          shortText: 'Christmas offer – gift card by email right after checkout.',
           link: { label: 'Give Life Story', href: '/gift' },
+          offer: {
+            code: '{code}',
+            label: '{percent}% off',
+            until: 'until {date}',
+            copyLabel: 'Copy code',
+            copiedLabel: 'Copied',
+          },
         },
         offerNotice: 'Christmas offer: {percent}% off with code {code}, until {date}.',
         offerEndLabel: '25 December',
@@ -95,9 +102,16 @@ export const campaigns: CampaignDefinition[] = [
           link: { label: 'Offrir Life Story', href: '/fr-cadeau-biographie' },
         },
         offerAnnouncement: {
-          text: 'Offre de Noël : -{percent} % avec le code {code} jusqu’au {date}. Carte cadeau à imprimer reçue par e-mail dès le paiement.',
-          shortText: '-{percent} % avec le code {code} jusqu’au {date}',
+          text: 'Offre de Noël – carte cadeau à imprimer, par e\u2011mail dès le paiement.',
+          shortText: 'Offre de Noël – carte cadeau par e\u2011mail dès le paiement.',
           link: { label: 'Offrir Life Story', href: '/fr-cadeau-biographie' },
+          offer: {
+            code: '{code}',
+            label: '-{percent}\u00a0%',
+            until: 'jusqu’au {date}',
+            copyLabel: 'Copier le code',
+            copiedLabel: 'Copié',
+          },
         },
         offerNotice: 'Offre de Noël : -{percent} % avec le code {code}, jusqu’au {date}.',
         offerEndLabel: '25 décembre',

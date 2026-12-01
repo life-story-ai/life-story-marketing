@@ -113,6 +113,18 @@ export interface AnnouncementContent {
   /** Shorter wording used on phones. Falls back to `text`. */
   shortText?: string;
   link?: LinkItem;
+  /** Promo code shown as a chip with a copy button. */
+  offer?: OfferChipContent;
+}
+
+export interface OfferChipContent {
+  code: string;
+  /** e.g. "20% off". */
+  label: string;
+  /** e.g. "until 25 December". */
+  until: string;
+  copyLabel: string;
+  copiedLabel: string;
 }
 
 export interface PricingRow {
