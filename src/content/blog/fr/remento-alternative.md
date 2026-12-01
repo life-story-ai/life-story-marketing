@@ -2,105 +2,105 @@
 locale: fr
 translationKey: remento-alternative
 routeSlug: remento-alternative
-title: "Alternative à Remento : Life Story AI vs Remento pour créer un livre de famille"
-description: "Vous cherchez une alternative à Remento ? Comparez Remento et Life Story AI sur la voix, l'IA, la collaboration, les prix, les photos et le livre imprimé."
-excerpt: "Vous cherchez une alternative à Remento ? Comparez Remento et Life Story AI sur la voix, l'IA, la collaboration, les prix, les photos et le livre imprimé."
+title: "Alternative à Remento : prix, pages et voix comparés"
+description: "Remento : 99 $ pour un livre relié tiré d'enregistrements audio ou vidéo. Life Story AI dès 49 €, réponses écrites possibles. Vérifié en décembre 2026."
+excerpt: "Remento transforme des réponses enregistrées en livre relié, avec des QR codes vers la voix d'origine. Life Story AI accepte la voix ou l'écrit et mise sur l'écriture guidée. Prix, pages, exemplaires et façon de répondre comparés au 1er décembre 2026."
 publishDate: 2026-07-06
-author: Lisa
+updatedDate: 2026-12-01
+author: Life Story AI
 cover: ../../../assets/blog/co-writer-interviewer.png
 coverAlt: Couverture sur l'entretien de récit familial
+cta: gift
+related:
+  - storyworth
+  - kindred-tales-alternative
+  - turn-voice-recordings-into-a-printed-book
 ---
 
-Remento repose sur une promesse forte : un proche peut raconter ses souvenirs à voix haute, puis ces enregistrements deviennent des récits écrits dans un livre relié. Ses pages publiques mettent en avant l'enregistrement audio ou vidéo, la technologie Speech-to-Story, des QR codes reliés aux enregistrements d'origine et une expérience pensée pour les familles.
+Remento repose sur une promesse simple : votre proche parle, et ses enregistrements deviennent un livre relié dont chaque chapitre porte un QR code qui fait réentendre sa voix. Si réécouter cette voix est le cœur de votre projet, Remento le fait très bien.
 
-Life Story AI est une alternative à Remento pour les familles qui veulent préserver la même émotion, mais avec plus de souplesse dans la manière de recueillir et d'écrire les souvenirs. Votre proche peut répondre par la voix ou par écrit, ajouter des photos illimitées, inviter la famille à collaborer et avancer vers un livre imprimé allant jusqu'à 250 pages. Les formules sont à 49 €, 99 € et 199 € selon la durée d'accès et le nombre de livres inclus.
+Life Story AI vise le même résultat, une histoire de famille imprimée, avec une autre approche : votre proche peut parler **ou** écrire, Lisa, la biographe IA, guide l'entretien au fil des mois, et plusieurs proches peuvent écrire dans le même livre.
 
-## Verdict rapide
+Nous éditons Life Story AI. Chaque information sur Remento ci-dessous a été vérifiée sur le site et le centre d'aide de Remento **au 1er décembre 2026**, et nous disons clairement quand Remento est le meilleur choix. À noter : le site de Remento est en anglais et ses prix sont en dollars.
 
-Choisissez Remento si l'essentiel est de conserver une expérience très centrée sur la voix, avec des enregistrements audio ou vidéo liés au livre imprimé par QR codes.
+## En bref
 
-Choisissez Life Story AI si vous voulez un parcours guidé de biographie ou d'autobiographie qui combine voix, écrit, collaboration familiale, photos illimitées, formules lisibles et livre imprimé jusqu'à 250 pages.
+- **Choisissez Remento** si la voix enregistrée du narrateur doit faire partie du livre, si vous voulez une couverture rigide, ou s'il vous faut plus de 250 pages.
+- **Choisissez Life Story AI** si votre proche préférera parfois écrire, si vous voulez plus d'aide pour transformer les réponses en chapitres, s'il vous faut plusieurs exemplaires imprimés, ou si vous vivez hors des États-Unis.
 
-## Remento vs Life Story AI en un coup d'oeil
+## Remento et Life Story AI en un coup d'œil
 
-| Critère | Life Story AI | Remento |
+Informations Remento telles que publiées sur remento.co au 1er décembre 2026.
+
+| | Life Story AI | Remento |
 | --- | --- | --- |
-| Idéal pour | Les familles qui veulent une biographie ou autobiographie souple, avec voix, texte, aide IA, collaboration, photos et impression | Les familles qui veulent un livre souvenir très centré sur les enregistrements vocaux du narrateur |
-| Saisie des souvenirs | Voix et texte | Enregistrement audio ou vidéo, d'après les pages publiques de Remento |
-| Aide à l'écriture IA | Lisa, la biographe IA, pose des questions et aide à transformer les réponses en chapitres lisibles | Speech-to-Story transforme les enregistrements en transcriptions ou en récits structurés |
-| Révision | Les récits peuvent être retravaillés pendant la création du livre | Remento indique que les récits générés restent modifiables |
-| Collaboration familiale | Oui, avec des proches qui peuvent contribuer et aider à enrichir l'histoire | Les pages publiques de Remento mentionnent des prompts familiaux, le vote sur les questions, le partage des réponses et les collaborateurs |
-| Photos | Photos illimitées | Remento mentionne l'ajout de photos aux récits et aux livres |
-| Livre imprimé | Oui, jusqu'à 250 pages imprimées | Oui, Remento indique qu'un crédit pour un livre relié couleur jusqu'à 200 pages est inclus la première année aux États-Unis |
-| Voix dans le souvenir final | Les réponses vocales peuvent devenir des chapitres écrits | Des QR codes dans le livre renvoient aux enregistrements originaux |
-| Structure de prix | Formules à 49 €, 99 € et 199 € | La FAQ publique décrit un modèle par abonnement et un renouvellement à 99 $/an ou 12 $/mois |
-| Exemplaires supplémentaires | Disponibles selon la formule | Les pages d'aide de Remento indiquent un prix d'exemplaire supplémentaire selon le nombre de pages |
+| Prix | 49 $ (ou 49 €) en numérique sans livre imprimé, 99 $ (ou 99 €) avec 1 livre couleur, 199 $ (ou 199 €) avec 5 livres couleur | 99 $ pour un an d'enregistrements et un livre relié ; remises de fin d'année affichées sur la page d'accueil |
+| Livre | Livre broché A5 tout en couleur, jusqu'à 250 pages | Livre relié 8×10 pouces tout en couleur ; la FAQ et le guide des prix indiquent 200 pages incluses et jusqu'à 380 pour 30 $ de plus (la page d'accueil annonce « jusqu'à 380 pages ») |
+| Exemplaires supplémentaires | 59 $, 39 $ ou 29 $ selon la formule, plus 9,90 € de livraison par commande après la première | 69 $ (jusqu'à 200 pages) ou 99 $ (de 201 à 380 pages) |
+| Façon de répondre | À l'oral (avec transcription) ou par écrit, dans l'application | Chaque réponse commence par un enregistrement audio ou vidéo dans le navigateur (sans application ni identifiant) ; la version écrite peut ensuite être modifiée et complétée par écrit |
+| Écriture avec l'IA | Lisa pose des questions personnalisées, relance et peut réécrire les réponses dans plusieurs styles | Speech-to-Story transforme chaque enregistrement en transcription ou en récit rédigé ; une question de relance automatique après chaque enregistrement |
+| La voix dans le livre | La voix est transformée en texte | Un QR code par chapitre fait écouter l'enregistrement d'origine |
+| Famille | 1, 2 ou jusqu'à 10 participants, coauteurs ou intervieweurs | Collaborateurs illimités qui proposent des questions et votent ; chaque narrateur supplémentaire coûte 99 $ et a son propre livre |
+| Photos | Illimitées | Ajout à tout moment, y compris depuis Google Drive, Dropbox, Facebook et Instagram |
+| Langues | Application en français et en anglais ; voix transcrite en 7 langues | Speech-to-Story en anglais et en espagnol |
+| Livraison des livres inclus | Gratuite dans le monde entier | Gratuite aux États-Unis ; 32 autres pays à partir de 10 $ |
+| Après la première période | Accès de 6 mois, 1 an ou 2 ans selon la formule | Renouvellement à 99 $ par an ou 12 $ par mois pour continuer à enregistrer |
+| Cadeau | Carte cadeau à imprimer avec un message personnel | E-mail envoyé au destinataire à la date choisie, ou carte à imprimer |
+| Remboursement | 30 jours, si aucun livre n'a été imprimé | Satisfait ou remboursé pendant 30 jours |
 
-## La grande différence : archive vocale ou récit de vie guidé ?
+## Là où Remento fait mieux
 
-Le positionnement le plus distinctif de Remento est la préservation de la voix. La personne raconte ses souvenirs, Remento transforme ces enregistrements en récits écrits, puis le livre imprimé peut contenir des QR codes pour réécouter la voix d'origine. C'est très fort si la voix d'un parent ou d'un grand-parent est au centre du cadeau.
+**La voix reste dans le livre.** Chaque chapitre Remento porte un QR code qui fait écouter l'enregistrement d'origine. Life Story AI transforme la parole en texte et ne garde pas de lien vers l'audio. Si votre but est d'entendre la voix d'un grand-parent dans vingt ans, c'est l'avantage le plus net de Remento.
 
-Life Story AI est davantage orienté vers l'écriture et le livre final. La voix est bien prise en charge, mais elle n'est pas le seul chemin. Lisa pose des questions de relance, garde le fil du récit et accepte aussi les réponses écrites. Life Story AI convient donc particulièrement quand la famille veut un livre fluide, cohérent et agréable à lire du début à la fin, pas seulement une collection d'enregistrements.
+**Ni application, ni mot de passe.** Remento envoie les questions par e-mail ou SMS, et le narrateur enregistre dans son navigateur sans se connecter. Life Story AI demande au narrateur (ou au proche qui l'aide) d'utiliser l'application web.
 
-## Comparaison des prix et du livre
+**Un livre relié plus grand.** Remento imprime un livre relié 8×10 pouces avec 200 pages incluses, et jusqu'à 380 pages pour 30 $ de plus. Life Story AI imprime un livre broché A5 de 250 pages au maximum.
 
-| Question d'achat | Life Story AI | Remento |
-| --- | --- | --- |
-| Prix d'entrée | Formule Découverte à 49 € | Il faut vérifier le prix actuel de la formule de première année au moment de l'achat sur Remento |
-| Formule principale avec livre | Formule Auteur à 99 €, avec 1 livre couleur inclus | Les pages d'aide de Remento indiquent que l'abonnement de première année inclut un crédit pour un livre relié couleur jusqu'à 200 pages aux États-Unis |
-| Formule familiale | Formule Famille à 199 €, avec 5 livres couleur inclus | La FAQ publique de Remento indique qu'il est possible d'ajouter des narrateurs moyennant des frais, avec un exemplaire imprimé pour ce narrateur |
-| Nombre de pages | Jusqu'à 250 pages imprimées | Crédit inclus jusqu'à 200 pages ; Remento indique que les livres de plus de 200 pages peuvent entraîner des frais supplémentaires |
-| Photos | Photos illimitées | L'ajout de photos est pris en charge, mais les pages publiques ne formulent pas la même promesse de photos illimitées |
-| Accès dans le temps | Accès selon la formule : 6 mois, 1 an ou 2 ans | La FAQ de Remento décrit un renouvellement à 99 $/an ou 12 $/mois pour continuer à recueillir de nouveaux récits |
+**La vidéo.** Remento accepte des réponses en vidéo. Life Story AI gère la voix et l'écrit.
 
-La conclusion pratique : comparez le coût total de votre vrai projet. Si vous avez un narrateur, un livre et un besoin très fort de conserver la voix dans le livre, Remento peut convenir naturellement. Si vous voulez un livre plus long, beaucoup de photos, plusieurs exemplaires et un processus d'écriture souple, les formules Life Story AI à 99 € et 199 € sont plus faciles à évaluer dès le départ.
+**Offrir à date fixe.** Remento peut envoyer un e-mail au destinataire le jour choisi. Avec Life Story AI, vous imprimez ou transférez vous-même la carte cadeau.
 
-## Avantages et limites
+## Là où Life Story AI fait mieux
 
-| Plateforme | Points forts | À vérifier avant de choisir |
-| --- | --- | --- |
-| Life Story AI | Réponses par voix ou texte ; Lisa guide le récit dans la durée ; collaboration familiale ; photos illimitées ; livres imprimés jusqu'à 250 pages ; formules claires à 49 €/99 €/199 € | Si votre priorité absolue est d'avoir des QR codes vers l'audio ou la vidéo d'origine dans les pages du livre, Remento est plus explicitement positionné sur cet usage |
-| Remento | Positionnement très fort sur la voix ; enregistrement audio/vidéo ; transformation Speech-to-Story ; récits modifiables ; QR codes dans le livre ; fonctionnalités familiales autour des questions | Les pages publiques mettent en avant un modèle d'abonnement et un crédit livre inclus jusqu'à 200 pages ; vérifiez les conditions actuelles, la livraison et le prix des exemplaires supplémentaires |
+**On peut écrire dès le départ.** Chez Remento, chaque réponse commence par un enregistrement audio ou vidéo ; la version écrite peut ensuite être modifiée et complétée. Certaines personnes réfléchissent mieux au clavier et préfèrent rédiger une réponse directement. Life Story AI accepte les réponses orales et écrites, dans le même récit.
 
-## Le meilleur choix selon votre situation
+**Plus d'accompagnement du début à la fin.** Remento génère une question de relance après chaque enregistrement. Lisa va plus loin : elle commence par vous interroger sur le projet (l'histoire de qui, pour qui, sur quel thème), propose des questions qui s'appuient sur les réponses précédentes, suggère des chapitres et peut réécrire une réponse dans un style plus soigné. Découvrez comment fonctionne cet [entretien personnalisé](/blog/personalized-interview-experience-lisa-ai).
 
-| Si vous voulez... | Meilleur choix | Pourquoi |
-| --- | --- | --- |
-| Un livre qui permet d'entendre la voix originale du narrateur | Remento | Remento met publiquement en avant les QR codes reliés aux enregistrements |
-| Une biographie flexible construite par la voix ou par écrit | Life Story AI | La voix et le texte alimentent le même parcours guidé |
-| Un projet avec beaucoup de photos | Life Story AI | Les photos illimitées font partie des informations produit de Life Story AI |
-| Un livre imprimé plus long | Life Story AI | Life Story AI permet jusqu'à 250 pages imprimées |
-| Un cadeau simple pour un parent ou grand-parent qui n'aime pas écrire | Remento ou Life Story AI | Remento est très centré sur la voix ; Life Story AI prend aussi la voix en charge tout en ajoutant l'écrit et la collaboration |
-| Un projet familial avec plusieurs contributeurs et plusieurs exemplaires | Life Story AI | La formule Famille facilite la collaboration et inclut 5 livres couleur |
+**Exemplaires et livraison.** Avec la formule à 199 €, cinq livres couleur sont inclus et les exemplaires supplémentaires coûtent 29 € ; avec celle à 99 €, 39 €. Chez Remento, comptez 69 $ ou 99 $. Les livres inclus dans les formules Life Story AI sont livrés gratuitement dans le monde entier ; les commandes suivantes, y compris celles de vos proches, paient 9,90 € de livraison par commande. Remento ne livre gratuitement qu'aux États-Unis et facture au moins 10 $ ailleurs. Vos proches peuvent aussi [commander leur propre exemplaire](/blog/product-news-july-2025) depuis un lien.
 
-## Guide d'achat : les questions à se poser
+**Plusieurs auteurs dans un même livre.** Un coauteur peut ajouter et modifier des récits dans le même livre, ce qui convient aux couples ou aux frères et sœurs qui racontent une histoire de famille commune. Chez Remento, chaque narrateur supplémentaire coûte 99 $ et dispose d'un livre séparé.
 
-Avant de choisir une alternative à Remento, partez du fonctionnement réel de votre famille :
+**En français.** L'application et les questions de Lisa existent en français, avec des prix en euros.
 
-- La personne préférera-t-elle parler, écrire ou alterner entre les deux ?
-- Voulez-vous un livre qui se lise comme une biographie, une autobiographie ou une collection de souvenirs enregistrés ?
-- Les enregistrements vocaux originaux doivent-ils absolument faire partie du souvenir final ?
-- Combien d'exemplaires imprimés la famille voudra-t-elle ?
-- Combien de photos souhaitez-vous ajouter ?
-- Les enfants, frères, soeurs ou petits-enfants vont-ils poser des questions ou compléter les souvenirs ?
-- Cherchez-vous un cadeau ponctuel ou un projet qui avance sur plusieurs mois ?
+**Un premier pas plus modeste.** La formule Starter à 49 € permet d'écrire et d'exporter un livre numérique (PDF ou ePub) et d'imprimer plus tard.
 
-Ces questions comptent davantage qu'une simple liste de fonctionnalités. Le meilleur outil est celui que votre proche utilisera vraiment.
+## Lequel convient à votre famille ?
 
-## Quand Life Story AI est la meilleure alternative à Remento
+| Si vous voulez… | Le meilleur choix |
+| --- | --- |
+| Pouvoir écouter la voix du narrateur depuis le livre imprimé | Remento |
+| Un narrateur qui n'a à se connecter à rien | Remento |
+| Des réponses en vidéo | Remento |
+| Un livre de plus de 250 pages, ou une couverture rigide | Remento |
+| Pouvoir écrire autant que parler | Life Story AI |
+| Une biographe IA qui guide tout le projet | Life Story AI |
+| Plusieurs proches qui écrivent dans le même livre | Life Story AI |
+| Cinq exemplaires ou plus, ou une livraison hors des États-Unis | Life Story AI |
+| Une application en français | Life Story AI |
+| Le prix d'entrée le plus bas | Life Story AI (49 € en numérique) |
 
-Life Story AI est particulièrement pertinent quand l'objectif est d'obtenir une histoire de vie écrite et soignée. La personne peut participer de plusieurs façons : répondre à voix haute, écrire un souvenir, relire les brouillons, ajouter des photos ou laisser des proches compléter certains détails. Lisa maintient l'élan avec des questions sensibles et aide à transformer la matière brute en chapitres.
+## Les questions à se poser avant d'acheter
 
-C'est aussi un bon choix quand l'objet final compte vraiment. Life Story AI est pensé autour du livre imprimé, avec jusqu'à 250 pages, des photos illimitées et des formules à 49 €, 99 € et 199 €. Pour un projet à offrir, commencez par la page [cadeau Life Story AI](/gift). Si la personne veut raconter sa propre histoire, la page [autobiographie](/autobiography) est la plus adaptée.
+- Votre proche va-t-il parler, écrire, ou les deux ?
+- La voix enregistrée est-elle indispensable, ou l'objectif est-il un livre bien écrit ?
+- Combien d'exemplaires imprimés la famille voudra-t-elle, et où vivent ses membres ?
+- Les frères et sœurs ou les petits-enfants vont-ils participer ?
+- De combien de temps avez-vous besoin : quelques mois ou plusieurs années ?
 
-## Quand Remento peut être le meilleur choix
+Si vous voulez exploiter des enregistrements existants, notre guide pour [transformer des enregistrements vocaux en livre imprimé](/blog/turn-voice-recordings-into-a-printed-book) détaille les étapes. Vous pouvez aussi comparer avec [Storyworth](/blog/storyworth) et [Kindred Tales](/blog/kindred-tales-alternative).
 
-Remento peut être le meilleur choix si l'enregistrement audio ou vidéo est au coeur du projet. Ses pages publiques insistent sur le fait que les proches peuvent parler sans écrire, que les enregistrements sont transformés en récits et que les QR codes du livre permettent de retrouver la voix d'origine.
+Pour offrir Life Story AI à un parent ou à un grand-parent, commencez par la [page cadeau](/fr-cadeau-biographie). Pour écrire votre propre histoire, consultez la [page autobiographie](/autobiographie).
 
-C'est un format convaincant pour les familles qui veulent à la fois une archive vocale et un livre souvenir. Avant d'acheter, vérifiez simplement le prix actuel de la formule, les conditions d'abonnement, les limites de pages, la livraison et le coût des exemplaires supplémentaires, car ces éléments changent le coût final.
+## Sources
 
-## Conclusion
-
-Remento et Life Story AI aident tous deux les familles à préserver les souvenirs avant qu'ils ne disparaissent. Remento est particulièrement fort pour un livre très centré sur la voix, avec des enregistrements reliés au livre. Life Story AI est particulièrement fort pour un parcours de biographie souple, collaboratif et guidé par IA, avec réponses par voix ou par écrit, photos illimitées et livre imprimé jusqu'à 250 pages.
-
-Si votre famille veut de l'accompagnement, de la collaboration, des photos et un livre final à transmettre aux générations suivantes, Life Story AI est une alternative sérieuse à Remento.
+Les informations sur Remento ont été vérifiées au 1er décembre 2026 sur remento.co (page d'accueil, fonctionnement, FAQ) et help.remento.co (guide des prix, enregistrement d'un souvenir, compléter une histoire, destinations et frais de livraison). Les informations sur Life Story AI proviennent de nos [formules et prix](/fr#new-pricing) et de notre FAQ.

@@ -2,144 +2,87 @@
 locale: fr
 translationKey: storyworth
 routeSlug: storyworth
-title: "Storyworth vs Life Story AI : quelle est la meilleure façon d'écrire votre histoire en 2025 ?"
-description: "Choisir la bonne plateforme pour préserver vos souvenirs est une décision importante. Que vous écriviez votre autobiographie, racontiez votre enfance, un voyage marquant ou l'héritage de votre famille, vous cherchez une solution personnelle, souple et simple à utiliser."
-excerpt: "Choisir la bonne plateforme pour préserver vos souvenirs est une décision importante. Que vous écriviez votre autobiographie, racontiez votre enfance, un voyage marquant ou l'héritage de votre famille, vous cherchez une solution personnelle, souple et simple à utiliser."
+title: "Storyworth ou Life Story AI : comparatif honnête (2026)"
+description: "Storyworth et Life Story AI comparés au 1er décembre 2026 : prix, exemplaires, réponse par téléphone ou à l'oral, langues, pages, points forts de chacun."
+excerpt: "Storyworth et Life Story AI transforment tous deux des questions hebdomadaires en livre imprimé. Nous avons comparé prix, exemplaires supplémentaires, façons de répondre, langues et livres, tels que publiés au 1er décembre 2026, y compris là où Storyworth fait mieux."
 publishDate: 2025-07-30
-author: Lisa
+updatedDate: 2026-12-01
+author: Life Story AI
 cover: ../../../assets/blog/storyworth.jpg
 coverAlt: Couverture de comparaison Storyworth vs Life Story AI
+cta: gift
+related:
+  - remento-alternative
+  - kindred-tales-alternative
+  - gift-for-dad-grandpa-parents
 ---
 
-Choisir la bonne plateforme pour préserver vos souvenirs est une décision importante. Que vous écriviez votre autobiographie, racontiez votre enfance, un voyage marquant ou l'héritage de votre famille, vous cherchez une solution personnelle, souple et simple à utiliser.
+Storyworth et Life Story AI font le même travail de base : un narrateur reçoit des questions, y répond au fil des mois, et ses réponses deviennent un livre imprimé. Les différences tiennent à la façon de répondre, au livre lui-même, au prix des exemplaires supplémentaires et à l'aide apportée pour l'écriture.
 
-**Storyworth** et [**Life Story AI**](https://life-story.ai/fr) proposent tous deux des outils pour recueillir et préserver des récits de vie. Mais **[Life Story AI](https://life-story.ai/fr) va nettement plus loin**, grâce à des fonctionnalités IA avancées, de meilleures options de collaboration et une accessibilité internationale beaucoup plus forte.
+Nous éditons Life Story AI : nous avons donc un intérêt évident. Pour que la comparaison reste honnête, chaque information sur Storyworth a été vérifiée sur le site de Storyworth **au 1er décembre 2026**, et nous indiquons là où Storyworth est le meilleur choix. Les prix changent souvent, surtout pendant les fêtes : vérifiez les deux sites avant d'acheter.
 
-Voici comment Life Story AI se compare à Storyworth en 2025 :
+Le site de Storyworth existe en anglais et en espagnol, pas en français, et ses prix sont affichés en dollars.
 
----
+## En bref
 
-### Une assistance IA intelligente, personnalisée et puissante
+- **Choisissez Storyworth** si votre proche préfère répondre par téléphone (même depuis un fixe), si vous voulez un livre relié à couverture rigide de 300 pages en couleur ou 480 pages en noir et blanc, ou si vous voulez que l'e-mail de cadeau parte à une date choisie.
+- **Choisissez Life Story AI** si vous voulez une biographe IA qui relance et peut réécrire les réponses, plusieurs proches qui écrivent dans le même livre, des exemplaires supplémentaires moins chers, cinq livres couleur dans une seule formule, une application en français ou la livraison gratuite hors des États-Unis.
 
-**Storyworth** envoie des questions hebdomadaires fixes, choisies dans une bibliothèque limitée.
+## Storyworth et Life Story AI en un coup d'œil
 
-[**Life Story AI**](https://life-story.ai/fr) utilise l'intelligence artificielle pour **personnaliser les questions chaque semaine**, en fonction de votre histoire, de votre ton et de vos réponses précédentes. Que vous reveniez sur un souvenir d'enfance ou un événement marquant de votre vie, notre IA évolue avec votre récit.
+Informations Storyworth telles que publiées sur storyworth.com au 1er décembre 2026.
 
-Et Life Story AI ne se contente pas de poser des questions. Elle **vous aide aussi à écrire**. Notre assistante IA améliore votre grammaire, enrichit votre style et vous aide à vous exprimer avec plus de clarté et d'émotion.
+| | Life Story AI | Storyworth |
+| --- | --- | --- |
+| Prix | 49 $ (ou 49 €) en numérique sans livre imprimé, 99 $ (ou 99 €) avec 1 livre couleur, 199 $ (ou 199 €) avec 5 livres couleur | 69 $ (intérieur noir et blanc), 99 $ (couleur), 199 $ (2 livres couleur). Promotion de fin d'année sur la page d'accueil : 89 $ et 179 $ jusqu'au 25 décembre |
+| Livre | Livre broché A5 tout en couleur, jusqu'à 250 pages | Couverture rigide, 6×9 pouces : jusqu'à 300 pages couleur (180 de plus pour 20 $) ou 480 pages en noir et blanc |
+| Exemplaires supplémentaires | 59 $, 39 $ ou 29 $ selon la formule, plus 9,90 € de livraison par commande après la première | 39 $ en noir et blanc, 79 $ en couleur jusqu'à 300 pages, 99 $ en couleur de 301 à 480 pages |
+| Façons de répondre | Dans l'application, à l'oral (avec transcription) ou par écrit | Réponse à l'e-mail hebdomadaire, écriture sur le site, ou enregistrement par téléphone, y compris sur une ligne fixe |
+| Aide de l'IA | Lisa pose des questions personnalisées, relance, transcrit la voix et peut réécrire dans plusieurs styles | « Magic Interviews » : un intervieweur guidé par téléphone qui pose des questions de relance (formules couleur, en anglais uniquement) ; questions personnalisées et correcteur sur la formule couleur |
+| La voix dans le livre | La voix est transformée en texte | Un QR code dans le livre fait écouter l'appel enregistré |
+| Plusieurs auteurs | Coauteurs et intervieweurs : 1, 2 ou jusqu'à 10 participants selon la formule | Un narrateur par abonnement ; la formule à 199 $ permet plusieurs narrateurs ; avec les formules couleur, les « Family Calls » permettent à un proche de se joindre à l'appel, et les deux voix sont conservées |
+| Langues | Application en français et en anglais ; voix transcrite en 7 langues | Site en anglais et en espagnol ; récits rédigeables dans n'importe quelle langue ; enregistrements téléphoniques dans 35 langues |
+| Livraison des livres inclus | Gratuite dans le monde entier | Gratuite aux États-Unis ; payante à l'international |
+| Durée d'accès | 6 mois, 1 an ou 2 ans selon la formule | Un an de questions ; la formule à 199 $ se renouvelle à 99 $ par an |
+| Cadeau | Carte cadeau à imprimer avec un message personnel | Carte cadeau à imprimer, ou e-mail de cadeau envoyé à la date choisie |
+| Remboursement | 30 jours, si aucun livre n'a été imprimé | 30 jours, si aucun livre n'a été imprimé |
 
----
+## Là où Storyworth fait mieux
 
-### La voix multilingue au service de votre récit
+**Répondre par téléphone.** Storyworth permet au narrateur d'appeler et de raconter une histoire à voix haute, même depuis un téléphone fixe ; l'appel est transcrit automatiquement. Pour un grand-parent qui n'ouvrira jamais une application, c'est un vrai avantage. Life Story AI ne propose pas de réponse par téléphone : les réponses orales s'enregistrent dans l'application, sur smartphone, tablette ou ordinateur.
 
-Storyworth fonctionne uniquement en anglais et repose entièrement sur la saisie au clavier.
+**Le livre.** Les livres Storyworth sont reliés avec une couverture rigide. L'édition couleur va jusqu'à 300 pages (480 avec une option) et l'édition noir et blanc jusqu'à 480. Life Story AI imprime un livre broché A5 tout en couleur, jusqu'à 250 pages. Pour un très long récit, Storyworth laisse plus de place.
 
-Life Story AI intègre une **reconnaissance vocale multilingue avancée** qui fonctionne dans plus de **100 langues et accents**, même dans des environnements bruyants. Vous préférez parler plutôt qu'écrire ? Parlez simplement, et nous transcrivons puis organisons votre récit avec soin.
+**Réentendre la voix.** Storyworth ajoute au livre un QR code qui permet d'écouter l'appel enregistré. Life Story AI transforme la voix en texte et ne garde pas de lien vers l'audio dans le livre.
 
----
+**Offrir à date fixe.** Storyworth envoie l'e-mail de cadeau le jour que vous choisissez. Avec Life Story AI, vous imprimez la carte cadeau (ou transférez le PDF vous-même) et vous l'offrez.
 
-### Écrivez n'importe quel type d'histoire, pas seulement des mémoires
+**L'ancienneté.** La page d'accueil de Storyworth revendique plus de 50 000 avis cinq étoiles. Life Story AI est une entreprise bien plus petite, avec 22 avis sur Trustpilot au moment où nous écrivons.
 
-Là où Storyworth reste centré sur des questions de mémoire classiques, Life Story AI offre une **liberté créative totale**. Vous pouvez écrire :
+## Là où Life Story AI fait mieux
 
-- Une autobiographie
-- Un récit de naissance
-- Un journal de voyage
-- Un hommage à un proche
-- Une histoire familiale écrite à plusieurs
-- Et bien plus encore
+**De l'aide pour écrire, pas seulement des questions.** Lisa, notre biographe IA, choisit la question suivante en fonction de ce que le narrateur a déjà raconté, le relance quand il bloque, et peut réécrire une réponse orale brute en texte agréable à lire, dans plusieurs styles (standard, poétique, humoristique, à la troisième personne…). Le narrateur peut toujours garder ses propres mots. L'intervieweur avec relances de Storyworth fonctionne par téléphone, en anglais, sur les formules couleur.
 
-Notre IA s'adapte à tous les formats et à tous les tons : simple, poétique, introspectif ou drôle, pour que votre livre vous ressemble vraiment.
+**Plusieurs personnes dans un même livre.** Avec la formule à 99 €, deux personnes peuvent travailler sur le livre ; avec celle à 199 €, jusqu'à dix. Un coauteur peut ajouter et modifier des récits ; un [intervieweur](/blog/co-writer-interviewer) peut envoyer des questions sans voir le livre. Les formules standard de Storyworth couvrent un narrateur et un livre.
 
----
+**Exemplaires et livraison.** Les exemplaires supplémentaires coûtent 39 $ avec la formule à 99 $ et 29 $ avec celle à 199 $, contre 79 $ pour un exemplaire couleur chez Storyworth ; après la première commande, Life Story AI ajoute 9,90 € de livraison par commande. La formule à 199 $ inclut cinq livres couleur. Les livres inclus dans une formule sont livrés gratuitement dans le monde entier ; Storyworth ne livre gratuitement qu'aux États-Unis. Vos proches peuvent aussi [commander leur propre exemplaire](/blog/product-news-july-2025) depuis un lien, sans que vous ayez à gérer une commande groupée.
 
-### Une écriture collaborative, vraiment simple
+**En français.** L'application Life Story AI et les questions de Lisa sont disponibles en français, avec des prix en euros. Storyworth n'existe qu'en anglais et en espagnol.
 
-Les livres Storyworth sont limités à un seul auteur par compte.
+**Un premier pas moins cher.** La formule Starter à 49 € donne six mois pour écrire et exporter le livre en PDF ou en ePub ; vous pouvez commander des exemplaires imprimés plus tard (59 € l'unité).
 
-Avec Life Story AI, vous pouvez **collaborer en temps réel** avec des membres de votre famille, des amis ou des co-auteurs. Que vous recueilliez les souvenirs de vos parents ou écriviez un livre à deux, Life Story AI propose des **modes collaboratifs avancés** avec chronologie partagée, retours et suivi des contributions.
+**Différents types de livres.** À la création du livre, vous choisissez son sujet (histoire de famille, récit de toute une vie, mémoires personnels, livre de naissance, récits de voyage, grandes étapes de la vie, parcours professionnel ou journal, entre autres) et les questions s'y adaptent.
 
----
+## Lequel choisir ?
 
-### Des couvertures modernes et une livraison internationale
+Posez-vous trois questions :
 
-Là où Storyworth propose un design assez standard, Life Story AI offre une sélection de **couvertures modernes et premium** adaptées au ton de votre histoire. Vous pouvez aussi personnaliser le titre, le texte de quatrième de couverture et la dédicace.
+1. **Comment votre proche va-t-il répondre ?** Si la réponse est « par téléphone, et rien d'autre », choisissez Storyworth. S'il utilise un smartphone, une tablette ou un ordinateur et préfère parler plutôt qu'écrire, les deux conviennent ; Life Story AI aide davantage à transformer la parole en chapitres.
+2. **Quelle longueur pour le livre ?** Au-delà de 250 pages, ou si vous tenez à une couverture rigide, Storyworth convient mieux.
+3. **Combien de personnes et d'exemplaires ?** Si plusieurs proches participent, ou s'il vous faut cinq exemplaires ou plus, Life Story AI revient généralement moins cher, même avec 9,90 € de livraison sur les commandes suivantes.
 
-Et oui, nous **livrons dans le monde entier**.
+Si vous comparez encore, lisez nos comparatifs honnêtes avec [Remento](/blog/remento-alternative) et [Kindred Tales](/blog/kindred-tales-alternative), ou découvrez comment fonctionne [le cadeau Life Story AI](/fr-cadeau-biographie).
 
----
+## Sources
 
-### Des exemplaires supplémentaires plus abordables, 25 $ contre jusqu'à 99 $
-
-L'une des plus grandes différences concerne **le prix des exemplaires imprimés supplémentaires**.
-
-- **Storyworth** facture **entre 39 $ et 99 $** pour chaque livre relié additionnel.
-- **Life Story AI** propose **de beaux livres imprimés à seulement 25 $ l'exemplaire**, ce qui facilite le partage avec toute la famille.
-
-Nous avons aussi simplifié la commande pour vos proches, qui peuvent **acheter leurs propres exemplaires directement**, sans commande groupée ni complication.
-
----
-
-### En résumé : Life Story AI gagne sur la souplesse, les fonctionnalités et la valeur
-
-<table>
-  <thead>
-    <tr>
-      <th><strong>Fonctionnalité</strong></th>
-      <th><strong>Life Story AI</strong></th>
-      <th><strong>Storyworth</strong></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Aide IA à l'écriture</td>
-      <td>Oui</td>
-      <td>Non</td>
-    </tr>
-    <tr>
-      <td>Questions personnalisées</td>
-      <td>Oui, adaptatives</td>
-      <td>Limité</td>
-    </tr>
-    <tr>
-      <td>Voix vers texte</td>
-      <td>Multilingue et robuste</td>
-      <td>Non</td>
-    </tr>
-    <tr>
-      <td>Types de livres</td>
-      <td>Tous types de récits</td>
-      <td>Axé mémoires</td>
-    </tr>
-    <tr>
-      <td>Collaboration</td>
-      <td>Multi-auteurs</td>
-      <td>Utilisateur unique</td>
-    </tr>
-    <tr>
-      <td>Prix du livre imprimé</td>
-      <td>25 $</td>
-      <td>39 $ à 99 $</td>
-    </tr>
-    <tr>
-      <td>Commande directe par la famille</td>
-      <td>Oui</td>
-      <td>Non</td>
-    </tr>
-    <tr>
-      <td>Livraison internationale</td>
-      <td>Oui</td>
-      <td>Limitée</td>
-    </tr>
-    <tr>
-      <td>Design de couverture moderne</td>
-      <td>Personnalisable</td>
-      <td>Basique</td>
-    </tr>
-  </tbody>
-</table>
-
-### Prêt à commencer votre livre ?
-
-Si vous cherchez une façon plus intelligente, plus souple et plus abordable de raconter votre histoire, **[Life Story AI](https://life-story.ai/fr) est le choix le plus évident en 2025**.
-
-
+Les informations sur Storyworth ont été vérifiées au 1er décembre 2026 sur la page des prix (welcome.storyworth.com/storyworth-pricing), la page d'accueil, la FAQ (welcome.storyworth.com/faq) et les pages d'aide sur le prix des livres, l'enregistrement vocal, les Magic Interviews et les langues prises en charge. Les informations sur Life Story AI proviennent de nos [formules et prix](/fr#new-pricing) et de notre FAQ.

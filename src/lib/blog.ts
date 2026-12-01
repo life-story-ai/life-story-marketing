@@ -1,5 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { imageManifest } from '../content/images';
 import type { Locale } from '../content/types';
+import { absoluteSiteUrl } from './i18n';
 
 export type BlogPostEntry = CollectionEntry<'blog'>;
 
@@ -29,9 +31,87 @@ export function findTranslatedBlogPost(post: BlogPostEntry, posts: BlogPostEntry
 }
 
 export function formatBlogDate(locale: Locale, publishDate: Date) {
-  return new Intl.DateTimeFormat(locale === 'fr' ? 'fr-FR' : 'en-US', {
+  const formatted = new Intl.DateTimeFormat(locale === 'fr' ? 'fr-FR' : 'en-US', {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
+    timeZone: 'UTC',
   }).format(publishDate);
+
+  // French writes the first day of the month as an ordinal: « 1er décembre ».
+  return locale === 'fr' ? formatted.replace(/^1 /, '1er ') : formatted;
+}
+
+export function getBlogPostModifiedDate(post: BlogPostEntry) {
+  return post.data.updatedDate ?? post.data.publishDate;
+}
+
+/**
+ * Up to `count` related posts in the same locale: the hand-picked `related` keys first,
+ * then the most recent other posts, so every post always shows a full block.
+ */
+export function getRelatedBlogPosts(post: BlogPostEntry, posts: BlogPostEntry[], count = 3) {
+  const candidates = sortBlogPosts(
+    posts.filter((candidate) => candidate.id !== post.id && candidate.data.locale === post.data.locale && !candidate.data.draft),
+  );
+  const picked: BlogPostEntry[] = [];
+
+  for (const key of post.data.related) {
+    const match = candidates.find((candidate) => candidate.data.translationKey === key);
+    if (match && !picked.includes(match)) {
+      picked.push(match);
+    }
+  }
+
+  for (const candidate of candidates) {
+    if (picked.length >= count) {
+      break;
+    }
+    if (!picked.includes(candidate)) {
+      picked.push(candidate);
+    }
+  }
+
+  return picked.slice(0, count);
+}
+
+const organization = {
+  '@type': 'Organization',
+  name: 'Life Story AI',
+  url: absoluteSiteUrl('/'),
+};
+
+export function getBlogPostingStructuredData(post: BlogPostEntry, canonicalPath: string) {
+  const { cover } = post.data;
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: post.data.title,
+    description: post.data.description,
+    image: {
+      '@type': 'ImageObject',
+      url: absoluteSiteUrl(cover.src),
+      width: cover.width,
+      height: cover.height,
+    },
+    datePublished: post.data.publishDate.toISOString(),
+    dateModified: getBlogPostModifiedDate(post).toISOString(),
+    author: organization,
+    publisher: {
+      ...organization,
+      logo: {
+        '@type': 'ImageObject',
+        url: absoluteSiteUrl(imageManifest.logo.src),
+        width: imageManifest.logo.width,
+        height: imageManifest.logo.height,
+      },
+    },
+    mainEntityOfPage: absoluteSiteUrl(canonicalPath),
+    inLanguage: post.data.locale,
+    isPartOf: {
+      '@type': 'Blog',
+      url: absoluteSiteUrl(getBlogIndexPath(post.data.locale)),
+    },
+  };
 }

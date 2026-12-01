@@ -4,16 +4,25 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import BlogArticleBody from '../../components/BlogArticleBody.astro';
 import BlogArticleHeader from '../../components/BlogArticleHeader.astro';
 import BlogCta from '../../components/BlogCta.astro';
+import BlogRelatedPosts from '../../components/BlogRelatedPosts.astro';
 import Footer from '../../components/Footer.astro';
 import Header from '../../components/Header.astro';
 import { getBlogUiContent } from '../../content/blog.ui';
 import { getLandingPageContent } from '../../content/site';
-import { alternateLocale, absoluteSiteUrl, localePath, withSitePath } from '../../lib/i18n';
-import { findTranslatedBlogPost, getBlogIndexPath, getBlogPostPath, type BlogPostEntry } from '../../lib/blog';
+import { alternateLocale, localePath, withSitePath } from '../../lib/i18n';
+import {
+  findTranslatedBlogPost,
+  getBlogIndexPath,
+  getBlogPostingStructuredData,
+  getBlogPostPath,
+  getRelatedBlogPosts,
+  type BlogPostEntry,
+} from '../../lib/blog';
 
 interface Props {
   post: BlogPostEntry;
   translatedPost: BlogPostEntry | null;
+  relatedPosts: BlogPostEntry[];
 }
 
 export async function getStaticPaths() {
@@ -25,11 +34,12 @@ export async function getStaticPaths() {
     props: {
       post,
       translatedPost: findTranslatedBlogPost(post, allPosts),
+      relatedPosts: getRelatedBlogPosts(post, allPosts),
     },
   }));
 }
 
-const { post, translatedPost } = Astro.props;
+const { post, translatedPost, relatedPosts } = Astro.props;
 const { Content } = await render(post);
 const locale = 'en';
 const ui = getBlogUiContent(locale);
@@ -56,24 +66,7 @@ const alternateLinks = [
   ...(translatedPost ? [{ hreflang: 'fr', href: getBlogPostPath('fr', translatedPost.data.routeSlug) }] : []),
   { hreflang: 'x-default', href: canonicalPath },
 ];
-const structuredData = {
-  '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
-  headline: post.data.title,
-  description: post.data.description,
-  image: absoluteSiteUrl(post.data.cover.src),
-  datePublished: post.data.publishDate.toISOString(),
-  author: {
-    '@type': 'Person',
-    name: post.data.author,
-  },
-  publisher: {
-    '@type': 'Organization',
-    name: 'Life Story AI',
-  },
-  mainEntityOfPage: absoluteSiteUrl(canonicalPath),
-  inLanguage: locale,
-};
+const structuredData = getBlogPostingStructuredData(post, canonicalPath);
 ---
 
 <BaseLayout
@@ -83,6 +76,8 @@ const structuredData = {
   canonicalPath={canonicalPath}
   alternateLinks={alternateLinks}
   ogImage={post.data.cover.src}
+  ogImageWidth={post.data.cover.width}
+  ogImageHeight={post.data.cover.height}
   ogType="article"
   structuredData={structuredData}
 >
@@ -92,7 +87,8 @@ const structuredData = {
     <BlogArticleBody>
       <Content />
     </BlogArticleBody>
-    <BlogCta ui={ui} />
+    <BlogRelatedPosts posts={relatedPosts} ui={ui} />
+    <BlogCta cta={ui.cta[post.data.cta]} />
   </main>
   <Footer content={footer} locale={locale} anchorHrefPrefix={homeHref} />
 </BaseLayout>

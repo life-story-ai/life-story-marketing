@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
-import { getBlogPostPath } from '../lib/blog';
+import { getBlogPostModifiedDate, getBlogPostPath } from '../lib/blog';
 import { absoluteSiteUrl } from '../lib/i18n';
 import { getCanonicalSitePaths } from '../lib/site-map';
 
@@ -25,7 +25,7 @@ export const GET: APIRoute = async () => {
     })),
     ...blogPosts.map((post) => ({
       path: getBlogPostPath(post.data.locale, post.data.routeSlug),
-      lastmod: post.data.publishDate.toISOString(),
+      lastmod: getBlogPostModifiedDate(post).toISOString(),
     })),
   ].sort((left, right) => left.path.localeCompare(right.path));
 

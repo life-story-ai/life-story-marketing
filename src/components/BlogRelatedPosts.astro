@@ -1,0 +1,79 @@
+---
+import { Image } from 'astro:assets';
+import type { BlogUiContent } from '../content/blog.ui';
+import { getBlogPostPath, type BlogPostEntry } from '../lib/blog';
+import { withSitePath } from '../lib/i18n';
+
+interface Props {
+  posts: BlogPostEntry[];
+  ui: BlogUiContent;
+}
+
+const { posts, ui } = Astro.props;
+---
+
+{posts.length > 0 && (
+  <section class="section section--left dark blog-related" style="background-color:#fff;padding-bottom:12px;padding-top:12px;--pdx-min-height:0px;--wr-max:800px">
+    <div class="wr">
+      <h2 class="color-1 weight-title-h font-title blog-related__title">{ui.relatedTitle}</h2>
+      <ul class="blog-related__list">
+        {posts.map((post) => (
+          <li class="blog-related__item">
+            <a class="blog-related__link" href={withSitePath(getBlogPostPath(post.data.locale, post.data.routeSlug))}>
+              <Image src={post.data.cover} alt="" width={240} class="blog-related__image" />
+              <span class="blog-related__name">{post.data.title}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+)}
+
+<style>
+  .blog-related__title {
+    font-size: 1.5rem;
+    margin: 0 0 16px;
+  }
+
+  .blog-related__list {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .blog-related__link {
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-decoration: none;
+  }
+
+  .blog-related__image {
+    aspect-ratio: 3 / 2;
+    border-radius: 8px;
+    height: auto;
+    object-fit: cover;
+    width: 100%;
+  }
+
+  .blog-related__name {
+    font-weight: 600;
+    line-height: 1.35;
+  }
+
+  .blog-related__link:hover .blog-related__name,
+  .blog-related__link:focus-visible .blog-related__name {
+    text-decoration: underline;
+  }
+
+  @media (max-width: 700px) {
+    .blog-related__list {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

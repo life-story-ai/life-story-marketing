@@ -2,13 +2,18 @@
 locale: en
 translationKey: product-news-july-2025
 routeSlug: product-news-july-2025
-title: "Product News - July 2025"
-description: "Two major updates arrive in July 2025: direct ordering for sharing books and a next-generation speech-to-text engine with real-time multilingual transcription."
+title: "Product News, July 2025: Direct Ordering and Voice"
+description: "July 2025: relatives can order their own copy of your book from a link, and voice transcription now handles 7 languages, even mixed in one story."
 excerpt: "Two major updates arrive in July 2025: direct ordering for sharing books and a next-generation speech-to-text engine with real-time multilingual transcription."
 publishDate: 2025-07-16
-author: Lisa
+author: Life Story AI
 cover: ../../../assets/blog/product-news-july-2025.png
 coverAlt: Product news for July 2025 with Life Story AI updates
+updatedDate: 2026-12-01
+related:
+  - record-family-stories-by-voice
+  - turn-voice-recordings-into-a-printed-book
+  - co-writer-interviewer
 ---
 
 This July brings some of our most exciting updates yet. We are thrilled to introduce two major features that make it easier than ever to create, share, and preserve your life stories with Life Story AI.
@@ -44,16 +49,13 @@ Life Story AI now understands speech with unprecedented accuracy. Whether you sp
 
 ### Global Language Support
 
-We have expanded support from English and French to 10 major languages:
+We have expanded support from English and French to 7 languages:
 
 - English
-- Spanish
 - French
+- Spanish
 - German
-- Hindi
-- Russian
 - Portuguese
-- Japanese
 - Italian
 - Dutch
 
@@ -76,5 +78,7 @@ This breakthrough is especially helpful for:
 These updates are more than just new features. They are tools that honor the authentic, multicultural, and interconnected way modern life stories are told.
 
 Your memories do not live in one language or get shared in only one format. Now, neither does Life Story AI.
+
+If you are about to record a parent or grandparent, our guide to [recording family stories by voice](/blog/record-family-stories-by-voice) has practical tips, and [this guide](/blog/turn-voice-recordings-into-a-printed-book) explains how spoken answers become a printed book. To share the writing itself, you can also invite [co-authors and interviewers](/blog/co-writer-interviewer).
 
 

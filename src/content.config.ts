@@ -12,10 +12,16 @@ const blog = defineCollection({
       description: z.string(),
       excerpt: z.string(),
       publishDate: z.coerce.date(),
+      // Set when a post is materially revised; emitted as dateModified and sitemap lastmod.
+      updatedDate: z.coerce.date().optional(),
       author: z.string(),
       cover: image(),
       coverAlt: z.string(),
       draft: z.boolean().optional().default(false),
+      // Which call to action closes the post: the gift page for gift-themed posts, otherwise the product.
+      cta: z.enum(['gift', 'product']).optional().default('product'),
+      // translationKeys of hand-picked related posts (same locale); the list is topped up automatically to 3.
+      related: z.array(z.string()).optional().default([]),
     }),
 });
 

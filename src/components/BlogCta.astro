@@ -1,13 +1,13 @@
 ---
-import type { BlogUiContent } from '../content/blog.ui';
+import type { BlogCtaContent } from '../content/blog.ui';
 import { withSitePath } from '../lib/i18n';
 import CtaButton from './CtaButton.astro';
 
 interface Props {
-  ui: BlogUiContent;
+  cta: BlogCtaContent;
 }
 
-const { ui } = Astro.props;
+const { cta } = Astro.props;
 ---
 
 <section class="section section--cta section--center dark" style="background-color:#fff;padding-bottom:60px;padding-top:36px;--pdx-min-height:0px;--wr-max:1440px">
@@ -15,11 +15,12 @@ const { ui } = Astro.props;
     <div class="sectionBox blog-cta__box">
       <div class="wr">
         <div class="cta__titles">
-          <h2 class="color-1 weight-title-h font-title section__title center">{ui.ctaTitle}</h2>
-          <p class="weight-text section__subtitle center">{ui.ctaDescription}</p>
+          <h2 class="color-1 weight-title-h font-title section__title center">{cta.title}</h2>
+          <p class="weight-text section__subtitle center">{cta.description}</p>
         </div>
         <div class="ctas">
-          <CtaButton href={withSitePath(ui.ctaHref)} label={ui.ctaLabel} primary large />
+          <CtaButton href={withSitePath(cta.primaryHref)} label={cta.primaryLabel} primary large />
+          <CtaButton href={withSitePath(cta.secondaryHref)} label={cta.secondaryLabel} large />
         </div>
       </div>
     </div>

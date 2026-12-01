@@ -2,65 +2,64 @@
 locale: en
 translationKey: co-writer-interviewer
 routeSlug: co-writer-interviewer
-title: "Product News - May 2025"
-description: "Life Story AI now lets you invite loved ones to help write your story as a co-writer or to ask you questions as an interviewer."
-excerpt: "Life Story AI now lets you invite loved ones to help write your story as a co-writer or to ask you questions as an interviewer."
+title: "Product News, May 2025: Co-Authors and Interviewers"
+description: "Since May 2025, you can invite loved ones into your Life Story AI book as co-authors who write with you, or as interviewers who send you questions."
+excerpt: "Life Story AI now lets you invite loved ones to help write your story as a co-author, or to ask you questions as an interviewer."
 publishDate: 2025-05-16
-author: Lisa
+updatedDate: 2026-12-01
+author: Life Story AI
 cover: ../../../assets/blog/co-writer-interviewer.png
-coverAlt: Life Story AI collaboration feature announcement cover
+coverAlt: Co-writer and interviewer feature cover
+related:
+  - personalized-interview-experience-lisa-ai
+  - record-family-stories-by-voice
+  - product-news-july-2025
 ---
 
-# Write Your Story... Together!
+**Write your story together.** At Life Story AI, we believe the strongest stories are rarely written alone. They grow from shared memories, thoughtful questions and the point of view of the people who know us best.
 
-At Life Story AI, we believe the strongest stories are rarely written alone. They grow from shared memories, thoughtful questions, and the point of view of the people who know us best.
+That is why we are introducing a new collaboration feature.
 
-That is why we are excited to introduce a new collaboration feature.
+## Two ways to invite loved ones into your book
 
-## Two Ways to Invite Loved Ones Into the Journey
+You can now invite family members, friends or loved ones to take part in your story in two different ways.
 
-You can now invite family members, friends, or loved ones to contribute to your story in two different ways.
+### As a co-author
 
-### As a Co-Writer
+A co-author helps you shape and improve your story.
 
-A co-writer helps you shape and improve your story.
-
-They receive the same weekly email questions as you, can reply, review, or add to your stories, and have full access to the book.
+They receive the same weekly questions as you, can answer them, review or add to your stories, and have the same access to the book as you.
 
 This is ideal for:
 
-- Co-authoring a family story
-- Sharing memories across generations
-- Moving faster with help from a motivated loved one
+- co-writing a family story;
+- sharing memories across generations;
+- moving faster with help from a motivated loved one.
 
-### As an Interviewer
+### As an interviewer
 
-An interviewer does not have access to the book, but can ask you questions whenever inspiration strikes.
+An interviewer does not have access to the book, but can send you questions whenever inspiration strikes.
 
-Those questions can be fun, reflective, spontaneous, or surprising, such as:
+Those questions can be fun, reflective, spontaneous or surprising, such as:
 
 > What was your favorite movie as a kid?
 
 > Why did you decide to move to Japan instead of somewhere else?
 
-You can choose to answer or skip a question. If you do answer, it becomes a new story in your book.
+You can choose to answer or skip a question. If you answer, it becomes a new story in your book.
 
-It is a simple way to surface new memories and make storytelling feel more connected.
+It is a simple way to surface new memories, and it works especially well for grandchildren who want to ask a grandparent their own questions. Our guide to [recording family stories by voice](/blog/record-family-stories-by-voice) has ideas for good questions.
 
----
+## From monologue to dialogue
 
-Until now, Lisa, our AI assistant, was the one asking personalized questions each week to help you write. Now your loved ones can join in too, bringing their own curiosity, memories, and perspective.
+Until now, Lisa, our AI biographer, was the one asking [personalized questions](/blog/personalized-interview-experience-lisa-ai) each week. Now your loved ones can join in too, bringing their own curiosity, memories and perspective.
 
 Your life story becomes a dialogue, not just a monologue.
 
-## Invite Your Loved Ones Today
+## How to invite someone
 
-Whether you want to write with a sibling, involve your children, or let friends ask questions, it is now only a few clicks away.
+[Sign in to Life Story AI](https://app.life-story.ai/sign_in), open **Settings**, and add the person's email address in the section for sharing your book, choosing whether they join as a co-author or an interviewer.
 
-Invite your loved ones here:
+The number of people you can invite depends on your plan: the Author plan is a duo (you and one guest), and the Family plan allows up to 10 participants. See the [plans and prices](/#new-pricing).
 
-[https://app.life-story.ai/settings#form_update_password](https://app.life-story.ai/settings#form_update_password)
-
-Let your story grow and flourish with the people who know it best.
-
-
+Let your story grow with the people who know it best.
