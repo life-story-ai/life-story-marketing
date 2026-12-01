@@ -13,3 +13,18 @@ const { center = false } = Astro.props;
     </div>
   </div>
 </section>
+
+<style>
+  /* Wide comparison tables scroll sideways on phones instead of being clipped by the section. */
+  .post__content :global(table) {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .post__content :global(th),
+  .post__content :global(td) {
+    min-width: 9rem;
+  }
+</style>
