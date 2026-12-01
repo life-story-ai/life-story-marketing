@@ -34,8 +34,8 @@ function isThirdParty(href: string) {
       <div class="footer__primary">
         <span>
           {companyLine}<br />
-          {addressLine}<br />
-          Email: <a href={`mailto:${emailLine}`}>{emailLine}</a>
+          {addressLine && <>{addressLine}<br /></>}
+          Email: <strong><a href={`mailto:${emailLine}`}>{emailLine}</a></strong>
           {detailLines.map((line) => (
             <>
               <br />
