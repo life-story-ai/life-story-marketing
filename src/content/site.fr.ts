@@ -1,97 +1,147 @@
-import type { LandingPageContent } from './types';
-import { productFacts } from './product-facts';
+import type { FaqItem, LandingPageContent } from './types';
+import { planPrice, productFacts } from './product-facts';
 import { footerSocials } from './site.shared';
+import { registrationHref } from '../lib/app-links';
 
-const frFaq = [
+const plans = productFacts.plans;
+const authorPrice = planPrice('author', 'fr');
+const startHref = registrationHref({ locale: 'fr', product: 'standard' });
+const giftHref = registrationHref({ locale: 'fr', product: 'standard', gift: true });
+
+const frFaq: FaqItem[] = [
   {
+    id: 'what-is',
     question: "Qu'est-ce que Life Story AI ?",
     answer:
       "Life Story AI est une application qui utilise l'intelligence artificielle pour vous aider à écrire votre autobiographie ou la biographie d'un parent.",
   },
   {
+    id: 'what-am-i-buying',
     question: "Qu'est-ce que j'achète au final ?",
     answer:
       `Le produit final est un vrai livre pouvant contenir jusqu'à ${productFacts.printedBookMaxColorPages} pages, imprimé et envoyé par courrier. Vous pouvez choisir le style de votre biographie, personnaliser la couverture et éditer ou supprimer des chapitres à votre guise. Sur l'offre Découverte, vous achetez uniquement la version numérique.`,
   },
   {
+    id: 'lisa',
     question: 'Qui est Lisa ?',
     answer:
       "Lisa est l'intelligence artificielle qui joue le rôle de biographe personnel. Elle transcrit votre voix en texte, formate votre histoire et peut vous guider avec des questions si vous manquez d'inspiration.",
   },
   {
+    id: 'for-someone-else',
     question: "Puis-je écrire une biographie pour quelqu'un d'autre, comme ma mère ou ma grand-mère ?",
     answer: "Oui, vous devenez alors l'interviewer. Vous utilisez notre app en présence de votre parent.",
   },
   {
+    id: 'participants',
     question: "Combien de personnes peuvent participer à la rédaction d'un livre ?",
     answer: "Cela dépend de votre offre : solo sur l'offre Découverte, duo sur l'offre Auteur, jusqu'à 10 participants sur l'offre Famille.",
   },
   {
+    id: 'time-to-write',
     question: 'Combien de temps faut-il pour écrire un livre complet ?',
     answer:
       "Généralement, il faut entre 10 et 20 heures d'enregistrement pour écrire le livre. Cela représente entre 3 et 6 après-midis par exemple.",
   },
   {
+    id: 'gift',
     question: "Puis-je offrir Life Story à quelqu'un ?",
     answer:
-      "Oui. Après l'achat, vous pouvez imprimer la carte cadeau et l'offrir. Elle contient un code d'activation.",
+      "Oui. Dès le paiement, vous recevez par e-mail une carte cadeau à imprimer, avec le nom de la personne et votre message, ainsi que le code d'activation dont elle aura besoin pour commencer.",
   },
   {
+    id: 'gift-day',
+    question: 'Que reçoit la personne le jour du cadeau, par exemple à Noël ?',
+    answer:
+      "La carte cadeau à imprimer, avec son nom et votre message, et son code d'activation. Les deux arrivent dans votre boîte mail dès le paiement : rien à expédier, il suffit d'imprimer la carte ou de la transférer par e-mail. Quand elle le souhaite, la personne crée son compte sur app.life-story.ai, saisit le code et commence à répondre aux questions de Lisa. Le livre imprimé vient ensuite, une fois son histoire écrite.",
+  },
+  {
+    id: 'devices',
+    question: 'La personne a-t-elle besoin d’un smartphone ou d’une adresse e-mail ?',
+    answer:
+      "Pas besoin de smartphone : Life Story fonctionne dans le navigateur d'un ordinateur, d'une tablette ou d'un téléphone, et l'on peut répondre à l'écrit comme à l'oral. Une adresse e-mail est nécessaire pour créer le compte, et la question hebdomadaire de Lisa arrive par e-mail. Si votre parent n'a pas d'adresse e-mail, vous pouvez créer le compte vous-même et utiliser l'application avec lui, en tant qu'interviewer.",
+  },
+  {
+    id: 'access-start',
+    question: "Quand commence la période d'accès ?",
+    answer:
+      `À l'activation du code, et non le jour de l'achat. Un cadeau acheté en décembre et activé en janvier donne accès à partir de janvier : ${plans.author.access.fr} avec l'offre Auteur, ${plans.starter.access.fr} avec l'offre Découverte et ${plans.family.access.fr} avec l'offre Famille.`,
+  },
+  {
+    id: 'print-time',
+    question: "Combien de temps prennent l'impression et la livraison ?",
+    answer:
+      "Environ 2 semaines à partir de la commande du livre, et environ 3 semaines en décembre. Le livre est imprimé une fois l'histoire écrite : un livre commencé maintenant n'arrivera donc pas pour Noël. Pour un cadeau de Noël, offrez la carte cadeau à imprimer.",
+  },
+  {
+    id: 'extra-books',
     question: 'Puis-je commander des livres supplémentaires ?',
     answer:
       "Oui. Si vous êtes satisfait de la première copie, vous pouvez en commander d'autres au tarif correspondant à votre offre.",
   },
   {
+    id: 'own-texts',
     question: 'Puis-je écrire mes propres textes ou histoires ?',
     answer: "Oui, les conseils et questions de Lisa sont optionnels ; vous pouvez raconter l'histoire de votre choix.",
   },
   {
+    id: 'question-limit',
     question: 'Y a-t-il une limite de questions ?',
     answer: 'Non, vous pouvez répondre à autant de questions que vous le souhaitez.',
   },
   {
+    id: 'page-limit',
     question: 'Y a-t-il une limite de pages pour le livre ?',
     answer: `Oui, le livre est limité à un maximum de ${productFacts.printedBookMaxColorPages} pages.`,
   },
   {
+    id: 'questions-per-week',
     question: "Puis-je répondre à plus d'une question par semaine ?",
     answer: 'Oui, vous pouvez répondre à autant de questions par semaine que vous le souhaitez.',
   },
   {
+    id: 'photo-limit',
     question: 'Y a-t-il une limite sur le nombre de photos ?',
     answer: 'Non.',
   },
   {
+    id: 'photo-color',
     question: 'Les photos seront-elles imprimées en couleur ?',
     answer: 'Oui.',
   },
   {
+    id: 'support',
     question: 'Avez-vous un support client ?',
     answer: 'Oui, si vous avez un problème, vous pouvez nous contacter par e-mail ou chat.',
   },
   {
+    id: 'refund',
     question: 'Quelle est votre politique de retour ?',
     answer:
-      "Si vous n'êtes pas satisfait de votre achat, remplissez simplement un formulaire de demande de remboursement dans les 30 jours après l'achat. Vous serez alors intégralement remboursé. Nous ne pouvons pas vous rembourser si le livre a déjà été imprimé. En cas de cadeau, seul l'acheteur peut faire la demande et être remboursé.",
+      `Si vous n'êtes pas satisfait de votre achat, remplissez simplement un formulaire de demande de remboursement dans les ${productFacts.refundDays} jours après l'achat. Vous serez alors intégralement remboursé. Nous ne pouvons pas vous rembourser si le livre a déjà été imprimé. En cas de cadeau, seul l'acheteur peut faire la demande et être remboursé.`,
   },
   {
+    id: 'format',
     question: 'Quel est le format du livre imprimé ?',
     answer: 'Le livre est au format A5 : 14,85 x 21 cm (ou 5.8 x 8.3 inches).',
   },
   {
+    id: 'delivery',
     question: 'Où livrez-vous ?',
     answer: 'Nous livrons partout dans le monde.',
   },
   {
+    id: 'print-location',
     question: 'Où sont imprimés les livres ?',
     answer:
       "Grâce à notre partenaire disposant d'un réseau d'imprimeurs, les livres sont imprimés et envoyés depuis l'Amérique du Nord, l'Europe, l'Australie ou l'Inde, selon l'endroit où vous habitez.",
   },
   {
+    id: 'digital',
     question: 'Puis-je obtenir une version numérique de mon livre ?',
     answer: 'Oui, vous pouvez exporter une version PDF, ePub et texte de votre livre à tout moment.',
   },
-] as const;
+];
 
 export const frContent: LandingPageContent = {
   locale: 'fr',
@@ -102,27 +152,29 @@ export const frContent: LandingPageContent = {
   },
   nav: {
     links: [
+      { label: 'Offrir', href: '/fr-cadeau-biographie' },
       { label: 'Exemples', href: '#examples' },
       { label: 'Fonctionnalités', href: '#feature' },
       { label: 'Prix', href: '#new-pricing' },
     ],
-    authCtas: [
-      { label: 'Essai gratuit', href: 'https://app.life-story.ai/sign_up?locale=fr' },
-      { label: 'Connexion', href: 'https://app.life-story.ai/sign_in?locale=fr' },
-    ],
-    buyCta: { label: 'Acheter', href: 'https://app.life-story.ai/registrations/new?locale=fr', primary: true },
+    authCtas: [{ label: 'Connexion', href: 'https://app.life-story.ai/sign_in?locale=fr' }],
+    buyCta: { label: `Commencer mon livre – ${authorPrice}`, href: startHref, primary: true },
     currentLanguage: 'FR',
     alternateLanguage: { label: 'English', href: '/' },
   },
   hero: {
-    titleHtml:
-      "Préservez les histoires qui comptent dans un beau livre — <span class='highlight'>écrit avec vos proches</span>, guidé par l'IA ✨",
+    titleHtml: "Racontez une vie avec une biographe IA, <span class='highlight'>et recevez-en le livre imprimé</span>",
     description:
-      "Chaque famille a une histoire qui mérite d'être préservée. Capturez les souvenirs d'un parent, racontez l'histoire des grands-parents, ou écrivez la vôtre. Répondez simplement à des questions par voix ou par texte, invitez vos proches à participer, et recevez votre livre imprimé en quelques semaines.",
-    cta: { label: 'Acheter', href: 'https://app.life-story.ai/registrations/new?locale=fr', primary: true },
-    info: 'Carte cadeau imprimable incluse',
+      "Répondez à une question par semaine, à l'oral ou par écrit. Lisa, notre biographe IA, en fait des chapitres, et vous recevez un livre imprimé avec vos photos. Pour votre histoire ou celle d'un parent.",
+    cta: { label: `Commencer mon livre – ${authorPrice}`, href: startHref, primary: true },
+    secondaryCta: { label: "L'offrir en cadeau", href: giftHref },
+    info: 'Vous pouvez commencer dès le paiement · Satisfait ou remboursé 30 jours',
     image: 'heroFamilyBook',
     alt: 'Livre de souvenirs Life Story AI',
+  },
+  trustpilot: {
+    summary: `Noté ${productFacts.trustpilot.rating.replace('.', ',')} sur 5 sur Trustpilot`,
+    reviews: `${productFacts.trustpilot.reviewCount} avis`,
   },
   testimonials: {
     title: 'Ce que nos clients disent de nous',
@@ -150,10 +202,30 @@ export const frContent: LandingPageContent = {
       },
     ],
   },
+  howItWorks: {
+    title: 'Comment ça marche',
+    steps: [
+      {
+        title: 'Pour vous ou en cadeau',
+        description:
+          "Commencez votre propre livre, ou offrez-le : une carte cadeau à imprimer, avec votre message, arrive par e-mail dès le paiement.",
+      },
+      {
+        title: 'Une question par semaine',
+        description:
+          "À l'oral ou par écrit, en 7 langues. Lisa pose des questions de relance et transforme les réponses en chapitres modifiables.",
+      },
+      {
+        title: 'Le livre imprimé',
+        description:
+          "Ajoutez des photos et choisissez la couverture. Quand l'histoire est prête, le livre inclus dans les offres Auteur et Famille est livré gratuitement partout dans le monde.",
+      },
+    ],
+  },
   roles: {
     titleHtml: "Écrivez l'histoire <span class='highlight'>ensemble</span>",
     description:
-      'Invitez vos proches à participer au livre, avec différents rôles : écrire ensemble, poser des questions, ou recevoir chaque histoire au moment où elle est partagée.',
+      'Invitez vos proches à participer au livre, avec différents rôles : écrire ensemble, ou poser les questions que vous avez toujours voulu poser.',
     items: [
       {
         title: 'Auteur principal',
@@ -170,18 +242,11 @@ export const frContent: LandingPageContent = {
         alt: 'Illustration co-auteurs',
       },
       {
-        title: 'Intervieweur(s)',
+        title: 'Interviewer(s)',
         description:
           "Peuvent poser des questions à l'auteur du livre, qui peut ensuite y répondre en créant une histoire. Exemple : « Pourquoi avez-vous déménagé en France après vos études ? » Ils n'ont pas accès aux histoires.",
         image: 'roleInterviewer',
-        alt: 'Illustration intervieweurs',
-      },
-      {
-        title: 'Abonné(s) (bientôt)',
-        description:
-          "Une ou plusieurs personnes qui reçoivent chaque semaine les histoires du livre. Elles découvrent chaque nouvelle histoire au moment où elle est partagée et vivent le récit familial au fil de sa création.",
-        image: 'roleSubscriber',
-        alt: 'Illustration abonnés',
+        alt: 'Illustration interviewers',
       },
     ],
   },
@@ -215,7 +280,7 @@ export const frContent: LandingPageContent = {
       },
       {
         icon: 'collaboration',
-        title: 'Mode Intervieweur ou en autonomie',
+        title: 'Mode Interviewer ou en autonomie',
         description:
           "Vous êtes avec votre parent et manipulez l'application à sa place. Ou bien vous lui montrez une fois comment faire et il utilise l'app de façon autonome ensuite.",
       },
@@ -277,9 +342,9 @@ export const frContent: LandingPageContent = {
     description: "Lisa s'occupe de tout",
     items: [
       {
-        title: 'Une question de Lisa chaque semaine par e-mail ou WhatsApp',
+        title: 'Une question de Lisa chaque semaine par e-mail',
         description:
-          "Lisa envoie chaque semaine une nouvelle question par e-mail ou WhatsApp (bientôt). Tout ce que vous avez à faire, c'est répondre au message. Si vous le souhaitez, vous pouvez répondre à plus de questions.",
+          "Lisa envoie chaque semaine une nouvelle question par e-mail. Tout ce que vous avez à faire, c'est y répondre. Si vous le souhaitez, vous pouvez répondre à plus de questions.",
         image: 'weeklyQuestion',
         alt: 'Exemple de question hebdomadaire',
       },
@@ -333,29 +398,26 @@ export const frContent: LandingPageContent = {
   pricing: {
     title: 'Le plus bel héritage que vous laisserez à vos proches',
     description: 'Transformez vos souvenirs en un livre inoubliable. Aucune compétence rédactionnelle requise.',
+    featuredBadge: 'Le plus choisi',
     plans: [
       {
         name: 'DÉCOUVERTE',
         description: 'Sécurisez vos mémoires en numérique. Imprimez plus tard.',
-        price: `${productFacts.plans.starter.priceEur} €`,
-        cta: { label: 'Acheter', href: 'https://app.life-story.ai/registrations/new?product=digital&locale=fr' },
+        price: planPrice('starter', 'fr'),
+        cta: { label: 'Choisir Découverte', href: registrationHref({ locale: 'fr', product: 'digital' }) },
       },
       {
-        name: 'AUTEUR ⭐',
+        name: 'AUTEUR',
         description: 'Transformez vos souvenirs en un magnifique livre.',
-        price: `${productFacts.plans.author.priceEur} €`,
+        price: authorPrice,
         featured: true,
-        cta: {
-          label: 'Acheter',
-          href: 'https://app.life-story.ai/registrations/new?product=standard&locale=fr',
-          primary: true,
-        },
+        cta: { label: 'Choisir Auteur', href: startHref, primary: true },
       },
       {
         name: 'FAMILLE',
-        description: 'Le projet familial ultime. Invitez tout le monde à participer pendant 2 ans.',
-        price: `${productFacts.plans.family.priceEur} €`,
-        cta: { label: 'Acheter', href: 'https://app.life-story.ai/registrations/new?product=premium&locale=fr' },
+        description: `Le projet familial ultime. Invitez tout le monde à participer pendant ${plans.family.access.fr}.`,
+        price: planPrice('family', 'fr'),
+        cta: { label: 'Choisir Famille', href: registrationHref({ locale: 'fr', product: 'premium' }) },
       },
     ],
     rows: [
@@ -364,8 +426,8 @@ export const frContent: LandingPageContent = {
         tooltip: `Jusqu'à ${productFacts.printedBookMaxColorPages} pages en couleur`,
         values: [
           '❌ Pas de livre imprimé',
-          `<strong>✅ ${productFacts.plans.author.includedBooks} livre couleur inclus</strong>`,
-          `<strong>📚 ${productFacts.plans.family.includedBooks} livres couleur inclus</strong>`,
+          `<strong>✅ ${plans.author.includedBooks} livre couleur inclus</strong>`,
+          `<strong>📚 ${plans.family.includedBooks} livres couleur inclus</strong>`,
         ],
       },
       {
@@ -376,15 +438,15 @@ export const frContent: LandingPageContent = {
       {
         label: 'Livraison',
         tooltip: "Tarif de livraison pour les livres inclus dans l'offre",
-        values: ['—', '✈️ Livraison monde offerte', '✈️ Livraison monde offerte'],
+        values: ['—', '✈️ Livraison offerte dans le monde entier', '✈️ Livraison offerte dans le monde entier'],
       },
       {
         label: 'Participants',
         tooltip: "Le nombre d'auteurs ou d'interviewers qui auront accès à l'application",
         values: [
-          `Solo ${productFacts.plans.starter.contributors} auteur`,
+          `Solo ${plans.starter.contributors} auteur`,
           '👥 <strong>Duo (vous + 1 invité)</strong>',
-          `👨‍👩‍👧‍👦 <strong>Famille (jusqu'à ${productFacts.plans.family.contributors})</strong>`,
+          `👨‍👩‍👧‍👦 <strong>Famille (jusqu'à ${plans.family.contributors})</strong>`,
         ],
       },
       {
@@ -394,14 +456,15 @@ export const frContent: LandingPageContent = {
       },
       {
         label: "Durée d'accès",
-        values: [productFacts.plans.starter.access.fr, productFacts.plans.author.access.fr, productFacts.plans.family.access.fr],
+        tooltip: "Commence à l'activation du code, et non le jour de l'achat",
+        values: [plans.starter.access.fr, plans.author.access.fr, plans.family.access.fr],
       },
       {
         label: 'Livre supplémentaire',
         values: [
-          `${productFacts.plans.starter.extraBookEur} € / livre`,
-          `${productFacts.plans.author.extraBookEur} € / livre`,
-          `<strong>${productFacts.plans.family.extraBookEur} € / livre</strong> 🔥`,
+          `${plans.starter.extraBookEur} € / livre`,
+          `${plans.author.extraBookEur} € / livre`,
+          `<strong>${plans.family.extraBookEur} € / livre</strong> 🔥`,
         ],
       },
       {
@@ -413,7 +476,7 @@ export const frContent: LandingPageContent = {
   guarantee: {
     title: `🏆 Garantie satisfait ou remboursé de ${productFacts.refundDays} jours`,
     description:
-      `Si vous ou votre parent n'êtes pas satisfait, ou si le cadeau n'est finalement pas utilisé, vous êtes remboursé sans condition jusqu'à ${productFacts.refundDays} jours après l'achat.`,
+      `Si vous ou votre parent n'êtes pas satisfait, ou si le cadeau n'est finalement pas utilisé, vous êtes intégralement remboursé jusqu'à ${productFacts.refundDays} jours après l'achat, tant qu'aucun livre n'a été imprimé.`,
   },
   examples: {
     title: 'Exemples de livres',
@@ -431,12 +494,13 @@ export const frContent: LandingPageContent = {
   finalCta: {
     title: 'Préservez maintenant les histoires qui comptent',
     description: 'Une idée de cadeau originale et personnalisée pour un parent, une grand-mère… ou vous-même.',
-    cta: { label: 'Acheter à partir de 99 €', href: 'https://app.life-story.ai/registrations/new?locale=fr', primary: true },
-    info: "Accès à l'app pendant 1 an, première impression incluse.",
+    cta: { label: `Commencer mon livre – ${authorPrice}`, href: startHref, primary: true },
+    secondaryCta: { label: "L'offrir en cadeau", href: giftHref },
+    info: `Accès à l'app pendant ${plans.author.access.fr}, premier livre imprimé inclus.`,
   },
   faq: {
     title: 'FAQ',
-    items: [...frFaq],
+    items: frFaq,
   },
   footer: {
     lines: ['© 2026 Life Story AI', 'Florian Noirbent, entrepreneur individuel - 5 bis rue des Perrais, 41100 Naveil', 'florian.noirbent@gmail.com', 'Fabriqué en France'],
@@ -446,7 +510,7 @@ export const frContent: LandingPageContent = {
     legalLinks: [
       {
         links: [
-          { label: 'Carte cadeau', href: 'https://app.life-story.ai/registrations/new?locale=fr' },
+          { label: 'Carte cadeau', href: giftHref },
           { label: 'Fonctionnalités', href: '#feature' },
           { label: 'Prix', href: '#new-pricing' },
           { label: 'Politique de confidentialité', href: '/fr/privacy-policy' },
@@ -469,14 +533,14 @@ export const frContent: LandingPageContent = {
           { label: 'Offrir une biographie', href: '/fr-cadeau-biographie' },
           { label: 'Mon autobiographie', href: '/autobiographie' },
           { label: 'Biographie mère', href: '/fr-biographie-mere' },
-          { label: 'Biographie grand-mère', href: '/grandmother-biography' },
+          { label: 'Biographie grand-mère', href: '/fr/blog/write-your-grandmothers-biography' },
           { label: 'Impact', href: '/fr/impact' },
         ],
       },
       {
         links: [
           { label: 'Storyworth vs Life Story AI', href: '/fr/blog/storyworth' },
-          { label: 'Comment écrire une autobiographie', href: '/fr/blog/how-to-write-an-autobiography?utm_source=Direct' },
+          { label: 'Comment écrire une autobiographie', href: '/fr/blog/how-to-write-an-autobiography' },
         ],
       },
     ],

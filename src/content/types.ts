@@ -1,5 +1,7 @@
 export type Locale = 'en' | 'fr';
 export type LandingVariantKey = 'gift' | 'autobiography' | 'motherBiography' | 'grandmotherBiography' | 'childhoodBook';
+/** Every page built from LandingPage: the home page or one of its variants. */
+export type LandingPageKind = 'home' | LandingVariantKey;
 
 export type ImageKey =
   | 'logo'
@@ -88,7 +90,27 @@ export interface PricingPlan {
   description: string;
   price: string;
   cta: CtaItem;
+  /** Highlighted plan: shown first on phones, with the pricing badge. */
   featured?: boolean;
+}
+
+export interface FaqItem {
+  id: string;
+  question: string;
+  answer: string;
+}
+
+export interface HowItWorksStep {
+  title: string;
+  description: string;
+}
+
+/** Line of text with an optional link, used by the announcement bar. */
+export interface AnnouncementContent {
+  text: string;
+  /** Shorter wording used on phones. Falls back to `text`. */
+  shortText?: string;
+  link?: LinkItem;
 }
 
 export interface PricingRow {
@@ -125,19 +147,34 @@ export interface LandingPageContent {
     buyCta: CtaItem;
     currentLanguage: string;
     alternateLanguage: LinkItem;
+    /** Set when a campaign replaced `buyCta`: the regular button, restored by the date guard after `until`. */
+    campaignFallback?: { until: string; buyCta: CtaItem };
   };
   hero: {
     titleHtml: string;
     description: string;
     cta: CtaItem;
+    /** Alternative choice shown next to the main button (e.g. gift vs. for me). */
+    secondaryCta?: CtaItem;
+    /** Short "what happens next" line under the buttons. */
     info: string;
     image: ImageKey;
     alt: string;
+  };
+  trustpilot: {
+    /** Visible score, e.g. "Rated 4.3 out of 5 on Trustpilot". */
+    summary: string;
+    /** e.g. "22 reviews". */
+    reviews: string;
   };
   testimonials: {
     title: string;
     description: string;
     items: TestimonialItem[];
+  };
+  howItWorks: {
+    title: string;
+    steps: HowItWorksStep[];
   };
   roles: {
     titleHtml: string;
@@ -172,6 +209,10 @@ export interface LandingPageContent {
   pricing: {
     title: string;
     description: string;
+    /** Badge shown on the featured plan. */
+    featuredBadge: string;
+    /** Optional notice shown above the plans (used by campaign offers). */
+    notice?: { text: string; until?: string };
     plans: PricingPlan[];
     rows: PricingRow[];
   };
@@ -192,16 +233,31 @@ export interface LandingPageContent {
     title: string;
     description: string;
     cta: CtaItem;
+    secondaryCta?: CtaItem;
     info: string;
   };
   faq: {
     title: string;
-    items: Array<{ question: string; answer: string }>;
+    /** `id` is stable across locales, so variants can pick the same questions in every language. */
+    items: FaqItem[];
   };
   footer: FooterContent & {
     currentLanguage: string;
     alternateLanguage: LinkItem;
   };
+  /** Set when a seasonal campaign changed this page (see src/campaigns). */
+  campaign?: LandingCampaignInfo;
+}
+
+/**
+ * What a page needs to know about the campaign that modified it, so the
+ * client-side date guard can restore the regular content after the end date.
+ */
+export interface LandingCampaignInfo {
+  /** ISO date-time after which campaign-only content must disappear. */
+  until: string;
+  /** Regular (non-campaign) content for the blocks the campaign replaced. */
+  fallback: Pick<LandingPageContent, 'hero' | 'finalCta'>;
 }
 
 export interface StaticContentSection {

@@ -1,0 +1,25 @@
+---
+import type { LandingPageContent } from '../content/types';
+
+interface Props {
+  content: LandingPageContent['howItWorks'];
+  id?: string;
+}
+
+const { content, id = 'how-it-works' } = Astro.props;
+---
+
+<section id={id} class="section section--center dark how-it-works">
+  <div class="wr">
+    <h2 class="color-1 weight-title-h font-title section__title center">{content.title}</h2>
+    <ol class="how-it-works__steps">
+      {content.steps.map((step, index) => (
+        <li class="how-it-works__step">
+          <span class="how-it-works__number" aria-hidden="true">{index + 1}</span>
+          <h3 class="how-it-works__title color-1 font-title">{step.title}</h3>
+          <p class="how-it-works__text">{step.description}</p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>

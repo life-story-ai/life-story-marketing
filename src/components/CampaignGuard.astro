@@ -1,0 +1,50 @@
+---
+/**
+ * Client-side date guard for seasonal campaigns. The site is rebuilt every
+ * morning, but a visitor may load a page built before a campaign ended (cache,
+ * delayed scheduled run). Once the end date has passed on the visitor's clock,
+ * this removes campaign-only elements (`data-campaign-until`), restores the
+ * regular content kept in the following <template data-campaign-fallback>,
+ * drops the theme from <html>, and strips expired promo codes from links.
+ * Pages render complete without JavaScript.
+ */
+import { getActiveCampaign } from '../campaigns';
+
+const active = Boolean(getActiveCampaign());
+---
+
+{active && (
+  <script is:inline>
+    (function () {
+      var now = Date.now();
+      var root = document.documentElement;
+      function expired(value) {
+        var time = Date.parse(value || '');
+        return !isNaN(time) && now >= time;
+      }
+      document.querySelectorAll('[data-campaign-until]').forEach(function (element) {
+        if (!expired(element.getAttribute('data-campaign-until'))) return;
+        if (element === root) {
+          root.removeAttribute('data-campaign-theme');
+          root.removeAttribute('data-campaign-until');
+          root.removeAttribute('style');
+          return;
+        }
+        var fallback = element.nextElementSibling;
+        if (fallback && fallback.matches('template[data-campaign-fallback]')) {
+          fallback.replaceWith(fallback.content);
+        }
+        element.remove();
+      });
+      if (expired(root.getAttribute('data-offer-until'))) {
+        document.querySelectorAll('a[href*="promo="]').forEach(function (link) {
+          try {
+            var url = new URL(link.href);
+            url.searchParams.delete('promo');
+            link.href = url.toString();
+          } catch (error) {}
+        });
+      }
+    })();
+  </script>
+)}

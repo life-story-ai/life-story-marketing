@@ -1,0 +1,28 @@
+---
+/**
+ * Renders campaign content that must disappear after `until`.
+ * The regular content (slot "fallback") is kept in a <template>: the
+ * client-side guard (CampaignGuard.astro) swaps it in once the date has
+ * passed, for visitors who load a page built before the end of the campaign.
+ * Without `until`, only the default slot is rendered.
+ */
+interface Props {
+  until?: string;
+}
+
+const { until } = Astro.props;
+const hasFallback = Astro.slots.has('fallback');
+---
+
+{until ? (
+  <>
+    <div class="campaign-swap" data-campaign-until={until}><slot /></div>
+    {hasFallback && (
+      <template data-campaign-fallback>
+        <slot name="fallback" />
+      </template>
+    )}
+  </>
+) : (
+  <slot />
+)}

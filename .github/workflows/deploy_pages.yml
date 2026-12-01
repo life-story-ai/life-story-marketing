@@ -4,6 +4,11 @@ on:
   push:
     branches:
       - master
+  # Daily rebuild so seasonal campaigns (src/campaigns/config.ts) start and end
+  # without a manual deploy. 08:10 UTC runs just after the usual 08:00 UTC
+  # campaign end time; GitHub may delay scheduled runs.
+  schedule:
+    - cron: '10 8 * * *'
   workflow_dispatch:
 
 permissions:

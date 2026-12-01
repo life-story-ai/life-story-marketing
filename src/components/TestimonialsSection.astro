@@ -25,7 +25,7 @@ const { content } = Astro.props;
             <p>{item.quote}</p>
           </div>
           {item.href ? (
-            <a href={item.href} class="testimonial__about weight-text-m">{item.author}</a>
+            <a href={item.href} class="testimonial__about weight-text-m" target="_blank" rel="noopener noreferrer">{item.author}</a>
           ) : (
             <span class="testimonial__about weight-text-m">{item.author}</span>
           )}

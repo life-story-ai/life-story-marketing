@@ -1,22 +1,27 @@
 ---
+import type { LandingPageContent } from '../content/types';
 import { publicImageManifest } from '../content/images';
 import { productFacts } from '../content/product-facts';
 import { withSitePath } from '../lib/i18n';
 
 interface Props {
+  content: LandingPageContent['trustpilot'];
   narrow?: boolean;
   id?: string;
 }
 
-const { narrow = false, id = 'trustpilot' } = Astro.props;
+const { content, narrow = false, id = 'trustpilot' } = Astro.props;
 const trustpilotStarsSrc = withSitePath(publicImageManifest.trustpilotStars);
 ---
 
-<section id={id} class:list={['section', 'section--media', narrow ? 'section--left' : 'section--center', 'dark']} style={`padding-bottom:${narrow ? '120px' : '60px'};padding-top:${narrow ? '0' : '60px'};--pdx-min-height:0px;--wr-max:${narrow ? '300px' : '300px'}`}>
-  <div class="wr titleAlign--top">
-    <div class="titleWrapper"></div>
-    <a href={productFacts.trustpilot.profileUrl}>
-      <img src={trustpilotStarsSrc} class="media media--image" style="display:block" alt="Trustpilot rating" />
+<section id={id} class:list={['section', 'section--media', 'trustpilot', narrow ? 'trustpilot--narrow' : 'section--center', 'dark']}>
+  <div class="wr">
+    <a class="trustpilot__link" href={productFacts.trustpilot.profileUrl} target="_blank" rel="noopener noreferrer">
+      <img src={trustpilotStarsSrc} class="trustpilot__stars" alt="" />
+      <span class="trustpilot__text">
+        <strong>{content.summary}</strong>
+        <span class="trustpilot__reviews">· {content.reviews}</span>
+      </span>
     </a>
   </div>
 </section>

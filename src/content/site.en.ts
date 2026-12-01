@@ -1,6 +1,12 @@
 import type { LandingPageContent } from './types';
-import { productFacts } from './product-facts';
+import { planPrice, productFacts } from './product-facts';
 import { footerSocials } from './site.shared';
+import { registrationHref } from '../lib/app-links';
+
+const plans = productFacts.plans;
+const authorPrice = planPrice('author', 'en');
+const startHref = registrationHref({ locale: 'en', product: 'standard' });
+const giftHref = registrationHref({ locale: 'en', product: 'standard', gift: true });
 
 export const enContent: LandingPageContent = {
   locale: 'en',
@@ -11,27 +17,29 @@ export const enContent: LandingPageContent = {
   },
   nav: {
     links: [
+      { label: 'Gift', href: '/gift' },
       { label: 'Examples', href: '#examples' },
       { label: 'Features', href: '#feature' },
       { label: 'Pricing', href: '#new-pricing' },
     ],
-    authCtas: [
-      { label: 'Free trial', href: 'https://app.life-story.ai/sign_up?locale=en' },
-      { label: 'Sign in', href: 'https://app.life-story.ai/sign_in' },
-    ],
-    buyCta: { label: 'Buy now', href: 'https://app.life-story.ai/registrations/new?locale=en', primary: true },
+    authCtas: [{ label: 'Sign in', href: 'https://app.life-story.ai/sign_in' }],
+    buyCta: { label: `Start my book – ${authorPrice}`, href: startHref, primary: true },
     currentLanguage: 'EN',
     alternateLanguage: { label: 'Français', href: '/fr' },
   },
   hero: {
-    titleHtml:
-      "Preserve the stories that matter in a beautiful book — <span class='highlight'>written with your loved ones</span>, guided by AI ✨",
+    titleHtml: "Write a life story with an AI biographer, <span class='highlight'>and hold it as a printed book</span>",
     description:
-      "Every family has a story worth preserving. Capture a parent's memories, tell your grandparents' story, or write your own. Simply answer questions by voice or text, invite loved ones to contribute, and receive your printed book in a few weeks.",
-    cta: { label: 'Buy now', href: 'https://app.life-story.ai/registrations/new?locale=en', primary: true },
-    info: 'Printable gift card included',
+      "Answer one question a week, by voice or text. Lisa, our AI biographer, turns the answers into chapters, and you receive a printed book with your photos. Write your own story or a parent's.",
+    cta: { label: `Start my book – ${authorPrice}`, href: startHref, primary: true },
+    secondaryCta: { label: 'Give it as a gift', href: giftHref },
+    info: 'Start writing right after checkout · 30-day money-back guarantee',
     image: 'heroFamilyBook',
     alt: 'Life Story AI keepsake book',
+  },
+  trustpilot: {
+    summary: `Rated ${productFacts.trustpilot.rating} out of 5 on Trustpilot`,
+    reviews: `${productFacts.trustpilot.reviewCount} reviews`,
   },
   testimonials: {
     title: 'What our customers say about us',
@@ -59,10 +67,30 @@ export const enContent: LandingPageContent = {
       },
     ],
   },
+  howItWorks: {
+    title: 'How it works',
+    steps: [
+      {
+        title: 'Start it or give it',
+        description:
+          'Start your own book, or give it: a printable gift card with your message arrives by email right after checkout.',
+      },
+      {
+        title: 'Answer one question a week',
+        description:
+          'By voice or text, in 7 languages. Lisa asks follow-up questions and turns the answers into chapters you can edit.',
+      },
+      {
+        title: 'Hold the printed book',
+        description:
+          'Add photos and choose the cover. When the story is ready, the book included in the Author and Family plans ships free worldwide.',
+      },
+    ],
+  },
   roles: {
     titleHtml: "Write the story <span class='highlight'>together</span>",
     description:
-      'Invite your loved ones to take part in the book with different roles: write together, ask questions, or receive each story the moment it is shared.',
+      'Invite your loved ones to take part in the book with different roles: write together, or ask the questions you have always wanted to ask.',
     items: [
       {
         title: 'Main author',
@@ -84,13 +112,6 @@ export const enContent: LandingPageContent = {
           'They can ask questions to the book author, who can then answer by creating a story. Example: "Why did you move to France after your studies?" They do not have access to the stories themselves.',
         image: 'roleInterviewer',
         alt: 'Interviewer illustration',
-      },
-      {
-        title: 'Subscriber(s) (coming soon)',
-        description:
-          'One or more people who receive the stories from the book every week. They discover each new story as it is shared and follow the family story as it unfolds.',
-        image: 'roleSubscriber',
-        alt: 'Subscriber illustration',
       },
     ],
   },
@@ -129,7 +150,7 @@ export const enContent: LandingPageContent = {
           'You can sit with your parent and handle the app for them, or show them once how it works and let them continue independently afterward.',
       },
     ],
-    checks: ['Personalized questions', 'Fast and easy answers', 'No need to be Victor Hugo'],
+    checks: ['Personalized questions', 'Fast and easy answers', 'No writing skills needed'],
     image: 'lisaBrowser',
     alt: 'Life Story AI app preview',
   },
@@ -186,9 +207,9 @@ export const enContent: LandingPageContent = {
     description: 'Lisa takes care of everything',
     items: [
       {
-        title: 'One question from Lisa every week by email or WhatsApp',
+        title: 'One question from Lisa every week by email',
         description:
-          'Lisa sends a new question every week by email or WhatsApp (coming soon). All you have to do is reply to the message. If you want, you can answer more questions.',
+          'Lisa sends a new question every week by email. All you have to do is answer it. If you want, you can answer more questions.',
         image: 'weeklyQuestion',
         alt: 'Weekly question example',
       },
@@ -203,7 +224,7 @@ export const enContent: LandingPageContent = {
       {
         title: 'Literary rewriting for a polished style',
         description:
-          'Lisa can rewrite everything she captured into a pleasant literary style that is enjoyable to read. No need to be Balzac.',
+          'Lisa can rewrite everything she captured into a pleasant literary style that is enjoyable to read. No need to be a professional writer.',
         image: 'rewriteExample',
         alt: 'Rewrite example',
       },
@@ -241,25 +262,26 @@ export const enContent: LandingPageContent = {
   pricing: {
     title: 'The most beautiful legacy you will leave behind',
     description: 'Transform your memories into an unforgettable book. No writing experience required.',
+    featuredBadge: 'Most popular',
     plans: [
       {
         name: 'STARTER',
         description: 'Secure your memories digitally. Print later.',
-        price: `$${productFacts.plans.starter.priceUsd}`,
-        cta: { label: 'Buy now', href: 'https://app.life-story.ai/registrations/new?product=digital&locale=en' },
+        price: planPrice('starter', 'en'),
+        cta: { label: 'Choose Starter', href: registrationHref({ locale: 'en', product: 'digital' }) },
       },
       {
-        name: 'AUTHOR ⭐',
+        name: 'AUTHOR',
         description: 'Turn your memories into a beautiful printed book.',
-        price: `$${productFacts.plans.author.priceUsd}`,
+        price: authorPrice,
         featured: true,
-        cta: { label: 'Buy now', href: 'https://app.life-story.ai/registrations/new?product=standard&locale=en', primary: true },
+        cta: { label: 'Choose Author', href: startHref, primary: true },
       },
       {
         name: 'FAMILY',
-        description: 'The ultimate family project. Invite everyone to contribute for 2 years.',
-        price: `$${productFacts.plans.family.priceUsd}`,
-        cta: { label: 'Buy now', href: 'https://app.life-story.ai/registrations/new?product=premium&locale=en' },
+        description: `The ultimate family project. Invite everyone to contribute for ${plans.family.access.en}.`,
+        price: planPrice('family', 'en'),
+        cta: { label: 'Choose Family', href: registrationHref({ locale: 'en', product: 'premium' }) },
       },
     ],
     rows: [
@@ -268,8 +290,8 @@ export const enContent: LandingPageContent = {
         tooltip: `Up to ${productFacts.printedBookMaxColorPages} color pages`,
         values: [
           '❌ No printed book',
-          `<strong>✅ ${productFacts.plans.author.includedBooks} color book included</strong>`,
-          `<strong>📚 ${productFacts.plans.family.includedBooks} color books included</strong>`,
+          `<strong>✅ ${plans.author.includedBooks} color book included</strong>`,
+          `<strong>📚 ${plans.family.includedBooks} color books included</strong>`,
         ],
       },
       {
@@ -286,9 +308,9 @@ export const enContent: LandingPageContent = {
         label: 'Participants',
         tooltip: 'The number of authors or interviewers who can access the app',
         values: [
-          `Solo, ${productFacts.plans.starter.contributors} author`,
+          `Solo, ${plans.starter.contributors} author`,
           '👥 <strong>Duo (you + 1 guest)</strong>',
-          `<strong>👨‍👩‍👧‍👦 Family (up to ${productFacts.plans.family.contributors})</strong>`,
+          `<strong>👨‍👩‍👧‍👦 Family (up to ${plans.family.contributors})</strong>`,
         ],
       },
       {
@@ -298,14 +320,15 @@ export const enContent: LandingPageContent = {
       },
       {
         label: 'Access duration',
-        values: [productFacts.plans.starter.access.en, productFacts.plans.author.access.en, productFacts.plans.family.access.en],
+        tooltip: 'Starts when the activation code is used, not on the day of purchase',
+        values: [plans.starter.access.en, plans.author.access.en, plans.family.access.en],
       },
       {
         label: 'Additional book',
         values: [
-          `$${productFacts.plans.starter.extraBookUsd} / book`,
-          `$${productFacts.plans.author.extraBookUsd} / book`,
-          `<strong>$${productFacts.plans.family.extraBookUsd} / book</strong> 🔥`,
+          `$${plans.starter.extraBookUsd} / book`,
+          `$${plans.author.extraBookUsd} / book`,
+          `<strong>$${plans.family.extraBookUsd} / book</strong> 🔥`,
         ],
       },
       {
@@ -317,7 +340,7 @@ export const enContent: LandingPageContent = {
   guarantee: {
     title: `🏆 ${productFacts.refundDays}-day money-back guarantee`,
     description:
-      `If you or your parent are not satisfied, or if the gift is never used, you can request a full refund within ${productFacts.refundDays} days of purchase.`,
+      `If you or your parent are not satisfied, or if the gift is never used, you can request a full refund within ${productFacts.refundDays} days of purchase, as long as no book has been printed yet.`,
   },
   examples: {
     title: 'Sample books',
@@ -335,71 +358,112 @@ export const enContent: LandingPageContent = {
   finalCta: {
     title: 'Preserve the stories that matter now',
     description: 'An original and deeply personal gift for a parent, a grandmother, or yourself.',
-    cta: { label: 'Buy now from $99', href: 'https://app.life-story.ai/registrations/new?locale=en', primary: true },
-    info: '1 year of app access, first printed copy included.',
+    cta: { label: `Start my book – ${authorPrice}`, href: startHref, primary: true },
+    secondaryCta: { label: 'Give it as a gift', href: giftHref },
+    info: `${plans.author.access.en} of app access, first printed copy included.`,
   },
   faq: {
     title: 'FAQ',
     items: [
       {
+        id: 'what-is',
         question: 'What is Life Story AI?',
         answer:
           'Life Story AI is an app that uses artificial intelligence to help you write your autobiography or the biography of a parent.',
       },
       {
+        id: 'what-am-i-buying',
         question: 'What exactly am I buying?',
         answer:
           `The final product is a real book of up to ${productFacts.printedBookMaxColorPages} pages, printed and shipped to you. You can choose the style, customize the cover, and edit or remove chapters as you wish. On the Starter plan, you buy the digital version only.`,
       },
       {
+        id: 'lisa',
         question: 'Who is Lisa?',
         answer:
           'Lisa is the artificial intelligence that acts as your personal biographer. She transcribes your voice into text, formats your story, and can guide you with questions whenever you need inspiration.',
       },
       {
+        id: 'for-someone-else',
         question: 'Can I write a biography for someone else, like my mother or grandmother?',
         answer: 'Yes. In that case, you become the interviewer and use the app in the presence of your parent.',
       },
       {
+        id: 'participants',
         question: 'How many people can participate in writing a book?',
         answer: 'It depends on your plan: solo on Starter, duo on Author, and up to 10 participants on Family.',
       },
       {
+        id: 'time-to-write',
         question: 'How long does it take to write a complete book?',
         answer:
           'In general, it takes between 10 and 20 hours of recording to write the book. That usually means roughly 3 to 6 afternoons.',
       },
       {
+        id: 'gift',
         question: 'Can I gift Life Story to someone?',
-        answer: 'Yes. After purchase, you can print the gift card and offer it. It includes an activation code.',
+        answer:
+          "Yes. Right after checkout you receive by email a printable gift card with the recipient's name and your message, and the activation code they will need to start.",
       },
       {
+        id: 'gift-day',
+        question: 'What does the recipient get on the day of the gift, for example on Christmas Day?',
+        answer:
+          "The printable gift card with their name and your message, and their activation code. Both reach your inbox right after checkout, so nothing has to be shipped: print the card or forward it by email. When they are ready, they create an account at app.life-story.ai, enter the code and start answering Lisa's questions. The printed book comes later, once their story is written.",
+      },
+      {
+        id: 'devices',
+        question: 'Does the recipient need a smartphone or an email address?',
+        answer:
+          "No smartphone is needed: Life Story works in the web browser of a computer, tablet or phone, and answers can be typed or spoken. An email address is needed to create the account, and Lisa's weekly question arrives by email. If your parent has no email address, you can create the account yourself and use the app with them as the interviewer.",
+      },
+      {
+        id: 'access-start',
+        question: 'When does the access period start?',
+        answer:
+          `When the activation code is used, not on the day of purchase. A gift bought in December and activated in January gives access from January: ${plans.author.access.en} on the Author plan, ${plans.starter.access.en} on Starter and ${plans.family.access.en} on Family.`,
+      },
+      {
+        id: 'print-time',
+        question: 'How long do printing and delivery take?',
+        answer:
+          "About 2 weeks from the moment the book is ordered, and about 3 weeks in December. The book is printed once the story is written, so a book started now will not arrive by Christmas: for a Christmas gift, give the printable gift card.",
+      },
+      {
+        id: 'extra-books',
         question: 'Can I order additional books?',
         answer: 'Yes. If you are happy with the first copy, you can order more at the price associated with your plan.',
       },
       {
+        id: 'own-texts',
         question: 'Can I write my own texts or stories?',
         answer: "Yes. Lisa's guidance and questions are optional, so you can tell the story you want to tell.",
       },
-      { question: 'Is there a limit to the number of questions?', answer: 'No. You can answer as many questions as you like.' },
-      { question: 'Is there a page limit for the book?', answer: `Yes. The printed book is limited to a maximum of ${productFacts.printedBookMaxColorPages} pages.` },
-      { question: 'Can I answer more than one question per week?', answer: 'Yes. You can answer as many questions per week as you want.' },
-      { question: 'Is there a limit to the number of photos?', answer: 'No.' },
-      { question: 'Will the photos be printed in color?', answer: 'Yes.' },
-      { question: 'Do you offer customer support?', answer: 'Yes. If you run into an issue, you can contact us by email or chat.' },
+      { id: 'question-limit', question: 'Is there a limit to the number of questions?', answer: 'No. You can answer as many questions as you like.' },
       {
+        id: 'page-limit',
+        question: 'Is there a page limit for the book?',
+        answer: `Yes. The printed book is limited to a maximum of ${productFacts.printedBookMaxColorPages} pages.`,
+      },
+      { id: 'questions-per-week', question: 'Can I answer more than one question per week?', answer: 'Yes. You can answer as many questions per week as you want.' },
+      { id: 'photo-limit', question: 'Is there a limit to the number of photos?', answer: 'No.' },
+      { id: 'photo-color', question: 'Will the photos be printed in color?', answer: 'Yes.' },
+      { id: 'support', question: 'Do you offer customer support?', answer: 'Yes. If you run into an issue, you can contact us by email or chat.' },
+      {
+        id: 'refund',
         question: 'What is your return policy?',
         answer:
           `If you are not satisfied with your purchase, simply submit a refund request within ${productFacts.refundDays} days of purchase. You will receive a full refund. We cannot refund books that have already been printed. For gifts, only the purchaser can request the refund.`,
       },
-      { question: 'What is the format of the printed book?', answer: 'The printed book uses A5 format: 14.85 x 21 cm (or 5.8 x 8.3 inches).' },
-      { question: 'Where do you deliver?', answer: 'We deliver worldwide.' },
+      { id: 'format', question: 'What is the format of the printed book?', answer: 'The printed book is 5.8 × 8.3 inches (A5, 14.8 × 21 cm).' },
+      { id: 'delivery', question: 'Where do you deliver?', answer: 'We deliver worldwide.' },
       {
+        id: 'print-location',
         question: 'Where are the books printed?',
         answer:
           'Through our printing partner network, books are printed and shipped from North America, Europe, Australia, or India depending on where you live.',
       },
-      { question: 'Can I get a digital version of my book?', answer: 'Yes. You can export a PDF, ePub, or text version of your book at any time.' },
+      { id: 'digital', question: 'Can I get a digital version of my book?', answer: 'Yes. You can export a PDF, ePub, or text version of your book at any time.' },
     ],
   },
   footer: {
@@ -410,7 +474,7 @@ export const enContent: LandingPageContent = {
     legalLinks: [
       {
         links: [
-          { label: 'Gift card', href: 'https://app.life-story.ai/registrations/new?locale=en' },
+          { label: 'Gift card', href: giftHref },
           { label: 'Features', href: '#feature' },
           { label: 'Pricing', href: '#new-pricing' },
           { label: 'Privacy', href: '/privacy-policy' },
@@ -439,7 +503,7 @@ export const enContent: LandingPageContent = {
       {
         links: [
           { label: 'Storyworth vs. Life Story AI', href: '/blog/storyworth' },
-          { label: 'How to Write an Autobiography', href: '/blog/how-to-write-an-autobiography?utm_source=Direct' },
+          { label: 'How to Write an Autobiography', href: '/blog/how-to-write-an-autobiography' },
         ],
       },
     ],

@@ -37,3 +37,15 @@ export const productFacts = {
     },
   },
 } as const;
+
+export type PlanKey = keyof typeof productFacts.plans;
+
+/** "$99" on English pages, "99 €" on French pages. */
+export function formatPrice(amount: number, locale: 'en' | 'fr') {
+  return locale === 'fr' ? `${amount} €` : `$${amount}`;
+}
+
+export function planPrice(plan: PlanKey, locale: 'en' | 'fr') {
+  const facts = productFacts.plans[plan];
+  return formatPrice(locale === 'fr' ? facts.priceEur : facts.priceUsd, locale);
+}
