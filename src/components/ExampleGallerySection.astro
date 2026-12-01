@@ -22,7 +22,7 @@ const { content } = Astro.props;
       <div class="sectionBox example-box">
         <div class="wr titleAlign--">
           <div class="titleWrapper"></div>
-          <Image src={imageManifest[item.image]} alt={item.alt} class="media media--image" />
+          <Image src={imageManifest[item.image]} alt={item.alt} class="media media--image" widths={[420, 840]} sizes="(max-width: 750px) 100vw, 420px" />
         </div>
       </div>
     ))}

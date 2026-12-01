@@ -33,7 +33,7 @@ const { content } = Astro.props;
         {content.benefits.map((benefit) => (
           <div class="zigzagItem">
             <div class="zigzagItem__graphic">
-              <Image src={imageManifest[benefit.image]} alt={benefit.alt} />
+              <Image src={imageManifest[benefit.image]} alt={benefit.alt} widths={[350, 700]} sizes="350px" />
             </div>
             <div class="zigzagItem__content">
               <span class="zigzagItem__number"></span>

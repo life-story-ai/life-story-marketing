@@ -37,6 +37,13 @@ const updatedDate =
     </div>
   </div>
   <div class="wr">
-    <Image src={post.data.cover} alt={post.data.coverAlt} class="post__coverImage oversize" />
+    <Image
+      src={post.data.cover}
+      alt={post.data.coverAlt}
+      class="post__coverImage oversize"
+      priority
+      widths={[400, 600, 880]}
+      sizes="(max-width: 850px) 100vw, 790px"
+    />
   </div>
 </section>
