@@ -4,7 +4,7 @@ translationKey: storyworth-alternatives-international
 routeSlug: storyworth-alternatives-uk-canada-australia
 title: "Storyworth Alternatives for the UK, Canada and Australia"
 description: "Storyworth ships free in the US only. Delivered prices for the UK, Canada and Australia across seven services, with sources. Re-checked December 2026."
-excerpt: "Storyworth sells in pounds, Canadian dollars and Australian dollars, but its free shipping stops at the US border. We compared what one colour book costs delivered to the UK, Canada and Australia with Storyworth and six alternatives, as published in October 2026, and say which ones really deliver free."
+excerpt: "Storyworth sells in pounds, Canadian dollars and Australian dollars, but its free shipping stops at the US border. We compared what one color book costs delivered to the UK, Canada and Australia with Storyworth and six alternatives, as published in October 2026, and say which ones really deliver free."
 publishDate: 2026-10-22
 updatedDate: 2026-12-01
 author: Life Story AI
@@ -19,7 +19,7 @@ related:
 
 Storyworth is the best-known name in memory books, and it is an American service. Its pricing page says the books are "printed in the USA with free domestic shipping". If your mum lives in Leeds, your dad in Calgary or your nan in Brisbane, the price on the page is not the price you pay to get the book to their door.
 
-This guide answers one practical question for buyers outside the United States: **what does one colour book cost, delivered, with Storyworth and with the main alternatives?**
+This guide answers one practical question for buyers outside the United States: **what does one color book cost, delivered, with Storyworth and with the main alternatives?**
 
 We publish Life Story AI, one of the alternatives, so we have an obvious interest. Every competitor fact below comes from that company's own pages, mostly as saved by the Internet Archive in September and October 2026. Where no archived copy exists we say so and use what we saw on December 1, 2026. We also say where each competitor is the better choice.
 
@@ -28,17 +28,17 @@ We publish Life Story AI, one of the alternatives, so we have an obvious interes
 ## The short answer
 
 - **Storyworth does sell locally.** It has storefronts in pounds, Canadian dollars and Australian dollars. But its FAQ says economy shipping is included within the US only; for other destinations you pay shipping, estimated with its calculator, and "some countries may collect customs or import fees".
-- **Three services deliver the included book free to all three countries:** StoryKeeper (hardcover, local currency), MyStories Premium (hardcover, US dollars) and Life Story AI (colour paperback, US dollars).
+- **Three services deliver the included book free to all three countries:** StoryKeeper (hardcover, local currency), MyStories Premium (hardcover, US dollars) and Life Story AI (color paperback, US dollars).
 - **My Life in a Book** ships free to the UK, and charges $15 to Canada and Australia.
-- **Remento and Meminto** charge shipping to all three countries, at published flat rates.
+- **Remento and Meminto** charge shipping to all three countries, at published flat rates. Remento ships free in the US and to 32 other countries from $10.
 
-## What one colour book costs, delivered
+## What one color book costs, delivered
 
-List prices for the plan that includes one colour book, without seasonal discounts. The date in the last column is the date of the page we used.
+List prices for the plan that includes one color book, without seasonal discounts. The date in the last column is the date of the page we used.
 
 | Service | United Kingdom | Canada | Australia | Page dated |
 | --- | --- | --- | --- | --- |
-| Storyworth (Colour plan) | £79 + shipping | CA$139 + shipping | A$159 + shipping | Shipping policy: Oct 19. Local prices: Dec 1 (not archived for October) |
+| Storyworth (Color plan) | £79 + shipping | CA$139 + shipping | A$159 + shipping | Shipping policy: Oct 19. Local prices: Dec 1 (not archived for October) |
 | StoryKeeper | £79, free delivery | CA$139, free delivery | A$129, free delivery | UK: Oct 13. Canada, Australia: Sep 26 |
 | MyStories (Premium) | US$99, free shipping | US$99, free shipping | US$99, free shipping | Sep 26 |
 | Life Story AI ($99 plan) | US$99, free shipping | US$99, free shipping | US$99, free shipping | Unchanged since October |
@@ -56,11 +56,11 @@ Three things to keep in mind when reading the table:
 
 | Service | The book | Extra copy | Worth knowing if you live outside the US |
 | --- | --- | --- | --- |
-| Storyworth | Hardcover, up to 300 colour pages | $79 colour (A$139 or CA$109 on the local FAQs archived Aug 10) | Printed in "the US & Europe"; customs or import fees may be due on delivery; site in English and Spanish |
-| StoryKeeper | A5 colour hardcover, up to 500 pages, QR codes to the recordings | Available; price not published on the page | Free delivery to the 19 countries in its region selector; 60-day guarantee that starts when the gift email is delivered |
-| MyStories | 6×9-inch colour hardcover, QR codes to the recordings | $59 | Ships to 109 countries; standard delivery around 10 business days; prices given in US dollars |
-| Life Story AI | Full-colour A5 paperback, up to 250 pages | $39 on the $99 plan | Printed in North America, Europe, Australia or India depending on your address; prices in US dollars |
-| Remento | 8×10-inch colour hardcover, up to 380 pages, QR codes to the recordings | $69 | Shipping fees are "all-inclusive": nothing to pay on delivery; arrives "within 3 weeks"; English and Spanish only |
+| Storyworth | Hardcover, up to 300 color pages | $79 color (A$139 or CA$109 on the local FAQs archived Aug 10) | Printed in "the US & Europe"; customs or import fees may be due on delivery; site in English and Spanish |
+| StoryKeeper | A5 color hardcover, up to 500 pages, QR codes to the recordings | Available; price not published on the page | Free delivery to the 19 countries in its region selector; 60-day guarantee that starts when the gift email is delivered |
+| MyStories | 6×9-inch color hardcover, QR codes to the recordings | $59 | Ships to 109 countries; standard delivery around 10 business days; prices given in US dollars |
+| Life Story AI | Full-color A5 paperback, up to 250 pages | $39 on the $99 plan | Printed in North America, Europe, Australia or India depending on your address; prices in US dollars |
+| Remento | 8×10-inch color hardcover, 200 pages included and up to 380 for $30 more, QR codes to the recordings | $69 | Shipping fees are "all-inclusive": nothing to pay on delivery; arrives "within 3 weeks"; English and Spanish only |
 | Meminto | 5.8 × 8.3-inch hardcover, up to 480 pages, QR codes to audio and video | From $49 | Ships worldwide from a network of printers; site in English, German, Portuguese and Spanish |
 | My Life in a Book | Hardcover, up to 500 pages | $40 | Reprints ship for $5 to the UK and $15 to Canada and Australia |
 
@@ -72,13 +72,13 @@ If you are happy to pay in dollars, **My Life in a Book** ($79), **MyStories Pre
 
 ## Canada
 
-**StoryKeeper** was CA$139 with free delivery across Canada, the same sticker price as **Storyworth's Colour plan** (CA$139) before Storyworth's shipping. **MyStories Premium** and **Life Story AI** are US$99 delivered. **Remento** comes to US$114, **My Life in a Book** to US$94, and **Meminto** to US$108.99 for a book of up to 100 pages.
+**StoryKeeper** was CA$139 with free delivery across Canada, the same sticker price as **Storyworth's Color plan** (CA$139) before Storyworth's shipping. **MyStories Premium** and **Life Story AI** are US$99 delivered. **Remento** comes to US$114, **My Life in a Book** to US$94, and **Meminto** to US$108.99 for a book of up to 100 pages.
 
-Remento's help centre gives a useful detail for families: a second book to the same Canadian address adds $5, not another $15.
+Remento's help center gives a useful detail for families: a second book to the same Canadian address adds $5, not another $15.
 
 ## Australia and New Zealand
 
-**StoryKeeper** was A$129 with free delivery across Australia, against **A$159 plus shipping** for Storyworth's Colour plan. **MyStories Premium** and **Life Story AI** are US$99 delivered. **Remento** charges US$10 to Australia or New Zealand, **Meminto** US$12.99 and **My Life in a Book** US$15.
+**StoryKeeper** was A$129 with free delivery across Australia, against **A$159 plus shipping** for Storyworth's Color plan. **MyStories Premium** and **Life Story AI** are US$99 delivered. **Remento** charges US$10 to Australia or New Zealand, **Meminto** US$12.99 and **My Life in a Book** US$15.
 
 Our FAQ says Life Story AI books are printed and shipped from North America, Europe, Australia or India, depending on where you live.
 
@@ -86,29 +86,29 @@ Our FAQ says Life Story AI books are printed and shipped from North America, Eur
 
 We would rather you chose the right service than ours. Here is where the others win.
 
-- **Hardcover.** Every other service in this article prints a hardcover. Life Story AI prints a full-colour A5 paperback.
-- **Longer books.** Life Story AI stops at 250 pages. Storyworth allows 300 colour pages, Remento 380, Meminto 480, StoryKeeper and My Life in a Book 500.
+- **Hardcover.** Every other service in this article prints a hardcover. Life Story AI prints a full-color A5 paperback.
+- **Longer books.** Life Story AI stops at 250 pages. Storyworth allows 300 color pages, Remento 380, Meminto 480, StoryKeeper and My Life in a Book 500.
 - **The voice in the book.** StoryKeeper, MyStories, Remento and Meminto print QR codes that play the original recordings. Life Story AI turns voice into text and keeps no audio in the book.
 - **Answering by phone.** Storyworth, StoryKeeper and Meminto offer ways to tell stories over a phone call. Life Story AI does not; answers are recorded in the app.
 - **Your own currency.** Storyworth and StoryKeeper charge in pounds, Canadian dollars or Australian dollars. Life Story AI's English site charges in US dollars.
 - **Gift email on a chosen date.** Storyworth, MyStories, Remento and My Life in a Book can deliver the gift by email on a date you choose. Life Story AI emails you a printable gift card to hand over yourself.
-- **Track record.** On December 1, 2026, Storyworth had more than 65,000 reviews on Trustpilot, Remento about 1,800 and StoryKeeper about 1,100. Life Story AI had a little over twenty.
+- **Track record.** On December 1, 2026, Storyworth had more than 65,000 reviews on Trustpilot, Remento about 1,800 and StoryKeeper about 1,100. Life Story AI had 23, with a score of 4.4.
 
 ## Where Life Story AI is stronger
 
 - **Free delivery wherever the book goes.** Shipping of the books included in a plan is free worldwide. That matters for Ireland, New Zealand, South Africa or anywhere else family has ended up.
 - **An AI biographer that helps with the writing.** Lisa asks follow-up questions and can turn a spoken answer into a readable chapter, in English or French, with voice transcribed in seven languages.
-- **The lowest published price for extra copies.** $39 on the $99 plan and $29 on the $199 plan, which includes five colour books. The next cheapest in this article is My Life in a Book at $40; Storyworth charges $79.
+- **The lowest published price for extra copies.** $39 on the $99 plan and $29 on the $199 plan, which includes five color books. The next cheapest in this article is My Life in a Book at $40; Storyworth charges $79. This holds for copies bought with the plan. On a later reorder Life Story AI adds €9.90 shipping per order, so a single reprint sent to the UK costs less at My Life in a Book ($40 plus $5).
 - **Several people in one book.** Two people can work on a $99 book and up to ten on a $199 book.
 - **A $49 digital-only plan**, if you want the stories written first and printing decided later.
 
-One limit to be clear about: free shipping covers the books included in your plan and extra copies bought with it. Copies ordered later pay shipping at checkout.
+One limit to be clear about: free shipping covers the books included in your plan and extra copies bought with it. Copies ordered later pay €9.90 shipping per order.
 
 ## What has changed since October
 
 Checked on December 1, 2026.
 
-- **Storyworth** is running a holiday sale until December 25: its Colour plan shows £69 in the UK, CA$129 in Canada and A$139 in Australia. List prices are £79, CA$139 and A$159, with Basic at £59, CA$99 and A$109. Its international shipping policy reads the same as in October.
+- **Storyworth** is running a holiday sale until December 25: its Color plan shows £69 in the UK, CA$129 in Canada and A$139 in Australia. List prices are £79, CA$139 and A$159, with Basic at £59, CA$99 and A$109. Its international shipping policy reads the same as in October.
 - **StoryKeeper** now shows a single offer that includes two hardcover copies and phone-call recording, under a "Cyber Monday" banner: £79 in the UK, CA$139 in Canada and A$139 in Australia, each with free delivery. The page limit changed from "up to 500 pages" to 300 pages included and up to 830 for a fee.
 - **MyStories** shows the same prices and advertises 30% off for Christmas.
 - **Remento** lists the same shipping fees (its help article is still dated June 30, 2026) and is running holiday offers.

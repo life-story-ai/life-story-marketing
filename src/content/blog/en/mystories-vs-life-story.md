@@ -4,7 +4,7 @@ translationKey: mystories-vs-life-story
 routeSlug: mystories-vs-life-story
 title: "MyStories (MyHeritage) vs Life Story AI: Honest Comparison"
 description: "MyStories by MyHeritage vs Life Story AI: $79 and $99 plans, hardcover or paperback, QR voice codes, languages and gifting. Re-checked December 2026."
-excerpt: "MyStories, from MyHeritage, prints a hardcover with QR codes that play the storyteller's voice and sends the gift email on the date you choose. Life Story AI prints a colour paperback and puts an AI biographer to work on the writing. Here is how the two compared in September 2026, and what has changed since."
+excerpt: "MyStories, from MyHeritage, prints a hardcover with QR codes that play the storyteller's voice and sends the gift email on the date you choose. Life Story AI prints a color paperback and puts an AI biographer to work on the writing. Here is how the two compared in September 2026, and what has changed since."
 publishDate: 2026-09-29
 updatedDate: 2026-12-01
 author: Life Story AI
@@ -19,7 +19,7 @@ related:
 
 MyStories is the memoir service of MyHeritage, the family-history company. Like Life Story AI, it sends a storyteller one question a week and prints the answers as a book. At $99 the two look alike on a price list. They are not the same product: the books are bound differently, the voice is handled differently, and the help with writing is of a different kind.
 
-We publish Life Story AI, so we have an obvious interest. To keep this fair, the MyStories facts below come from MyStories' own website and help centre as saved by the Internet Archive in September 2026 (sources are linked at the end), and we say plainly where MyStories is the better choice.
+We publish Life Story AI, so we have an obvious interest. To keep this fair, the MyStories facts below come from MyStories' own website and help center as saved by the Internet Archive in September 2026 (sources are linked at the end), and we say plainly where MyStories is the better choice.
 
 **Snapshot: September 2026. Prices last checked: December 1, 2026.** This comparison was compiled from the archived pages and re-checked on December 1, 2026; the section "What has changed since September" lists the differences.
 
@@ -30,13 +30,13 @@ We publish Life Story AI, so we have an obvious interest. To keep this fair, the
 
 ## MyStories vs Life Story AI at a glance
 
-MyStories facts as of September 26, 2026 (help-centre articles and homepage archived that day), unless a row gives another date. Life Story AI prices were the same in September as they are today.
+MyStories facts as of September 26, 2026 (help-center articles and homepage archived that day), unless a row gives another date. Life Story AI prices were the same in September as they are today.
 
 | | Life Story AI | MyStories |
 | --- | --- | --- |
-| Price | $49 digital (no printed book), $99 with 1 colour book, $199 with 5 colour books | $79 Basic (hardcover with black-and-white pages), $99 Premium (full-colour hardcover) |
+| Price | $49 digital (no printed book), $99 with 1 color book, $199 with 5 color books | $79 Basic (hardcover with black-and-white pages), $99 Premium (full-color hardcover) |
 | Payment | One payment, no subscription | One payment, no auto-renewal |
-| Book | Full-colour A5 paperback, up to 250 pages | 6×9-inch hardcover; up to 20 photos per story; no page limit stated in the help centre |
+| Book | Full-color A5 paperback, up to 250 pages | 6×9-inch hardcover; up to 20 photos per story; no page limit stated in the help center |
 | Shipping | Free worldwide for the books included in the plan | Premium: first copy free to "over 100 countries". Basic: paid separately |
 | Extra copies | $59, $39 or $29 depending on the plan | $59 each |
 | Ways to answer | In the app, by voice (transcribed) or by typing | Reply to the weekly email, or write on the website; recordings of up to 15 minutes, transcribed automatically; no password, login by one-time link |
@@ -53,7 +53,7 @@ MyStories facts as of September 26, 2026 (help-centre articles and homepage arch
 
 ## Where MyStories is stronger
 
-**A hardcover.** MyStories prints a 6×9-inch hardcover. Life Story AI prints a full-colour A5 paperback of up to 250 pages. If the binding matters, or the book may run long, MyStories fits better.
+**A hardcover.** MyStories prints a 6×9-inch hardcover. Life Story AI prints a full-color A5 paperback of up to 250 pages. If the binding matters, or the book may run long, MyStories fits better.
 
 **The voice stays in the book.** On Premium, each recorded story can carry a QR code, and scanning it plays the recording. There is also a $39 audiobook. Life Story AI turns voice into text and keeps no audio in the book.
 
@@ -65,7 +65,7 @@ MyStories facts as of September 26, 2026 (help-centre articles and homepage arch
 
 **A cheaper printed option.** The $79 Basic plan includes a hardcover with black-and-white pages. Life Story AI's cheapest plan with a printed book is $99; its $49 plan is digital only.
 
-**A large company behind it.** MyStories belongs to MyHeritage, which has been in family history since 2003, and the finished PDF can be saved to a MyHeritage family tree. Life Story AI is a small independent company with a little over twenty reviews on Trustpilot.
+**A large company behind it.** MyStories belongs to MyHeritage, which has been in family history since 2003, and the finished PDF can be saved to a MyHeritage family tree. Life Story AI is a small independent company with 4.4 from 23 reviews on Trustpilot (December 1, 2026).
 
 ## Where Life Story AI is stronger
 
@@ -73,11 +73,11 @@ MyStories facts as of September 26, 2026 (help-centre articles and homepage arch
 
 **Several people in one book.** Two people can work on a $99 book and up to ten on a $199 book, as co-authors or as interviewers who send questions. A MyStories membership covers one storyteller.
 
-**Extra copies and family bundles.** Extra copies cost $39 on the $99 plan and $29 on the $199 plan, against $59 at MyStories. The $199 plan includes five colour books.
+**Extra copies and family bundles.** Extra copies cost $39 on the $99 plan and $29 on the $199 plan, against $59 at MyStories. The $199 plan includes five color books.
 
 **Photos.** Life Story AI sets no limit on photos. MyStories prints up to 20 photos per story.
 
-**A cheaper start, and more formats.** The $49 Starter plan gives six months to write and export the book as a PDF or ePub; a printed copy can be ordered later for $59.
+**A cheaper start, and more formats.** The $49 Starter plan gives six months to write and export the book as a PDF or ePub; a printed copy can be ordered later for $59, plus €9.90 shipping.
 
 **More time if you need it.** The $199 plan gives two years. MyStories sends questions for one year.
 
@@ -87,20 +87,20 @@ List prices as of September 26, 2026 for MyStories; current prices, unchanged si
 
 | Project | Life Story AI | MyStories |
 | --- | --- | --- |
-| One colour book, delivered | $99 (paperback) | $99 Premium (hardcover) |
-| Three colour copies | $99 + 2 × $39 = $177 | $99 + 2 × $59 = $217 |
-| Five colour copies | $199 | $99 + 4 × $59 = $335 |
-| Cheapest printed book | $99 (colour paperback) | $79 Basic (black-and-white hardcover), plus shipping |
+| One color book, delivered | $99 (paperback) | $99 Premium (hardcover) |
+| Three color copies | $99 + 2 × $39 = $177 | $99 + 2 × $59 = $217 |
+| Five color copies | $199 | $99 + 4 × $59 = $335 |
+| Cheapest printed book | $99 (color paperback) | $79 Basic (black-and-white hardcover), plus shipping |
 | Digital only | $49 | Not offered |
 
-MyStories' free shipping covers the first copy; its help centre says extra copies are "paid separately" and does not give their shipping cost. Life Story AI ships free the books included in the plan and the extra copies bought with it; copies ordered later pay shipping at checkout.
+MyStories' free shipping covers the first copy; its help center says extra copies are "paid separately" and does not give their shipping cost. Life Story AI ships free the books included in the plan and the extra copies bought with it; copies ordered later pay €9.90 shipping per order.
 
 ## What has changed since September
 
 Checked on December 1, 2026.
 
-- **Two plans replaced one.** A French help-centre article dated April 29, 2026 and archived on July 19 describes a single $99 membership with a colour hardcover and free international shipping. The Basic and Premium plans appear in the English article archived on September 26, which was marked "updated this week". The homepage archived the same day still described a single membership.
-- **The homepage now describes the plans.** On December 1 it says every plan includes a year of questions and a printed hardcover, and that Premium adds the colour book, the AI editor, QR voice codes, the PDF and free worldwide shipping. The help article, now dated October 6, 2026, gives the same prices: $79, $99, $59 per extra copy and $39 for the audiobook.
+- **Two plans replaced one.** A French help-center article dated April 29, 2026 and archived on July 19 describes a single $99 membership with a color hardcover and free international shipping. The Basic and Premium plans appear in the English article archived on September 26, which was marked "updated this week". The homepage archived the same day still described a single membership.
+- **The homepage now describes the plans.** On December 1 it says every plan includes a year of questions and a printed hardcover, and that Premium adds the color book, the AI editor, QR voice codes, the PDF and free worldwide shipping. The help article, now dated October 6, 2026, gives the same prices: $79, $99, $59 per extra copy and $39 for the audiobook.
 - **A guarantee is stated.** The December 1 homepage advertises a 30-day money-back guarantee, "as long as the book hasn't been ordered for printing". We did not find a refund policy on the pages archived in September.
 - **Gift scheduling.** The December 1 homepage says the gift date can be "up to a year ahead".
 - **Holiday offer.** On December 1 the homepage announces 30% off for Christmas.
@@ -110,7 +110,7 @@ Checked on December 1, 2026.
 ## Which one should you choose?
 
 1. **How will the storyteller answer?** If replying to an email is the most they will do, MyStories asks less of them. If they would rather talk and be drawn out with follow-up questions, Life Story AI gives more help.
-2. **What should the book be?** For a hardcover with the voice one scan away, choose MyStories Premium. For a colour paperback at a lower cost per copy, choose Life Story AI.
+2. **What should the book be?** For a hardcover with the voice one scan away, choose MyStories Premium. For a color paperback at a lower cost per copy, choose Life Story AI.
 3. **How many people and copies?** For a book written by several relatives, or more than two copies, Life Story AI usually costs less.
 
 If you are buying a present, our [gift page](/gift) shows how the printable card works. For a mother's or a grandmother's story, start from the [mother biography](/mother-biography) or [grandmother biography](/grandmother-biography) pages. To see both services next to Storyworth, Remento and others, read our [price comparison of memory book services](/blog/memory-book-services-price-comparison).
@@ -118,10 +118,10 @@ If you are buying a present, our [gift page](/gift) shows how the printable card
 ## Frequently asked questions
 
 **Is MyStories the same company as MyHeritage?**
-MyStories' website says it is "powered by MyHeritage", and its help centre describes it as a service provided by MyHeritage.
+MyStories' website says it is "powered by MyHeritage", and its help center describes it as a service provided by MyHeritage.
 
 **Does MyStories renew automatically?**
-No. Its help centre describes both plans as a one-time payment with no auto-renewal. Life Story AI is also a one-time payment.
+No. Its help center describes both plans as a one-time payment with no auto-renewal. Life Story AI is also a one-time payment.
 
 **Does Life Story AI put QR codes or audio in the book?**
 No. Voice answers are transcribed and become text.

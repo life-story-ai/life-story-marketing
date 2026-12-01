@@ -67,7 +67,7 @@ Informations MyStories au 26 septembre 2026 (articles du centre d'aide et page d
 
 **Une formule imprimée moins chère.** La formule Basic à 79 $ comprend un livre relié en noir et blanc. Chez Life Story AI, la première formule avec livre imprimé est à 99 € ; celle à 49 € est numérique.
 
-**Un grand groupe derrière.** MyStories appartient à MyHeritage, présent dans la généalogie depuis 2003, et le PDF du livre peut être rattaché à un arbre MyHeritage. Life Story AI est une petite entreprise indépendante, qui compte un peu plus de vingt avis sur Trustpilot.
+**Un grand groupe derrière.** MyStories appartient à MyHeritage, présent dans la généalogie depuis 2003, et le PDF du livre peut être rattaché à un arbre MyHeritage. Life Story AI est une petite entreprise indépendante, qui compte 23 avis sur Trustpilot, pour une note de 4,4 (1er décembre 2026).
 
 ## Là où Life Story AI fait mieux
 
@@ -81,7 +81,7 @@ Informations MyStories au 26 septembre 2026 (articles du centre d'aide et page d
 
 **Des prix en euros, une entreprise française.** Life Story AI facture en euros sur son site français. Le centre d'aide de MyStories donne ses prix en dollars.
 
-**Commencer pour moins cher.** La formule Découverte à 49 € donne six mois pour écrire et exporter le livre en PDF ou ePub ; un exemplaire imprimé peut être commandé ensuite pour 59 €.
+**Commencer pour moins cher.** La formule Découverte à 49 € donne six mois pour écrire et exporter le livre en PDF ou ePub ; un exemplaire imprimé peut être commandé ensuite pour 59 €, plus 9,90 € de livraison.
 
 **Plus de temps si nécessaire.** La formule à 199 € donne deux ans. MyStories envoie des questions pendant un an.
 
@@ -97,7 +97,7 @@ Prix catalogue au 26 septembre 2026 pour MyStories, en dollars comme dans son ce
 | Le livre imprimé le moins cher | 99 € (broché couleur) | 79 $ Basic (relié noir et blanc), port en plus |
 | Numérique seul | 49 € | Non proposé |
 
-La livraison gratuite de MyStories porte sur le premier exemplaire ; son centre d'aide précise que les exemplaires supplémentaires sont « payés séparément », sans donner leurs frais de port. Chez Life Story AI, la livraison est offerte pour les livres inclus dans la formule et pour les exemplaires achetés en même temps ; ceux commandés plus tard paient un port, indiqué à la commande.
+La livraison gratuite de MyStories porte sur le premier exemplaire ; son centre d'aide précise que les exemplaires supplémentaires sont « payés séparément », sans donner leurs frais de port. Chez Life Story AI, la livraison est offerte pour les livres inclus dans la formule et pour les exemplaires achetés en même temps ; ceux commandés plus tard paient 9,90 € de livraison par commande.
 
 ## Ce qui a changé depuis septembre
 

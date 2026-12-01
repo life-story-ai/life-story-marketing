@@ -93,11 +93,11 @@ It suits a parent who likes to tell stories and who is comfortable with email on
 
 | Plan | Price | What the family gets |
 | --- | --- | --- |
-| Starter | $49 | Six months of access and the book as a PDF or ePub. No printed copy included; one can be ordered later for $59. |
-| Author | $99 | One year of access, one printed colour book, room for one other person to take part. Extra copies $39 each. |
-| Family | $199 | Two years of access, five printed colour books, up to ten participants. Extra copies $29 each. |
+| Starter | $49 | Six months of access and the book as a PDF or ePub. No printed copy included; one can be ordered later for $59, plus €9.90 shipping. |
+| Author | $99 | One year of access, one printed color book, room for one other person to take part. Extra copies $39 each. |
+| Family | $199 | Two years of access, five printed color books, up to ten participants. Extra copies $29 each. |
 
-Shipping of the books included in a plan is free worldwide. The printed book is a full-colour A5 paperback of up to 250 pages.
+Shipping of the books included in a plan is free worldwide. The printed book is a full-color A5 paperback of up to 250 pages.
 
 ### What it is not
 

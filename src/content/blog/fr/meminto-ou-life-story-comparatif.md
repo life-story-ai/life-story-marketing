@@ -75,7 +75,7 @@ Informations Meminto au 29 août 2026 (page d'accueil archivée ce jour-là), sa
 
 **Écrire à plusieurs.** Deux personnes peuvent travailler sur un livre à 99 €, et jusqu'à dix sur un livre à 199 €, comme co-auteurs ou comme intervieweurs qui envoient des questions.
 
-**Commencer pour moins cher.** La formule Découverte à 49 € donne six mois pour écrire et exporter le livre en PDF ou ePub ; un exemplaire imprimé peut être commandé ensuite pour 59 €.
+**Commencer pour moins cher.** La formule Découverte à 49 € donne six mois pour écrire et exporter le livre en PDF ou ePub ; un exemplaire imprimé peut être commandé ensuite pour 59 €, plus 9,90 € de livraison.
 
 ## Combien coûte le même livre, livré en France ?
 
@@ -88,7 +88,7 @@ Prix catalogue en euros, hors promotions, relevés le 1er décembre 2026 sur la 
 | 250 pages couleur, 3 exemplaires | 99 € + 2 × 39 € = 177 € | 149 € + 2 × 69 € = 287 €, port en plus |
 | 400 pages couleur, 1 exemplaire | Impossible (250 pages au maximum) | 149 € + 100 × 0,50 € = 199 €, port en plus |
 
-Précision : chez Life Story AI, la livraison est offerte pour les livres inclus dans la formule et pour les exemplaires achetés en même temps ; les exemplaires commandés plus tard paient un port, indiqué au moment de la commande.
+Précision : chez Life Story AI, la livraison est offerte pour les livres inclus dans la formule et pour les exemplaires achetés en même temps ; les exemplaires commandés plus tard paient 9,90 € de livraison par commande.
 
 ## Ce qui a changé depuis août
 

@@ -73,7 +73,7 @@ Les autres formules à connaître :
 | My Life in a Book | Clavier ou dictée | Non précisé |
 | Meminto | Écrit, voix, vidéo ; téléphone en option à 35,90 € | QR codes audio et vidéo |
 | Storyworth | E-mail, site, appels téléphoniques | Un QR code en dernière page ouvre les récits et les enregistrements |
-| Remento | Enregistrement vocal ou vidéo | Un QR code par chapitre |
+| Remento | Chaque réponse commence par un enregistrement audio ou vidéo ; la version écrite peut ensuite être corrigée et complétée | Un QR code par chapitre |
 
 ## Trois paniers concrets, livrés en France
 
@@ -97,7 +97,7 @@ Aux prix catalogue des tableaux ci-dessus.
 - **Storyworth** : les réponses par téléphone, et de très loin le plus grand nombre d'avis (plus de 65 000 sur Trustpilot au 1er décembre).
 - **Remento** : un service pensé pour la voix, avec un QR code dans chaque chapitre.
 
-Ce que Life Story AI fait mieux : une biographe IA, Lisa, qui pose des questions de relance et aide à transformer les réponses orales en chapitres ; un livre écrit à plusieurs (deux participants à 99 €, dix à 199 €) ; les exemplaires supplémentaires les moins chers parmi les prix publiés ; cinq livres couleur pour 199 € ; une formule numérique à 49 € ; la livraison gratuite des livres compris, partout dans le monde. Ses limites sont tout aussi claires : un livre broché et non relié ; 250 pages au plus ; ni audio ni QR code dans le livre ; pas de réponse par téléphone ; pas d'e-mail cadeau envoyé à une date choisie ; et un peu plus de vingt avis sur Trustpilot.
+Ce que Life Story AI fait mieux : une biographe IA, Lisa, qui pose des questions de relance et aide à transformer les réponses orales en chapitres ; un livre écrit à plusieurs (deux participants à 99 €, dix à 199 €) ; les exemplaires supplémentaires les moins chers parmi les prix publiés (une commande passée plus tard ajoute 9,90 € de livraison) ; cinq livres couleur pour 199 € ; une formule numérique à 49 € ; la livraison gratuite des livres compris, partout dans le monde. Ses limites sont tout aussi claires : un livre broché et non relié ; 250 pages au plus ; ni audio ni QR code dans le livre ; pas de réponse par téléphone ; pas d'e-mail cadeau envoyé à une date choisie ; et 23 avis sur Trustpilot, pour une note de 4,4 (1er décembre 2026).
 
 ## Promotions relevées le 1er décembre 2026
 

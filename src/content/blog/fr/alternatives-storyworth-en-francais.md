@@ -84,7 +84,7 @@ Notre service : une question par semaine envoyée par e-mail, des réponses à l
 
 ### Et Remento, et Meminto ?
 
-Remento ne fonctionne qu'en anglais et en espagnol, d'après son centre d'aide, et facture 15 $ de port vers la France. Le site de Meminto existe en anglais, allemand, portugais et espagnol, pas en français ; voir notre [comparatif Meminto ou Life Story AI](/blog/meminto-ou-life-story-comparatif).
+Remento ne fonctionne qu'en anglais et en espagnol, d'après son centre d'aide. Chaque réponse y commence par un enregistrement audio ou vidéo, dont la version écrite peut ensuite être corrigée et complétée. La livraison est gratuite aux États-Unis et payante dans 32 autres pays, à partir de 10 $ ; comptez 15 $ vers la France. Le site de Meminto existe en anglais, allemand, portugais et espagnol, pas en français ; voir notre [comparatif Meminto ou Life Story AI](/blog/meminto-ou-life-story-comparatif).
 
 ## Ce que les autres font mieux que Life Story AI
 
@@ -95,7 +95,7 @@ Remento ne fonctionne qu'en anglais et en espagnol, d'après son centre d'aide, 
 - **Le prix d'appel.** En octobre, StoryKeeper était à 59 € pour deux exemplaires.
 - **L'e-mail cadeau à date choisie.** MyStories et My Life in a Book l'envoient le jour voulu. Life Story AI vous adresse une carte à imprimer, que vous remettez vous-même.
 - **La relecture humaine.** Mon Livre de Vie annonce une révision du texte par son équipe. Chez Life Story AI, l'aide à l'écriture vient de l'IA et la relecture vous revient.
-- **L'ancienneté.** Entoureo annonce plus de 10 000 utilisateurs ; Life Story AI compte un peu plus de vingt avis sur Trustpilot.
+- **L'ancienneté.** Entoureo annonce plus de 10 000 utilisateurs ; Life Story AI compte 23 avis sur Trustpilot, pour une note de 4,4 (1er décembre 2026).
 
 ## Ce que Life Story AI fait mieux
 
@@ -106,7 +106,7 @@ Remento ne fonctionne qu'en anglais et en espagnol, d'après son centre d'aide, 
 - **Une formule numérique à 49 €**, pour écrire d'abord et décider plus tard d'imprimer.
 - **La livraison gratuite partout**, utile quand une partie de la famille vit en Belgique, en Suisse ou au Québec.
 
-Une précision : la livraison gratuite porte sur les livres inclus dans la formule et sur les exemplaires achetés en même temps. Ceux commandés plus tard paient un port, indiqué à la commande.
+Une précision : la livraison gratuite porte sur les livres inclus dans la formule et sur les exemplaires achetés en même temps. Ceux commandés plus tard paient 9,90 € de livraison par commande.
 
 ## Ce qui a changé depuis octobre
 

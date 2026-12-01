@@ -4,7 +4,7 @@ translationKey: meminto-vs-life-story
 routeSlug: meminto-vs-life-story
 title: "Meminto vs Life Story AI: Prices and Books Compared"
 description: "Meminto vs Life Story AI: plans, page limits, shipping, hardcover or paperback, voice and QR codes. August 2026 snapshot, re-checked December 2026."
-excerpt: "Meminto prints a hardcover with QR codes that play voice and video, priced by plan and page count with shipping on top. Life Story AI prints a colour paperback for one price with shipping included, and its AI biographer helps write the chapters. Here is how they compared in August 2026, and what has changed since."
+excerpt: "Meminto prints a hardcover with QR codes that play voice and video, priced by plan and page count with shipping on top. Life Story AI prints a color paperback for one price with shipping included, and its AI biographer helps write the chapters. Here is how they compared in August 2026, and what has changed since."
 publishDate: 2026-08-31
 updatedDate: 2026-12-01
 author: Life Story AI
@@ -34,9 +34,9 @@ Meminto facts as of August 29, 2026 (its homepage as archived that day), unless 
 
 | | Life Story AI | Meminto |
 | --- | --- | --- |
-| Price | $49 digital (no printed book), $99 with 1 colour book, $199 with 5 colour books | $99 Essential (up to 100 pages, 100 photos), $149 Complete (up to 300 pages, unlimited photos), $397 Premium (3 printed books and a digital copy) |
+| Price | $49 digital (no printed book), $99 with 1 color book, $199 with 5 color books | $99 Essential (up to 100 pages, 100 photos), $149 Complete (up to 300 pages, unlimited photos), $397 Premium (3 printed books and a digital copy) |
 | Payment | One payment, no subscription | One payment, no subscription |
-| Book | Full-colour A5 paperback (5.8 × 8.3 in), up to 250 pages | Matte hardcover, 5.8 × 8.3 in, up to 480 pages; from page 301, $0.50 per page |
+| Book | Full-color A5 paperback (5.8 × 8.3 in), up to 250 pages | Matte hardcover, 5.8 × 8.3 in, up to 480 pages; from page 301, $0.50 per page |
 | Shipping | Free worldwide for the books included in the plan | Charged on top. Help desk, archived August 14: $9.99 to the US or Canada, $8.99 to the UK, $12.99 to Australia |
 | Extra copies | $59, $39 or $29 depending on the plan | $49 (up to 100 pages), $59 (up to 200), $69 (up to 300), per the homepage archived August 12 |
 | Ways to answer | In the app, by voice (transcribed) or by typing | In the browser or the iOS/Android app, by text, voice or video; or by phone ("Meminto calls automatically with the next question") |
@@ -51,7 +51,7 @@ Meminto facts as of August 29, 2026 (its homepage as archived that day), unless 
 
 ## Where Meminto is stronger
 
-**A hardcover, and a longer one.** Meminto prints a matte hardcover of up to 480 pages. Life Story AI prints a full-colour A5 paperback of up to 250 pages. If you expect a very long book, or the binding matters to you, Meminto fits better.
+**A hardcover, and a longer one.** Meminto prints a matte hardcover of up to 480 pages. Life Story AI prints a full-color A5 paperback of up to 250 pages. If you expect a very long book, or the binding matters to you, Meminto fits better.
 
 **The voice stays in the book.** Meminto prints QR codes that play the original voice recordings and videos. Life Story AI turns voice into text and puts no audio in the book.
 
@@ -65,15 +65,15 @@ Meminto facts as of August 29, 2026 (its homepage as archived that day), unless 
 
 ## Where Life Story AI is stronger
 
-**A price you can read in one line.** $99 covers one colour book of up to 250 pages with unlimited photos, delivered anywhere. On Meminto, $99 covers up to 100 pages and 100 photos, and shipping is added. A 250-page book means the $149 plan plus shipping.
+**A price you can read in one line.** $99 covers one color book of up to 250 pages with unlimited photos, delivered anywhere. On Meminto, $99 covers up to 100 pages and 100 photos, and shipping is added. A 250-page book means the $149 plan plus shipping.
 
 **Help with the writing.** Lisa, our AI biographer, picks the next question from what the storyteller has already said, asks follow-up questions, and can turn a rambling spoken answer into a readable chapter. The storyteller keeps the last word and can edit or remove anything. Meminto's pages describe AI tools that polish wording when you ask and question sets that you can edit; they do not describe an interviewer that asks follow-up questions.
 
-**Extra copies and family bundles.** Extra copies cost $39 on the $99 plan and $29 on the $199 plan, against $49 to $69 at Meminto. Five colour books cost $199 at Life Story AI; three books cost $397 at Meminto, although that plan also includes a digital copy and, per the September pricing page, up to 480 pages.
+**Extra copies and family bundles.** Extra copies cost $39 on the $99 plan and $29 on the $199 plan, against $49 to $69 at Meminto. Five color books cost $199 at Life Story AI; three books cost $397 at Meminto, although that plan also includes a digital copy and, per the September pricing page, up to 480 pages.
 
 **Several people in one book.** Two people can work on a $99 book and up to ten on a $199 book, as co-authors or as interviewers who send questions.
 
-**A cheaper start.** The $49 Starter plan gives six months to write and export the book as a PDF or ePub; a printed copy can be ordered later for $59.
+**A cheaper start.** The $49 Starter plan gives six months to write and export the book as a PDF or ePub; a printed copy can be ordered later for $59, plus €9.90 shipping.
 
 ## What the same book costs
 
@@ -81,12 +81,12 @@ List prices for delivery in the United States. Meminto: plans from the August 29
 
 | Book | Life Story AI | Meminto |
 | --- | --- | --- |
-| 100 colour pages, 1 copy | $99 | $99 + $9.99 shipping = $108.99 |
-| 250 colour pages, 1 copy | $99 | $149 + $9.99 shipping = $158.99 |
-| 250 colour pages, 3 copies | $99 + 2 × $39 = $177 | $149 + 2 × $69 = $287, plus shipping |
-| 400 colour pages, 1 copy | Not possible (250-page limit) | $149 + 100 × $0.50 = $199, plus shipping |
+| 100 color pages, 1 copy | $99 | $99 + $9.99 shipping = $108.99 |
+| 250 color pages, 1 copy | $99 | $149 + $9.99 shipping = $158.99 |
+| 250 color pages, 3 copies | $99 + 2 × $39 = $177 | $149 + 2 × $69 = $287, plus shipping |
+| 400 color pages, 1 copy | Not possible (250-page limit) | $149 + 100 × $0.50 = $199, plus shipping |
 
-Two caveats. Life Story AI ships free the books included in the plan and the extra copies bought with it; copies ordered later pay shipping at checkout. And the Meminto help-desk page of August 14 also carried a note saying shipping fees were waived almost worldwide "until the end of the year". We could not tell whether that note was still current, so the table uses the published rates.
+Two caveats. Life Story AI ships free the books included in the plan and the extra copies bought with it; copies ordered later pay €9.90 shipping per order. And the Meminto help-desk page of August 14 also carried a note saying shipping fees were waived almost worldwide "until the end of the year". We could not tell whether that note was still current, so the table uses the published rates.
 
 ## What has changed since August
 
@@ -116,7 +116,7 @@ To see how both sit next to Storyworth, Remento and the others, read our [price 
 No. Both Meminto and Life Story AI are one-time purchases. Meminto sells a six-month extension for $25.90 if two years are not enough.
 
 **Does Life Story AI print a hardcover?**
-No. The printed book is a full-colour A5 paperback of up to 250 pages.
+No. The printed book is a full-color A5 paperback of up to 250 pages.
 
 **Can I use Meminto in French?**
 Meminto's site and language menu offer English, German, Portuguese and Spanish. Its help desk says the questions can be translated automatically into a language picked from a list; we could not confirm that French is on it. Life Story AI's app is available in English and French.

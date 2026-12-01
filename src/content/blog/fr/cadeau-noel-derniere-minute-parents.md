@@ -95,7 +95,7 @@ Si vous hésitez avec un carnet à compléter, du type « Raconte-moi ton histoi
 
 | Formule | Prix | Ce que reçoit la famille |
 | --- | --- | --- |
-| Découverte | 49 € | Six mois d'accès et le livre en PDF ou ePub. Pas d'exemplaire imprimé inclus ; il peut être commandé plus tard pour 59 €. |
+| Découverte | 49 € | Six mois d'accès et le livre en PDF ou ePub. Pas d'exemplaire imprimé inclus ; il peut être commandé plus tard pour 59 €, plus 9,90 € de livraison. |
 | Auteur | 99 € | Un an d'accès, un livre imprimé en couleur, une seconde personne peut participer. Exemplaire supplémentaire : 39 €. |
 | Famille | 199 € | Deux ans d'accès, cinq livres imprimés en couleur, jusqu'à dix participants. Exemplaire supplémentaire : 29 €. |
 

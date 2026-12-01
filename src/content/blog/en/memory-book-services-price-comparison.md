@@ -25,22 +25,22 @@ This page puts nine services side by side. We publish one of them, Life Story AI
 
 ## The price table
 
-| Service | Plan with one colour book | Book included | Extra copy | Page dated |
+| Service | Plan with one color book | Book included | Extra copy | Page dated |
 | --- | --- | --- | --- | --- |
-| Life Story AI | $99 | Full-colour A5 paperback, up to 250 pages | $39 | Unchanged in 2026 |
-| Storyworth | $99 (Color) | Hardcover, up to 300 colour pages; 180 more pages for $20 | $79 | Oct 19 and Nov 10 |
+| Life Story AI | $99 | Full-color A5 paperback, up to 250 pages | $39 | Unchanged in 2026 |
+| Storyworth | $99 (Color) | Hardcover, up to 300 color pages; 180 more pages for $20 | $79 | Oct 19 and Nov 10 |
 | Remento | $99 | 8×10 hardcover; 200 pages included, up to 380 for $30 more | $69 | Oct 29; pricing guide Dec 1 |
-| StoryKeeper | $99 | Two A5 colour hardcover copies, up to 500 pages | Not published | Oct 10 |
-| MyStories | $99 (Premium) | 6×9 colour hardcover | $59 | Help article dated Oct 6 |
+| StoryKeeper | $99 | Two A5 color hardcover copies, up to 500 pages | Not published | Oct 10 |
+| MyStories | $99 (Premium) | 6×9 color hardcover | $59 | Help article dated Oct 6 |
 | Meminto | $99 (Essential) | 5.8 × 8.3 hardcover, up to 100 pages and 100 photos | $49 to $69 by length | Nov 20; copies Dec 1 |
-| Kindred Tales | $90 (Classic) | Colour hardcover, 400 pages included, 10¢ per extra page | $49 | Dec 1 |
-| My Life in a Book | $79 | Hardcover, up to 500 pages (its page does not say whether the inside is colour) | $40 | Dec 1 |
-| Memowrite | $94 every 3 months | Hardcover, 5.83 × 8.27 in, up to 500 colour pages, 100 photos | Not published | Dec 1 |
+| Kindred Tales | $90 (Classic) | Color hardcover, 400 pages included, 10¢ per extra page | $49 | Dec 1 |
+| My Life in a Book | $79 | Hardcover, up to 500 pages (its page does not say whether the inside is color) | $40 | Dec 1 |
+| Memowrite | $94 every 3 months | Hardcover, 5.83 × 8.27 in, up to 500 color pages, 100 photos | Not published | Dec 1 |
 
 Other plans from the same companies:
 
-- **Life Story AI**: $49 digital only (PDF and ePub, six months); $199 with five colour books, two years and up to ten participants, extra copies $29.
-- **Storyworth**: $69 Basic with a black-and-white book of up to 480 pages (extra copies $39); $199 Unlimited with two colour books and several storytellers.
+- **Life Story AI**: $49 digital only (PDF and ePub, six months; a printed copy later costs $59 plus €9.90 shipping); $199 with five color books, two years and up to ten participants, extra copies $29.
+- **Storyworth**: $69 Basic with a black-and-white book of up to 480 pages (extra copies $39); $199 Unlimited with two color books and several storytellers.
 - **MyStories**: $79 Basic with black-and-white pages, shipping paid separately.
 - **Meminto**: $149 Complete (up to 300 pages, unlimited photos); $397 Premium (three books and a digital copy). From page 301, $0.50 a page, up to 480 pages.
 - **Kindred Tales**: $115 AI Edition, which adds an AI biographer and voice answers.
@@ -53,7 +53,7 @@ Other plans from the same companies:
 | --- | --- | --- | --- | --- |
 | Life Story AI | No | 1 year ($99), 2 years ($199), 6 months ($49) | Free | Free worldwide for the included books |
 | Storyworth | $199 plan renews at $99 a year; $69 and $99 plans do not | 1 year of questions; order the book within 3 months or renew | Free economy | Charged; estimated with its calculator |
-| Remento | Optional: $99 a year or $12 a month to keep recording | 1 year | Free | $10 to $15 for the countries it serves |
+| Remento | Optional: $99 a year or $12 a month to keep recording | 1 year | Free | 32 other countries, from $10 |
 | StoryKeeper | No | No time limit | Free | Free in 19 countries, local prices |
 | MyStories | No | 1 year | Free on Premium | Free on Premium, "over 100 countries" |
 | Meminto | No | 2 years; 6 more months for $25.90 | $9.99 | From $7.99 depending on country |
@@ -69,7 +69,7 @@ Memowrite is the one to read carefully. Its headline $94 buys three months; if t
 | --- | --- | --- | --- |
 | Life Story AI | In the app, by voice or typing; an AI biographer asks follow-ups and drafts chapters | No, voice becomes text | No, printable gift card by email |
 | Storyworth | Email reply, website, or phone calls, "even a landline" | A QR code on the last page opens the stories and recordings | Yes |
-| Remento | Voice or video recording, by a link, no app | QR code in each chapter | Yes |
+| Remento | Each answer starts as an audio or video recording; the written version can then be edited and extended | QR code in each chapter | Yes |
 | StoryKeeper | Writing, dictation, audio, video, automated phone calls | QR codes to the recordings | Not stated in October |
 | MyStories | Email reply, website, recordings | QR codes (Premium); $39 audiobook | Yes |
 | Meminto | Text, voice, video; phone as a $35.90 add-on | QR codes to audio and video | E-card |
@@ -83,9 +83,9 @@ List prices, delivered in the United States, using the tables above.
 
 | Basket | Cheapest options | Life Story AI |
 | --- | --- | --- |
-| One book, 150 pages | My Life in a Book $79; Kindred Tales $90 (colour) | $99 (colour) |
-| One colour book for a couple, two copies | StoryKeeper $99 (two copies included) | $99 + $39 = $138 |
-| Five copies for the family | Life Story AI $199; My Life in a Book $79 + 4 × $40 = $239 | $199 |
+| One book, 150 pages | My Life in a Book $79; Kindred Tales $90 (color) | $99 (color) |
+| One color book for a couple, two copies | StoryKeeper $99 (two copies included) | $99 + $39 = $138 |
+| Five copies for the family, ordered together | Life Story AI $199; My Life in a Book $79 + 4 × $40 = $239 | $199 |
 | A 400-page book | Kindred Tales $90; My Life in a Book $79 | Not possible (250-page limit) |
 | Stories written now, printing decided later | Life Story AI $49 | $49 |
 
@@ -96,11 +96,11 @@ List prices, delivered in the United States, using the tables above.
 - **StoryKeeper**: two hardcover copies for $99, no time limit, phone-call recording, a 60-day guarantee that starts when the gift email arrives.
 - **MyStories**: hardcover with QR voice codes, audiobook, ten languages besides English, the backing of MyHeritage.
 - **Meminto**: books up to 480 pages, audio and video by QR code, two years on every plan, memory books for weddings, trips or childhoods.
-- **Kindred Tales**: 400 colour pages included in a hardcover for $90.
+- **Kindred Tales**: 400 color pages included in a hardcover for $90.
 - **My Life in a Book**: the lowest entry price with a printed hardcover, up to 500 pages.
-- **Memowrite**: up to 500 colour pages.
+- **Memowrite**: up to 500 color pages.
 
-And what Life Story AI does better: an AI biographer, Lisa, that asks follow-up questions and helps turn spoken answers into chapters; several relatives in one book (two on the $99 plan, ten on the $199 plan); the lowest published extra-copy prices; five colour books for $199; a $49 digital start; free worldwide shipping of the included books. Its limits are equally plain: a paperback, not a hardcover; 250 pages at most; no audio or QR codes in the book; no phone answering; no gift email on a chosen date; and a little over twenty reviews on Trustpilot.
+And what Life Story AI does better: an AI biographer, Lisa, that asks follow-up questions and helps turn spoken answers into chapters; several relatives in one book (two on the $99 plan, ten on the $199 plan); the lowest published extra-copy prices (a later reorder adds €9.90 shipping per order); five color books for $199; a $49 digital start; free worldwide shipping of the included books. Its limits are equally plain: a paperback, not a hardcover; 250 pages at most; no audio or QR codes in the book; no phone answering; no gift email on a chosen date; and 4.4 from 23 reviews on Trustpilot (December 1, 2026).
 
 ## Reviews, as counted by Trustpilot
 
