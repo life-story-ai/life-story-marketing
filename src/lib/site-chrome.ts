@@ -1,7 +1,6 @@
 import type { LandingPageContent, Locale } from '../content/types';
 import { getLandingPageContent } from '../content/site';
 import { localePath, withSitePath } from './i18n';
-import { normalizeCopy } from './text';
 import { normalizeSiteHref } from './site-links.js';
 
 function normalizeLinks(locale: Locale, links: LandingPageContent['nav']['links']) {
@@ -22,7 +21,7 @@ function normalizeFooterGroups(locale: Locale, footer: LandingPageContent['foote
 }
 
 export function getStaticPageChrome(locale: Locale, alternatePath: string) {
-  const landing = normalizeCopy(getLandingPageContent(locale));
+  const landing = getLandingPageContent(locale);
   const homeHref = withSitePath(localePath(locale));
 
   return {

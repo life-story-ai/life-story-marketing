@@ -1,22 +1,5 @@
 ---
-import LandingPage from '../components/LandingPage.astro';
-import BaseLayout from '../layouts/BaseLayout.astro';
-import { getLandingPageVariantContent } from '../content/site';
-
-const content = getLandingPageVariantContent('gift');
-const canonicalPath = '/gift';
+import VariantLandingPage from '../components/VariantLandingPage.astro';
 ---
 
-<BaseLayout
-  locale="en"
-  title={content.meta.title}
-  description={content.meta.description}
-  canonicalPath={canonicalPath}
-  alternateLinks={[
-    { hreflang: 'en', href: '/gift' },
-    { hreflang: 'fr', href: '/fr-cadeau-biographie' },
-    { hreflang: 'x-default', href: '/gift' },
-  ]}
->
-  <LandingPage content={content} />
-</BaseLayout>
+<VariantLandingPage variant="gift" locale="en" />

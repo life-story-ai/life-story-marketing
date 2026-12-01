@@ -11,9 +11,9 @@ const giftHref = registrationHref({ locale: 'en', product: 'standard', gift: tru
 export const enContent: LandingPageContent = {
   locale: 'en',
   meta: {
-    title: 'Life Story AI – Family stories and autobiography with your AI biographer',
+    title: 'Life Story AI – AI Biographer & Printed Life Story Book',
     description:
-      "Every family has a story worth preserving. Capture a parent's memories, tell your grandparents' story, or write your own. Simply answer questions by voice or text, invite loved ones to contribute, and receive your printed book in a few weeks.",
+      'Write a life story with an AI biographer: answer one question a week by voice or text, and get a printed book with your photos. A gift for parents.',
   },
   nav: {
     links: [
@@ -427,7 +427,7 @@ export const enContent: LandingPageContent = {
         id: 'print-time',
         question: 'How long do printing and delivery take?',
         answer:
-          "About 2 weeks from the moment the book is ordered, and about 3 weeks in December. The book is printed once the story is written, so a book started now will not arrive by Christmas: for a Christmas gift, give the printable gift card.",
+          'About 2 weeks from the moment the book is ordered, and about 3 weeks in December. The book is printed once the story is written and you order it from the app.',
       },
       {
         id: 'extra-books',

@@ -1,0 +1,29 @@
+---
+/** A landing variant page: content, canonical URL, hreflang pair and structured data in one place. */
+import type { LandingVariantKey, Locale } from '../content/types';
+import { getLandingPageVariantContent } from '../content/site';
+import { landingVariantAlternates, landingVariantPath } from '../content/landing-paths';
+import { landingStructuredData } from '../lib/structured-data';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import LandingPage from './LandingPage.astro';
+
+interface Props {
+  variant: LandingVariantKey;
+  locale: Locale;
+}
+
+const { variant, locale } = Astro.props;
+const content = getLandingPageVariantContent(variant, locale);
+const canonicalPath = landingVariantPath(variant, locale);
+---
+
+<BaseLayout
+  locale={locale}
+  title={content.meta.title}
+  description={content.meta.description}
+  canonicalPath={canonicalPath}
+  alternateLinks={landingVariantAlternates(variant)}
+  structuredData={landingStructuredData(locale, canonicalPath)}
+>
+  <LandingPage content={content} />
+</BaseLayout>

@@ -93,6 +93,7 @@ export function getCampaignView(locale: Locale, at: Date = now): CampaignView | 
       offer,
       pricingNotice: offer ? copy.offerNotice : undefined,
       pages: copy.pages ?? {},
+      faqNotes: copy.faqNotes ?? {},
     },
     placeholders,
   );
@@ -157,6 +158,18 @@ export function applyCampaign(content: LandingPageContent, page: LandingPageKind
 
   const patch = view.pages[page];
   let next = patch ? applyPatch(content, patch, view.endsAt) : content;
+
+  if (Object.keys(view.faqNotes).length) {
+    next = {
+      ...next,
+      faq: {
+        ...next.faq,
+        items: next.faq.items.map((item) =>
+          view.faqNotes[item.id] ? { ...item, campaignNote: { text: view.faqNotes[item.id], until: view.endsAt } } : item,
+        ),
+      },
+    };
+  }
 
   if (view.offer) {
     const { code } = view.offer;

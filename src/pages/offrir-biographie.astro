@@ -1,22 +1,6 @@
 ---
-import LandingPage from '../components/LandingPage.astro';
-import BaseLayout from '../layouts/BaseLayout.astro';
-import { getLandingPageVariantContent } from '../content/site';
+import { withSitePath } from '../lib/i18n';
 
-// Same content as /fr-cadeau-biographie, which is the canonical URL.
-const content = getLandingPageVariantContent('gift', 'fr');
+// Former copy of /fr-cadeau-biographie.
+return Astro.redirect(withSitePath('/fr-cadeau-biographie'), 301);
 ---
-
-<BaseLayout
-  locale="fr"
-  title={content.meta.title}
-  description={content.meta.description}
-  canonicalPath="/fr-cadeau-biographie"
-  alternateLinks={[
-    { hreflang: 'en', href: '/gift' },
-    { hreflang: 'fr', href: '/fr-cadeau-biographie' },
-    { hreflang: 'x-default', href: '/gift' },
-  ]}
->
-  <LandingPage content={content} />
-</BaseLayout>

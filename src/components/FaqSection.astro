@@ -1,5 +1,6 @@
 ---
 import type { LandingPageContent } from '../content/types';
+import CampaignSwap from './CampaignSwap.astro';
 
 interface Props {
   content: LandingPageContent['faq'];
@@ -25,7 +26,14 @@ const { content } = Astro.props;
             {item.question}
           </button>
           <div class="faqItem__answer">
-            <p>{item.answer}</p>
+            <p>
+              {item.answer}
+              {item.campaignNote && (
+                <CampaignSwap until={item.campaignNote.until} as="span">
+                  <span> {item.campaignNote.text}</span>
+                </CampaignSwap>
+              )}
+            </p>
           </div>
         </div>
       ))}

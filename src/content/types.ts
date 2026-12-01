@@ -98,6 +98,8 @@ export interface FaqItem {
   id: string;
   question: string;
   answer: string;
+  /** Seasonal sentence added by a campaign, hidden by the date guard after `until`. */
+  campaignNote?: { text: string; until: string };
 }
 
 export interface HowItWorksStep {
@@ -269,7 +271,8 @@ export interface StaticContentSection {
 export interface StaticPageBase {
   locale: Locale;
   path: string;
-  alternatePath: string;
+  /** The same page in the other language; omit when there is no translation. */
+  alternatePath?: string;
   title: string;
   description: string;
   seoTitle: string;

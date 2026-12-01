@@ -8,15 +8,17 @@
  */
 interface Props {
   until?: string;
+  /** Wrapper element; use 'span' inside inline content such as a paragraph. */
+  as?: 'div' | 'span';
 }
 
-const { until } = Astro.props;
+const { until, as: Wrapper = 'div' } = Astro.props;
 const hasFallback = Astro.slots.has('fallback');
 ---
 
 {until ? (
   <>
-    <div class="campaign-swap" data-campaign-until={until}><slot /></div>
+    <Wrapper class="campaign-swap" data-campaign-until={until}><slot /></Wrapper>
     {hasFallback && (
       <template data-campaign-fallback>
         <slot name="fallback" />

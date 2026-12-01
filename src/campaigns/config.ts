@@ -60,6 +60,9 @@ export const campaigns: CampaignDefinition[] = [
         },
         offerNotice: 'Christmas offer: {percent}% off with code {code}, until {date}.',
         offerEndLabel: '25 December',
+        faqNotes: {
+          'print-time': 'A book started now will not arrive by Christmas: for a Christmas gift, give the printable gift card, which arrives by email right after checkout.',
+        },
         pages: {
           home: {
             hero: {
@@ -98,6 +101,9 @@ export const campaigns: CampaignDefinition[] = [
         },
         offerNotice: 'Offre de Noël : -{percent} % avec le code {code}, jusqu’au {date}.',
         offerEndLabel: '25 décembre',
+        faqNotes: {
+          'print-time': 'Un livre commencé maintenant n’arrivera donc pas pour Noël : pour un cadeau de Noël, offrez la carte cadeau à imprimer, reçue par e-mail dès le paiement.',
+        },
         pages: {
           home: {
             hero: {

@@ -3,6 +3,7 @@ import type { Locale } from '../content/types';
 import BaseLayout from './BaseLayout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import { localePath } from '../lib/i18n';
 import { getStaticPageChrome } from '../lib/site-chrome';
 
 interface Props {
@@ -12,15 +13,17 @@ interface Props {
   seoTitle: string;
   seoDescription: string;
   path: string;
-  alternatePath: string;
+  alternatePath?: string;
   heroTitle: string;
   heroSubtitle?: string;
 }
 
 const { locale, title, description, seoTitle, seoDescription, path, alternatePath, heroTitle, heroSubtitle } = Astro.props;
-const chrome = getStaticPageChrome(locale, alternatePath);
-const alternateLinks =
-  locale === 'en'
+// Without a translation, the language link goes to the other home page and only this locale is declared.
+const chrome = getStaticPageChrome(locale, alternatePath ?? localePath(locale === 'fr' ? 'en' : 'fr'));
+const alternateLinks = !alternatePath
+  ? [{ hreflang: locale, href: path }]
+  : locale === 'en'
     ? [
         { hreflang: 'en', href: path },
         { hreflang: 'fr', href: alternatePath },
