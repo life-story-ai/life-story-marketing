@@ -3,12 +3,17 @@ locale: en
 translationKey: benefits-of-writing-life-stories
 routeSlug: benefits-of-writing-life-stories
 title: "The Benefits of Writing Life Stories"
-description: "Writing down life stories can support mental well-being, deepen family bonds, encourage understanding between generations, and help preserve cultural memory."
+description: "Why write life stories? Research links expressive writing and life review to well-being, family bonds, understanding between generations and memory."
 excerpt: "Writing down life stories can support mental well-being, deepen family bonds, encourage understanding between generations, and help preserve cultural memory."
 publishDate: 2025-07-02
-author: Lisa
+author: Life Story AI
 cover: ../../../assets/blog/benefits-of-writing-life-stories.png
 coverAlt: Cover illustration for the benefits of writing life stories
+updatedDate: 2026-12-01
+related:
+  - how-to-write-an-autobiography
+  - write-your-grandmothers-biography
+  - record-family-stories-by-voice
 ---
 
 Writing your story, whether it is an autobiography, family memories, a personal journal, a travel account, or the story of a birth or a meeting, can bring meaningful benefits. Research in psychology, sociology, and education points to positive effects on emotional health, relationships, intergenerational understanding, and the preservation of cultural memory.
@@ -49,8 +54,8 @@ This kind of writing helps keep cultural memory alive. It protects traditions, l
 
 ## Tell the Story of Your Life
 
-If you want to write your own story, document your family history, or preserve a loved one’s memories in a book, Life Story AI can help you get started.
+If you want to write your own story, start with our step-by-step guide on [how to write an autobiography](/blog/how-to-write-an-autobiography). To preserve a relative's memories, see [how to write your grandmother's biography](/blog/write-your-grandmothers-biography) or [how to record family stories by voice](/blog/record-family-stories-by-voice).
 
-Let Lisa, your personal biographer, guide you.
+Life Story AI can also help: Lisa, the AI biographer, asks one question a week, you answer by voice or text, and the answers become a printed book. See how it works for [your own story](/autobiography) or as a [gift for a parent or grandparent](/gift).
 
 
