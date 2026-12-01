@@ -12,6 +12,8 @@ interface Props {
 
 const { post, ui } = Astro.props;
 const backHref = withSitePath(getBlogIndexPath(post.data.locale));
+const updatedDate =
+  post.data.updatedDate && post.data.updatedDate.getTime() !== post.data.publishDate.getTime() ? post.data.updatedDate : null;
 ---
 
 <section class="section section--left dark blog-article__section" style="background-color:#fff;padding-bottom:32px;padding-top:24px;--pdx-min-height:0px;--wr-max:850px">
@@ -26,6 +28,12 @@ const backHref = withSitePath(getBlogIndexPath(post.data.locale));
     <div class="post__meta">
       {ui.publishedByLabel} {post.data.author} {ui.publishedOnLabel}{' '}
       <time datetime={post.data.publishDate.toISOString()}>{formatBlogDate(post.data.locale, post.data.publishDate)}</time>
+      {updatedDate && (
+        <>
+          {' · '}{ui.updatedOnLabel}{' '}
+          <time datetime={updatedDate.toISOString()}>{formatBlogDate(post.data.locale, updatedDate)}</time>
+        </>
+      )}
     </div>
   </div>
   <div class="wr">
