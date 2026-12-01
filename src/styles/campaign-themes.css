@@ -9,6 +9,16 @@
   background-image: linear-gradient(to right, rgba(222, 178, 82, 0.1), var(--campaign-highlight) 4%, rgba(222, 178, 82, 0.25));
 }
 
-[data-campaign-theme='christmas'] .announcement-bar {
-  border-bottom: 2px solid rgb(214, 32, 44);
+/* Christmas decoration: theme assets exposed as tokens the generic bar reads. */
+:root[data-campaign-theme='christmas'] {
+  --campaign-bar-pattern: url('../assets/campaigns/christmas/pattern.svg');
+  --campaign-bar-visual: url('../assets/campaigns/christmas/gift-card.svg');
+  --campaign-bar-visual-display: block;
+  --campaign-chip-bg: #fdf8ef;
+  --campaign-chip-fg: #8f141c;
+  --campaign-chip-border: #d6202c;
+}
+
+[data-campaign-theme='christmas'] .announcement {
+  border-bottom: 3px solid rgb(214, 32, 44);
 }
