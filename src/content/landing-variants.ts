@@ -1,7 +1,7 @@
 import type { GalleryCard, LandingPageContent, LandingVariantKey, LinkItem, Locale } from './types';
 import { planPrice, productFacts } from './product-facts';
 import { normalizeCopy } from '../lib/text';
-import { registrationHref } from '../lib/app-links';
+import { isCheckoutHref, registrationHref, withQueryParam } from '../lib/app-links';
 
 type LandingVariantFactory = (base: LandingPageContent) => LandingPageContent;
 type VariantOverrides = Omit<Partial<LandingPageContent>, 'locale' | 'nav' | 'footer'>;
@@ -133,16 +133,32 @@ interface VariantDefinition {
   current: LandingVariantKey;
   nav: LinkItem[];
   buyCta?: LandingPageContent['nav']['buyCta'];
+  /** The same page in the other language, used by the language links. */
+  alternatePath?: string;
+  /** Checkout links of the pricing plans are gift purchases on gift pages. */
+  giftPlans?: boolean;
   overrides: VariantOverrides;
 }
 
-function mergeBase(base: LandingPageContent, { current, nav, buyCta, overrides }: VariantDefinition) {
+function asGift(href: string) {
+  return isCheckoutHref(href) ? withQueryParam(href, 'gift', 'true') : href;
+}
+
+function mergeBase(base: LandingPageContent, { current, nav, buyCta, alternatePath, giftPlans, overrides }: VariantDefinition) {
+  const truth = withProductTruth(base);
+  const pricing = giftPlans
+    ? { ...truth.pricing, plans: truth.pricing.plans.map((plan) => ({ ...plan, cta: { ...plan.cta, href: asGift(plan.cta.href) } })) }
+    : truth.pricing;
+  const navigation = variantNav(base, nav, buyCta);
+  const footer = footerWithVariantLinks(base, current);
+
   return normalizeCopy({
     ...base,
-    ...withProductTruth(base),
+    ...truth,
+    pricing,
     ...overrides,
-    nav: variantNav(base, nav, buyCta),
-    footer: footerWithVariantLinks(base, current),
+    nav: alternatePath ? { ...navigation, alternateLanguage: { ...navigation.alternateLanguage, href: alternatePath } } : navigation,
+    footer: alternatePath ? { ...footer, alternateLanguage: { ...footer.alternateLanguage, href: alternatePath } } : footer,
   });
 }
 
@@ -167,6 +183,8 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
           { label: 'Pricing', href: '#new-pricing' },
         ],
         buyCta: { label: `Give Life Story – ${en.price}`, href: en.gift, primary: true },
+        alternatePath: '/fr-cadeau-biographie',
+        giftPlans: true,
         overrides: {
           meta: {
             title: 'Gift a Biography Book - Unique and Personal Gift Idea - Life Story AI',
@@ -230,7 +248,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
             secondaryCta: { label: "It's for me", href: en.start },
             info: `${productFacts.refundDays}-day money-back guarantee if the gift is not used.`,
           },
-          faq: faqSubset(base, ['gift', 'gift-day', 'devices', 'access-start', 'what-am-i-buying', 'for-someone-else', 'page-limit', 'refund']),
+          faq: faqSubset(base, ['gift', 'gift-day', 'devices', 'access-start', 'print-time', 'what-am-i-buying', 'for-someone-else', 'refund']),
         },
       }),
     fr: (base) =>
@@ -243,6 +261,8 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
           { label: 'Prix', href: '#new-pricing' },
         ],
         buyCta: { label: `Offrir Life Story – ${fr.price}`, href: fr.gift, primary: true },
+        alternatePath: '/gift',
+        giftPlans: true,
         overrides: {
           meta: {
             title: 'Offrir une biographie – Idée cadeau originale – Life Story AI',
@@ -270,7 +290,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
               {
                 title: 'Il raconte son histoire',
                 description:
-                  "Quand il le souhaite, il active le code et répond à une question par semaine, à l'oral ou par écrit. Vous pouvez l'aider comme intervieweur ou co-auteur.",
+                  "Quand il le souhaite, il active le code et répond à une question par semaine, à l'oral ou par écrit. Vous pouvez l'aider en tant qu'interviewer ou co-auteur.",
               },
               {
                 title: 'Il reçoit son livre',
@@ -306,7 +326,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
             secondaryCta: { label: "C'est pour moi", href: fr.start },
             info: `Remboursé sous ${productFacts.refundDays} jours si le cadeau n'est pas utilisé.`,
           },
-          faq: faqSubset(base, ['gift', 'gift-day', 'devices', 'access-start', 'what-am-i-buying', 'for-someone-else', 'page-limit', 'refund']),
+          faq: faqSubset(base, ['gift', 'gift-day', 'devices', 'access-start', 'print-time', 'what-am-i-buying', 'for-someone-else', 'refund']),
         },
       }),
   },

@@ -424,6 +424,12 @@ export const enContent: LandingPageContent = {
           `When the activation code is used, not on the day of purchase. A gift bought in December and activated in January gives access from January: ${plans.author.access.en} on the Author plan, ${plans.starter.access.en} on Starter and ${plans.family.access.en} on Family.`,
       },
       {
+        id: 'print-time',
+        question: 'How long do printing and delivery take?',
+        answer:
+          "About 2 weeks from the moment the book is ordered, and about 3 weeks in December. The book is printed once the story is written, so a book started now will not arrive by Christmas: for a Christmas gift, give the printable gift card.",
+      },
+      {
         id: 'extra-books',
         question: 'Can I order additional books?',
         answer: 'Yes. If you are happy with the first copy, you can order more at the price associated with your plan.',

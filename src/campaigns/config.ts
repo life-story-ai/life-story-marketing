@@ -88,7 +88,7 @@ export const campaigns: CampaignDefinition[] = [
       fr: {
         announcement: {
           text: 'Un cadeau de Noël de dernière minute ? La carte cadeau à imprimer arrive par e-mail dès le paiement. Rien à expédier avant le 25.',
-          shortText: 'Cadeau de Noël ? Carte à imprimer reçue par e-mail dès le paiement.',
+          shortText: 'Cadeau de Noël ? Carte à imprimer reçue par e\u2011mail dès le paiement.',
           link: { label: 'Offrir Life Story', href: '/fr-cadeau-biographie' },
         },
         offerAnnouncement: {

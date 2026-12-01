@@ -147,6 +147,8 @@ export interface LandingPageContent {
     buyCta: CtaItem;
     currentLanguage: string;
     alternateLanguage: LinkItem;
+    /** Set when a campaign replaced `buyCta`: the regular button, restored by the date guard after `until`. */
+    campaignFallback?: { until: string; buyCta: CtaItem };
   };
   hero: {
     titleHtml: string;

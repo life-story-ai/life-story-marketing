@@ -5,6 +5,7 @@ import { imageManifest } from '../content/images';
 import { withSitePath } from '../lib/i18n';
 import { normalizeSiteHref, withConfiguredSiteHref } from '../lib/site-links.js';
 import CampaignAnnouncement from './CampaignAnnouncement.astro';
+import CampaignSwap from './CampaignSwap.astro';
 import CtaButton from './CtaButton.astro';
 import UiIcon from './UiIcon.astro';
 
@@ -17,6 +18,8 @@ interface Props {
 
 const { content, locale, homeHref, anchorHrefPrefix = '' } = Astro.props;
 const alternateLanguageHref = withConfiguredSiteHref(content.alternateLanguage.href);
+// When a campaign replaced the buy button, the date guard restores this one after the end date.
+const fallback = content.campaignFallback;
 
 function resolveHref(href: string) {
   return normalizeSiteHref(locale, href, { anchorHrefPrefix });
@@ -57,7 +60,10 @@ function resolveHref(href: string) {
         {content.authCtas.map((cta) => (
           <CtaButton href={withSitePath(cta.href)} label={cta.label} />
         ))}
-        <CtaButton href={withSitePath(content.buyCta.href)} label={content.buyCta.label} primary />
+        <CampaignSwap until={fallback?.until}>
+          <CtaButton href={withSitePath(content.buyCta.href)} label={content.buyCta.label} primary />
+          {fallback && <CtaButton slot="fallback" href={withSitePath(fallback.buyCta.href)} label={fallback.buyCta.label} primary />}
+        </CampaignSwap>
       </div>
     </div>
     <button id="headerMenuButton" class="burger" type="button" aria-expanded="false">
@@ -85,12 +91,22 @@ function resolveHref(href: string) {
           </li>
         ))}
         <li>
-          <div class="drawerButtonChildren">
-            <a href={withSitePath(content.buyCta.href)}>
-              <div class="headerButtonChild__meta">{content.buyCta.label}</div>
-              <UiIcon name="arrow-right" />
-            </a>
-          </div>
+          <CampaignSwap until={fallback?.until}>
+            <div class="drawerButtonChildren">
+              <a href={withSitePath(content.buyCta.href)}>
+                <div class="headerButtonChild__meta">{content.buyCta.label}</div>
+                <UiIcon name="arrow-right" />
+              </a>
+            </div>
+            {fallback && (
+              <div slot="fallback" class="drawerButtonChildren">
+                <a href={withSitePath(fallback.buyCta.href)}>
+                  <div class="headerButtonChild__meta">{fallback.buyCta.label}</div>
+                  <UiIcon name="arrow-right" />
+                </a>
+              </div>
+            )}
+          </CampaignSwap>
         </li>
         <li>
           <a href={alternateLanguageHref} class="drawerLink drawerLink--language" hreflang={locale === 'fr' ? 'en' : 'fr'}>

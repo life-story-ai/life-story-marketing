@@ -59,13 +59,19 @@ const frFaq: FaqItem[] = [
     id: 'devices',
     question: 'La personne a-t-elle besoin d’un smartphone ou d’une adresse e-mail ?',
     answer:
-      "Pas besoin de smartphone : Life Story fonctionne dans le navigateur d'un ordinateur, d'une tablette ou d'un téléphone, et l'on peut répondre à l'écrit comme à l'oral. Une adresse e-mail est nécessaire pour créer le compte, et la question hebdomadaire de Lisa arrive par e-mail. Si votre parent n'a pas d'adresse e-mail, vous pouvez créer le compte vous-même et utiliser l'application avec lui, en tant qu'intervieweur.",
+      "Pas besoin de smartphone : Life Story fonctionne dans le navigateur d'un ordinateur, d'une tablette ou d'un téléphone, et l'on peut répondre à l'écrit comme à l'oral. Une adresse e-mail est nécessaire pour créer le compte, et la question hebdomadaire de Lisa arrive par e-mail. Si votre parent n'a pas d'adresse e-mail, vous pouvez créer le compte vous-même et utiliser l'application avec lui, en tant qu'interviewer.",
   },
   {
     id: 'access-start',
     question: "Quand commence la période d'accès ?",
     answer:
       `À l'activation du code, et non le jour de l'achat. Un cadeau acheté en décembre et activé en janvier donne accès à partir de janvier : ${plans.author.access.fr} avec l'offre Auteur, ${plans.starter.access.fr} avec l'offre Découverte et ${plans.family.access.fr} avec l'offre Famille.`,
+  },
+  {
+    id: 'print-time',
+    question: "Combien de temps prennent l'impression et la livraison ?",
+    answer:
+      "Environ 2 semaines à partir de la commande du livre, et environ 3 semaines en décembre. Le livre est imprimé une fois l'histoire écrite : un livre commencé maintenant n'arrivera donc pas pour Noël. Pour un cadeau de Noël, offrez la carte cadeau à imprimer.",
   },
   {
     id: 'extra-books',
@@ -157,7 +163,7 @@ export const frContent: LandingPageContent = {
     alternateLanguage: { label: 'English', href: '/' },
   },
   hero: {
-    titleHtml: "Racontez une vie avec une biographe IA, <span class='highlight'>et recevez-la en livre imprimé</span>",
+    titleHtml: "Racontez une vie avec une biographe IA, <span class='highlight'>et recevez-en le livre imprimé</span>",
     description:
       "Répondez à une question par semaine, à l'oral ou par écrit. Lisa, notre biographe IA, en fait des chapitres, et vous recevez un livre imprimé avec vos photos. Pour votre histoire ou celle d'un parent.",
     cta: { label: `Commencer mon livre – ${authorPrice}`, href: startHref, primary: true },
@@ -236,11 +242,11 @@ export const frContent: LandingPageContent = {
         alt: 'Illustration co-auteurs',
       },
       {
-        title: 'Intervieweur(s)',
+        title: 'Interviewer(s)',
         description:
           "Peuvent poser des questions à l'auteur du livre, qui peut ensuite y répondre en créant une histoire. Exemple : « Pourquoi avez-vous déménagé en France après vos études ? » Ils n'ont pas accès aux histoires.",
         image: 'roleInterviewer',
-        alt: 'Illustration intervieweurs',
+        alt: 'Illustration interviewers',
       },
     ],
   },
@@ -274,7 +280,7 @@ export const frContent: LandingPageContent = {
       },
       {
         icon: 'collaboration',
-        title: 'Mode Intervieweur ou en autonomie',
+        title: 'Mode Interviewer ou en autonomie',
         description:
           "Vous êtes avec votre parent et manipulez l'application à sa place. Ou bien vous lui montrez une fois comment faire et il utilise l'app de façon autonome ensuite.",
       },

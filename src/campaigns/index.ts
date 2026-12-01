@@ -11,6 +11,7 @@
  */
 import type { LandingPageContent, LandingPageKind, Locale } from '../content/types';
 import { isCheckoutHref, withQueryParam } from '../lib/app-links';
+import { frenchTypography } from '../lib/text';
 import { CAMPAIGNS_ENABLED, campaigns } from './config';
 import type { ActiveOffer, CampaignDefinition, CampaignView, LandingPatch } from './types';
 
@@ -31,10 +32,13 @@ function isRunning(startsAt: string, endsAt: string, at: Date) {
   return Date.parse(startsAt) <= at.getTime() && at.getTime() < Date.parse(endsAt);
 }
 
+// Dates must carry a zone (Z or +hh:mm) so the build machine's timezone never matters.
+const ZONED_DATE = /(Z|[+-]\d{2}:\d{2})$/;
+
 function validate(campaign: CampaignDefinition) {
   for (const value of [campaign.startsAt, campaign.endsAt, campaign.offer?.endsAt]) {
-    if (value !== undefined && Number.isNaN(Date.parse(value))) {
-      throw new Error(`Campaign "${campaign.id}" has an invalid date: ${value}`);
+    if (value !== undefined && (Number.isNaN(Date.parse(value)) || !ZONED_DATE.test(value))) {
+      throw new Error(`Campaign "${campaign.id}" has an invalid date (ISO with Z or an offset expected): ${value}`);
     }
   }
 }
@@ -79,7 +83,7 @@ export function getCampaignView(locale: Locale, at: Date = now): CampaignView | 
     ? { code: offer.code, percent: String(offer.percentOff), date: copy.offerEndLabel ?? '' }
     : {};
 
-  return fillPlaceholders(
+  const view = fillPlaceholders(
     {
       id: campaign.id,
       endsAt: campaign.endsAt,
@@ -92,6 +96,7 @@ export function getCampaignView(locale: Locale, at: Date = now): CampaignView | 
     },
     placeholders,
   );
+  return locale === 'fr' ? frenchTypography(view) : view;
 }
 
 /**
@@ -130,12 +135,14 @@ function mapHrefs<T>(value: T, transform: (href: string) => string): T {
   return value;
 }
 
-function applyPatch(content: LandingPageContent, patch: LandingPatch): LandingPageContent {
+function applyPatch(content: LandingPageContent, patch: LandingPatch, until: string): LandingPageContent {
   return {
     ...content,
     hero: { ...content.hero, ...patch.hero },
     finalCta: { ...content.finalCta, ...patch.finalCta },
-    nav: patch.buyCta ? { ...content.nav, buyCta: patch.buyCta } : content.nav,
+    nav: patch.buyCta
+      ? { ...content.nav, buyCta: patch.buyCta, campaignFallback: { until, buyCta: content.nav.buyCta } }
+      : content.nav,
   };
 }
 
@@ -149,7 +156,7 @@ export function applyCampaign(content: LandingPageContent, page: LandingPageKind
   if (!view) return content;
 
   const patch = view.pages[page];
-  let next = patch ? applyPatch(content, patch) : content;
+  let next = patch ? applyPatch(content, patch, view.endsAt) : content;
 
   if (view.offer) {
     const { code } = view.offer;

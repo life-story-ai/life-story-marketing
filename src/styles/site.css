@@ -667,6 +667,19 @@ a:not(.btn):hover {
   margin-right: auto;
 }
 
+/*
+ * Reserve the hero image box before the (lazy) image loads, so the hero does
+ * not re-centre and push the sections below. The image keeps its own width and
+ * height attributes; the item just takes the column width.
+ */
+#hero .pdx .pdxItem--img-transparent {
+  width: 100%;
+}
+
+#hero .pdx .pdxItem--img-transparent img {
+  margin: 0 auto;
+}
+
 @media only screen and (min-width: 751px) {
   #hero .ft__half:first-child {
     padding-bottom: 50px;
@@ -828,6 +841,15 @@ a:not(.btn):hover {
   gap: 6px;
 }
 
+/* The campaign wrapper around the buy button breaks sibling margins; space the buttons with a gap. */
+#header .header__navCtas {
+  gap: 12px;
+}
+
+#header .header__navCtas .btn {
+  margin: 0;
+}
+
 .pricingTable .pricing__featuredCell {
   background: rgba(214, 32, 44, 0.045);
 }
@@ -940,8 +962,18 @@ a:not(.btn):hover {
     transition: transform 0.2s ease;
   }
 
+  /* Hidden bar: off screen and out of the tab order (visibility switches after the slide). */
   .sticky-cta--hidden {
     transform: translateY(110%);
+    visibility: hidden;
+    transition: transform 0.2s ease, visibility 0s linear 0.2s;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .sticky-cta,
+    .sticky-cta--hidden {
+      transition: none;
+    }
   }
 
   .sticky-cta .btn.sticky-cta__button {
@@ -959,6 +991,18 @@ a:not(.btn):hover {
 }
 
 /* ---------- Header drawer ---------- */
+
+/*
+ * The drawer was fixed to the viewport top, so it covered the header whenever
+ * something (the announcement bar) sat above it. Anchor it to the sticky
+ * header instead: it opens just under the header at any scroll position.
+ */
+#header .headerMenu {
+  position: absolute;
+  top: 0;
+  bottom: auto;
+  height: 100dvh;
+}
 
 #header a.drawerLink--language {
   display: inline-flex;
