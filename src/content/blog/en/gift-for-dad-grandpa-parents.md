@@ -30,7 +30,7 @@ Many fathers and grandfathers are also not natural writers, and few would sit do
 ## How the gift works with Life Story AI
 
 1. **You choose a plan** on the [gift page](/gift) and pay online.
-2. **You print the gift card** right after purchase. It carries your personal message and an activation code, so you can hand it over at dinner or slip it into a card.
+2. **You print the gift card** right after purchase. It carries their name and your personal message, and the activation code is shown after payment and sent to you by email, so you can hand over the card and the code at dinner or slip them into an envelope.
 3. **Your loved one activates the code** and Lisa, the AI biographer, starts asking questions. A new question arrives every week by email, and they can answer more if they want.
 4. **They answer by voice or text.** Voice answers are transcribed. You can sit with them and use the app on their behalf, or show them once and let them continue on their own.
 5. **The family can take part.** Depending on the plan, you can join as a co-author to add photos and details, or as an interviewer who sends your own questions.
@@ -44,7 +44,7 @@ Many fathers and grandfathers are also not natural writers, and few would sit do
 | One storyteller, one printed book | Author, $99: 1 colour book, 1 year, the storyteller plus one guest |
 | Several siblings, or both parents, and copies for everyone | Family, $199: 5 colour books, 2 years, up to 10 participants |
 
-Extra copies cost $59, $39 or $29 depending on the plan, and books included in a plan ship free worldwide. Printed books hold up to 250 colour pages, with unlimited photos. If the recipient never uses the gift, you can ask for a refund within 30 days of purchase.
+Extra copies cost $59, $39 or $29 depending on the plan. Books included in a plan ship free worldwide; later orders, including those placed by relatives, pay €9.90 shipping per order. Printed books hold up to 250 colour pages, with unlimited photos. If the recipient never uses the gift, you can ask for a refund within 30 days of purchase.
 
 ## A gift for Dad
 

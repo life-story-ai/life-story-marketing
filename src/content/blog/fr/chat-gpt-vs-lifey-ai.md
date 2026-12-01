@@ -55,7 +55,7 @@ Lisa peut réécrire une réponse dans un style plus soigné, mais elle part de 
 
 ## L'atout de la collaboration familiale
 
-Une histoire de vie s'écrit rarement bien seul. Selon la formule, Life Story AI permet à vos proches de participer comme [co-auteurs ou intervieweurs](/blog/co-writer-interviewer) : enfants et petits-enfants peuvent ajouter des souvenirs, corriger des dates ou poser leurs propres questions.
+Une histoire de vie s'écrit rarement bien seul. Selon la formule, Life Story AI permet à vos proches de participer comme [coauteurs ou intervieweurs](/blog/co-writer-interviewer) : enfants et petits-enfants peuvent ajouter des souvenirs, corriger des dates ou poser leurs propres questions.
 
 ## Quand un chatbot généraliste reste utile
 

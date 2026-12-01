@@ -3,7 +3,7 @@ locale: en
 translationKey: product-news-july-2025
 routeSlug: product-news-july-2025
 title: "Product News, July 2025: Direct Ordering and Voice"
-description: "July 2025: relatives can order their own copy of your book from a link, and voice transcription now handles 10 languages, even mixed in one story."
+description: "July 2025: relatives can order their own copy of your book from a link, and voice transcription now handles 7 languages, even mixed in one story."
 excerpt: "Two major updates arrive in July 2025: direct ordering for sharing books and a next-generation speech-to-text engine with real-time multilingual transcription."
 publishDate: 2025-07-16
 author: Life Story AI
@@ -49,16 +49,13 @@ Life Story AI now understands speech with unprecedented accuracy. Whether you sp
 
 ### Global Language Support
 
-We have expanded support from English and French to 10 major languages:
+We have expanded support from English and French to 7 languages:
 
 - English
-- Spanish
 - French
+- Spanish
 - German
-- Hindi
-- Russian
 - Portuguese
-- Japanese
 - Italian
 - Dutch
 

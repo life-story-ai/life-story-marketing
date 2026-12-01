@@ -60,7 +60,7 @@ Life Story AI was built for this kind of project. Here is how it answers the che
 - **Organisation:** stories are grouped into chapters with a table of contents, and you can add titles and photo captions.
 - **Family:** depending on the plan, 1, 2 or up to 10 people can take part, as co-authors or as interviewers who send you questions.
 - **Book:** unlimited photos, PDF and ePub export, and a printed colour book of up to 250 pages. Plans are $49 (digital), $99 (one printed book) and $199 (five printed books).
-- **Privacy:** your data is not transferred to other individuals or companies.
+- **Privacy:** your stories are not sold. They are processed only by the service providers needed to run the app, such as voice transcription and AI writing.
 
 ## From memoir to autobiography
 

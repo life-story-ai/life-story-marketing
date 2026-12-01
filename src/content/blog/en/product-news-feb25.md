@@ -9,7 +9,6 @@ publishDate: 2025-02-17
 author: Life Story AI
 cover: ../../../assets/blog/product-news-feb25.jpg
 coverAlt: Product news for Life Story AI in February 2025
-updatedDate: 2026-12-01
 related:
   - personalized-interview-experience-lisa-ai
   - co-writer-interviewer

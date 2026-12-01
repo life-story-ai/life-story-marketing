@@ -2,9 +2,9 @@
 locale: fr
 translationKey: co-writer-interviewer
 routeSlug: co-writer-interviewer
-title: "Nouveautés de mai 2025 : co-auteurs et intervieweurs"
-description: "Depuis mai 2025, invitez vos proches dans votre livre Life Story AI, en co-auteurs qui écrivent avec vous, ou en intervieweurs qui vous questionnent."
-excerpt: "Life Story AI permet désormais d'inviter vos proches à écrire votre histoire avec vous en tant que co-auteurs, ou à vous poser des questions en tant qu'intervieweurs."
+title: "Nouveautés de mai 2025 : coauteurs et intervieweurs"
+description: "Depuis mai 2025, invitez vos proches dans votre livre Life Story AI, en coauteurs qui écrivent avec vous, ou en intervieweurs qui vous questionnent."
+excerpt: "Life Story AI permet désormais d'inviter vos proches à écrire votre histoire avec vous en tant que coauteurs, ou à vous poser des questions en tant qu'intervieweurs."
 publishDate: 2025-05-16
 updatedDate: 2026-12-01
 author: Life Story AI
@@ -24,9 +24,9 @@ C'est pourquoi nous lançons une nouvelle fonctionnalité de collaboration.
 
 Vous pouvez désormais inviter des membres de votre famille, des amis ou des proches à participer à votre histoire de deux façons.
 
-### En tant que co-auteur
+### En tant que coauteur
 
-Un co-auteur vous aide à façonner et à enrichir votre récit.
+Un coauteur vous aide à façonner et à enrichir votre récit.
 
 Il reçoit les mêmes questions hebdomadaires que vous, peut y répondre, relire ou compléter vos récits, et dispose du même accès au livre que vous.
 
@@ -58,7 +58,7 @@ Votre histoire de vie devient un dialogue, et non plus un monologue.
 
 ## Comment inviter quelqu'un
 
-[Connectez-vous à Life Story AI](https://app.life-story.ai/sign_in), ouvrez les **Paramètres** et ajoutez l'adresse e-mail de la personne dans la partie consacrée au partage de votre livre, en choisissant si elle rejoint le livre comme co-auteur ou comme intervieweur.
+[Connectez-vous à Life Story AI](https://app.life-story.ai/sign_in?locale=fr), ouvrez les **Paramètres** et ajoutez l'adresse e-mail de la personne dans la partie consacrée au partage de votre livre, en choisissant si elle rejoint le livre comme coauteur ou comme intervieweur.
 
 Le nombre de personnes que vous pouvez inviter dépend de votre formule : la formule Auteur fonctionne en duo (vous et un invité), la formule Famille accepte jusqu'à 10 participants. Voir les [formules et prix](/fr#new-pricing).
 

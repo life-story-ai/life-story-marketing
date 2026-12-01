@@ -3,7 +3,7 @@ locale: fr
 translationKey: product-news-july-2025
 routeSlug: product-news-july-2025
 title: "Nouveautés de juillet 2025 : commande directe et voix"
-description: "Juillet 2025 : vos proches commandent leur exemplaire depuis un lien, et la transcription vocale gère 10 langues, même mélangées dans un récit."
+description: "Juillet 2025 : vos proches commandent leur exemplaire depuis un lien, et la transcription vocale gère 7 langues, même mélangées dans un récit."
 excerpt: "Deux grandes nouveautés en juillet 2025 : la commande directe pour partager votre livre, et un moteur de reconnaissance vocale de nouvelle génération, avec transcription multilingue en temps réel."
 publishDate: 2025-07-16
 updatedDate: 2026-12-01
@@ -47,18 +47,15 @@ Notre moteur de reconnaissance vocale a reçu une mise à niveau majeure, et nou
 
 Life Story AI comprend maintenant la parole avec une précision nettement meilleure. Que vous parliez vite, avec un accent, ou que vous butiez parfois sur un mot, le nouveau moteur restitue fidèlement ce que vous voulez dire.
 
-### Dix langues prises en charge
+### Sept langues prises en charge
 
-Nous sommes passés de l'anglais et du français à 10 grandes langues :
+Nous sommes passés de l'anglais et du français à 7 langues :
 
 - anglais
-- espagnol
 - français
+- espagnol
 - allemand
-- hindi
-- russe
 - portugais
-- japonais
 - italien
 - néerlandais
 
@@ -82,4 +79,4 @@ Ces nouveautés sont plus que de simples fonctionnalités. Ce sont des outils qu
 
 Vos souvenirs ne vivent pas dans une seule langue et ne se partagent pas sous un seul format. Désormais, Life Story AI non plus.
 
-Si vous vous apprêtez à enregistrer un parent ou un grand-parent, notre guide pour [enregistrer les histoires de famille à l'oral](/blog/record-family-stories-by-voice) donne des conseils pratiques, et [celui-ci](/blog/turn-voice-recordings-into-a-printed-book) explique comment des réponses orales deviennent un livre imprimé. Pour partager l'écriture elle-même, vous pouvez aussi inviter des [co-auteurs et des intervieweurs](/blog/co-writer-interviewer).
+Si vous vous apprêtez à enregistrer un parent ou un grand-parent, notre guide pour [enregistrer les histoires de famille à l'oral](/blog/record-family-stories-by-voice) donne des conseils pratiques, et [celui-ci](/blog/turn-voice-recordings-into-a-printed-book) explique comment des réponses orales deviennent un livre imprimé. Pour partager l'écriture elle-même, vous pouvez aussi inviter des [coauteurs et des intervieweurs](/blog/co-writer-interviewer).

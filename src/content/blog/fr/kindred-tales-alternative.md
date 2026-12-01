@@ -37,16 +37,16 @@ Informations Kindred Tales telles que publiées sur kindredtales.net au 1er déc
 | Prix | 49 $ (ou 49 €) en numérique sans livre imprimé, 99 $ (ou 99 €) avec 1 livre couleur, 199 $ (ou 199 €) avec 5 livres couleur | Classic Edition à 90 $, AI Edition à 115 $ (affichées avec 20 $ de remise), achat unique |
 | Durée d'accès | 6 mois, 1 an ou 2 ans selon la formule | Un an de questions hebdomadaires |
 | Livre | Livre broché A5 tout en couleur, jusqu'à 250 pages | Livre relié 6×9 pouces, tout en couleur, 400 pages incluses, pages supplémentaires à 10 cents |
-| Exemplaires supplémentaires | 59 $, 39 $ ou 29 $ selon la formule | 49 $ |
-| Façon de répondre | À l'oral (avec transcription) ou par écrit, dans l'application | Réponse par e-mail, écriture dans l'éditeur web, ou dictée au micro |
-| Biographe IA | Lisa, dans toutes les formules : questions personnalisées et relances, suggestions de chapitres, réécriture dans plusieurs styles | Ali, dans l'AI Edition : une question à la fois, des relances, un premier jet que le conteur valide |
+| Exemplaires supplémentaires | 59 $, 39 $ ou 29 $ selon la formule, plus 9,90 € de livraison par commande après la première | 49 $ |
+| Façon de répondre | À l'oral (avec transcription) ou par écrit, dans l'application | Réponse par e-mail ou écriture dans l'éditeur web ; la dictée au micro fait partie de l'AI Edition |
+| Biographe IA | Lisa, dans toutes les formules : questions personnalisées et relances, suggestions de chapitres, réécriture dans plusieurs styles | Ali, dans l'AI Edition : une question à la fois, des relances, un premier jet que le narrateur valide |
 | La voix dans le livre | La voix est transformée en texte | Des enregistrements audio ou vidéo peuvent être ajoutés à un chapitre par QR code |
 | Famille | 1, 2 ou jusqu'à 10 participants, coauteurs ou intervieweurs | Jusqu'à 20 proches comme co-administrateurs ; un couple peut écrire à deux |
 | Photos | Illimitées | Illimitées |
 | Livraison des livres inclus | Gratuite dans le monde entier | Gratuite aux États-Unis ; tarif international indiqué à la commande |
-| Version numérique | PDF et ePub dans toutes les formules | PDF avec la Classic Edition ; livre numérique en option payante |
+| Version numérique | PDF et ePub dans toutes les formules | PDF avec les deux éditions ; livre numérique en option payante |
 | Cadeau | Carte cadeau à imprimer avec un message personnel | E-mail de bienvenue envoyé à la date choisie, et mot à imprimer |
-| Remboursement | 30 jours | Remboursement intégral sous 30 jours si aucun livre n'a été imprimé |
+| Remboursement | 30 jours, si aucun livre n'a été imprimé | Remboursement intégral sous 30 jours si aucun livre n'a été imprimé |
 
 ## Là où Kindred Tales fait mieux
 
@@ -56,15 +56,15 @@ Informations Kindred Tales telles que publiées sur kindredtales.net au 1er déc
 
 **Un prix unique, sans choix de formule.** Kindred Tales se paie une seule fois : la décision est simple. L'AI Edition ajoute Ali pour 25 $ de plus que la Classic Edition.
 
-**Répondre par e-mail.** Le conteur peut répondre directement à l'e-mail de la semaine, ce qui convient aux personnes à l'aise avec leur messagerie mais qui n'ouvriraient pas une application.
+**Répondre par e-mail.** Le narrateur peut répondre directement à l'e-mail de la semaine, ce qui convient aux personnes à l'aise avec leur messagerie mais qui n'ouvriraient pas une application.
 
 **Le cadeau à date choisie.** Vous pouvez acheter maintenant et faire envoyer l'e-mail de bienvenue le jour voulu.
 
 ## Là où Life Story AI fait mieux
 
-**Plusieurs exemplaires, livrés partout.** La formule Famille à 199 € inclut cinq livres couleur, et les exemplaires supplémentaires coûtent 39 € avec la formule Auteur et 29 € avec la formule Famille, contre 49 $ chez Kindred Tales. Les livres inclus dans les formules Life Story AI sont livrés gratuitement dans le monde entier ; Kindred Tales ne livre gratuitement qu'aux États-Unis.
+**Plusieurs exemplaires inclus, livrés partout.** La formule Famille à 199 € inclut cinq livres couleur, et les exemplaires supplémentaires coûtent 39 € avec la formule Auteur et 29 € avec la formule Famille, contre 49 $ chez Kindred Tales, mais Life Story AI ajoute 9,90 € de livraison par commande après la première : pour un seul exemplaire, le prix est donc comparable. Les livres inclus dans les formules Life Story AI sont livrés gratuitement dans le monde entier ; Kindred Tales ne livre gratuitement qu'aux États-Unis.
 
-**Des rôles pour les proches.** En plus des coauteurs, Life Story AI propose un [rôle d'intervieweur](/blog/co-writer-interviewer) : un petit-enfant peut envoyer ses questions au conteur sans voir le livre, et chaque réponse devient un nouveau récit.
+**Des rôles pour les proches.** En plus des coauteurs, Life Story AI propose un [rôle d'intervieweur](/blog/co-writer-interviewer) : un petit-enfant peut envoyer ses questions au narrateur sans voir le livre, et chaque réponse devient un nouveau récit.
 
 **La biographe IA dans toutes les formules.** Lisa est incluse dès la formule à 49 €. Elle propose aussi plusieurs styles de réécriture, de la simple correction à une version plus littéraire ou à la troisième personne. Pour comprendre ce qui distingue une biographe dédiée d'un assistant généraliste, lisez notre article sur [ChatGPT et les récits de vie](/blog/chat-gpt-vs-lifey-ai).
 
@@ -77,9 +77,9 @@ Informations Kindred Tales telles que publiées sur kindredtales.net au 1er déc
 Partez de la personne qui raconte, pas de la liste des fonctionnalités :
 
 - **Préfère-t-elle répondre à un e-mail ?** Kindred Tales.
-- **Préfère-t-elle parler ?** Les deux conviennent. Kindred Tales permet de mettre l'enregistrement dans le livre ; Life Story AI se concentre sur la transformation de la parole en chapitres bien écrits.
+- **Préfère-t-elle parler ?** Les deux conviennent (chez Kindred Tales, avec l'AI Edition). Kindred Tales permet de mettre l'enregistrement dans le livre ; Life Story AI se concentre sur la transformation de la parole en chapitres bien écrits.
 - **Le livre risque-t-il de dépasser 250 pages ?** Kindred Tales.
-- **Plusieurs proches voudront-ils un exemplaire, ou vivent-ils hors des États-Unis ?** Life Story AI revient généralement moins cher.
+- **Plusieurs proches voudront-ils un exemplaire, ou vivent-ils hors des États-Unis ?** la formule Famille de Life Story AI inclut cinq livres livrés gratuitement dans le monde entier ; pour un ou deux exemplaires de plus aux États-Unis, les prix sont proches.
 - **Les enfants ou petits-enfants poseront-ils aussi des questions ?** Le rôle d'intervieweur de Life Story AI est fait pour ça.
 
 Vous pouvez aussi comparer avec [Storyworth](/blog/storyworth) et [Remento](/blog/remento-alternative). Si le livre est un cadeau pour un parent ou un grand-parent, commencez par la [page cadeau](/fr-cadeau-biographie) ; pour une mère, consultez la page [biographie de sa mère](/fr-biographie-mere).

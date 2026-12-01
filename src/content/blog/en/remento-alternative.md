@@ -3,7 +3,7 @@ locale: en
 translationKey: remento-alternative
 routeSlug: remento-alternative
 title: "Remento Alternative: Prices, Pages and Voice Compared (2026)"
-description: "Remento is $99 for a 200-page hardcover, answered by voice or video only. Life Story AI starts at $49 and accepts typing. Facts checked December 2026."
+description: "Remento is $99 for a hardcover book built from voice or video recordings. Life Story AI starts at $49 and also accepts typed answers. Checked Dec 2026."
 excerpt: "Remento turns recorded answers into a hardcover book with QR codes to the original voice. Life Story AI accepts voice or text and focuses on guided writing. Here is how they compare on price, pages, copies and the way your loved one answers, checked on December 1, 2026."
 publishDate: 2026-07-06
 updatedDate: 2026-12-01
@@ -35,18 +35,18 @@ Remento facts as published on remento.co on December 1, 2026.
 | | Life Story AI | Remento |
 | --- | --- | --- |
 | Price | $49 digital (no printed book), $99 with 1 colour book, $199 with 5 colour books | $99 for one year of recordings and one hardcover book; holiday discounts shown on the homepage |
-| Book | Full-colour A5 paperback, up to 250 pages | Full-colour 8×10 hardcover, 200 pages included, up to 380 pages for $30 more |
-| Extra copies | $59, $39 or $29 depending on the plan | $69 (up to 200 pages) or $99 (201 to 380 pages) |
-| How the storyteller answers | Voice (transcribed) or typing, in the app | Audio or video recording in the browser, no app or login; answers cannot be typed |
+| Book | Full-colour A5 paperback, up to 250 pages | Full-colour 8×10 hardcover; the FAQ and pricing guide say 200 pages included and up to 380 for $30 more (the homepage says "up to 380 pages") |
+| Extra copies | $59, $39 or $29 depending on the plan, plus €9.90 shipping per order after the first order | $69 (up to 200 pages) or $99 (201 to 380 pages) |
+| How the storyteller answers | Voice (transcribed) or typing, in the app | Each answer starts as an audio or video recording in the browser (no app or login); the written version can then be edited and extended in writing |
 | AI writing | Lisa asks personalised and follow-up questions and can rewrite answers in several styles | Speech-to-Story turns each recording into a transcript or a written story; an automatic follow-up question after each recording |
 | Voice in the book | Voice is turned into text | A QR code per chapter plays the original recording |
 | Family | 1, 2 or up to 10 participants, as co-authors or interviewers | Unlimited collaborators who can suggest and vote on questions; each extra storyteller costs $99 and gets a separate book |
 | Photos | Unlimited | Uploads at any time, including from Google Drive, Dropbox, Facebook and Instagram |
 | Languages | App in English and French; voice transcribed in 7 languages | Speech-to-Story in English and Spanish |
-| Shipping of included books | Free worldwide | Free in the US; about 30 other countries from $15 |
+| Shipping of included books | Free worldwide | Free in the US; 32 other countries from $10 |
 | After the first period | Access for 6 months, 1 year or 2 years depending on the plan | Renewal at $99 a year or $12 a month to keep recording |
 | Gift | Printable gift card with a personal message | Gift email sent on the date you choose, or a printable card |
-| Refund | 30 days | 30-day money-back guarantee |
+| Refund | 30 days, if no book has been printed | 30-day money-back guarantee |
 
 ## Where Remento is stronger
 
@@ -62,11 +62,11 @@ Remento facts as published on remento.co on December 1, 2026.
 
 ## Where Life Story AI is stronger
 
-**Typing is allowed.** Remento's help centre says storytellers capture stories through audio or video recordings only. Some people think better with a keyboard, or want to add a paragraph later without recording again. Life Story AI accepts both, in the same story.
+**Typing is allowed from the start.** With Remento, each answer begins as an audio or video recording; the written version can then be edited and extended. Some people think better with a keyboard and would rather write an answer from scratch. Life Story AI accepts spoken and typed answers, in the same story.
 
 **More guidance from start to finish.** Remento generates a follow-up question after each recording. Lisa goes further: she starts by asking about the project (whose story, for whom, which theme), suggests questions that build on earlier answers, proposes chapters and can rewrite an answer in a more polished style. You can read how that [personalised interview](/blog/personalized-interview-experience-lisa-ai) works.
 
-**Copies and shipping.** On the $199 plan, five colour books are included and extra copies cost $29; on the $99 plan they cost $39. Remento copies cost $69 or $99. Books included in Life Story AI plans ship free worldwide, while Remento ships free in the US and charges from $15 elsewhere. Relatives can also [order their own copy](/blog/product-news-july-2025) from a link.
+**Copies and shipping.** On the $199 plan, five colour books are included and extra copies cost $29; on the $99 plan they cost $39. Remento copies cost $69 or $99. Books included in Life Story AI plans ship free worldwide; later orders, including relatives' orders, pay €9.90 shipping per order. Remento ships free in the US and charges from $10 elsewhere. Relatives can also [order their own copy](/blog/product-news-july-2025) from a link.
 
 **Several writers in one book.** A co-author can add and edit stories in the same book, which suits couples or siblings telling a shared family story. With Remento, each additional storyteller costs $99 and gets a separate book.
 

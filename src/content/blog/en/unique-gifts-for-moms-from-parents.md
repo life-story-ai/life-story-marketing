@@ -31,7 +31,7 @@ Why it works as a gift:
 - **It brings the family in.** On the larger plans, you or your siblings can join as co-authors to add photos and details, or as interviewers to ask your own questions.
 - **It lasts.** The book can be exported as PDF or ePub and extra copies can be ordered for everyone.
 
-You print the gift card with an activation code right after buying, so it works even at the last minute. See the [gift page](/gift) for plans and prices.
+You can print the gift card (with her name and your message) right after buying, and the activation code arrives by email, so it works even at the last minute. See the [gift page](/gift) for plans and prices.
 
 ## 2. A family recipe book
 
@@ -103,7 +103,7 @@ Yes. You can sit with her and use the app on her behalf, reading the questions a
 
 ### What if I need a gift at the last minute?
 
-A life story book works well: you print the gift card with its activation code right after purchase. A memory jar or handwritten letters can also be made in an evening.
+A life story book works well: you can print the gift card right after purchase, and the activation code arrives by email. A memory jar or handwritten letters can also be made in an evening.
 
 ### Can my siblings contribute?
 

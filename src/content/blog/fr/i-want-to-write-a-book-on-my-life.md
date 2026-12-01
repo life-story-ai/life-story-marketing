@@ -18,7 +18,7 @@ related:
 
 Écrire un livre sur sa vie n’est presque jamais un simple projet créatif. C’est souvent une manière de donner du sens au chemin parcouru, de préserver des souvenirs avant qu’ils ne s’estompent, et de laisser quelque chose de précieux à ceux qui comptent pour nous.
 
-Cet article suit le parcours d’un tel projet, des mémoires écrits comme un héritage personnel, et en tire sept leçons. Elles valent que vous écriviez pour vos petits-enfants ou pour vous-même. Pour une méthode plus détaillée, étape par étape, consultez notre guide [pour écrire une autobiographie](/blog/how-to-write-an-autobiography).
+Voici sept leçons pour qui veut écrire le livre de sa vie. Elles valent que vous écriviez pour vos petits-enfants ou pour vous-même. Pour une méthode plus détaillée, étape par étape, consultez notre guide [pour écrire une autobiographie](/blog/how-to-write-an-autobiography).
 
 ## 1. Savoir pourquoi on écrit
 
@@ -28,7 +28,7 @@ Une autobiographie peut aussi offrir quelque chose de plus durable : une perspec
 
 ## 2. Choisir la forme du récit
 
-L’une des grandes décisions dans une autobiographie est la structure. Pour ce livre, une construction chronologique s’est imposée naturellement. Partir de l’enfance puis avancer à travers les différentes étapes de la vie permet au récit de se déployer avec fluidité et donne au lecteur un vrai sentiment de progression.
+L’une des grandes décisions dans une autobiographie est la structure. Une construction chronologique est souvent la plus simple. Partir de l’enfance puis avancer à travers les différentes étapes de la vie permet au récit de se déployer avec fluidité et donne au lecteur un vrai sentiment de progression.
 
 Cette organisation facilite aussi les liens entre les expériences précoces et les choix plus tardifs. De petits souvenirs peuvent soudain prendre beaucoup d’importance lorsqu’ils sont replacés dans le contexte d’un parcours plus long.
 

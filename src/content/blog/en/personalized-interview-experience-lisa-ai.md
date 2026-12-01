@@ -9,7 +9,6 @@ publishDate: 2025-03-24
 author: Life Story AI
 cover: ../../../assets/blog/personalized-interview-experience-lisa-ai.png
 coverAlt: Product news - March 2025 cover
-updatedDate: 2026-12-01
 related:
   - product-news-feb25
   - co-writer-interviewer

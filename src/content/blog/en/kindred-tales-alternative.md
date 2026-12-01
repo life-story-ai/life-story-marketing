@@ -37,16 +37,16 @@ Kindred Tales facts as published on kindredtales.net on December 1, 2026.
 | Price | $49 digital (no printed book), $99 with 1 colour book, $199 with 5 colour books | Classic Edition $90, AI Edition $115 (shown as $20 off), one-time purchase |
 | Access | 6 months, 1 year or 2 years depending on the plan | One year of weekly prompts |
 | Book | Full-colour A5 paperback, up to 250 pages | 6×9 hardcover, colour throughout, 400 pages included, extra pages 10¢ each |
-| Extra copies | $59, $39 or $29 depending on the plan | $49 |
-| How the storyteller answers | Voice (transcribed) or typing, in the app | Reply by email, write in the web editor, or speak into the microphone |
+| Extra copies | $59, $39 or $29 depending on the plan, plus €9.90 shipping per order after the first order | $49 |
+| How the storyteller answers | Voice (transcribed) or typing, in the app | Reply by email or write in the web editor; speaking into the microphone is part of the AI Edition |
 | AI biographer | Lisa, on every plan: personalised and follow-up questions, chapter suggestions, rewriting in several styles | Ali, in the AI Edition: one question at a time, follow-up questions, a first draft the storyteller approves |
 | Voice in the book | Voice is turned into text | Voice or video recordings can be added to a chapter as a QR code |
 | Family | 1, 2 or up to 10 participants, as co-authors or interviewers | Up to 20 family members as co-administrators; couples can co-author |
 | Photos | Unlimited | Unlimited |
 | Shipping of included books | Free worldwide | Free in the US; international shipping priced at checkout |
-| Digital copy | PDF and ePub on every plan | PDF with the Classic Edition; eBook as a paid add-on |
+| Digital copy | PDF and ePub on every plan | PDF with both editions; eBook as a paid add-on |
 | Gift | Printable gift card with a personal message | Welcome email on the date you choose, plus a printable gift note |
-| Refund | 30 days | Full refund within 30 days if no book has been printed |
+| Refund | 30 days, if no book has been printed | Full refund within 30 days if no book has been printed |
 
 ## Where Kindred Tales is stronger
 
@@ -62,7 +62,7 @@ Kindred Tales facts as published on kindredtales.net on December 1, 2026.
 
 ## Where Life Story AI is stronger
 
-**Several copies, shipped anywhere.** The $199 Family plan includes five colour books, and extra copies cost $39 on the Author plan and $29 on the Family plan, against $49 at Kindred Tales. Books included in Life Story AI plans ship free worldwide; Kindred Tales ships free in the US only.
+**Several copies included, shipped anywhere.** The $199 Family plan includes five colour books, and extra copies cost $39 on the Author plan and $29 on the Family plan, against $49 at Kindred Tales, but Life Story AI adds €9.90 shipping per order after the first, so a single extra copy costs about the same. Books included in Life Story AI plans ship free worldwide; Kindred Tales ships free in the US only.
 
 **Roles for relatives.** Besides co-authors, Life Story AI has an [interviewer role](/blog/co-writer-interviewer): a grandchild can send questions to the storyteller without seeing the book, and each answer becomes a new story.
 
@@ -75,9 +75,9 @@ Kindred Tales facts as published on kindredtales.net on December 1, 2026.
 Start from the storyteller, not the feature list:
 
 - **Would they rather reply to an email?** Kindred Tales.
-- **Would they rather talk?** Both work. Kindred Tales lets you put the recording in the book; Life Story AI focuses on turning speech into well-written chapters.
+- **Would they rather talk?** Both work (at Kindred Tales, with the AI Edition). Kindred Tales lets you put the recording in the book; Life Story AI focuses on turning speech into well-written chapters.
 - **Is the book likely to exceed 250 pages?** Kindred Tales.
-- **Will several relatives want copies, or do they live outside the US?** Life Story AI usually costs less.
+- **Will several relatives want copies, or do they live outside the US?** Life Story AI's Family plan includes five books shipped free worldwide; for one or two extra copies in the US, the prices are close.
 - **Will children or grandchildren ask questions too?** Life Story AI's interviewer role is designed for that.
 
 You can also compare with [Storyworth](/blog/storyworth) and [Remento](/blog/remento-alternative). If the book is a gift for a parent, start with the [gift page](/gift); for a mother or a grandmother, see the [mother biography](/mother-biography) and [grandmother biography](/grandmother-biography) pages.

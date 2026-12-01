@@ -34,16 +34,16 @@ Storyworth facts as published on storyworth.com on December 1, 2026.
 | --- | --- | --- |
 | Price | $49 digital (no printed book), $99 with 1 colour book, $199 with 5 colour books | $69 (black-and-white interior), $99 (colour), $199 (2 colour books). Holiday sale on the homepage: $89 and $179 until December 25 |
 | Book | Full-colour A5 paperback, up to 250 pages | Hardcover, 6×9 inches: up to 300 colour pages (180 more for $20) or 480 black-and-white pages |
-| Extra copies | $59, $39 or $29 depending on the plan | $39 black-and-white, $79 colour up to 300 pages, $99 colour from 301 to 480 pages |
+| Extra copies | $59, $39 or $29 depending on the plan, plus €9.90 shipping per order after the first order | $39 black-and-white, $79 colour up to 300 pages, $99 colour from 301 to 480 pages |
 | Ways to answer | In the app, by voice (transcribed) or by typing | Reply to the weekly email, write on the website, or record by phone, including a landline |
 | AI help | Lisa asks personalised and follow-up questions, transcribes voice and can rewrite in several styles | "Magic Interviews": a guided phone interviewer that asks follow-up questions (colour plans, English only); personalised questions and a proofreader on the colour plan |
 | Voice in the book | Voice is turned into text | A QR code in the book plays the recorded phone call |
-| Several writers | Co-authors and interviewers: 1, 2 or up to 10 participants depending on the plan | One storyteller per subscription; the $199 plan allows several storytellers |
+| Several writers | Co-authors and interviewers: 1, 2 or up to 10 participants depending on the plan | One storyteller per subscription; the $199 plan allows several storytellers; on colour plans, Family Calls let a relative join a phone call and both voices are kept |
 | Languages | App in English and French; voice transcribed in 7 languages | Site in English and Spanish; stories can be written in any language; phone recordings in 35 languages |
 | Shipping of included books | Free worldwide | Free in the US; international shipping is charged |
 | Access | 6 months, 1 year or 2 years depending on the plan | One year of questions; the $199 plan renews at $99 a year |
 | Gift | Printable gift card with a personal message | Printable gift card, or a gift email sent on a date you choose |
-| Refund | 30 days | 30 days, if no book has been printed |
+| Refund | 30 days, if no book has been printed | 30 days, if no book has been printed |
 
 ## Where Storyworth is stronger
 
@@ -63,11 +63,11 @@ Storyworth facts as published on storyworth.com on December 1, 2026.
 
 **Several people in one book.** On the $99 plan, two people can work on the book; on the $199 plan, up to ten. A co-author can add and edit stories; an [interviewer](/blog/co-writer-interviewer) can send questions without seeing the book. Storyworth's standard plans cover one storyteller and one book.
 
-**Extra copies and shipping.** Extra copies cost $39 on the $99 plan and $29 on the $199 plan, against $79 for a colour Storyworth copy. The $199 plan includes five colour books. Books included in a plan ship free worldwide; Storyworth ships free in the US only. Relatives can also [order their own copies](/blog/product-news-july-2025) from a link, without you handling a bulk order.
+**Extra copies and shipping.** Extra copies cost $39 on the $99 plan and $29 on the $199 plan, against $79 for a colour Storyworth copy; after the first order, Life Story AI adds €9.90 shipping per order. The $199 plan includes five colour books. Books included in a plan ship free worldwide; Storyworth ships free in the US only. Relatives can also [order their own copies](/blog/product-news-july-2025) from a link, without you handling a bulk order.
 
 **A cheaper start.** The $49 Starter plan gives six months to write and export the book as PDF or ePub, and you can order printed copies later ($59 each).
 
-**Any kind of book.** The questions adapt to the project: an autobiography, a parent's biography, a birth story, a travel journal or a couple's story.
+**Different kinds of book.** When you set up the book, you choose its subject (family history, full life story, personal memoir, birth and baby book, travel stories, life milestones, professional story or a journal, among others) and the questions adapt to it.
 
 ## Which one should you choose?
 
@@ -75,7 +75,7 @@ Ask three questions:
 
 1. **How will the storyteller answer?** If the answer is "by phone, and nothing else", choose Storyworth. If they will use a phone, tablet or computer and prefer to talk rather than type, both work; Life Story AI gives more help turning speech into chapters.
 2. **How long will the book be?** If you expect more than 250 pages, or you want a hardcover, Storyworth fits better.
-3. **How many people and copies?** If several relatives will contribute, or you need five copies or more, Life Story AI usually costs less.
+3. **How many people and copies?** If several relatives will contribute, or you need five copies or more, Life Story AI usually costs less, even with its €9.90 shipping on later orders.
 
 If you are still comparing, read our honest comparisons with [Remento](/blog/remento-alternative) and [Kindred Tales](/blog/kindred-tales-alternative), or see how the [Life Story AI gift](/gift) works.
 

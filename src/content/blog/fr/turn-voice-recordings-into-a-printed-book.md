@@ -40,7 +40,7 @@ La langue parlée est pleine de répétitions, de faux départs et de « tu vois
 >
 > **Légèrement corrigé :** Mon père travaillait au port. Il partait à cinq heures et demie du matin et on ne le revoyait qu'au dîner, et au dîner, c'était toujours la soupe.
 
-La seconde version est plus courte, mais tous les faits et le rythme du conteur sont là. Évitez d'ajouter des détails ou des sentiments que la personne n'a pas exprimés.
+La seconde version est plus courte, mais tous les faits et le rythme du narrateur sont là. Évitez d'ajouter des détails ou des sentiments que la personne n'a pas exprimés.
 
 ## Étape 4 : bâtir les chapitres par thèmes
 

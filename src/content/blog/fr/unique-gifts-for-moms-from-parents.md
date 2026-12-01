@@ -28,10 +28,10 @@ Peu de cadeaux disent aussi clairement « ta vie compte pour nous » qu'un livre
 Pourquoi c'est un beau cadeau :
 
 - **C'est simple pour elle.** Elle peut répondre à voix haute plutôt qu'écrire, et choisir les questions auxquelles elle répond.
-- **Toute la famille participe.** Avec les formules les plus complètes, vous ou vos frères et sœurs pouvez rejoindre le livre comme co-auteurs pour ajouter photos et détails, ou comme intervieweurs pour poser vos propres questions.
+- **Toute la famille participe.** Avec les formules les plus complètes, vous ou vos frères et sœurs pouvez rejoindre le livre comme coauteurs pour ajouter photos et détails, ou comme intervieweurs pour poser vos propres questions.
 - **Il dure.** Le livre s'exporte en PDF ou en ePub, et chacun peut en commander un exemplaire.
 
-Vous imprimez la carte cadeau, avec son code d'activation, juste après l'achat : ça marche même à la dernière minute. Formules et prix sur la page [offrir une biographie](/fr-cadeau-biographie).
+Vous pouvez imprimer la carte cadeau (avec son prénom et votre message) juste après l'achat, et le code d'activation arrive par e-mail : ça marche même à la dernière minute. Formules et prix sur la page [offrir une biographie](/fr-cadeau-biographie).
 
 ## 2. Un livre de recettes de famille
 
@@ -103,7 +103,7 @@ Oui. Vous pouvez vous asseoir à côté d'elle et utiliser l'application à sa p
 
 ### Et si j'ai besoin d'un cadeau à la dernière minute ?
 
-Le livre de vie convient très bien : vous imprimez la carte cadeau et son code d'activation juste après l'achat. Un bocal à souvenirs ou des lettres se préparent aussi en une soirée.
+Le livre de vie convient très bien : vous pouvez imprimer la carte cadeau juste après l'achat, et le code d'activation arrive par e-mail. Un bocal à souvenirs ou des lettres se préparent aussi en une soirée.
 
 ### Mes frères et sœurs peuvent-ils participer ?
 

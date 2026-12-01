@@ -60,7 +60,7 @@ Life Story AI a été conçu pour ce type de projet. Voici comment il répond à
 - **L'organisation :** les récits sont regroupés en chapitres avec une table des matières, et vous pouvez ajouter des titres et des légendes de photos.
 - **La famille :** selon la formule, 1, 2 ou jusqu'à 10 personnes participent, comme coauteurs ou comme intervieweurs qui vous envoient leurs questions.
 - **Le livre :** photos illimitées, export PDF et ePub, et un livre imprimé en couleur de 250 pages maximum. Les formules coûtent 49 € (numérique), 99 € (un livre imprimé) et 199 € (cinq livres imprimés).
-- **La confidentialité :** vos données ne sont transmises à aucune autre personne ni entreprise.
+- **La confidentialité :** vos récits ne sont pas vendus. Ils sont traités uniquement par les prestataires nécessaires au fonctionnement de l'application, comme la transcription vocale et l'aide à l'écriture par IA.
 
 ## Mémoires ou autobiographie ?
 

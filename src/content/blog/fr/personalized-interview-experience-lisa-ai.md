@@ -6,7 +6,6 @@ title: "Nouveautés de mars 2025 : un entretien plus personnalisé"
 description: "Mars 2025 : Lisa commence par vous interroger sur votre projet, puis crée six questions sur mesure pour adapter chapitres et questions hebdomadaires."
 excerpt: "Lisa propose désormais une expérience d'entretien plus personnalisée, conçue à partir d'entretiens menés par des biographes, pour vous aider à écrire bien plus de récits de non-fiction."
 publishDate: 2025-03-24
-updatedDate: 2026-12-01
 author: Life Story AI
 cover: ../../../assets/blog/personalized-interview-experience-lisa-ai.png
 coverAlt: Couverture des nouveautés produit de mars 2025
@@ -38,6 +37,6 @@ Elle peut ainsi proposer un découpage en chapitres plus personnalisé, et ses q
 
 ## Ce que cela change pour votre livre
 
-L'entretien personnalisé s'appuie sur les [chapitres et styles de réécriture](/blog/product-news-feb25) arrivés en février : Lisa dispose désormais d'assez de contexte pour proposer des chapitres adaptés à votre projet. En mai, nous avons ajouté la possibilité d'inviter vos proches comme [co-auteurs ou intervieweurs](/blog/co-writer-interviewer), pour que la famille puisse aussi poser des questions.
+L'entretien personnalisé s'appuie sur les [chapitres et styles de réécriture](/blog/product-news-feb25) arrivés en février : Lisa dispose désormais d'assez de contexte pour proposer des chapitres adaptés à votre projet. En mai, nous avons ajouté la possibilité d'inviter vos proches comme [coauteurs ou intervieweurs](/blog/co-writer-interviewer), pour que la famille puisse aussi poser des questions.
 
 Vous ne savez pas par où commencer ? Notre guide [pour écrire une autobiographie](/blog/how-to-write-an-autobiography) propose 30 questions pour démarrer, et notre article sur [les applications IA pour écrire ses mémoires](/blog/ai-memoir-app) explique ce qu'on peut attendre d'une biographe IA.

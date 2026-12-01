@@ -6,7 +6,6 @@ title: "Nouveautés de février 2025 : chapitres et styles d'écriture"
 description: "Février 2025 sur Life Story AI : chapitres avec sommaire, titres de récits, cinq styles de réécriture pour Lisa et légendes sous les photos."
 excerpt: "Un aperçu des nouveautés de février 2025 sur Life Story AI : gestion des chapitres, titres de récits, styles de réécriture et légendes photo."
 publishDate: 2025-02-17
-updatedDate: 2026-12-01
 author: Life Story AI
 cover: ../../../assets/blog/product-news-feb25.jpg
 coverAlt: Nouveautés produit de Life Story AI en février 2025

@@ -18,7 +18,7 @@ related:
 
 Writing a book about your life is rarely just a creative project. It is often a way to make sense of the road you have traveled, to preserve memories before they fade, and to leave something meaningful behind for the people you care about.
 
-This article follows the path of one such project, a memoir written as a personal legacy, and draws seven lessons from it. They apply whether you are writing for your grandchildren or for yourself. For a more step-by-step method, see our guide on [how to write an autobiography](/blog/how-to-write-an-autobiography).
+Here are seven lessons for anyone who wants to write the book of their life. They apply whether you are writing for your grandchildren or for yourself. For a more step-by-step method, see our guide on [how to write an autobiography](/blog/how-to-write-an-autobiography).
 
 ## 1. Know why you are writing
 
@@ -28,7 +28,7 @@ An autobiography can also do something more lasting: it can offer perspective to
 
 ## 2. Choose the shape of the story
 
-One of the biggest decisions in any autobiography is structure. For this book, a chronological approach made the most sense. Starting with childhood and moving through each stage of life allowed the story to unfold naturally and gave the reader a clear sense of progression.
+One of the biggest decisions in any autobiography is structure. A chronological approach is often the simplest. Starting with childhood and moving through each stage of life lets the story unfold naturally and gives the reader a clear sense of progression.
 
 That kind of structure also makes it easier to connect the dots between early experiences and later choices. Small memories can suddenly feel important when they are placed in the context of a longer journey.
 
