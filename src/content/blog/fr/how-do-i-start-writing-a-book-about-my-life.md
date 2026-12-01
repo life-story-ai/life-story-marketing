@@ -2,13 +2,18 @@
 locale: fr
 translationKey: how-do-i-start-writing-a-book-about-my-life
 routeSlug: how-do-i-start-writing-a-book-about-my-life
-title: "Des souvenirs au manuscrit : comment commencer à écrire le livre de sa vie"
-description: "Un guide pratique pour démarrer un livre sur votre vie, du choix d’un angle à la collecte des souvenirs, jusqu’à la structure et à la révision du texte."
+title: "Comment commencer à écrire un livre sur sa vie"
+description: "Commencer le livre de sa vie : dépasser la page blanche, choisir un angle, rassembler ses souvenirs, bâtir une structure simple, puis relire et partager."
 excerpt: "Un guide pratique pour démarrer un livre sur votre vie, du choix d’un angle à la collecte des souvenirs, jusqu’à la structure et à la révision du texte."
 publishDate: 2024-01-12
-author: Lisa
+author: Life Story AI
 cover: ../../../assets/blog/how-do-i-start-writing-a-book-about-my-life.png
 coverAlt: Couverture pour un livre sur sa vie
+updatedDate: 2026-12-01
+related:
+  - how-to-write-an-autobiography
+  - i-want-to-write-a-book-on-my-life
+  - ai-memoir-app
 ---
 
 Vous avez envie de transformer vos souvenirs en quelque chose de durable ? Écrire l’histoire de sa vie peut sembler impressionnant au départ, mais c’est aussi l’un des projets les plus gratifiants qui soient. Que vous souhaitiez transmettre une histoire familiale, réfléchir à votre propre parcours ou laisser un témoignage aux générations futures, la première étape est simple : commencer.
@@ -24,6 +29,8 @@ C’est aussi un beau cadeau pour vos proches. Un livre de vie aide la famille �
 ## Dépasser le plus difficile : se lancer
 
 Le plus grand obstacle n’est souvent pas l’écriture elle-même, mais le fait de commencer. Si vous ne vous considérez pas comme écrivain, ce n’est pas un problème. Vous n’avez pas besoin de phrases parfaites ni d’un plan irréprochable dès le premier jour. Il vous faut seulement un point d’entrée simple et l’envie d’avancer.
+
+Si c’est le clavier qui vous freine, parlez plutôt : enregistrez-vous en racontant un souvenir, puis faites-le transcrire. Une application comme [Life Story AI](/autobiographie) peut vous envoyer une question par semaine et transcrire vos réponses orales.
 
 Une bonne approche consiste à écrire d’abord pour vous-même. Inutile de craindre le regard des autres ou de vouloir rendre chaque détail impressionnant. Cherchez surtout à être honnête, clair et précis. Un récit personnel devient fort lorsqu’il sonne juste.
 
@@ -60,5 +67,7 @@ Si possible, faites lire votre texte à une personne de confiance. Un regard ext
 ## Le plus important est de commencer
 
 Écrire un livre sur sa vie est une façon forte de préserver ses souvenirs et de laisser quelque chose qui dure. Commencez petit, restez sincère et acceptez qu’un premier jet puisse être imparfait. Chaque histoire commence par une page, et cette page peut être celle d’aujourd’hui.
+
+Quand vous serez prêt pour la suite, notre guide [pour écrire une autobiographie](/blog/how-to-write-an-autobiography) va plus loin, avec des exemples de plans, 30 questions pour démarrer et une méthode de relecture. Vous pouvez aussi lire [sept leçons pour écrire un livre sur sa vie](/blog/i-want-to-write-a-book-on-my-life), et découvrir pourquoi tant de personnes y trouvent leur compte dans [les bienfaits de l’écriture de récits de vie](/blog/benefits-of-writing-life-stories).
 
 

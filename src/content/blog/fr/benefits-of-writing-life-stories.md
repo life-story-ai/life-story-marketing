@@ -3,12 +3,17 @@ locale: fr
 translationKey: benefits-of-writing-life-stories
 routeSlug: benefits-of-writing-life-stories
 title: "Les bienfaits d’écrire des récits de vie"
-description: "Écrire des récits de vie peut favoriser le bien-être mental, renforcer les liens familiaux, encourager le dialogue entre générations et préserver la mémoire culturelle."
+description: "Pourquoi écrire des récits de vie ? La recherche associe l'écriture et le récit de vie au bien-être, aux liens familiaux et à la mémoire entre générations."
 excerpt: "Écrire des récits de vie peut favoriser le bien-être mental, renforcer les liens familiaux, encourager le dialogue entre générations et préserver la mémoire culturelle."
 publishDate: 2025-07-02
-author: Lisa
+author: Life Story AI
 cover: ../../../assets/blog/benefits-of-writing-life-stories.png
 coverAlt: Illustration de couverture pour les bienfaits d’écrire des récits de vie
+updatedDate: 2026-12-01
+related:
+  - how-to-write-an-autobiography
+  - write-your-grandmothers-biography
+  - record-family-stories-by-voice
 ---
 
 Écrire son histoire, qu’il s’agisse d’une autobiographie, de souvenirs de famille, d’un journal personnel, d’un récit de voyage ou encore du récit d’une naissance ou d’une rencontre, apporte de nombreux bénéfices. Les travaux en psychologie, sociologie et sciences de l’éducation mettent en évidence des effets positifs sur la santé mentale, les relations, la compréhension entre générations et la préservation de la mémoire culturelle.
@@ -49,8 +54,8 @@ Ce type d’écriture aide à maintenir vivante la mémoire culturelle. Il prot�
 
 ## Racontez votre histoire
 
-Si vous souhaitez écrire votre propre histoire, documenter l’histoire de votre famille ou préserver les souvenirs d’un proche dans un livre, Life Story AI peut vous aider à démarrer.
+Si vous souhaitez écrire votre propre histoire, commencez par notre guide pas à pas [pour écrire une autobiographie](/blog/how-to-write-an-autobiography). Pour préserver les souvenirs d’un proche, lisez [comment écrire la biographie de sa grand-mère](/blog/write-your-grandmothers-biography) ou [comment enregistrer les histoires de famille à l’oral](/blog/record-family-stories-by-voice).
 
-Laissez Lisa, votre biographe personnelle, vous guider.
+Life Story AI peut aussi vous aider : Lisa, la biographe IA, pose une question par semaine, vous répondez à l’oral ou par écrit, et vos réponses deviennent un livre imprimé. Découvrez comment cela fonctionne pour [votre propre histoire](/autobiographie) ou pour [offrir une biographie à un parent ou un grand-parent](/fr-cadeau-biographie).
 
 
