@@ -31,11 +31,15 @@ export function findTranslatedBlogPost(post: BlogPostEntry, posts: BlogPostEntry
 }
 
 export function formatBlogDate(locale: Locale, publishDate: Date) {
-  return new Intl.DateTimeFormat(locale === 'fr' ? 'fr-FR' : 'en-US', {
+  const formatted = new Intl.DateTimeFormat(locale === 'fr' ? 'fr-FR' : 'en-US', {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
+    timeZone: 'UTC',
   }).format(publishDate);
+
+  // French writes the first day of the month as an ordinal: « 1er décembre ».
+  return locale === 'fr' ? formatted.replace(/^1 /, '1er ') : formatted;
 }
 
 export function getBlogPostModifiedDate(post: BlogPostEntry) {
