@@ -42,6 +42,9 @@ export default defineConfig({
   site,
   ...(base ? { base } : {}),
   output: 'static',
+  build: {
+    inlineStylesheets: 'always',
+  },
   markdown: {
     rehypePlugins: [rehypeNormalizeLegacyLinks],
   },

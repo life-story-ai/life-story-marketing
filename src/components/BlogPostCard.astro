@@ -23,7 +23,7 @@ const href = withSitePath(getBlogPostPath(post.data.locale, post.data.routeSlug)
     <time datetime={post.data.publishDate.toISOString()}>{formatBlogDate(post.data.locale, post.data.publishDate)}</time>
   </div>
   <a href={href}>
-    <Image src={post.data.cover} alt={post.data.coverAlt} class="postItem__coverImage oversize" />
+    <Image src={post.data.cover} alt={post.data.coverAlt} class="postItem__coverImage oversize" widths={[400, 600, 880]} sizes="(max-width: 800px) 100vw, 740px" />
   </a>
   <div class="postItem__content">
     {post.data.excerpt}{' '}

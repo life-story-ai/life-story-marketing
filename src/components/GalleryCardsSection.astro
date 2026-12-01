@@ -38,7 +38,7 @@ const { id, title, titleHtml, description, items, background, waveTop = false } 
         <div class="galleryItem gallery-card">
           <div>
             <div class="media gallery-card__media">
-              <Image src={imageManifest[item.image]} alt={item.alt} />
+              <Image src={imageManifest[item.image]} alt={item.alt} widths={[480, 720, 960]} sizes="(max-width: 750px) 100vw, 440px" />
             </div>
             <div class="gallery__meta">
               <h3 class="color-1 weight-text">

@@ -5,6 +5,13 @@ import type { AlternateLink, Locale } from '../content/types';
 import { absoluteSiteUrl, localePath, withSitePath } from '../lib/i18n';
 import { getCampaignDocumentAttributes } from '../campaigns';
 import CampaignGuard from '../components/CampaignGuard.astro';
+import montserratLatinUrl from '../assets/fonts/montserrat-latin.woff2?url';
+import rubikLatinUrl from '../assets/fonts/rubik-latin.woff2?url';
+// The GTM and PostHog snippets are inlined at build time so the browser does not wait for two
+// extra blocking requests before it can render; the code and its run order are unchanged.
+import gtmSnippet from '../scripts/gtm-snippet.js?raw';
+import posthogSnippet from '../scripts/posthog-snippet.js?raw';
+import '../styles/fonts.css';
 import '../styles/umso.css';
 import '../styles/site.css';
 
@@ -36,8 +43,6 @@ const {
 } = Astro.props;
 const canonical = absoluteSiteUrl(canonicalPath ?? localePath(locale));
 const resolvedOgImage = absoluteSiteUrl(ogImage ?? imageManifest.ogCover.src);
-const gtmScriptSrc = withSitePath('/scripts/gtm.js');
-const posthogScriptSrc = withSitePath('/scripts/posthog.js');
 const trackingLinksScriptSrc = withSitePath('/scripts/tracking-links.js');
 const languagePickerScriptSrc = withSitePath('/scripts/language-picker.js');
 const headerDrawerScriptSrc = withSitePath('/scripts/header-drawer.js');
@@ -94,10 +99,11 @@ const structuredDataItems = [
     {resolvedAlternateLinks.map((link) => (
       <link rel="alternate" hreflang={link.hreflang} href={link.href} />
     ))}
-    <link href="https://fonts.googleapis.com/css?family=Rubik:700|Montserrat:600,400,500|Montserrat:400&display=fallback" rel="stylesheet" />
-    <script is:inline data-cs-category="performance" src={gtmScriptSrc}></script>
+    <link rel="preload" href={montserratLatinUrl} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={rubikLatinUrl} as="font" type="font/woff2" crossorigin />
+    <script is:inline data-cs-category="performance" set:html={gtmSnippet}></script>
     {structuredDataItems.map((item) => <script type="application/ld+json" set:html={JSON.stringify(item)}></script>)}
-    <script is:inline src={posthogScriptSrc}></script>
+    <script is:inline set:html={posthogSnippet}></script>
   </head>
   <body>
     <slot />

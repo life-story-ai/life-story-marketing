@@ -52,7 +52,13 @@ const image = 'image' in content ? content.image : undefined;
     {!centered && image && (
       <div class="ft__half pdx pdxParent--img-transparent" style="--pdx-maxheight:2">
         <div class="pdxItem pdxItem--img-transparent">
-          <Image src={imageManifest[image]} alt={content.alt ?? ''} />
+          <Image
+            src={imageManifest[image]}
+            alt={content.alt ?? ''}
+            priority
+            widths={[480, 720, 900]}
+            sizes="(max-width: 750px) calc(100vw - 50px), min(620px, calc(50vw - 100px))"
+          />
         </div>
       </div>
     )}

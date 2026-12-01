@@ -86,12 +86,12 @@ const {
             </g>
           </svg>
           <div class="pdxContent">
-            <Image src={imageManifest[image]} alt={alt} />
+            <Image src={imageManifest[image]} alt={alt} widths={[400, 800, 1200]} sizes="(max-width: 750px) 100vw, 800px" />
           </div>
         </div>
       ) : (
         <div class="pdxItem pdxItem--img-solid" style="border-radius:15px;box-shadow:0 4px 10px 0 rgba(0,0,0,0.15)">
-          <Image src={imageManifest[image]} alt={alt} />
+          <Image src={imageManifest[image]} alt={alt} widths={[400, 800, 1200]} sizes="(max-width: 750px) 100vw, 620px" />
         </div>
       )}
     </div>

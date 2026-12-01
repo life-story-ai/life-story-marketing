@@ -1,7 +1,9 @@
 ---
-import { Image } from 'astro:assets';
-import type { LandingPageContent } from '../content/types';
+import type { ImageMetadata } from 'astro';
+import { Image, getImage } from 'astro:assets';
+import type { LandingPageContent, VideoKey } from '../content/types';
 import { imageManifest, videoManifest } from '../content/images';
+import voiceDemoPoster from '../assets/landing/voice-demo-poster.jpg';
 
 interface Props {
   id: string;
@@ -9,6 +11,14 @@ interface Props {
 }
 
 const { id, content } = Astro.props;
+
+// First frame of each video, shown until the video is scrolled into view.
+const videoPosterSources = { voiceDemo: voiceDemoPoster } satisfies Record<VideoKey, ImageMetadata>;
+const videoPosters = Object.fromEntries(
+  await Promise.all(
+    Object.entries(videoPosterSources).map(async ([key, src]) => [key, await getImage({ src, width: src.width, format: 'webp' })]),
+  ),
+) as Record<VideoKey, Awaited<ReturnType<typeof getImage>>>;
 ---
 
 <section id={id} class="section section--zigzag section--center dark" style="padding-bottom:60px;padding-top:60px;--pdx-min-height:0px;--wr-max:1440px">
@@ -20,9 +30,20 @@ const { id, content } = Astro.props;
         <div class="zigzagItem">
           <div class="zigzagItem__graphic">
             {item.video ? (
-              <video class="media media--video" autoplay loop muted playsinline src={videoManifest[item.video]}></video>
+              <video
+                class="media media--video"
+                loop
+                muted
+                playsinline
+                preload="none"
+                data-play-when-visible
+                poster={videoPosters[item.video].src}
+                width={videoPosterSources[item.video].width}
+                height={videoPosterSources[item.video].height}
+                src={videoManifest[item.video]}
+              ></video>
             ) : (
-              <Image src={imageManifest[item.image!]} alt={item.alt} />
+              <Image src={imageManifest[item.image!]} alt={item.alt} widths={[350, 700]} sizes="350px" />
             )}
           </div>
           <div class="zigzagItem__content">
@@ -41,3 +62,25 @@ const { id, content } = Astro.props;
     </div>
   </div>
 </section>
+
+<script>
+  // The demo video used to autoplay (and download 1.2 MB) on page load. It now waits until it
+  // is about to scroll into view, then plays muted and looped exactly as before.
+  const videos = document.querySelectorAll<HTMLVideoElement>('video[data-play-when-visible]');
+  const play = (video: HTMLVideoElement) => video.play().catch(() => {});
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          const video = entry.target as HTMLVideoElement;
+          if (entry.isIntersecting) play(video);
+          else if (!video.paused) video.pause();
+        }
+      },
+      { rootMargin: '200px 0px' },
+    );
+    videos.forEach((video) => observer.observe(video));
+  } else {
+    videos.forEach(play);
+  }
+</script>
