@@ -46,8 +46,8 @@ const blogUiContent: Record<Locale, BlogUiContent> = {
       product: {
         title: 'Tell the story of your life, your family, or a loved one in a book',
         description: 'Answer Lisa’s questions by voice or text. She helps turn your answers into chapters, then into a printed book.',
-        primaryLabel: 'Start your free trial',
-        primaryHref: 'https://app.life-story.ai/sign_up?locale=en',
+        primaryLabel: 'Start my book',
+        primaryHref: 'https://app.life-story.ai/registrations/new?product=standard&locale=en',
         secondaryLabel: 'Plans and prices',
         secondaryHref: '/#new-pricing',
       },
@@ -75,8 +75,8 @@ const blogUiContent: Record<Locale, BlogUiContent> = {
       product: {
         title: 'Racontez votre vie, votre famille ou un proche dans un livre',
         description: 'Répondez aux questions de Lisa à l’oral ou par écrit. Elle vous aide à en faire des chapitres, puis un livre imprimé.',
-        primaryLabel: 'Commencer l’essai gratuit',
-        primaryHref: 'https://app.life-story.ai/sign_up?locale=fr',
+        primaryLabel: 'Commencer mon livre',
+        primaryHref: 'https://app.life-story.ai/registrations/new?product=standard&locale=fr',
         secondaryLabel: 'Formules et prix',
         secondaryHref: '/fr#new-pricing',
       },
