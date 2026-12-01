@@ -19,6 +19,8 @@ import impactSocialConnection from '../assets/impact/benefit-social-connection.p
 import lisaBrowser from '../assets/landing/lisa-browser.png';
 import lisaBrowserEn from '../assets/landing/lisa-browser-en.png';
 import logo from '../assets/landing/logo.png';
+// Same logo at 512×512 (from the app's icon set), for structured data and the press kit.
+import logoLarge from '../assets/landing/logo-512.png';
 import ogCover from '../assets/landing/og-cover.jpg';
 import rewriteExample from '../assets/landing/rewrite-example.png';
 import roleCoauthor from '../assets/landing/role-coauthor.png';
@@ -32,6 +34,7 @@ import weeklyQuestionEn from '../assets/landing/weekly-question-en.png';
 
 export const imageManifest = {
   logo,
+  logoLarge,
   favicon,
   ogCover,
   impactPsychologicalWellBeing,

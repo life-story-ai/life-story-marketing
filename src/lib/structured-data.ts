@@ -34,7 +34,7 @@ export function organizationData() {
     '@id': `${absoluteSiteUrl('/')}#organization`,
     name: 'Life Story AI',
     url: absoluteSiteUrl('/'),
-    logo: absoluteSiteUrl(imageManifest.logo.src),
+    logo: absoluteSiteUrl(imageManifest.logoLarge.src),
     sameAs: footerSocials.map((social) => social.href),
   };
 }

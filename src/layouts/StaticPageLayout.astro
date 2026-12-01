@@ -22,7 +22,10 @@ const { locale, title, description, seoTitle, seoDescription, path, alternatePat
 // Without a translation, the language link goes to the other home page and only this locale is declared.
 const chrome = getStaticPageChrome(locale, alternatePath ?? localePath(locale === 'fr' ? 'en' : 'fr'));
 const alternateLinks = !alternatePath
-  ? [{ hreflang: locale, href: path }]
+  ? [
+      { hreflang: locale, href: path },
+      { hreflang: 'x-default', href: path },
+    ]
   : locale === 'en'
     ? [
         { hreflang: 'en', href: path },

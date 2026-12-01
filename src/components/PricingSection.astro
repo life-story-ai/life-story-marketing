@@ -91,7 +91,7 @@ const cardOrder = content.plans
               <div class="pricing__cardRow">
                 <dt>{row.label}</dt>
                 <dd set:html={row.values[index]}></dd>
-                {row.tooltip && <dd class="pricing__cardHint">{row.tooltip}</dd>}
+                {row.tooltip && row.tooltipApplies?.[index] !== false && <dd class="pricing__cardHint">{row.tooltip}</dd>}
               </div>
             ))}
           </dl>

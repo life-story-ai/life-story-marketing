@@ -1,6 +1,6 @@
 ---
-import { withSitePath } from '../lib/i18n';
-
+import RedirectPage from '../components/RedirectPage.astro';
 // Former copy of the home page, which now has a how-it-works section.
-return Astro.redirect(withSitePath('/#how-it-works'), 301);
 ---
+
+<RedirectPage to={'/#how-it-works'} />

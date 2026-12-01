@@ -1,3 +1,5 @@
 ---
-return Astro.redirect('https://app.life-story.ai/sign_up?locale=en', 301);
+import RedirectPage from '../components/RedirectPage.astro';
 ---
+
+<RedirectPage to={'https://app.life-story.ai/sign_up?locale=en'} />

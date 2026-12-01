@@ -287,6 +287,7 @@ export const enContent: LandingPageContent = {
     rows: [
       {
         label: 'Printed book',
+        tooltipApplies: [false, true, true],
         tooltip: `Up to ${productFacts.printedBookMaxColorPages} color pages`,
         values: [
           '❌ No printed book',
@@ -301,6 +302,7 @@ export const enContent: LandingPageContent = {
       },
       {
         label: 'Shipping',
+        tooltipApplies: [false, true, true],
         tooltip: 'Shipping for the books included in the offer',
         values: ['—', '✈️ Free worldwide shipping', '✈️ Free worldwide shipping'],
       },
