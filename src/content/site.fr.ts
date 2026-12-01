@@ -71,7 +71,7 @@ const frFaq: FaqItem[] = [
     id: 'print-time',
     question: "Combien de temps prennent l'impression et la livraison ?",
     answer:
-      "Environ 2 semaines à partir de la commande du livre, et environ 3 semaines en décembre. Le livre est imprimé une fois l'histoire écrite : un livre commencé maintenant n'arrivera donc pas pour Noël. Pour un cadeau de Noël, offrez la carte cadeau à imprimer.",
+      "Environ 2 semaines à partir de la commande du livre, et environ 3 semaines en décembre. Le livre est imprimé une fois l'histoire écrite, quand vous le commandez depuis l'application.",
   },
   {
     id: 'extra-books',
@@ -146,9 +146,9 @@ const frFaq: FaqItem[] = [
 export const frContent: LandingPageContent = {
   locale: 'fr',
   meta: {
-    title: 'Life Story AI – Histoires de famille et autobiographie avec votre biographe IA',
+    title: 'Life Story AI – Biographe IA et livre de votre vie',
     description:
-      "Chaque famille a une histoire qui mérite d'être préservée. Capturez les souvenirs d'un parent, racontez l'histoire des grands-parents, ou écrivez la vôtre. Répondez simplement à des questions par voix ou par texte, invitez vos proches à participer, et recevez votre livre imprimé en quelques semaines.",
+      "Racontez une vie avec une biographe IA : une question par semaine, à l'oral ou par écrit, et un livre imprimé avec vos photos. Un cadeau pour vos parents.",
   },
   nav: {
     links: [
@@ -531,8 +531,8 @@ export const frContent: LandingPageContent = {
         title: 'Voir aussi',
         links: [
           { label: 'Offrir une biographie', href: '/fr-cadeau-biographie' },
-          { label: 'Mon autobiographie', href: '/autobiographie' },
-          { label: 'Biographie mère', href: '/fr-biographie-mere' },
+          { label: 'Écrire son autobiographie', href: '/autobiographie' },
+          { label: 'Biographie de sa mère', href: '/fr-biographie-mere' },
           { label: 'Biographie grand-mère', href: '/fr/blog/write-your-grandmothers-biography' },
           { label: 'Impact', href: '/fr/impact' },
         ],

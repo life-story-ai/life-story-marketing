@@ -2,10 +2,17 @@
 import LandingPage from '../../components/LandingPage.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getLandingPageContent } from '../../content/site';
+import { localePath } from '../../lib/i18n';
+import { landingStructuredData } from '../../lib/structured-data';
 
 const content = getLandingPageContent('fr');
 ---
 
-<BaseLayout locale="fr" title={content.meta.title} description={content.meta.description}>
+<BaseLayout
+  locale="fr"
+  title={content.meta.title}
+  description={content.meta.description}
+  structuredData={landingStructuredData('fr', localePath('fr'), { home: true })}
+>
   <LandingPage content={content} />
 </BaseLayout>

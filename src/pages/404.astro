@@ -1,0 +1,52 @@
+---
+/** Page shown by the host for any unknown address, in English and French. */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { getStaticPageChrome } from '../lib/site-chrome';
+import { withSitePath } from '../lib/i18n';
+
+const chrome = getStaticPageChrome('en', '/fr');
+const blocks = [
+  {
+    lang: 'en',
+    title: 'This page does not exist',
+    text: 'The link may be old or mistyped. These pages should help:',
+    links: [
+      { label: 'Home page', href: '/' },
+      { label: 'Give Life Story as a gift', href: '/gift' },
+      { label: 'Blog', href: '/blog' },
+    ],
+  },
+  {
+    lang: 'fr',
+    title: 'Cette page n’existe pas',
+    text: 'Le lien est peut-être ancien ou mal saisi. Ces pages devraient vous aider :',
+    links: [
+      { label: 'Accueil', href: '/fr' },
+      { label: 'Offrir Life Story', href: '/fr-cadeau-biographie' },
+      { label: 'Blog', href: '/fr/blog' },
+    ],
+  },
+];
+---
+
+<BaseLayout locale="en" title="Page not found – Life Story AI" description="This page does not exist. Cette page n’existe pas." noindex>
+  <Header content={chrome.nav} locale="en" homeHref={chrome.homeHref} anchorHrefPrefix={chrome.homeHref} />
+  <main class="static-page__main not-found">
+    {blocks.map((block) => (
+      <section class="section section--titles section--center dark static-page__hero" lang={block.lang}>
+        <div class="wr">
+          <h1 class="color-1 weight-title-h font-title section__title">{block.title}</h1>
+          <p class="weight-text section__subtitle static-page__heroSubtitle">{block.text}</p>
+          <ul class="not-found__links">
+            {block.links.map((link) => (
+              <li><a href={withSitePath(link.href)}>{link.label}</a></li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    ))}
+  </main>
+  <Footer content={chrome.footer} locale="en" anchorHrefPrefix={chrome.homeHref} />
+</BaseLayout>

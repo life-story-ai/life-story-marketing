@@ -1,13 +1,5 @@
 ---
-import LandingPage from '../components/LandingPage.astro';
-import BaseLayout from '../layouts/BaseLayout.astro';
-import { getLandingPageContent } from '../content/site';
-
-const content = getLandingPageContent('fr');
-const title = 'Écrire la biographie de sa mère – Life Story AI';
-const description = 'Préservez les souvenirs de votre mère dans un beau livre imprimé. Guidée par un biographe IA, elle répond à des questions à son rythme et vous recevez un livre précieux.';
+import VariantLandingPage from '../components/VariantLandingPage.astro';
 ---
 
-<BaseLayout locale="fr" title={title} description={description} canonicalPath="/fr-biographie-mere">
-  <LandingPage content={content} />
-</BaseLayout>
+<VariantLandingPage variant="motherBiography" locale="fr" />

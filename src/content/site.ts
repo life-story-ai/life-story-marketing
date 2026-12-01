@@ -2,13 +2,13 @@ import type { LandingPageContent, LandingVariantKey, Locale } from './types';
 import { enContent } from './site.en';
 import { frContent } from './site.fr';
 import { getLandingPageVariantContent as buildLandingPageVariantContent } from './landing-variants';
-import { frenchTypography, normalizeCopy } from '../lib/text';
+import { frenchTypography } from '../lib/text';
 import { applyCampaign } from '../campaigns';
 
 /** Regular content, without any seasonal campaign. */
 export const landingPageContent: Record<Locale, LandingPageContent> = {
-  en: normalizeCopy(enContent),
-  fr: normalizeCopy(frContent),
+  en: enContent,
+  fr: frContent,
 };
 
 function typeset(content: LandingPageContent) {

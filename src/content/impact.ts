@@ -1,4 +1,3 @@
-import { normalizeCopy } from '../lib/text';
 import type { ImpactPageContent, Locale } from './types';
 
 const impactContent: Record<Locale, ImpactPageContent> = {
@@ -70,59 +69,59 @@ const impactContent: Record<Locale, ImpactPageContent> = {
     alternatePath: '/impact',
     title: 'Impact',
     description:
-      "Ecrire son histoire - qu'il s'agisse d'une autobiographie, de memoires familiales, d'un journal intime, d'un carnet de voyage ou de l'histoire d'une naissance ou d'une rencontre - presente de nombreux avantages documentes. Qu'il s'agisse de sante mentale, de lien social ou de preservation du patrimoine culturel.",
-    seoTitle: 'Nous sommes une startup a impact | Life Story AI',
+      "Écrire son histoire – qu'il s'agisse d'une autobiographie, de mémoires familiales, d'un journal intime, d'un carnet de voyage ou de l'histoire d'une naissance ou d'une rencontre – présente de nombreux avantages documentés, qu'il s'agisse de santé mentale, de lien social ou de préservation du patrimoine culturel.",
+    seoTitle: 'Nous sommes une startup à impact | Life Story AI',
     seoDescription:
-      'Decouvrez comment Life Story AI soutient la sante mentale, le dialogue intergenerationnel, le lien social et le patrimoine culturel grace aux recits de vie.',
-    heroTitle: 'Nous sommes une startup a impact',
+      'Découvrez comment Life Story AI soutient la santé mentale, le dialogue intergénérationnel, le lien social et le patrimoine culturel grâce aux récits de vie.',
+    heroTitle: 'Nous sommes une startup à impact',
     introHtml:
-      "Ecrire son histoire - qu'il s'agisse d'une autobiographie, de memoires familiales, d'un journal intime, d'un carnet de voyage ou de l'histoire d'une naissance ou d'une rencontre - presente de nombreux avantages documentes. Qu'il s'agisse de sante mentale, de lien social ou de preservation du patrimoine culturel.",
+      "Écrire son histoire – qu'il s'agisse d'une autobiographie, de mémoires familiales, d'un journal intime, d'un carnet de voyage ou de l'histoire d'une naissance ou d'une rencontre – présente de nombreux avantages documentés, qu'il s'agisse de santé mentale, de lien social ou de préservation du patrimoine culturel.",
     benefits: [
       {
-        title: 'Bien-etre psychologique',
+        title: 'Bien-être psychologique',
         description:
-          "plusieurs etudes montrent que l'ecriture expressive (recits de vie, journaux intimes, etc.) a des effets tangibles sur la sante mentale.",
+          "Plusieurs études montrent que l'écriture expressive (récits de vie, journaux intimes, etc.) a des effets tangibles sur la santé mentale.",
         image: 'impactPsychologicalWellBeing',
-        alt: 'Illustration representant le bien-etre psychologique',
+        alt: 'Illustration représentant le bien-être psychologique',
       },
       {
-        title: 'Comprehension intergenerationnelle',
+        title: 'Compréhension intergénérationnelle',
         description:
-          "L'ecriture et la transmission des recits de vie jouent un role cle dans le dialogue intergenerationnel, le renforcement de la solidarite intergenerationnelle et la promotion de l'egalite entre les hommes et les femmes.",
+          "L'écriture et la transmission des récits de vie jouent un rôle clé dans le dialogue intergénérationnel, le renforcement de la solidarité intergénérationnelle et la promotion de l'égalité entre les hommes et les femmes.",
         image: 'impactIntergenerationalUnderstanding',
-        alt: 'Illustration representant la comprehension intergenerationnelle',
+        alt: 'Illustration représentant la compréhension intergénérationnelle',
       },
       {
         title: 'Lien social',
         description:
-          "le fait de partager des histoires personnelles avec d'autres (famille, amis ou groupes) cree un terrain d'entente et une histoire commune avec les personnes les plus proches.",
+          "Le fait de partager des histoires personnelles avec d'autres (famille, amis ou groupes) crée un terrain d'entente et une histoire commune avec les personnes les plus proches.",
         image: 'impactSocialConnection',
-        alt: 'Illustration representant le lien social',
+        alt: 'Illustration représentant le lien social',
       },
       {
-        title: 'Preservation du patrimoine culturel',
+        title: 'Préservation du patrimoine culturel',
         description:
-          "L'ecriture de recits de vie contribue a la memoire collective et a la preservation du patrimoine culturel immateriel.",
+          "L'écriture de récits de vie contribue à la mémoire collective et à la préservation du patrimoine culturel immatériel.",
         image: 'impactCulturalHeritage',
-        alt: 'Illustration representant la preservation du patrimoine culturel',
+        alt: 'Illustration représentant la préservation du patrimoine culturel',
       },
     ],
     bodyHtml: `
-      <p>Les Objectifs de Developpement Durable (ODD) des Nations Unies constituent un plan d'action mondial pour un avenir plus juste et durable.</p>
-      <p>Chez Life Story AI, nous sommes fiers que notre mission principale s'aligne directement avec les cibles specifiques de plusieurs de ces objectifs, transformant chaque histoire personnelle en une contribution au progres collectif.</p>
+      <p>Les Objectifs de développement durable (ODD) des Nations unies constituent un plan d'action mondial pour un avenir plus juste et durable.</p>
+      <p>Chez Life Story AI, nous sommes fiers que notre mission principale s'aligne directement avec les cibles spécifiques de plusieurs de ces objectifs, transformant chaque histoire personnelle en une contribution au progrès collectif.</p>
       <p>Voici comment nous nous inscrivons dans ce cadre mondial :</p>
-      <h3>ODD 3 : Bonne sante et bien-etre</h3>
-      <p>La cible 3.4 vise a "d'ici a 2030, reduire d'un tiers, par la prevention et le traitement, le taux de mortalite prematuree due a des maladies non transmissibles et promouvoir la sante mentale et le bien-etre".<br>Notre contribution : En proposant un outil d'ecriture expressive, Life Story AI participe activement a la promotion de la sante mentale et du bien-etre. Documenter son parcours de vie est une methode reconnue pour ameliorer la sante emotionnelle, clarifier ses pensees et attenuer les effets du stress et de l'isolement.</p>
-      <h3>ODD 11 : Villes et communautes durables</h3>
-      <p>La cible 11.4 est tres explicite : "Renforcer les efforts de protection et de sauvegarde du patrimoine culturel et naturel mondial".<br>Notre contribution : Nous contribuons directement a cet objectif en offrant un moyen moderne et accessible pour preserver le patrimoine culturel immateriel que representent les recits de vie. Chaque histoire enregistree est une facette de la memoire collective qui est ainsi sauvegardee et protegee pour les generations futures.</p>
-      <h3>ODD 10 : Inegalites reduites</h3>
-      <p>La cible 10.2 a pour but, "d'ici a 2030, d'autonomiser toutes les personnes et de promouvoir leur integration sociale, economique et politique, independamment de leur age, de leur sexe, de leur handicap, de leur race, de leur ethnie, de leurs origines, de leur religion ou de leur statut economique ou autre".<br>Notre contribution : Notre plateforme donne une voix a chacun, notamment aux aines dont les histoires sont une source de sagesse inestimable. En facilitant le dialogue intergenerationnel et le partage d'experiences, nous luttons contre l'isolement et oeuvrons pour une societe plus inclusive ou chaque individu, quel que soit son age, est valorise.</p>
-      <h3>ODD 4 : Education de qualite</h3>
-      <p>La cible 4.7 vise a s'assurer que tous les eleves acquierent les connaissances et competences necessaires pour promouvoir le developpement durable, notamment par "la promotion d'une culture de paix et de non-violence, de la citoyennete mondiale et de l'appreciation de la diversite culturelle et de la contribution de la culture au developpement durable".<br>Notre contribution : Les recits de vie generes avec notre IA deviennent des ressources educatives uniques. Ils offrent des perspectives authentiques sur l'histoire, la culture et les valeurs humaines, favorisant une meilleure comprehension du monde et une appreciation directe de la diversite culturelle.</p>
+      <h3>ODD 3 : Bonne santé et bien-être</h3>
+      <p>La cible 3.4 vise à « d'ici à 2030, réduire d'un tiers, par la prévention et le traitement, le taux de mortalité prématurée due à des maladies non transmissibles et promouvoir la santé mentale et le bien-être ».<br>Notre contribution : en proposant un outil d'écriture expressive, Life Story AI participe activement à la promotion de la santé mentale et du bien-être. Documenter son parcours de vie est une méthode reconnue pour améliorer la santé émotionnelle, clarifier ses pensées et atténuer les effets du stress et de l'isolement.</p>
+      <h3>ODD 11 : Villes et communautés durables</h3>
+      <p>La cible 11.4 est très explicite : « Renforcer les efforts de protection et de sauvegarde du patrimoine culturel et naturel mondial ».<br>Notre contribution : nous contribuons directement à cet objectif en offrant un moyen moderne et accessible de préserver le patrimoine culturel immatériel que représentent les récits de vie. Chaque histoire enregistrée est une facette de la mémoire collective qui est ainsi sauvegardée et protégée pour les générations futures.</p>
+      <h3>ODD 10 : Inégalités réduites</h3>
+      <p>La cible 10.2 a pour but, « d'ici à 2030, d'autonomiser toutes les personnes et de favoriser leur intégration sociale, économique et politique, indépendamment de leur âge, de leur sexe, de leur handicap, de leur race, de leur appartenance ethnique, de leurs origines, de leur religion ou de leur statut économique ou autre ».<br>Notre contribution : notre plateforme donne une voix à chacun, notamment aux aînés dont les histoires sont une source de sagesse inestimable. En facilitant le dialogue intergénérationnel et le partage d'expériences, nous luttons contre l'isolement et œuvrons pour une société plus inclusive où chaque individu, quel que soit son âge, est valorisé.</p>
+      <h3>ODD 4 : Éducation de qualité</h3>
+      <p>La cible 4.7 vise à faire en sorte que tous les élèves acquièrent les connaissances et compétences nécessaires pour promouvoir le développement durable, notamment par « la promotion d'une culture de paix et de non-violence, de la citoyenneté mondiale et de l'appréciation de la diversité culturelle et de la contribution de la culture au développement durable ».<br>Notre contribution : les récits de vie créés avec notre IA deviennent des ressources éducatives uniques. Ils offrent des perspectives authentiques sur l'histoire, la culture et les valeurs humaines, favorisant une meilleure compréhension du monde et une appréciation directe de la diversité culturelle.</p>
     `,
     cta: {
-      title: 'Nous sommes une startup qui vise un impact social et sanitaire positif par le biais de la narration',
-      subtitle: "Les avantages de l'ecriture d'histoires de vie",
+      title: 'Nous sommes une startup qui vise un impact social et sanitaire positif par le récit',
+      subtitle: "Les bienfaits de l'écriture de récits de vie",
       label: "Lire l'article complet sur notre blog",
       href: '/fr/blog/benefits-of-writing-life-stories',
     },
@@ -130,5 +129,5 @@ const impactContent: Record<Locale, ImpactPageContent> = {
 };
 
 export function getImpactPageContent(locale: Locale) {
-  return normalizeCopy(impactContent[locale]);
+  return impactContent[locale];
 }

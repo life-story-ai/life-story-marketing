@@ -1,0 +1,61 @@
+---
+/**
+ * Press kit. The URL existed on the previous site (logos, book pictures,
+ * videos, contact) and is still linked from outside, so it gets a real page.
+ */
+import { Image } from 'astro:assets';
+import StaticPageLayout from '../layouts/StaticPageLayout.astro';
+import { imageManifest } from '../content/images';
+import { footerSocials } from '../content/site.shared';
+
+const assets = [
+  { image: imageManifest.logo, label: 'Logo (PNG)' },
+  { image: imageManifest.heroFamilyBook, label: 'Printed books' },
+  { image: imageManifest.exampleGift, label: 'Books at a family dinner' },
+  { image: imageManifest.exampleAutobiography, label: 'Printed autobiography' },
+  { image: imageManifest.ogCover, label: 'Cover image' },
+];
+const youtube = footerSocials.find((social) => social.platform === 'youtube');
+---
+
+<StaticPageLayout
+  locale="en"
+  title="Press kit"
+  description="Logos, pictures and contact details for journalists writing about Life Story AI."
+  seoTitle="Press kit – Life Story AI"
+  seoDescription="Logos, book pictures and contact details for journalists writing about Life Story AI, the AI biographer that turns answers into a printed book."
+  path="/press-kit"
+  heroTitle="Press kit"
+  heroSubtitle="Logos, pictures and contact details for articles about Life Story AI."
+>
+  <section class="section section--titles section--center dark static-page__section">
+    <div class="wr">
+      <div class="static-page__prose">
+        <h2>About Life Story AI</h2>
+        <p>
+          Life Story AI is a guided biography service made in France. A person answers one question a week, by voice or text; Lisa, an AI
+          biographer, turns the answers into chapters, and the story becomes a printed book. It is often given as a gift to a parent or
+          grandparent.
+        </p>
+        <h2>Pictures</h2>
+        <p>Click a picture to open the full-size file.</p>
+      </div>
+      <ul class="press-kit__grid">
+        {assets.map(({ image, label }) => (
+          <li>
+            <a href={image.src} target="_blank" rel="noopener">
+              <Image src={image} alt={label} width={320} />
+            </a>
+            <span>{label}</span>
+          </li>
+        ))}
+      </ul>
+      <div class="static-page__prose">
+        <h2>Videos</h2>
+        <p>{youtube && <a href={youtube.href} target="_blank" rel="noopener noreferrer">Life Story AI on YouTube</a>}</p>
+        <h2>Contact</h2>
+        <p>Florian Noirbent: <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+</StaticPageLayout>

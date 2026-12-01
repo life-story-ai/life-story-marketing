@@ -70,6 +70,15 @@ function resolveHref(href: string) {
       Menu
     </button>
   </div>
+  <noscript>
+    <!-- Without JavaScript the Menu button cannot open the drawer: show a compact link row instead. -->
+    <style>@media only screen and (max-width: 1139px) { #header .burger { display: none !important; } #header .header__noscriptNav { display: flex; } }</style>
+    <nav class="header__noscriptNav" aria-label={locale === 'fr' ? 'Menu' : 'Menu'}>
+      {content.links.map((link) => <a href={resolveHref(link.href)}>{link.label}</a>)}
+      {content.authCtas.map((cta) => <a href={withSitePath(cta.href)}>{cta.label}</a>)}
+      <a href={alternateLanguageHref} hreflang={locale === 'fr' ? 'en' : 'fr'}>{content.alternateLanguage.label}</a>
+    </nav>
+  </noscript>
   <div class="headerMenu">
     <div id="headerDrawerBackdrop" class="headerMenu__backdrop"></div>
     <div class="headerMenu__wrapper" style="background-color:#ffffff">

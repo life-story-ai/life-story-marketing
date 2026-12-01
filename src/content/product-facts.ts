@@ -4,8 +4,9 @@ export const productFacts = {
   refundDays: 30,
   trustpilot: {
     profileUrl: 'https://www.trustpilot.com/review/life-story.ai',
-    rating: '4.3',
-    reviewCount: 22,
+    // Seen on Trustpilot on 1 December 2026.
+    rating: '4.4',
+    reviewCount: 23,
   },
   plans: {
     starter: {

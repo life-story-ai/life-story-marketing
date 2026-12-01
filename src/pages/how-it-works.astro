@@ -1,13 +1,6 @@
 ---
-import LandingPage from '../components/LandingPage.astro';
-import BaseLayout from '../layouts/BaseLayout.astro';
-import { getLandingPageContent } from '../content/site';
+import { withSitePath } from '../lib/i18n';
 
-const content = getLandingPageContent('en');
-const title = 'How It Works – Life Story AI';
-const description = 'Discover how Life Story AI works: answer questions by voice or text, invite loved ones to contribute, and receive your printed biography book in a few weeks.';
+// Former copy of the home page, which now has a how-it-works section.
+return Astro.redirect(withSitePath('/#how-it-works'), 301);
 ---
-
-<BaseLayout locale="en" title={title} description={description} canonicalPath="/how-it-works">
-  <LandingPage content={content} />
-</BaseLayout>

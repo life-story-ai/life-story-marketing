@@ -2,7 +2,7 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { getBlogPostModifiedDate, getBlogPostPath } from '../lib/blog';
 import { absoluteSiteUrl } from '../lib/i18n';
-import { getCanonicalSitePaths } from '../lib/site-map';
+import { getCanonicalSitePages } from '../lib/site-map';
 
 export const prerender = true;
 
@@ -19,10 +19,7 @@ export const GET: APIRoute = async () => {
   const blogPosts = await getCollection('blog', ({ data }) => !data.draft);
 
   const entries = [
-    ...getCanonicalSitePaths().map((path) => ({
-      path,
-      lastmod: undefined as string | undefined,
-    })),
+    ...getCanonicalSitePages(),
     ...blogPosts.map((post) => ({
       path: getBlogPostPath(post.data.locale, post.data.routeSlug),
       lastmod: getBlogPostModifiedDate(post).toISOString(),

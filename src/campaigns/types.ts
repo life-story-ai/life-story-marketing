@@ -44,6 +44,8 @@ export interface CampaignCopy {
   /** Human-readable offer end date used for {date}, e.g. "25 December". */
   offerEndLabel?: string;
   pages?: Partial<Record<LandingPageKind, LandingPatch>>;
+  /** Sentences appended to FAQ answers (by FAQ id) while the campaign runs. */
+  faqNotes?: Record<string, string>;
 }
 
 export interface CampaignDefinition {
@@ -75,4 +77,5 @@ export interface CampaignView {
   offer?: ActiveOffer;
   pricingNotice?: string;
   pages: Partial<Record<LandingPageKind, LandingPatch>>;
+  faqNotes: Record<string, string>;
 }

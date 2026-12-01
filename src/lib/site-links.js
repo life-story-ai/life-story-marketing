@@ -3,16 +3,38 @@ const configuredSiteUrl = process.env.SITE_URL ?? 'https://life-story.ai/';
 const siteUrl = new URL(configuredSiteUrl);
 const pathPrefix = siteUrl.pathname.replace(/\/$/, '');
 
+/**
+ * The host serves every page at a URL ending in "/" and redirects the other
+ * form, so internal page URLs always end with "/" (before any ?query or
+ * #hash). Paths to files (last segment with an extension) are left alone.
+ */
+export function withTrailingSlash(href) {
+  if (!href || !href.startsWith('/')) {
+    return href;
+  }
+
+  const match = href.match(/^([^?#]*)(.*)$/);
+  const path = match[1];
+  const rest = match[2];
+  const lastSegment = path.slice(path.lastIndexOf('/') + 1);
+
+  if (path.endsWith('/') || lastSegment.includes('.')) {
+    return href;
+  }
+
+  return `${path}/${rest}`;
+}
+
 function withConfiguredSitePath(path) {
-  if (!path.startsWith('/') || !pathPrefix) {
+  if (!path.startsWith('/')) {
     return path;
   }
 
-  if (path === pathPrefix || path.startsWith(`${pathPrefix}/`)) {
-    return path;
+  if (!pathPrefix || path === pathPrefix || path.startsWith(`${pathPrefix}/`)) {
+    return withTrailingSlash(path);
   }
 
-  return path === '/' ? `${pathPrefix}/` : `${pathPrefix}${path}`;
+  return withTrailingSlash(path === '/' ? `${pathPrefix}/` : `${pathPrefix}${path}`);
 }
 
 function localeRoot(locale) {

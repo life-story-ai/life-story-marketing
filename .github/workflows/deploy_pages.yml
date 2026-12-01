@@ -29,6 +29,8 @@ jobs:
         uses: actions/checkout@v5
         with:
           lfs: true
+          # Full history: the sitemap dates each page with its last content commit.
+          fetch-depth: 0
 
       - name: Install, build, and upload site
         uses: withastro/action@v5

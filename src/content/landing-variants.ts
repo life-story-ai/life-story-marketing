@@ -1,6 +1,7 @@
 import type { GalleryCard, LandingPageContent, LandingVariantKey, LinkItem, Locale } from './types';
 import { planPrice, productFacts } from './product-facts';
-import { normalizeCopy } from '../lib/text';
+import { landingVariantPaths } from './landing-paths';
+import { localePath } from '../lib/i18n';
 import { isCheckoutHref, registrationHref, withQueryParam } from '../lib/app-links';
 
 type LandingVariantFactory = (base: LandingPageContent) => LandingPageContent;
@@ -47,8 +48,8 @@ const chrome = {
     seeAlsoTitle: 'Voir aussi',
     variantLinks: {
       gift: { label: 'Offrir une biographie', href: '/fr-cadeau-biographie' },
-      autobiography: { label: 'Mon autobiographie', href: '/autobiographie' },
-      motherBiography: { label: 'Biographie mère', href: '/fr-biographie-mere' },
+      autobiography: { label: 'Écrire son autobiographie', href: '/autobiographie' },
+      motherBiography: { label: 'Biographie de sa mère', href: '/fr-biographie-mere' },
       grandmotherBiography: { label: 'Biographie grand-mère', href: '/fr/blog/write-your-grandmothers-biography' },
     } as Partial<Record<LandingVariantKey, LinkItem>>,
     impact: { label: 'Impact', href: '/fr/impact' },
@@ -133,8 +134,6 @@ interface VariantDefinition {
   current: LandingVariantKey;
   nav: LinkItem[];
   buyCta?: LandingPageContent['nav']['buyCta'];
-  /** The same page in the other language, used by the language links. */
-  alternatePath?: string;
   /** Checkout links of the pricing plans are gift purchases on gift pages. */
   giftPlans?: boolean;
   overrides: VariantOverrides;
@@ -144,7 +143,10 @@ function asGift(href: string) {
   return isCheckoutHref(href) ? withQueryParam(href, 'gift', 'true') : href;
 }
 
-function mergeBase(base: LandingPageContent, { current, nav, buyCta, alternatePath, giftPlans, overrides }: VariantDefinition) {
+function mergeBase(base: LandingPageContent, { current, nav, buyCta, giftPlans, overrides }: VariantDefinition) {
+  // Language links go to the translated variant when there is one, else to the other home page.
+  const otherLocale: Locale = base.locale === 'fr' ? 'en' : 'fr';
+  const alternatePath = landingVariantPaths[current][otherLocale] ?? localePath(otherLocale);
   const truth = withProductTruth(base);
   const pricing = giftPlans
     ? { ...truth.pricing, plans: truth.pricing.plans.map((plan) => ({ ...plan, cta: { ...plan.cta, href: asGift(plan.cta.href) } })) }
@@ -152,14 +154,14 @@ function mergeBase(base: LandingPageContent, { current, nav, buyCta, alternatePa
   const navigation = variantNav(base, nav, buyCta);
   const footer = footerWithVariantLinks(base, current);
 
-  return normalizeCopy({
+  return {
     ...base,
     ...truth,
     pricing,
     ...overrides,
-    nav: alternatePath ? { ...navigation, alternateLanguage: { ...navigation.alternateLanguage, href: alternatePath } } : navigation,
-    footer: alternatePath ? { ...footer, alternateLanguage: { ...footer.alternateLanguage, href: alternatePath } } : footer,
-  });
+    nav: { ...navigation, alternateLanguage: { ...navigation.alternateLanguage, href: alternatePath } },
+    footer: { ...footer, alternateLanguage: { ...footer.alternateLanguage, href: alternatePath } },
+  };
 }
 
 function card(title: string, description: string, image: GalleryCard['image'], alt: string): GalleryCard {
@@ -183,13 +185,12 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
           { label: 'Pricing', href: '#new-pricing' },
         ],
         buyCta: { label: `Give Life Story – ${en.price}`, href: en.gift, primary: true },
-        alternatePath: '/fr-cadeau-biographie',
         giftPlans: true,
         overrides: {
           meta: {
-            title: 'Gift a Biography Book - Unique and Personal Gift Idea - Life Story AI',
+            title: 'Gift a Biography Book for Parents – Life Story AI',
             description:
-              `Give a printed biography book that helps a parent or grandparent preserve their stories. Includes a printable gift card, unlimited photos, and up to ${maxPages} printed pages.`,
+              `Give a parent their own AI biographer and a printed book of their life. Printable gift card by email right after checkout, up to ${maxPages} pages.`,
           },
           hero: {
             titleHtml: "Gift a biography book they will <span class='highlight'>keep forever</span>",
@@ -261,13 +262,12 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
           { label: 'Prix', href: '#new-pricing' },
         ],
         buyCta: { label: `Offrir Life Story – ${fr.price}`, href: fr.gift, primary: true },
-        alternatePath: '/gift',
         giftPlans: true,
         overrides: {
           meta: {
-            title: 'Offrir une biographie – Idée cadeau originale – Life Story AI',
+            title: 'Offrir une biographie : idée cadeau – Life Story AI',
             description:
-              'Offrez un cadeau unique : un livre biographique imprimé. Parfait pour un parent, un grand-parent ou toute personne avec une histoire à raconter. Carte cadeau imprimable incluse.',
+              `Offrez à un parent sa biographe IA et le livre imprimé de sa vie. Carte cadeau à imprimer reçue par e-mail dès le paiement, jusqu'à ${maxPages} pages.`,
           },
           hero: {
             titleHtml: "Offrez une biographie qu'il <span class='highlight'>gardera toute sa vie</span>",
@@ -342,7 +342,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
         ],
         overrides: {
           meta: {
-            title: 'Write Your Autobiography with AI - Life Story AI',
+            title: 'Write Your Autobiography with AI – Life Story AI',
             description:
               `Write your autobiography with an AI biographer. Answer by voice or text, add unlimited photos, and receive a printed book of up to ${maxPages} pages.`,
           },
@@ -382,6 +382,56 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
           faq: faqSubset(base, ['what-is', 'own-texts', 'time-to-write', 'question-limit', 'page-limit', 'digital']),
         },
       }),
+    fr: (base) =>
+      mergeBase(base, {
+        current: 'autobiography',
+        nav: [
+          { label: 'Offrir', href: '/fr-cadeau-biographie' },
+          { label: 'Exemples', href: '#examples' },
+          { label: 'Prix', href: '#new-pricing' },
+        ],
+        overrides: {
+          meta: {
+            title: "Écrire son autobiographie avec l'IA – Life Story AI",
+            description:
+              `Écrivez votre autobiographie avec une biographe IA : répondez à l'oral ou par écrit, ajoutez vos photos et recevez un livre imprimé de ${maxPages} pages maximum.`,
+          },
+          hero: {
+            titleHtml: "Écrivez votre autobiographie avec une <span class='highlight'>biographe IA personnelle</span>",
+            description:
+              'Transformez vos souvenirs en une autobiographie soignée, sans jamais faire face à la page blanche. Lisa pose les questions, transcrit votre voix, vous aide à organiser les chapitres et prépare votre livre imprimé.',
+            cta: { label: `Commencer mon livre – ${fr.price}`, href: fr.start, primary: true },
+            secondaryCta: { label: "L'offrir en cadeau", href: fr.gift },
+            info: `Jusqu'à ${maxPages} pages imprimées et des photos sans limite`,
+            image: 'exampleAutobiography',
+            alt: 'Autobiographie imprimée créée avec Life Story AI',
+          },
+          assistantFeatures: {
+            ...base.assistantFeatures,
+            titleHtml: "Du premier souvenir au livre terminé, <span class='highlight'>Lisa vous fait avancer</span>",
+            description:
+              "Répondez à votre rythme, passez les questions qui ne vous parlent pas et ajoutez vos propres chapitres quand l'inspiration vient.",
+            checks: ["Réponses à l'oral ou par écrit", 'Questions sans limite', 'Photos sans limite'],
+          },
+          bookTypes: {
+            title: 'Racontez votre vie à votre façon',
+            description: 'Votre autobiographie peut être chronologique, thématique, introspective, ou un peu de tout cela.',
+            items: [
+              card('Histoire de vie', "Racontez tout le fil de votre vie : l'enfance et les racines familiales, le travail, les voyages, les rencontres et ce que vous en avez appris.", 'bookLifeStory', 'Exemple de livre histoire de vie'),
+              card('Récit libre', 'Écrivez des textes, des souvenirs, des réflexions, des lettres, ou toute histoire qui compte pour vous.', 'bookFreeNarrative', 'Exemple de récit libre'),
+              card('Voyages et grandes étapes', 'Ajoutez des chapitres sur les lieux, les tournants, les photos et les moments qui ont fait de vous qui vous êtes.', 'bookTravelBook', 'Exemple de chapitre de voyage'),
+            ],
+          },
+          finalCta: {
+            title: "Commencez votre autobiographie dès aujourd'hui",
+            description: "Aucune expérience d'écriture nécessaire. Parlez naturellement, modifiez librement et recevez un livre imprimé quand votre histoire est prête.",
+            cta: { label: `Commencer mon livre – ${fr.price}`, href: fr.start, primary: true },
+            secondaryCta: { label: "L'offrir en cadeau", href: fr.gift },
+            info: "Accès à l'application, photos sans limite et un livre imprimé avec l'offre Auteur.",
+          },
+          faq: faqSubset(base, ['what-is', 'own-texts', 'time-to-write', 'question-limit', 'page-limit', 'digital']),
+        },
+      }),
   },
 
   motherBiography: {
@@ -395,7 +445,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
         ],
         overrides: {
           meta: {
-            title: "Write Your Mother's Biography - Preserve Her Life Story - Life Story AI",
+            title: "Write Your Mother's Biography – Life Story AI",
             description:
               `Capture your mother's memories in a printed biography book. Ask thoughtful questions, add unlimited photos, and preserve up to ${maxPages} pages of her story.`,
           },
@@ -439,6 +489,60 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
           faq: faqSubset(base, ['for-someone-else', 'lisa', 'devices', 'participants', 'time-to-write', 'page-limit']),
         },
       }),
+    fr: (base) =>
+      mergeBase(base, {
+        current: 'motherBiography',
+        nav: [
+          { label: 'Offrir', href: '/fr-cadeau-biographie' },
+          { label: 'Exemples', href: '#examples' },
+          { label: 'Prix', href: '#new-pricing' },
+        ],
+        overrides: {
+          meta: {
+            title: 'Écrire la biographie de sa mère – Life Story AI',
+            description:
+              `Préservez les souvenirs de votre mère dans un livre imprimé : des questions bienveillantes, des photos sans limite et jusqu'à ${maxPages} pages de son histoire.`,
+          },
+          hero: {
+            titleHtml: "Préservez l'histoire de votre mère dans un <span class='highlight'>beau livre biographique</span>",
+            description:
+              "Life Story AI aide votre mère à raconter les souvenirs qu'elle seule connaît : son enfance, sa famille, son métier, ses amours, ses traditions, et tous ces petits détails que chacun veut garder.",
+            cta: { label: `Offrir à maman – ${fr.price}`, href: fr.gift, primary: true },
+            secondaryCta: { label: "Je l'écris avec elle", href: fr.start },
+            info: "Idéal pour un anniversaire, la fête des mères ou un cadeau de famille",
+            image: 'heroFamilyBook',
+            alt: 'Livre biographique de souvenirs',
+          },
+          roles: {
+            ...base.roles,
+            titleHtml: "Une biographie de votre mère <span class='highlight'>facile à raconter</span>",
+            description:
+              "Vous pouvez l'interviewer vous-même, inviter vos frères et sœurs à participer, ou laisser Lisa la guider à son rythme.",
+            items: [
+              card('Votre mère', "Elle répond à l'oral ou par écrit, et Lisa pose des questions de relance bienveillantes quand un souvenir se réveille.", 'roleMainAuthor', 'Illustration de la mère, autrice du livre'),
+              card('Vous, en interviewer', "Asseyez-vous avec elle, choisissez les questions, enregistrez ses réponses et transformez vos conversations en chapitres.", 'roleInterviewer', 'Illustration interviewer'),
+              card('Frères, sœurs et famille', 'Invitez vos proches à ajouter des photos, des questions, des dates oubliées et leurs propres souvenirs autour de son histoire.', 'roleCoauthor', 'Illustration co-auteurs de la famille'),
+            ],
+          },
+          bookTypes: {
+            title: 'Une biographie construite autour de sa vie',
+            description: 'Concentrez le livre sur les chapitres que votre famille tient le plus à garder.',
+            items: [
+              card('Enfance et racines familiales', "Où elle a grandi, l'atmosphère de la maison, les personnes qui l'ont marquée.", 'bookBirthBook', "Exemple de livre de souvenirs d'enfance"),
+              card('Amour, travail et maternité', 'Les histoires derrière ses choix, ses épreuves, ses joies et la vie de famille au quotidien.', 'bookLifeStory', 'Exemple de biographie de mère'),
+              card('Histoire familiale', "Reliez ses souvenirs aux photos, aux lieux, aux recettes, aux traditions et à l'histoire de toute la famille.", 'bookFamilyHistory', "Exemple de livre d'histoire familiale"),
+            ],
+          },
+          finalCta: {
+            title: 'Donnez aux souvenirs de votre mère une place durable',
+            description: `Créez une biographie imprimée avec des photos sans limite et jusqu'à ${maxPages} pages d'histoires à relire en famille.`,
+            cta: { label: `Offrir à maman – ${fr.price}`, href: fr.gift, primary: true },
+            secondaryCta: { label: "Je l'écris avec elle", href: fr.start },
+            info: "Vous pouvez l'aider à écrire, l'interviewer, ou laisser Lisa la guider directement.",
+          },
+          faq: faqSubset(base, ['for-someone-else', 'lisa', 'devices', 'participants', 'time-to-write', 'page-limit']),
+        },
+      }),
   },
 
   grandmotherBiography: {
@@ -452,7 +556,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
         ],
         overrides: {
           meta: {
-            title: "Write Your Grandmother's Biography - Preserve Her Memories - Life Story AI",
+            title: "Write Your Grandmother's Biography – Life Story AI",
             description:
               `Preserve your grandmother's memories in a printed biography book with unlimited photos, thoughtful AI questions, and up to ${maxPages} printed pages.`,
           },
@@ -509,7 +613,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
         ],
         overrides: {
           meta: {
-            title: 'Create a Childhood Memory Book - Life Story AI',
+            title: 'Create a Childhood Memory Book – Life Story AI',
             description:
               `Capture your child's early years in a printed childhood book with milestones, family stories, unlimited photos, and up to ${maxPages} printed pages.`,
           },

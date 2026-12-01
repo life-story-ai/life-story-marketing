@@ -1,40 +1,68 @@
 (function () {
-  const params = new URLSearchParams(window.location.search);
-  if (!params.has('utm_source')) {
-    let utmSource = 'Direct';
-    if (document.referrer) {
-      try {
-        utmSource = new URL(document.referrer).hostname;
-      } catch {
-      }
-    } else if (params.has('ref')) {
-      utmSource = params.get('ref') || utmSource;
+  // Passes the visit's source on to checkout links on app.life-story.ai, so
+  // the app can attribute the sale. The address bar is never touched:
+  // rewriting it with an invented utm_source made analytics report these
+  // visits as "Unassigned".
+  //
+  // - Real campaign parameters and click ids in the landing URL win, and
+  //   replace any earlier attribution of the visit.
+  // - Otherwise, on the first page of the visit, the source is the referrer's
+  //   host ("Direct" without a referrer, or when it is our own site), sent to
+  //   the app as utm_source.
+  // Kept in sessionStorage so later pages of the same visit keep it.
+  var KEYS = ['gclid', 'ttclid', 'fbclid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+  var STORAGE_KEY = 'life-story:attribution';
+  var params = new URLSearchParams(window.location.search);
+
+  function read() {
+    try {
+      return JSON.parse(window.sessionStorage.getItem(STORAGE_KEY) || 'null');
+    } catch (error) {
+      return null;
     }
-    params.set('utm_source', encodeURIComponent(utmSource));
-    const newUrl = `${window.location.pathname}?${params.toString()}${window.location.hash}`;
-    window.history.replaceState({}, document.title, newUrl);
   }
 
-  const propagatedParams = ['gclid', 'ttclid', 'fbclid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
-  const values = {};
-  propagatedParams.forEach((key) => {
-    const value = params.get(key);
-    if (value) values[key] = value;
+  function save(values) {
+    try {
+      window.sessionStorage.setItem(STORAGE_KEY, JSON.stringify(values));
+    } catch (error) {}
+  }
+
+  function referrerSource() {
+    if (!document.referrer) return 'Direct';
+    try {
+      var host = new URL(document.referrer).hostname;
+      return host === 'life-story.ai' || /\.life-story\.ai$/.test(host) ? 'Direct' : host;
+    } catch (error) {
+      return 'Direct';
+    }
+  }
+
+  var fromUrl = {};
+  KEYS.forEach(function (key) {
+    var value = params.get(key);
+    if (value) fromUrl[key] = value;
   });
 
-  if (!Object.keys(values).length) {
-    return;
+  var values = read();
+  if (Object.keys(fromUrl).length) {
+    values = fromUrl;
+    save(values);
+  } else if (!values) {
+    values = { utm_source: referrerSource() };
+    save(values);
   }
 
-  document.querySelectorAll('a[href]').forEach((link) => {
-    const href = link.getAttribute('href');
-    if (!href || href.startsWith('#')) return;
+  document.querySelectorAll('a[href]').forEach(function (link) {
+    var href = link.getAttribute('href');
+    if (!href || href.charAt(0) === '#') return;
     try {
-      const url = new URL(href, window.location.origin);
+      var url = new URL(href, window.location.origin);
       if (url.hostname !== 'app.life-story.ai') return;
-      Object.entries(values).forEach(([key, value]) => url.searchParams.set(key, value));
-      link.setAttribute('href', url.origin === window.location.origin ? `${url.pathname}${url.search}${url.hash}` : url.toString());
-    } catch {
-    }
+      Object.keys(values).forEach(function (key) {
+        url.searchParams.set(key, values[key]);
+      });
+      link.setAttribute('href', url.toString());
+    } catch (error) {}
   });
 })();

@@ -1,6 +1,5 @@
 ---
 import { imageManifest } from '../content/images';
-import { productFacts } from '../content/product-facts';
 import type { AlternateLink, Locale } from '../content/types';
 import { absoluteSiteUrl, localePath, withSitePath } from '../lib/i18n';
 import { getCampaignDocumentAttributes } from '../campaigns';
@@ -27,6 +26,8 @@ interface Props {
   ogImageHeight?: number;
   ogType?: 'website' | 'article';
   structuredData?: Record<string, unknown> | Array<Record<string, unknown>>;
+  /** Error pages: noindex, no canonical and no alternates. */
+  noindex?: boolean;
 }
 
 const {
@@ -39,6 +40,7 @@ const {
   ogImageWidth = 1200,
   ogImageHeight = 630,
   ogType = 'website',
+  noindex = false,
   structuredData,
 } = Astro.props;
 const canonical = absoluteSiteUrl(canonicalPath ?? localePath(locale));
@@ -58,20 +60,10 @@ const resolvedAlternateLinks =
   ];
 // Campaign theme (data-campaign-theme + CSS custom properties) and end dates for the date guard.
 const campaignAttributes = getCampaignDocumentAttributes(locale);
-const structuredDataItems = [
-  {
-    '@context': 'https://schema.org',
-    '@type': 'WebApplication',
-    name: 'Life Story AI',
-    applicationCategory: 'MultimediaApplication',
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: productFacts.trustpilot.rating,
-      ratingCount: String(productFacts.trustpilot.reviewCount),
-    },
-  },
-  ...(structuredData ? (Array.isArray(structuredData) ? structuredData : [structuredData]) : []),
-];
+// Page-specific structured data only: the former site-wide WebApplication block carried a
+// Trustpilot rating that is not shown on the page, which Google's review rules forbid.
+const structuredDataItems = structuredData ? (Array.isArray(structuredData) ? structuredData : [structuredData]) : [];
+const ogLocale = locale === 'fr' ? 'fr_FR' : 'en_US';
 ---
 
 <!doctype html>
@@ -86,6 +78,8 @@ const structuredDataItems = [
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content="Life Story AI" />
+    <meta property="og:locale" content={ogLocale} />
     <meta property="og:url" content={canonical} />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
@@ -95,10 +89,8 @@ const structuredDataItems = [
     <meta property="og:image:height" content={String(ogImageHeight)} />
     <meta name="twitter:image" content={resolvedOgImage} />
     <link rel="icon" href={withSitePath(imageManifest.favicon.src)} />
-    <link rel="canonical" href={canonical} />
-    {resolvedAlternateLinks.map((link) => (
-      <link rel="alternate" hreflang={link.hreflang} href={link.href} />
-    ))}
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    {!noindex && resolvedAlternateLinks.map((link) => <link rel="alternate" hreflang={link.hreflang} href={link.href} />)}
     <link rel="preload" href={montserratLatinUrl} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={rubikLatinUrl} as="font" type="font/woff2" crossorigin />
     <script is:inline data-cs-category="performance" set:html={gtmSnippet}></script>

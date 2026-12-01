@@ -45,6 +45,8 @@ export default defineConfig({
   build: {
     inlineStylesheets: 'always',
   },
+  // The host serves pages at URLs ending in "/"; links and canonicals use that form too.
+  trailingSlash: 'always',
   markdown: {
     rehypePlugins: [rehypeNormalizeLegacyLinks],
   },
