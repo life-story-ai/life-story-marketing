@@ -77,7 +77,7 @@ It suits a parent who likes to tell stories and who is comfortable with email on
 
 **Right after payment.** Two things arrive in your inbox: a confirmation with an activation code, and a gift card as a PDF with the recipient's name and your message on it. The confirmation page also shows the code and a button to download the card, so you do not have to wait for the email.
 
-**Before you wrap it.** Print the card on ordinary A4 or letter paper. It has a line for the activation code: if the line is empty on your printout, copy the code from your confirmation email onto it. Put the card in an envelope, or wrap it with something small that fits the idea, such as an old family photo or a pen.
+**Before you wrap it.** Print the card on ordinary A4 or letter paper. It has a blank line for the activation code: write in the code from your confirmation email (it is also shown on the confirmation page). Put the card in an envelope, or wrap it with something small that fits the idea, such as an old family photo or a pen.
 
 **On Christmas Day.** They open a card, not a book. The book does not exist yet, because their stories are not written yet. That is worth saying out loud when they open it: "This is the start. The book comes when you have told it."
 

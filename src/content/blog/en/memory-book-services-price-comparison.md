@@ -29,7 +29,7 @@ This page puts nine services side by side. We publish one of them, Life Story AI
 | --- | --- | --- | --- | --- |
 | Life Story AI | $99 | Full-color A5 paperback, up to 250 pages | $39 | Unchanged in 2026 |
 | Storyworth | $99 (Color) | Hardcover, up to 300 color pages; 180 more pages for $20 | $79 | Oct 19 and Nov 10 |
-| Remento | $99 | 8×10 hardcover; 200 pages included, up to 380 for $30 more | $69 | Oct 29; pricing guide Dec 1 |
+| Remento | $99 | 8×10 hardcover; its pricing guide says 200 pages included and up to 380 for $30 more (the homepage says "up to 380 pages") | $69 | Oct 29; pricing guide Dec 1 |
 | StoryKeeper | $99 | Two A5 color hardcover copies, up to 500 pages | Not published | Oct 10 |
 | MyStories | $99 (Premium) | 6×9 color hardcover | $59 | Help article dated Oct 6 |
 | Meminto | $99 (Essential) | 5.8 × 8.3 hardcover, up to 100 pages and 100 photos | $49 to $69 by length | Nov 20; copies Dec 1 |
@@ -70,7 +70,7 @@ Memowrite is the one to read carefully. Its headline $94 buys three months; if t
 | Life Story AI | In the app, by voice or typing; an AI biographer asks follow-ups and drafts chapters | No, voice becomes text | No, printable gift card by email |
 | Storyworth | Email reply, website, or phone calls, "even a landline" | A QR code on the last page opens the stories and recordings | Yes |
 | Remento | Each answer starts as an audio or video recording; the written version can then be edited and extended | QR code in each chapter | Yes |
-| StoryKeeper | Writing, dictation, audio, video, automated phone calls | QR codes to the recordings | Not stated in October |
+| StoryKeeper | Writing, dictation, audio, video, automated phone calls | QR codes to the recordings | Yes (French page, Oct 11) |
 | MyStories | Email reply, website, recordings | QR codes (Premium); $39 audiobook | Yes |
 | Meminto | Text, voice, video; phone as a $35.90 add-on | QR codes to audio and video | E-card |
 | Kindred Tales | Email reply or editor; voice with the AI Edition | Its homepage mentions a link on the page that opens a video | Yes |
@@ -100,7 +100,7 @@ List prices, delivered in the United States, using the tables above.
 - **My Life in a Book**: the lowest entry price with a printed hardcover, up to 500 pages.
 - **Memowrite**: up to 500 color pages.
 
-And what Life Story AI does better: an AI biographer, Lisa, that asks follow-up questions and helps turn spoken answers into chapters; several relatives in one book (two on the $99 plan, ten on the $199 plan); the lowest published extra-copy prices (a later reorder adds €9.90 shipping per order); five color books for $199; a $49 digital start; free worldwide shipping of the included books. Its limits are equally plain: a paperback, not a hardcover; 250 pages at most; no audio or QR codes in the book; no phone answering; no gift email on a chosen date; and 4.4 from 23 reviews on Trustpilot (December 1, 2026).
+And what Life Story AI does better: an AI biographer, Lisa, that asks follow-up questions and helps turn spoken answers into chapters; several relatives in one book (two on the $99 plan, ten on the $199 plan); the lowest published price for a color extra copy (a later reorder adds €9.90 shipping per order); five color books for $199; a $49 digital start; free worldwide shipping of the included books. Its limits are equally plain: a paperback, not a hardcover; 250 pages at most; no audio or QR codes in the book; no phone answering; no gift email on a chosen date; and 4.4 from 23 reviews on Trustpilot (December 1, 2026).
 
 ## Reviews, as counted by Trustpilot
 
@@ -136,7 +136,7 @@ Archived by the Internet Archive:
 
 - Storyworth: [pricing, October 19, 2026](https://web.archive.org/web/20261019144614/https://welcome.storyworth.com/storyworth-pricing), [homepage, November 10, 2026](https://web.archive.org/web/20261110053053/https://welcome.storyworth.com/) and [FAQ, November 10, 2026](https://web.archive.org/web/20261110053105/https://welcome.storyworth.com/frequently-asked-questions).
 - Remento: [homepage, October 29, 2026](https://web.archive.org/web/20261029010150/https://www.remento.co/) and [international shipping, September 26, 2026](https://web.archive.org/web/20260926161846/https://help.remento.co/en/articles/8365901-where-does-remento-ship-books-internationally).
-- StoryKeeper: [homepage, September 26, 2026](https://web.archive.org/web/20260926162018/https://storykeeper.com/) and [homepage, October 10, 2026](https://web.archive.org/web/20261010045526/https://storykeeper.com/).
+- StoryKeeper: [French page, October 11, 2026](https://web.archive.org/web/20261011140949/https://storykeeper.com/fr/) (gift email on a chosen date), [homepage, September 26, 2026](https://web.archive.org/web/20260926162018/https://storykeeper.com/) and [homepage, October 10, 2026](https://web.archive.org/web/20261010045526/https://storykeeper.com/).
 - MyStories: [cost article, September 26, 2026](https://web.archive.org/web/20260926161842/https://help.mystories.com/en/articles/12852242-how-much-does-mystories-cost-what-s-included-in-the-membership).
 - Meminto: [homepage, November 20, 2026](https://web.archive.org/web/20261120075421/https://meminto.com/).
 - Kindred Tales: [homepage, July 20, 2026](https://web.archive.org/web/20260720105255/https://kindredtales.net/), which showed the same $90 and $115 prices.

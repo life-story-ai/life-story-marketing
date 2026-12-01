@@ -36,7 +36,7 @@ Cette page met dix services côte à côte, français et internationaux. Nous é
 | My Life in a Book | 79 $ | Relié, 500 pages au plus | 40 $ | 1er décembre |
 | Meminto | 99 € (Essential) | Relié 14,8 × 21 cm, 100 pages et 100 photos au plus | 49 à 69 € selon la longueur | 20 novembre et 1er décembre |
 | Storyworth | 99 $ (Color) | Relié, 300 pages couleur au plus | 79 $ | 19 octobre et 10 novembre |
-| Remento | 99 $ | Relié 20 × 25 cm ; 200 pages comprises, 380 pour 30 $ de plus | 69 $ | 29 octobre et 1er décembre |
+| Remento | 99 $ | Relié 20 × 25 cm ; d'après son guide des prix, 200 pages comprises et jusqu'à 380 pour 30 $ de plus (la page d'accueil indique « jusqu'à 380 pages ») | 69 $ | 29 octobre et 1er décembre |
 
 Les autres formules à connaître :
 
@@ -90,14 +90,14 @@ Aux prix catalogue des tableaux ci-dessus.
 
 - **Entoureo** : un microphone dans le coffret, une impression en France, et plus de 10 000 utilisateurs annoncés.
 - **Mon Livre de Vie** : tout se passe sur WhatsApp, une équipe relit le texte, et la voix reste accessible par QR code.
-- **StoryKeeper** : deux exemplaires reliés pour moins cher, aucune limite de temps, l'enregistrement par téléphone, une garantie de 60 jours.
+- **StoryKeeper** : deux exemplaires reliés pour moins cher, aucune limite de temps, l'enregistrement par téléphone, l'e-mail cadeau à date choisie, une garantie de 60 jours.
 - **MyStories** : un livre relié avec QR codes, un livre audio, l'e-mail cadeau à date choisie, l'appui de MyHeritage.
 - **My Life in a Book** : jusqu'à 500 pages et un e-mail cadeau programmable.
 - **Meminto** : jusqu'à 480 pages, audio et vidéo par QR code, deux ans dans toutes les formules.
 - **Storyworth** : les réponses par téléphone, et de très loin le plus grand nombre d'avis (plus de 65 000 sur Trustpilot au 1er décembre).
 - **Remento** : un service pensé pour la voix, avec un QR code dans chaque chapitre.
 
-Ce que Life Story AI fait mieux : une biographe IA, Lisa, qui pose des questions de relance et aide à transformer les réponses orales en chapitres ; un livre écrit à plusieurs (deux participants à 99 €, dix à 199 €) ; les exemplaires supplémentaires les moins chers parmi les prix publiés (une commande passée plus tard ajoute 9,90 € de livraison) ; cinq livres couleur pour 199 € ; une formule numérique à 49 € ; la livraison gratuite des livres compris, partout dans le monde. Ses limites sont tout aussi claires : un livre broché et non relié ; 250 pages au plus ; ni audio ni QR code dans le livre ; pas de réponse par téléphone ; pas d'e-mail cadeau envoyé à une date choisie ; et 23 avis sur Trustpilot, pour une note de 4,4 (1er décembre 2026).
+Ce que Life Story AI fait mieux : une biographe IA, Lisa, qui pose des questions de relance et aide à transformer les réponses orales en chapitres ; un livre écrit à plusieurs (deux participants à 99 €, dix à 199 €) ; l'exemplaire couleur supplémentaire le moins cher parmi les prix publiés (une commande passée plus tard ajoute 9,90 € de livraison) ; cinq livres couleur pour 199 € ; une formule numérique à 49 € ; la livraison gratuite des livres compris, partout dans le monde. Ses limites sont tout aussi claires : un livre broché et non relié ; 250 pages au plus ; ni audio ni QR code dans le livre ; pas de réponse par téléphone ; pas d'e-mail cadeau envoyé à une date choisie ; et 23 avis sur Trustpilot, pour une note de 4,4 (1er décembre 2026).
 
 ## Promotions relevées le 1er décembre 2026
 

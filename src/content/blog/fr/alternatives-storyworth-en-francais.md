@@ -93,7 +93,7 @@ Remento ne fonctionne qu'en anglais et en espagnol, d'après son centre d'aide. 
 - **La voix dans le livre.** StoryKeeper, MyStories et Mon Livre de Vie impriment des QR codes pour réécouter les enregistrements. Life Story AI transforme la voix en texte et ne garde pas d'audio dans le livre.
 - **Le téléphone et WhatsApp.** StoryKeeper propose un enregistrement par appel téléphonique, Mon Livre de Vie passe par WhatsApp. Avec Life Story AI, on répond dans l'application.
 - **Le prix d'appel.** En octobre, StoryKeeper était à 59 € pour deux exemplaires.
-- **L'e-mail cadeau à date choisie.** MyStories et My Life in a Book l'envoient le jour voulu. Life Story AI vous adresse une carte à imprimer, que vous remettez vous-même.
+- **L'e-mail cadeau à date choisie.** StoryKeeper, MyStories et My Life in a Book l'envoient le jour voulu. Life Story AI vous adresse une carte à imprimer, que vous remettez vous-même.
 - **La relecture humaine.** Mon Livre de Vie annonce une révision du texte par son équipe. Chez Life Story AI, l'aide à l'écriture vient de l'IA et la relecture vous revient.
 - **L'ancienneté.** Entoureo annonce plus de 10 000 utilisateurs ; Life Story AI compte 23 avis sur Trustpilot, pour une note de 4,4 (1er décembre 2026).
 

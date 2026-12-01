@@ -79,7 +79,7 @@ Si vous hésitez avec un carnet à compléter, du type « Raconte-moi ton histoi
 
 **Juste après le paiement.** Vous recevez deux e-mails : une confirmation avec un code d'activation, et une carte cadeau en PDF portant le nom de votre proche et votre message. La page de confirmation affiche elle aussi le code et un bouton pour télécharger la carte : inutile d'attendre l'e-mail.
 
-**Avant de l'emballer.** Imprimez la carte sur une simple feuille A4. Elle comporte une ligne pour le code d'activation : si elle est vide sur votre impression, recopiez-y le code reçu dans l'e-mail de confirmation. Glissez la carte dans une enveloppe, ou emballez-la avec un petit objet qui a du sens, une vieille photo de famille ou un beau stylo.
+**Avant de l'emballer.** Imprimez la carte sur une simple feuille A4. Elle comporte une ligne vierge pour le code d'activation : inscrivez-y le code reçu dans l'e-mail de confirmation (il figure aussi sur la page de confirmation). Glissez la carte dans une enveloppe, ou emballez-la avec un petit objet qui a du sens, une vieille photo de famille ou un beau stylo.
 
 **Le jour de Noël.** Votre proche ouvre une carte, pas un livre. Le livre n'existe pas encore, puisque les souvenirs ne sont pas encore racontés. Autant le dire à voix haute au moment de l'ouverture : « C'est le début. Le livre viendra quand tu l'auras raconté. »
 

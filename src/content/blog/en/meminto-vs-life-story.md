@@ -45,7 +45,7 @@ Meminto facts as of August 29, 2026 (its homepage as archived that day), unless 
 | Time to finish | 6 months, 1 year or 2 years depending on the plan | Up to 2 years; 6 more months for $25.90 |
 | Photos | Unlimited on every plan | 100 on Essential, unlimited on Complete and Premium |
 | Languages | App in English and French; voice transcribed in 7 languages | Site in English, German, Portuguese and Spanish; "Speak in any language" for speech-to-text; questions can be machine-translated into a language picked from a list |
-| Before you commit | 30-day refund | Free nine-question mini book; 30-day money-back guarantee |
+| Before you commit | 30-day refund | Nine-question mini book (August 29 homepage), described as free on the pricing page archived September 26; 30-day money-back guarantee |
 | Gift | Printable gift card by email right after checkout | E-card that can be scheduled, printable gift card, or a gift box (homepage archived August 12) |
 | Kinds of book | Autobiography, biography of a relative, free-form story | Life story, plus childhood, love story, memorial, wedding, travel, family yearbook and blank books |
 
@@ -61,7 +61,7 @@ Meminto facts as of August 29, 2026 (its homepage as archived that day), unless 
 
 **More time on every plan.** Meminto gives up to two years on all three plans. Life Story AI gives one year on the $99 plan and two years on the $199 plan.
 
-**A free test.** Meminto lets you start a nine-question mini book before paying. Life Story AI relies on its 30-day refund instead.
+**A free test.** Meminto lets you start a nine-question mini book before paying ("Begin free", per its pricing page archived September 26). Life Story AI relies on its 30-day refund instead.
 
 ## Where Life Story AI is stronger
 

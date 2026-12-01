@@ -61,7 +61,7 @@ Informations Meminto au 29 août 2026 (page d'accueil archivée ce jour-là), sa
 
 **Plus de temps dans toutes les formules.** Meminto laisse jusqu'à deux ans, quelle que soit la formule. Life Story AI donne un an avec la formule à 99 € et deux ans avec celle à 199 €.
 
-**Un essai sans payer.** Meminto permet de commencer un mini-livre de neuf questions avant d'acheter. Life Story AI s'en remet à son remboursement sous 30 jours.
+**Un essai sans payer.** Meminto permet de commencer gratuitement un mini-livre de neuf questions avant d'acheter, d'après sa page de prix archivée le 26 septembre. Life Story AI s'en remet à son remboursement sous 30 jours.
 
 ## Là où Life Story AI fait mieux
 
