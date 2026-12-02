@@ -80,7 +80,7 @@ const ogLocale = locale === 'fr' ? 'fr_FR' : 'en_US';
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content="Life Story AI" />
     <meta property="og:locale" content={ogLocale} />
-    <meta property="og:url" content={canonical} />
+    {!noindex && <meta property="og:url" content={canonical} />}
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:card" content="summary_large_image" />

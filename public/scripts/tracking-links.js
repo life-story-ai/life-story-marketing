@@ -6,9 +6,11 @@
   //
   // - Real campaign parameters and click ids in the landing URL win, and
   //   replace any earlier attribution of the visit.
-  // - Otherwise, on the first page of the visit, the source is the referrer's
-  //   host ("Direct" without a referrer, or when it is our own site), sent to
-  //   the app as utm_source.
+  // - utm_source, when the URL has none (no parameters at all, or only a
+  //   click id such as gclid): the ?ref= value if any, else the referrer's
+  //   host, else "Direct". A referrer from our own site (e.g. after a
+  //   redirect page, which records the source itself) keeps the source
+  //   already recorded for the visit.
   // Kept in sessionStorage so later pages of the same visit keep it.
   var KEYS = ['gclid', 'ttclid', 'fbclid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
   var STORAGE_KEY = 'life-story:attribution';
@@ -28,14 +30,23 @@
     } catch (error) {}
   }
 
-  function referrerSource() {
-    if (!document.referrer) return 'Direct';
+  function referrerHost() {
     try {
-      var host = new URL(document.referrer).hostname;
-      return host === 'life-story.ai' || /\.life-story\.ai$/.test(host) ? 'Direct' : host;
+      return document.referrer ? new URL(document.referrer).hostname : '';
     } catch (error) {
-      return 'Direct';
+      return '';
     }
+  }
+
+  function isOwnHost(host) {
+    return host === window.location.hostname || host === 'life-story.ai' || /\.life-story\.ai$/.test(host);
+  }
+
+  function fallbackSource(stored) {
+    var host = referrerHost();
+    if (params.get('ref')) return params.get('ref');
+    if (host && isOwnHost(host)) return (stored && stored.utm_source) || 'Direct';
+    return host || 'Direct';
   }
 
   var fromUrl = {};
@@ -44,12 +55,14 @@
     if (value) fromUrl[key] = value;
   });
 
-  var values = read();
-  if (Object.keys(fromUrl).length) {
+  var stored = read();
+  var values = stored;
+  if (Object.keys(fromUrl).length || params.get('ref')) {
     values = fromUrl;
+    if (!values.utm_source) values.utm_source = fallbackSource(stored);
     save(values);
   } else if (!values) {
-    values = { utm_source: referrerSource() };
+    values = { utm_source: fallbackSource(null) };
     save(values);
   }
 

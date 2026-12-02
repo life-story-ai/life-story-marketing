@@ -5,6 +5,7 @@ export type LandingPageKind = 'home' | LandingVariantKey;
 
 export type ImageKey =
   | 'logo'
+  | 'logoLarge'
   | 'favicon'
   | 'ogCover'
   | 'impactPsychologicalWellBeing'
@@ -132,6 +133,8 @@ export interface OfferChipContent {
 export interface PricingRow {
   label: string;
   tooltip?: string;
+  /** Per plan: false hides the tooltip on that plan's phone card (e.g. "Up to 250 pages" under "No printed book"). */
+  tooltipApplies?: boolean[];
   values: string[];
 }
 

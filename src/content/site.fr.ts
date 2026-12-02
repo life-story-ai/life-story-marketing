@@ -423,6 +423,7 @@ export const frContent: LandingPageContent = {
     rows: [
       {
         label: 'Livre imprimé',
+        tooltipApplies: [false, true, true],
         tooltip: `Jusqu'à ${productFacts.printedBookMaxColorPages} pages en couleur`,
         values: [
           '❌ Pas de livre imprimé',
@@ -437,6 +438,7 @@ export const frContent: LandingPageContent = {
       },
       {
         label: 'Livraison',
+        tooltipApplies: [false, true, true],
         tooltip: "Tarif de livraison pour les livres inclus dans l'offre",
         values: ['—', '✈️ Livraison offerte dans le monde entier', '✈️ Livraison offerte dans le monde entier'],
       },

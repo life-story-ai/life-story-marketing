@@ -1,5 +1,5 @@
 ---
-import { withSitePath } from '../../lib/i18n';
-
-return Astro.redirect(withSitePath('/fr/privacy-policy'), 301);
+import RedirectPage from '../../components/RedirectPage.astro';
 ---
+
+<RedirectPage to={'/fr/privacy-policy'} />

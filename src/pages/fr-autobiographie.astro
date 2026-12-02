@@ -1,6 +1,6 @@
 ---
-import { withSitePath } from '../lib/i18n';
-
+import RedirectPage from '../components/RedirectPage.astro';
 // Former copy of the French autobiography page.
-return Astro.redirect(withSitePath('/autobiographie'), 301);
 ---
+
+<RedirectPage to={'/autobiographie'} />

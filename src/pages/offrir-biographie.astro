@@ -1,6 +1,6 @@
 ---
-import { withSitePath } from '../lib/i18n';
-
+import RedirectPage from '../components/RedirectPage.astro';
 // Former copy of /fr-cadeau-biographie.
-return Astro.redirect(withSitePath('/fr-cadeau-biographie'), 301);
 ---
+
+<RedirectPage to={'/fr-cadeau-biographie'} />

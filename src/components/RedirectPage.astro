@@ -1,0 +1,53 @@
+---
+/**
+ * Redirect page for old URLs (replaces Astro.redirect, which only writes a
+ * meta refresh). Before leaving, it runs tracking-links.js so the visit's
+ * source (campaign parameters, ?ref=, or the referrer host) is recorded, and
+ * it forwards the query string, so a visit from Google or an ad is not
+ * recorded as Direct on the target page. Without JavaScript the meta refresh
+ * still sends the visitor on immediately.
+ */
+import { withSitePath } from '../lib/i18n';
+
+interface Props {
+  /** Site path (e.g. '/gift') or absolute URL. */
+  to: string;
+}
+
+const { to } = Astro.props;
+const target = to.startsWith('/') ? withSitePath(to) : to;
+const canonical = new URL(target, Astro.site ?? 'https://life-story.ai/').toString();
+const trackingLinksScriptSrc = withSitePath('/scripts/tracking-links.js');
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting…</title>
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href={canonical} />
+    <script is:inline src={trackingLinksScriptSrc}></script>
+    <script is:inline define:vars={{ target }}>
+      (function () {
+        var url = new URL(target, window.location.href);
+        new URLSearchParams(window.location.search).forEach(function (value, key) {
+          if (!url.searchParams.has(key)) url.searchParams.set(key, value);
+        });
+        if (url.hostname === 'app.life-story.ai') {
+          try {
+            var attribution = JSON.parse(window.sessionStorage.getItem('life-story:attribution') || '{}') || {};
+            Object.keys(attribution).forEach(function (key) {
+              if (!url.searchParams.has(key)) url.searchParams.set(key, attribution[key]);
+            });
+          } catch (error) {}
+        }
+        window.location.replace(url.toString());
+      })();
+    </script>
+    <meta http-equiv="refresh" content={`0;url=${target}`} />
+  </head>
+  <body>
+    <a href={target}>{canonical}</a>
+  </body>
+</html>

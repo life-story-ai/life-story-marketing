@@ -1,6 +1,6 @@
 ---
-import { withSitePath } from '../../../lib/i18n';
-
+import RedirectPage from '../../../components/RedirectPage.astro';
 // Fusionné avec l'article « cadeaux pour maman » le 2026-12-01 ; l'ancienne adresse reste active.
-return Astro.redirect(withSitePath('/fr/blog/unique-gifts-for-moms-from-parents'), 301);
 ---
+
+<RedirectPage to={'/fr/blog/unique-gifts-for-moms-from-parents'} />
