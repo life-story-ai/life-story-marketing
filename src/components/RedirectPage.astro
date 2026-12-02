@@ -17,6 +17,9 @@ interface Props {
 const { to } = Astro.props;
 const target = to.startsWith('/') ? withSitePath(to) : to;
 const canonical = new URL(target, Astro.site ?? 'https://life-story.ai/').toString();
+const faviconIcoHref = withSitePath('/favicon.ico');
+const faviconPngHref = withSitePath('/favicon.png');
+const appleTouchIconHref = withSitePath('/apple-touch-icon.png');
 const trackingLinksScriptSrc = withSitePath('/scripts/tracking-links.js');
 ---
 
@@ -27,6 +30,9 @@ const trackingLinksScriptSrc = withSitePath('/scripts/tracking-links.js');
     <title>Redirecting…</title>
     <meta name="robots" content="noindex" />
     <link rel="canonical" href={canonical} />
+    <link rel="icon" href={faviconIcoHref} sizes="any" />
+    <link rel="icon" type="image/png" href={faviconPngHref} />
+    <link rel="apple-touch-icon" href={appleTouchIconHref} />
     <script is:inline src={trackingLinksScriptSrc}></script>
     <script is:inline define:vars={{ target }}>
       (function () {

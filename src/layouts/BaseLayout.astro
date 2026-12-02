@@ -89,7 +89,9 @@ const ogLocale = locale === 'fr' ? 'fr_FR' : 'en_US';
     <meta property="og:image:height" content={String(ogImageHeight)} />
     <meta name="twitter:image" content={resolvedOgImage} />
     {/* Served from public/ so it never depends on the image pipeline (it shared a hashed file with logo.png). */}
+    <link rel="icon" href={withSitePath('/favicon.ico')} sizes="any" />
     <link rel="icon" type="image/png" href={withSitePath('/favicon.png')} />
+    <link rel="apple-touch-icon" href={withSitePath('/apple-touch-icon.png')} />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     {!noindex && resolvedAlternateLinks.map((link) => <link rel="alternate" hreflang={link.hreflang} href={link.href} />)}
     <link rel="preload" href={montserratLatinUrl} as="font" type="font/woff2" crossorigin />
