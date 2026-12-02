@@ -34,23 +34,67 @@ const view = getCampaignView(locale);
 {view?.offerAnnouncement?.offer && (
   <script is:inline>
     // Copy-to-clipboard for promo codes. The button keeps its space without
-    // JavaScript (no layout shift) but only becomes visible once it can work.
+    // JavaScript (no layout shift) and becomes visible once the script runs.
+    // In webviews or frames where the Clipboard API is refused, the code is
+    // selected and copied with execCommand, or left selected with a hint to
+    // press and hold.
     (function () {
-      var buttons = document.querySelectorAll('[data-copy-code]');
-      if (!navigator.clipboard) return;
-      buttons.forEach(function (button) {
-        var label = button.textContent;
+      function selectCode(button) {
+        var code = button.parentElement.querySelector('.announcement-offer__code');
+        var selection = window.getSelection && window.getSelection();
+        if (!code || !selection) return false;
+        var range = document.createRange();
+        range.selectNodeContents(code);
+        selection.removeAllRanges();
+        selection.addRange(range);
+        return true;
+      }
+
+      function legacyCopy(button) {
+        if (!selectCode(button)) return false;
+        try {
+          return document.execCommand('copy');
+        } catch (error) {
+          return false;
+        }
+      }
+
+      document.querySelectorAll('[data-copy-code]').forEach(function (button) {
+        var label = button.textContent.trim();
+        var status = button.parentElement.querySelector('[data-copy-status]');
+        var timer;
+        // Lock the width so the shorter "Copied" text does not resize the button.
+        button.style.minWidth = button.getBoundingClientRect().width + 'px';
         button.classList.add('is-ready');
+
+        function show(message, copied) {
+          clearTimeout(timer);
+          if (copied) button.textContent = button.getAttribute('data-copied-label');
+          if (status) status.textContent = message;
+          timer = setTimeout(function () {
+            button.textContent = label;
+            if (status) status.textContent = '';
+          }, 2500);
+        }
+
+        function fallback() {
+          if (legacyCopy(button)) {
+            show(button.getAttribute('data-copied-label'), true);
+          } else {
+            selectCode(button);
+            show(button.getAttribute('data-selected-label'), false);
+          }
+        }
+
         button.addEventListener('click', function () {
-          navigator.clipboard.writeText(button.getAttribute('data-copy-code')).then(function () {
-            var status = button.parentElement.querySelector('[data-copy-status]');
-            button.textContent = button.getAttribute('data-copied-label');
-            if (status) status.textContent = button.textContent;
-            setTimeout(function () {
-              button.textContent = label;
-              if (status) status.textContent = '';
-            }, 2000);
-          });
+          var code = button.getAttribute('data-copy-code');
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(code).then(function () {
+              show(button.getAttribute('data-copied-label'), true);
+            }, fallback);
+          } else {
+            fallback();
+          }
         });
       });
     })();

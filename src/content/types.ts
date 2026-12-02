@@ -124,10 +124,21 @@ export interface OfferChipContent {
   code: string;
   /** e.g. "20% off". */
   label: string;
-  /** e.g. "until 25 December". */
-  until: string;
+  /** Shown between code and label, e.g. "·". */
+  separator: string;
+  /** e.g. "until 25 December"; omit when the message already says it. */
+  until?: string;
+  /** Visible button text; the accessible name adds the code ("Copy code XMAS20"). */
   copyLabel: string;
   copiedLabel: string;
+  /** Announced when the browser refuses to copy and the code is selected instead. */
+  selectedLabel: string;
+}
+
+/** Discounted price shown under the main buttons while an offer runs. */
+export interface OfferNote {
+  text: string;
+  until: string;
 }
 
 export interface PricingRow {
@@ -175,6 +186,7 @@ export interface LandingPageContent {
     cta: CtaItem;
     /** Alternative choice shown next to the main button (e.g. gift vs. for me). */
     secondaryCta?: CtaItem;
+    offerNote?: OfferNote;
     /** Short "what happens next" line under the buttons. */
     info: string;
     image: ImageKey;
@@ -253,6 +265,7 @@ export interface LandingPageContent {
     description: string;
     cta: CtaItem;
     secondaryCta?: CtaItem;
+    offerNote?: OfferNote;
     info: string;
   };
   faq: {

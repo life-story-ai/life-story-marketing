@@ -10,6 +10,7 @@
  * Set CAMPAIGN_NOW=2026-12-27T00:00:00Z at build time to preview another date.
  */
 import type { LandingPageContent, LandingPageKind, Locale } from '../content/types';
+import { discountedPlanPrice, planPrice } from '../content/product-facts';
 import { isCheckoutHref, withQueryParam } from '../lib/app-links';
 import { frenchTypography } from '../lib/text';
 import { CAMPAIGNS_ENABLED, campaigns } from './config';
@@ -80,7 +81,13 @@ export function getCampaignView(locale: Locale, at: Date = now): CampaignView | 
   const copy = campaign.copy[locale];
   const offer = resolveOffer(campaign, locale, at);
   const placeholders = offer
-    ? { code: offer.code, percent: String(offer.percentOff), date: copy.offerEndLabel ?? '' }
+    ? {
+        code: offer.code,
+        percent: String(offer.percentOff),
+        date: copy.offerEndLabel ?? '',
+        oldPrice: planPrice('author', locale),
+        newPrice: discountedPlanPrice('author', locale, offer.percentOff),
+      }
     : {};
 
   const view = fillPlaceholders(
@@ -92,6 +99,7 @@ export function getCampaignView(locale: Locale, at: Date = now): CampaignView | 
       offerAnnouncement: offer ? copy.offerAnnouncement : undefined,
       offer,
       pricingNotice: offer ? copy.offerNotice : undefined,
+      offerPriceNote: offer ? copy.offerPriceNote : undefined,
       pages: copy.pages ?? {},
       faqNotes: copy.faqNotes ?? {},
     },
@@ -118,6 +126,18 @@ export function getCampaignDocumentAttributes(locale: Locale, at: Date = now): R
     ...(view.offer ? { 'data-offer-until': view.offer.endsAt } : {}),
     ...(style ? { style } : {}),
   };
+}
+
+/**
+ * Adds `promo=<code>` to a checkout link while an offer runs, picking the
+ * code from the link's own `locale` parameter. For links outside landing
+ * content (blog markdown, blog call to action).
+ */
+export function withActiveOfferPromo(href: string, at: Date = now) {
+  if (!isCheckoutHref(href)) return href;
+  const locale: Locale = new URL(href).searchParams.get('locale') === 'fr' ? 'fr' : 'en';
+  const offer = getCampaignView(locale, at)?.offer;
+  return offer ? withQueryParam(href, 'promo', offer.code) : href;
 }
 
 /** Calls `transform` on every `href` string found in `value`. */
@@ -172,10 +192,14 @@ export function applyCampaign(content: LandingPageContent, page: LandingPageKind
   }
 
   if (view.offer) {
-    const { code } = view.offer;
+    const { code, endsAt } = view.offer;
     next = mapHrefs(next, (href) => (isCheckoutHref(href) ? withQueryParam(href, 'promo', code) : href));
     if (view.pricingNotice) {
-      next = { ...next, pricing: { ...next.pricing, notice: { text: view.pricingNotice, until: view.offer.endsAt } } };
+      next = { ...next, pricing: { ...next.pricing, notice: { text: view.pricingNotice, until: endsAt } } };
+    }
+    if (view.offerPriceNote) {
+      const offerNote = { text: view.offerPriceNote, until: endsAt };
+      next = { ...next, hero: { ...next.hero, offerNote }, finalCta: { ...next.finalCta, offerNote } };
     }
   }
 

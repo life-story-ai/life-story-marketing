@@ -13,6 +13,7 @@
   --campaign-chip-bg: #ffffff;
   --campaign-chip-fg: #1d1d1f;
   --campaign-chip-border: rgba(0, 0, 0, 0.25);
+  --campaign-bar-button-hover: #3a3a3d;
   --campaign-hero-bg: transparent;
   --campaign-highlight: rgba(255, 225, 0, 0.7);
   --campaign-badge-bg: rgb(214, 32, 44);
@@ -615,31 +616,30 @@ a:not(.btn):hover {
 }
 
 /*
- * The bar's look comes from theme tokens: colours, a repeating background
- * pattern (--campaign-bar-pattern) and an illustration (--campaign-bar-visual,
- * shown when --campaign-bar-visual-display is not none).
+ * The bar's look comes from theme tokens: colours, a background pattern
+ * (--campaign-bar-pattern) and an illustration (--campaign-bar-visual, shown
+ * when --campaign-bar-visual-display is not none). The pattern is masked to
+ * the left and right edges and every text block sits on a solid backing, so
+ * text contrast never depends on the decoration.
  */
 .announcement {
+  position: relative;
+  isolation: isolate;
   background-color: var(--campaign-bar-bg);
+  color: var(--campaign-bar-fg);
+  --announcement-edge: 110px;
+}
+
+.announcement::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
   background-image: var(--campaign-bar-pattern);
   background-size: 240px 96px;
-  color: var(--campaign-bar-fg);
-  animation: campaign-bar-drift 90s linear infinite;
-}
-
-@keyframes campaign-bar-drift {
-  from {
-    background-position: 0 0;
-  }
-  to {
-    background-position: 240px 96px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .announcement {
-    animation: none;
-  }
+  -webkit-mask-image: linear-gradient(90deg, #000 0, #000 var(--announcement-edge), transparent calc(var(--announcement-edge) + 50px), transparent calc(100% - var(--announcement-edge) - 50px), #000 calc(100% - var(--announcement-edge)), #000 100%);
+  mask-image: linear-gradient(90deg, #000 0, #000 var(--announcement-edge), transparent calc(var(--announcement-edge) + 50px), transparent calc(100% - var(--announcement-edge) - 50px), #000 calc(100% - var(--announcement-edge)), #000 100%);
 }
 
 .announcement-bar {
@@ -647,7 +647,7 @@ a:not(.btn):hover {
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 8px 20px;
+  gap: 8px 16px;
   margin: 0 auto;
   max-width: 1440px;
   padding: 10px 18px;
@@ -657,36 +657,9 @@ a:not(.btn):hover {
 }
 
 .announcement-bar--offer {
-  padding-top: 18px;
-  padding-bottom: 18px;
+  padding-top: 14px;
+  padding-bottom: 14px;
   font-size: 17px;
-}
-
-/* Wide screens: one row; the message wraps inside its column rather than pushing the offer to a second row. */
-@media only screen and (min-width: 1000px) {
-  .announcement-bar--offer {
-    flex-wrap: nowrap;
-    gap: 16px;
-    padding-top: 14px;
-    padding-bottom: 14px;
-  }
-
-  .announcement-bar--offer .announcement-bar__message {
-    flex: 0 1 auto;
-    min-width: 0;
-    text-align: left;
-  }
-
-  .announcement-bar--offer .announcement-offer {
-    flex: 0 0 auto;
-    flex-wrap: nowrap;
-  }
-}
-
-.announcement-bar__message,
-.announcement-offer__until {
-  /* Keeps text crisp over a decorated background. */
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
 }
 
 .announcement-bar__visual {
@@ -699,6 +672,9 @@ a:not(.btn):hover {
 
 .announcement-bar__message {
   margin: 0;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: var(--campaign-bar-bg);
 }
 
 .announcement-bar__text--short {
@@ -721,6 +697,9 @@ a:not(.btn):hover {
   justify-content: center;
   gap: 8px 10px;
   margin: 0;
+  padding: 4px;
+  border-radius: 10px;
+  background: var(--campaign-bar-bg);
 }
 
 .announcement-offer__chip {
@@ -748,13 +727,13 @@ a:not(.btn):hover {
   padding: 7px 12px;
   border: 1px solid currentColor;
   border-radius: 6px;
-  background: transparent;
+  background: var(--campaign-bar-bg);
   color: inherit;
   font: inherit;
   font-size: 15px;
   font-weight: 600;
   cursor: pointer;
-  /* Keeps its space without JavaScript (no layout shift); shown once it can work. */
+  /* Keeps its space without JavaScript (no layout shift); shown once the script runs. */
   visibility: hidden;
 }
 
@@ -764,7 +743,7 @@ a:not(.btn):hover {
 
 .announcement-offer__copy:hover,
 .announcement-offer__copy:focus-visible {
-  background: rgba(255, 255, 255, 0.15);
+  background: var(--campaign-bar-button-hover);
 }
 
 .announcement-offer__copy:focus-visible {
@@ -775,6 +754,98 @@ a:not(.btn):hover {
 .announcement-offer__until {
   font-weight: 600;
   white-space: nowrap;
+}
+
+.announcement-offer__status {
+  flex: 1 1 100%;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.announcement-offer__status:empty {
+  display: none;
+}
+
+/* Wide screens: one row; the message wraps inside its column rather than pushing the offer to a second row. */
+@media only screen and (min-width: 1000px) {
+  .announcement-bar--offer {
+    flex-wrap: nowrap;
+  }
+
+  .announcement-bar--offer .announcement-bar__message {
+    flex: 0 1 auto;
+    min-width: 0;
+    text-align: left;
+  }
+
+  .announcement-bar--offer .announcement-offer {
+    flex: 0 0 auto;
+    flex-wrap: nowrap;
+  }
+}
+
+/* Phones and tablets (up to 999px): compact layout, short wording. */
+@media only screen and (max-width: 999px) {
+  .announcement {
+    --announcement-edge: 20px;
+  }
+
+  .announcement-bar {
+    gap: 6px 10px;
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+
+  .announcement-bar--offer {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .announcement-bar__visual {
+    width: 44px;
+    height: 30px;
+  }
+
+  .announcement-bar__message {
+    flex: 1 1 0;
+    min-width: 0;
+    text-align: left;
+  }
+
+  .announcement-bar__text--long {
+    display: none;
+  }
+
+  .announcement-bar__text--short {
+    display: inline;
+  }
+
+  .announcement-offer {
+    flex: 1 1 100%;
+  }
+
+  .announcement-offer__code {
+    font-size: 17px;
+  }
+
+  .announcement-offer__copy {
+    min-width: 7.5em;
+    padding: 5px 10px;
+    font-size: 14px;
+  }
+}
+
+/* ---------- Offer price under the main buttons ---------- */
+
+.hero__offerNote {
+  margin: 12px 0 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #8f141c;
+}
+
+.section--center .hero__offerNote {
+  text-align: center;
 }
 
 /* ---------- Hero ---------- */
@@ -1193,50 +1264,6 @@ a:not(.btn):hover {
 /* ---------- Phones: compact hero, readable text ---------- */
 
 @media only screen and (max-width: 750px) {
-  .announcement-bar {
-    gap: 6px 12px;
-    padding: 8px 14px;
-    font-size: 14px;
-  }
-
-  .announcement-bar--offer {
-    padding-top: 10px;
-    padding-bottom: 10px;
-  }
-
-  .announcement-bar__visual {
-    width: 44px;
-    height: 30px;
-  }
-
-  .announcement-bar__message {
-    flex: 1 1 0;
-    min-width: 0;
-    text-align: left;
-  }
-
-  .announcement-offer {
-    flex: 1 1 100%;
-  }
-
-  .announcement-offer__code {
-    font-size: 17px;
-  }
-
-  .announcement-offer__copy {
-    min-width: 0;
-    padding: 5px 10px;
-    font-size: 14px;
-  }
-
-  .announcement-bar__text--long {
-    display: none;
-  }
-
-  .announcement-bar__text--short {
-    display: inline;
-  }
-
   #hero .ft__half:first-child {
     padding-top: 24px;
   }

@@ -43,7 +43,17 @@ export type PlanKey = keyof typeof productFacts.plans;
 
 /** "$99" on English pages, "99 €" on French pages. */
 export function formatPrice(amount: number, locale: 'en' | 'fr') {
-  return locale === 'fr' ? `${amount} €` : `$${amount}`;
+  // Cents only when needed: "$99", "$79.20", "79,20 €".
+  const rounded = Math.round(amount * 100) / 100;
+  const text = Number.isInteger(rounded) ? String(rounded) : rounded.toFixed(2);
+  return locale === 'fr' ? `${text.replace('.', ',')} €` : `$${text}`;
+}
+
+/** Price of a plan after a percentage discount, formatted for the locale. */
+export function discountedPlanPrice(plan: PlanKey, locale: 'en' | 'fr', percentOff: number) {
+  const facts = productFacts.plans[plan];
+  const price = locale === 'fr' ? facts.priceEur : facts.priceUsd;
+  return formatPrice((price * (100 - percentOff)) / 100, locale);
 }
 
 export function planPrice(plan: PlanKey, locale: 'en' | 'fr') {

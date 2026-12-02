@@ -1,6 +1,7 @@
 ---
 import type { BlogCtaContent } from '../content/blog.ui';
 import { withSitePath } from '../lib/i18n';
+import { withActiveOfferPromo } from '../campaigns';
 import CtaButton from './CtaButton.astro';
 
 interface Props {
@@ -19,7 +20,7 @@ const { cta } = Astro.props;
           <p class="weight-text section__subtitle center">{cta.description}</p>
         </div>
         <div class="ctas">
-          <CtaButton href={withSitePath(cta.primaryHref)} label={cta.primaryLabel} primary large />
+          <CtaButton href={withActiveOfferPromo(withSitePath(cta.primaryHref))} label={cta.primaryLabel} primary large />
           <CtaButton href={withSitePath(cta.secondaryHref)} label={cta.secondaryLabel} large />
         </div>
       </div>

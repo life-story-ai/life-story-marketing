@@ -32,13 +32,21 @@ const offer = content.offer;
     <p class="announcement-offer">
       <span class="announcement-offer__chip">
         <span class="announcement-offer__code">{offer.code}</span>
-        <span class="announcement-offer__label">— {offer.label}</span>
+        <span class="announcement-offer__separator" aria-hidden="true">{offer.separator}</span>
+        <span class="announcement-offer__label">{offer.label}</span>
       </span>
-      <button type="button" class="announcement-offer__copy" data-copy-code={offer.code} data-copied-label={offer.copiedLabel}>
+      <button
+        type="button"
+        class="announcement-offer__copy"
+        aria-label={`${offer.copyLabel} ${offer.code}`}
+        data-copy-code={offer.code}
+        data-copied-label={offer.copiedLabel}
+        data-selected-label={offer.selectedLabel}
+      >
         {offer.copyLabel}
       </button>
-      <span class="announcement-offer__until">{offer.until}</span>
-      <span class="visually-hidden" role="status" data-copy-status></span>
+      {offer.until && <span class="announcement-offer__until">{offer.until}</span>}
+      <span class="announcement-offer__status" role="status" data-copy-status></span>
     </p>
   )}
 </div>

@@ -41,6 +41,11 @@ export interface CampaignCopy {
   offerAnnouncement?: AnnouncementContent;
   /** Shown above the pricing plans while the offer is enabled and running. */
   offerNotice?: string;
+  /**
+   * Shown under the main buttons while the offer runs. Extra placeholders:
+   * {oldPrice} and {newPrice}, the main ($99) plan before and after the discount.
+   */
+  offerPriceNote?: string;
   /** Human-readable offer end date used for {date}, e.g. "25 December". */
   offerEndLabel?: string;
   pages?: Partial<Record<LandingPageKind, LandingPatch>>;
@@ -76,6 +81,7 @@ export interface CampaignView {
   offerAnnouncement?: AnnouncementContent;
   offer?: ActiveOffer;
   pricingNotice?: string;
+  offerPriceNote?: string;
   pages: Partial<Record<LandingPageKind, LandingPatch>>;
   faqNotes: Record<string, string>;
 }
