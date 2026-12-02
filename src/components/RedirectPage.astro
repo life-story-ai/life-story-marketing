@@ -38,7 +38,8 @@ const trackingLinksScriptSrc = withSitePath('/scripts/tracking-links.js');
           try {
             var attribution = JSON.parse(window.sessionStorage.getItem('life-story:attribution') || '{}') || {};
             Object.keys(attribution).forEach(function (key) {
-              if (!url.searchParams.has(key)) url.searchParams.set(key, attribution[key]);
+              // Empty values in the URL count as missing.
+              if (!url.searchParams.get(key)) url.searchParams.set(key, attribution[key]);
             });
           } catch (error) {}
         }

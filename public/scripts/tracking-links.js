@@ -42,10 +42,13 @@
     return host === window.location.hostname || host === 'life-story.ai' || /\.life-story\.ai$/.test(host);
   }
 
-  function fallbackSource(stored) {
-    var host = referrerHost();
-    if (params.get('ref')) return params.get('ref');
-    if (host && isOwnHost(host)) return (stored && stored.utm_source) || 'Direct';
+  var host = referrerHost();
+  // Coming from another page of our own site (including a redirect page).
+  var internal = Boolean(host) && isOwnHost(host);
+
+  function fallbackSource(stored, ref) {
+    if (ref) return ref;
+    if (internal) return (stored && stored.utm_source) || 'Direct';
     return host || 'Direct';
   }
 
@@ -56,13 +59,17 @@
   });
 
   var stored = read();
+  // Within the visit (internal referrer), ?ref= does not override a source already recorded.
+  var ref = params.get('ref') && !(internal && stored && stored.utm_source) ? params.get('ref') : '';
   var values = stored;
-  if (Object.keys(fromUrl).length || params.get('ref')) {
-    values = fromUrl;
-    if (!values.utm_source) values.utm_source = fallbackSource(stored);
+  if (Object.keys(fromUrl).length || ref) {
+    // Within the visit, URL values are merged over the stored ones (a later
+    // ?gclid= alone keeps utm_medium/utm_campaign); a new landing replaces them.
+    values = internal && stored ? Object.assign({}, stored, fromUrl) : fromUrl;
+    if (!values.utm_source) values.utm_source = fallbackSource(stored, ref);
     save(values);
   } else if (!values) {
-    values = { utm_source: fallbackSource(null) };
+    values = { utm_source: fallbackSource(null, '') };
     save(values);
   }
 
