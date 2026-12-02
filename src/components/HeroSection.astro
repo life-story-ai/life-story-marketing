@@ -1,7 +1,8 @@
 ---
 import { Image } from 'astro:assets';
-import type { CtaItem, ImageKey, LandingPageContent } from '../content/types';
+import type { CtaItem, ImageKey, LandingPageContent, OfferNote } from '../content/types';
 import { imageManifest } from '../content/images';
+import CampaignSwap from './CampaignSwap.astro';
 import CtaButton from './CtaButton.astro';
 
 interface Props {
@@ -12,6 +13,7 @@ interface Props {
         description: string;
         cta: CtaItem;
         secondaryCta?: CtaItem;
+        offerNote?: OfferNote;
         info: string;
         titleHtml?: string;
         image?: ImageKey;
@@ -26,6 +28,8 @@ const titleHtml = 'titleHtml' in content ? content.titleHtml : undefined;
 const plainTitle = 'title' in content ? content.title : '';
 const HeadingTag = id === 'final-cta' ? 'h2' : 'h1';
 const image = 'image' in content ? content.image : undefined;
+// Discounted price while a campaign offer runs (set by applyCampaign).
+const offerNote = 'offerNote' in content ? content.offerNote : undefined;
 ---
 
 <section id={id} class:list={['section', 'section--hero', 'section--noPadding', centered ? 'section--center' : 'section--left', 'dark']}>
@@ -43,6 +47,11 @@ const image = 'image' in content ? content.image : undefined;
             <CtaButton href={content.cta.href} label={content.cta.label} primary large />
             {content.secondaryCta && <CtaButton href={content.secondaryCta.href} label={content.secondaryCta.label} large class="hero__secondaryCta" />}
           </div>
+          {offerNote && (
+            <CampaignSwap until={offerNote.until}>
+              <p class="hero__offerNote">{offerNote.text}</p>
+            </CampaignSwap>
+          )}
           <div class="hero__ctaInfo">
             <p>{content.info}</p>
           </div>

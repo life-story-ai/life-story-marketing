@@ -102,9 +102,9 @@ export function getBlogPostingStructuredData(post: BlogPostEntry, canonicalPath:
       ...organization,
       logo: {
         '@type': 'ImageObject',
-        url: absoluteSiteUrl(imageManifest.logo.src),
-        width: imageManifest.logo.width,
-        height: imageManifest.logo.height,
+        url: absoluteSiteUrl(imageManifest.logoLarge.src),
+        width: imageManifest.logoLarge.width,
+        height: imageManifest.logoLarge.height,
       },
     },
     mainEntityOfPage: absoluteSiteUrl(canonicalPath),

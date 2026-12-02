@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import { normalizeSiteHref } from './src/lib/site-links.js';
+import { withActiveOfferPromo } from './src/campaigns/index.ts';
 
 const site = process.env.SITE_URL ?? 'https://life-story.ai/';
 const base = new URL(site).pathname.replace(/\/$/, '');
@@ -33,7 +34,8 @@ function rehypeNormalizeLegacyLinks() {
         return;
       }
 
-      node.properties.href = normalizeSiteHref(locale, href);
+      // Checkout links written in markdown carry the campaign promo code too.
+      node.properties.href = withActiveOfferPromo(normalizeSiteHref(locale, href));
     });
   };
 }

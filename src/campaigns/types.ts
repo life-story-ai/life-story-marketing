@@ -1,3 +1,4 @@
+import type { PlanKey } from '../content/product-facts';
 import type { AnnouncementContent, CtaItem, LandingPageContent, LandingPageKind, Locale } from '../content/types';
 
 /**
@@ -16,6 +17,8 @@ export interface CampaignTheme {
 export interface CampaignOffer {
   /** Ship offers disabled until the app accepts the codes. */
   enabled: boolean;
+  /** Plan whose price is shown before/after the discount ({oldPrice}/{newPrice}). */
+  pricePlan: PlanKey;
   percentOff: number;
   /** Code shown on pages of each locale and appended to checkout links as `promo=<code>`. */
   codes: Record<Locale, string>;
@@ -41,6 +44,11 @@ export interface CampaignCopy {
   offerAnnouncement?: AnnouncementContent;
   /** Shown above the pricing plans while the offer is enabled and running. */
   offerNotice?: string;
+  /**
+   * Shown under the main buttons while the offer runs. Extra placeholders:
+   * {oldPrice} and {newPrice}, the main ($99) plan before and after the discount.
+   */
+  offerPriceNote?: string;
   /** Human-readable offer end date used for {date}, e.g. "25 December". */
   offerEndLabel?: string;
   pages?: Partial<Record<LandingPageKind, LandingPatch>>;
@@ -63,6 +71,7 @@ export interface CampaignDefinition {
 export interface ActiveOffer {
   code: string;
   percentOff: number;
+  pricePlan: PlanKey;
   endsAt: string;
 }
 
@@ -76,6 +85,7 @@ export interface CampaignView {
   offerAnnouncement?: AnnouncementContent;
   offer?: ActiveOffer;
   pricingNotice?: string;
+  offerPriceNote?: string;
   pages: Partial<Record<LandingPageKind, LandingPatch>>;
   faqNotes: Record<string, string>;
 }

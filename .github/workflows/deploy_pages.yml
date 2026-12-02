@@ -36,6 +36,10 @@ jobs:
         uses: withastro/action@v5
         with:
           node-version: 22.12.0
+          # The action restores Astro's cache (node_modules/.astro), which keeps
+          # rendered markdown from earlier builds. --force rebuilds it, so
+          # campaign promo codes in blog links appear and disappear on time.
+          build-cmd: npm run build -- --force
 
   deploy:
     name: Deploy

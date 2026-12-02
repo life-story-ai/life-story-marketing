@@ -32,12 +32,28 @@ const offer = content.offer;
     <p class="announcement-offer">
       <span class="announcement-offer__chip">
         <span class="announcement-offer__code">{offer.code}</span>
-        <span class="announcement-offer__label">— {offer.label}</span>
+        <span class="announcement-offer__separator" aria-hidden="true">{offer.separator}</span>
+        <span class="announcement-offer__label">{offer.label}</span>
       </span>
-      <button type="button" class="announcement-offer__copy" data-copy-code={offer.code} data-copied-label={offer.copiedLabel}>
-        {offer.copyLabel}
-      </button>
-      <span class="announcement-offer__until">{offer.until}</span>
+      <span class="announcement-offer__action">
+        <button
+          type="button"
+          class="announcement-offer__copy"
+          aria-label={`${offer.copyLabel} ${offer.code}`}
+          data-copy-code={offer.code}
+          data-copy-name={`${offer.copyLabel} ${offer.code}`}
+          data-copied-name={offer.copiedAnnouncement}
+          data-touch-hint={offer.selectedTouchHint}
+          data-keyboard-hint={offer.selectedKeyboardHint}
+        >
+          {/* Both labels share one grid cell, so the button is as wide as the longer one and never resizes. */}
+          <span class="announcement-offer__labels">
+            <span class="announcement-offer__label-copy">{offer.copyLabel}</span>
+            <span class="announcement-offer__label-copied" aria-hidden="true">{offer.copiedLabel}</span>
+          </span>
+        </button>
+        <span class="announcement-offer__hint" data-copy-hint hidden></span>
+      </span>
       <span class="visually-hidden" role="status" data-copy-status></span>
     </p>
   )}

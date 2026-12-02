@@ -1,50 +1,51 @@
 ---
 /**
- * Client-side date guard for seasonal campaigns. The site is rebuilt every
- * morning, but a visitor may load a page built before a campaign ended (cache,
- * delayed scheduled run). Once the end date has passed on the visitor's clock,
- * this removes campaign-only elements (`data-campaign-until`), restores the
- * regular content kept in the following <template data-campaign-fallback>,
- * drops the theme from <html>, and strips expired promo codes from links.
+ * Client-side date guard for seasonal campaigns, rendered on every page.
+ *
+ * - Once a campaign's end date has passed on the visitor's clock, it removes
+ *   campaign-only elements (`data-campaign-until`), restores the regular
+ *   content kept in the following <template data-campaign-fallback>, and
+ *   drops the theme from <html>.
+ * - It strips `promo=` from every link unless an offer is running on this
+ *   page (`data-offer-until` on <html>, not yet past). Rendering this part
+ *   on every page also covers links that outlive an offer in stale output,
+ *   such as cached markdown.
+ *
  * Pages render complete without JavaScript.
  */
-import { getActiveCampaign } from '../campaigns';
-
-const active = Boolean(getActiveCampaign());
 ---
 
-{active && (
-  <script is:inline>
-    (function () {
-      var now = Date.now();
-      var root = document.documentElement;
-      function expired(value) {
-        var time = Date.parse(value || '');
-        return !isNaN(time) && now >= time;
+<script is:inline>
+  (function () {
+    var now = Date.now();
+    var root = document.documentElement;
+    function expired(value) {
+      var time = Date.parse(value || '');
+      return !isNaN(time) && now >= time;
+    }
+    document.querySelectorAll('[data-campaign-until]').forEach(function (element) {
+      if (!expired(element.getAttribute('data-campaign-until'))) return;
+      if (element === root) {
+        root.removeAttribute('data-campaign-theme');
+        root.removeAttribute('data-campaign-until');
+        root.removeAttribute('style');
+        return;
       }
-      document.querySelectorAll('[data-campaign-until]').forEach(function (element) {
-        if (!expired(element.getAttribute('data-campaign-until'))) return;
-        if (element === root) {
-          root.removeAttribute('data-campaign-theme');
-          root.removeAttribute('data-campaign-until');
-          root.removeAttribute('style');
-          return;
-        }
-        var fallback = element.nextElementSibling;
-        if (fallback && fallback.matches('template[data-campaign-fallback]')) {
-          fallback.replaceWith(fallback.content);
-        }
-        element.remove();
+      var fallback = element.nextElementSibling;
+      if (fallback && fallback.matches('template[data-campaign-fallback]')) {
+        fallback.replaceWith(fallback.content);
+      }
+      element.remove();
+    });
+    var offerUntil = root.getAttribute('data-offer-until');
+    if (!offerUntil || expired(offerUntil)) {
+      document.querySelectorAll('a[href*="promo="]').forEach(function (link) {
+        try {
+          var url = new URL(link.href);
+          url.searchParams.delete('promo');
+          link.href = url.toString();
+        } catch (error) {}
       });
-      if (expired(root.getAttribute('data-offer-until'))) {
-        document.querySelectorAll('a[href*="promo="]').forEach(function (link) {
-          try {
-            var url = new URL(link.href);
-            url.searchParams.delete('promo');
-            link.href = url.toString();
-          } catch (error) {}
-        });
-      }
-    })();
-  </script>
-)}
+    }
+  })();
+</script>
