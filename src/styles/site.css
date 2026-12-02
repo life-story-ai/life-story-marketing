@@ -14,6 +14,7 @@
   --campaign-chip-fg: #1d1d1f;
   --campaign-chip-border: rgba(0, 0, 0, 0.25);
   --campaign-bar-button-hover: #3a3a3d;
+  --campaign-offer-note: #b01722;
   --campaign-hero-bg: transparent;
   --campaign-highlight: rgba(255, 225, 0, 0.7);
   --campaign-badge-bg: rgb(214, 32, 44);
@@ -624,6 +625,8 @@ a:not(.btn):hover {
  */
 .announcement {
   position: relative;
+  /* Above the sticky header (z-index 50), so the copy hint can overlap it. */
+  z-index: 51;
   isolation: isolate;
   background-color: var(--campaign-bar-bg);
   color: var(--campaign-bar-fg);
@@ -722,8 +725,12 @@ a:not(.btn):hover {
   letter-spacing: 0.06em;
 }
 
+.announcement-offer__action {
+  position: relative;
+  display: inline-flex;
+}
+
 .announcement-offer__copy {
-  min-width: 8.5em;
   padding: 7px 12px;
   border: 1px solid currentColor;
   border-radius: 6px;
@@ -751,18 +758,45 @@ a:not(.btn):hover {
   outline-offset: 2px;
 }
 
-.announcement-offer__until {
-  font-weight: 600;
-  white-space: nowrap;
+/* Both labels in one grid cell: the button keeps the width of the longer one. */
+.announcement-offer__labels {
+  display: inline-grid;
 }
 
-.announcement-offer__status {
-  flex: 1 1 100%;
+.announcement-offer__labels > span {
+  grid-area: 1 / 1;
+}
+
+.announcement-offer__label-copied,
+.announcement-offer__copy.is-copied .announcement-offer__label-copy {
+  visibility: hidden;
+}
+
+.announcement-offer__copy.is-copied .announcement-offer__label-copied {
+  visibility: visible;
+}
+
+/* Fallback hint, overlaid under the button so the bar keeps its height. */
+.announcement-offer__hint {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 60;
+  width: max-content;
+  max-width: min(280px, calc(100vw - 32px));
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #111;
+  color: #fff;
   font-size: 14px;
   font-weight: 600;
+  line-height: 1.35;
+  text-align: left;
+  white-space: normal;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
 }
 
-.announcement-offer__status:empty {
+.announcement-offer__hint[hidden] {
   display: none;
 }
 
@@ -829,7 +863,6 @@ a:not(.btn):hover {
   }
 
   .announcement-offer__copy {
-    min-width: 7.5em;
     padding: 5px 10px;
     font-size: 14px;
   }
@@ -841,7 +874,7 @@ a:not(.btn):hover {
   margin: 12px 0 0;
   font-size: 16px;
   font-weight: 600;
-  color: #8f141c;
+  color: var(--campaign-offer-note);
 }
 
 .section--center .hero__offerNote {

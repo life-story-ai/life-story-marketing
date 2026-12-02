@@ -35,12 +35,15 @@ const view = getCampaignView(locale);
   <script is:inline>
     // Copy-to-clipboard for promo codes. The button keeps its space without
     // JavaScript (no layout shift) and becomes visible once the script runs.
-    // In webviews or frames where the Clipboard API is refused, the code is
-    // selected and copied with execCommand, or left selected with a hint to
-    // press and hold.
+    // Where the Clipboard API is refused (in-app webviews, frames) the code is
+    // copied with execCommand, or left selected with a hint shown over the
+    // page (never inside the bar, so the bar never changes height).
     (function () {
+      var touch = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+      var keys = /Mac|iPhone|iPad/.test(navigator.platform || '') ? '⌘C' : 'Ctrl+C';
+
       function selectCode(button) {
-        var code = button.parentElement.querySelector('.announcement-offer__code');
+        var code = button.closest('.announcement-offer').querySelector('.announcement-offer__code');
         var selection = window.getSelection && window.getSelection();
         if (!code || !selection) return false;
         var range = document.createRange();
@@ -60,39 +63,50 @@ const view = getCampaignView(locale);
       }
 
       document.querySelectorAll('[data-copy-code]').forEach(function (button) {
-        var label = button.textContent.trim();
-        var status = button.parentElement.querySelector('[data-copy-status]');
+        var offer = button.closest('.announcement-offer');
+        var status = offer.querySelector('[data-copy-status]');
+        var hint = offer.querySelector('[data-copy-hint]');
         var timer;
-        // Lock the width so the shorter "Copied" text does not resize the button.
-        button.style.minWidth = button.getBoundingClientRect().width + 'px';
         button.classList.add('is-ready');
 
-        function show(message, copied) {
+        function reset() {
+          button.classList.remove('is-copied');
+          button.setAttribute('aria-label', button.getAttribute('data-copy-name'));
+          hint.hidden = true;
+          status.textContent = '';
+        }
+
+        function copied() {
           clearTimeout(timer);
-          if (copied) button.textContent = button.getAttribute('data-copied-label');
-          if (status) status.textContent = message;
-          timer = setTimeout(function () {
-            button.textContent = label;
-            if (status) status.textContent = '';
-          }, 2500);
+          reset();
+          button.classList.add('is-copied');
+          button.setAttribute('aria-label', button.getAttribute('data-copied-name'));
+          status.textContent = button.getAttribute('data-copied-name');
+          timer = setTimeout(reset, 2500);
+        }
+
+        function selected() {
+          clearTimeout(timer);
+          reset();
+          selectCode(button);
+          var text = touch ? button.getAttribute('data-touch-hint') : button.getAttribute('data-keyboard-hint').replace('{keys}', keys);
+          hint.textContent = text;
+          hint.hidden = false;
+          status.textContent = text;
+          timer = setTimeout(reset, 6000);
         }
 
         function fallback() {
-          if (legacyCopy(button)) {
-            show(button.getAttribute('data-copied-label'), true);
-          } else {
-            selectCode(button);
-            show(button.getAttribute('data-selected-label'), false);
-          }
+          if (legacyCopy(button)) copied();
+          else selected();
         }
 
         button.addEventListener('click', function () {
           var code = button.getAttribute('data-copy-code');
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(code).then(function () {
-              show(button.getAttribute('data-copied-label'), true);
-            }, fallback);
-          } else {
+          try {
+            if (!navigator.clipboard || !navigator.clipboard.writeText) throw new Error('no clipboard');
+            navigator.clipboard.writeText(code).then(copied, fallback);
+          } catch (error) {
             fallback();
           }
         });

@@ -6,7 +6,6 @@ export type LandingPageKind = 'home' | LandingVariantKey;
 export type ImageKey =
   | 'logo'
   | 'logoLarge'
-  | 'favicon'
   | 'ogCover'
   | 'impactPsychologicalWellBeing'
   | 'impactIntergenerationalUnderstanding'
@@ -126,13 +125,16 @@ export interface OfferChipContent {
   label: string;
   /** Shown between code and label, e.g. "·". */
   separator: string;
-  /** e.g. "until 25 December"; omit when the message already says it. */
-  until?: string;
   /** Visible button text; the accessible name adds the code ("Copy code XMAS20"). */
   copyLabel: string;
+  /** Visible button text after copying. */
   copiedLabel: string;
-  /** Announced when the browser refuses to copy and the code is selected instead. */
-  selectedLabel: string;
+  /** Accessible name and announcement after copying, e.g. "Code XMAS20 copied". */
+  copiedAnnouncement: string;
+  /** Shown when the browser refuses to copy and the code is selected instead (touch screens). */
+  selectedTouchHint: string;
+  /** Same, with a keyboard; {keys} becomes "Ctrl+C" or "⌘C". */
+  selectedKeyboardHint: string;
 }
 
 /** Discounted price shown under the main buttons while an offer runs. */

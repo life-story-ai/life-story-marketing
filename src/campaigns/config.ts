@@ -44,6 +44,8 @@ export const campaigns: CampaignDefinition[] = [
       // Only merge/deploy with `true` once the app's promo-code checkout is in production.
       enabled: true,
       percentOff: 20,
+      // The $99 / 99 € plan the main buttons sell.
+      pricePlan: 'author',
       codes: { en: 'XMAS20', fr: 'NOEL20' },
     },
     copy: {
@@ -63,7 +65,9 @@ export const campaigns: CampaignDefinition[] = [
             label: '{percent}% off',
             copyLabel: 'Copy code',
             copiedLabel: 'Copied',
-            selectedLabel: 'Code selected – press and hold to copy it.',
+            copiedAnnouncement: 'Code {code} copied',
+            selectedTouchHint: 'Code selected – press and hold to copy it.',
+            selectedKeyboardHint: 'Code selected – press {keys} to copy it.',
           },
         },
         offerNotice: 'Christmas offer: {percent}% off every plan with code {code} until {date}, applied automatically through the buttons on this page.',
@@ -113,7 +117,9 @@ export const campaigns: CampaignDefinition[] = [
             label: '\u2212{percent}\u00a0%',
             copyLabel: 'Copier le code',
             copiedLabel: 'Copié',
-            selectedLabel: 'Code sélectionné : appui long pour le copier.',
+            copiedAnnouncement: 'Code {code} copié',
+            selectedTouchHint: 'Code sélectionné : appui long pour le copier.',
+            selectedKeyboardHint: 'Code sélectionné : {keys} pour le copier.',
           },
         },
         offerNotice: 'Offre de Noël : \u2212{percent}\u00a0% sur toutes les offres avec le code {code} jusqu’au {date}, appliqué automatiquement via les boutons de cette page.',

@@ -18,6 +18,7 @@
   --campaign-chip-fg: #8f141c;
   --campaign-chip-border: #d6202c;
   --campaign-bar-button-hover: #2d6652;
+  --campaign-offer-note: #8f141c;
 }
 
 [data-campaign-theme='christmas'] .announcement {

@@ -56,7 +56,7 @@ function resolveOffer(campaign: CampaignDefinition, locale: Locale, at: Date): A
   if (!offer?.enabled) return undefined;
   const endsAt = offer.endsAt ?? campaign.endsAt;
   if (!isRunning(campaign.startsAt, endsAt, at)) return undefined;
-  return { code: offer.codes[locale], percentOff: offer.percentOff, endsAt };
+  return { code: offer.codes[locale], percentOff: offer.percentOff, pricePlan: offer.pricePlan, endsAt };
 }
 
 /** Replaces {code}, {percent} and {date} in every string of `value`. */
@@ -85,8 +85,8 @@ export function getCampaignView(locale: Locale, at: Date = now): CampaignView | 
         code: offer.code,
         percent: String(offer.percentOff),
         date: copy.offerEndLabel ?? '',
-        oldPrice: planPrice('author', locale),
-        newPrice: discountedPlanPrice('author', locale, offer.percentOff),
+        oldPrice: planPrice(offer.pricePlan, locale),
+        newPrice: discountedPlanPrice(offer.pricePlan, locale, offer.percentOff),
       }
     : {};
 

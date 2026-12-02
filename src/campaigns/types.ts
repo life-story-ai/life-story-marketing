@@ -1,3 +1,4 @@
+import type { PlanKey } from '../content/product-facts';
 import type { AnnouncementContent, CtaItem, LandingPageContent, LandingPageKind, Locale } from '../content/types';
 
 /**
@@ -16,6 +17,8 @@ export interface CampaignTheme {
 export interface CampaignOffer {
   /** Ship offers disabled until the app accepts the codes. */
   enabled: boolean;
+  /** Plan whose price is shown before/after the discount ({oldPrice}/{newPrice}). */
+  pricePlan: PlanKey;
   percentOff: number;
   /** Code shown on pages of each locale and appended to checkout links as `promo=<code>`. */
   codes: Record<Locale, string>;
@@ -68,6 +71,7 @@ export interface CampaignDefinition {
 export interface ActiveOffer {
   code: string;
   percentOff: number;
+  pricePlan: PlanKey;
   endsAt: string;
 }
 

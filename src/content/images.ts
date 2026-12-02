@@ -10,7 +10,6 @@ import bookTravelBook from '../assets/landing/book-travel-book.jpg';
 import exampleAutobiography from '../assets/landing/example-autobiography.jpg';
 import exampleFamilyStory from '../assets/landing/example-family-story.webp';
 import exampleGift from '../assets/landing/example-gift.webp';
-import favicon from '../assets/landing/favicon.png';
 import heroFamilyBook from '../assets/landing/hero-family-book.jpg';
 import impactCulturalHeritage from '../assets/impact/benefit-cultural-heritage.png';
 import impactIntergenerationalUnderstanding from '../assets/impact/benefit-intergenerational-understanding.png';
@@ -35,7 +34,6 @@ import weeklyQuestionEn from '../assets/landing/weekly-question-en.png';
 export const imageManifest = {
   logo,
   logoLarge,
-  favicon,
   ogCover,
   impactPsychologicalWellBeing,
   impactIntergenerationalUnderstanding,
