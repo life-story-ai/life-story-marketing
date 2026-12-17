@@ -2,9 +2,9 @@
 locale: fr
 translationKey: family-contributors
 routeSlug: contributeurs-livre-de-famille
-title: "Une question, trois souvenirs, un même chapitre"
-description: "Découvrez le rôle de contributeur dans Life Story AI. Posez les mêmes questions à vos proches et réunissez leurs récits dans un chapitre par question."
-excerpt: "Comment commençait le déjeuner du dimanche chez Mamie ? Alice se souvient d’une cuillère en bois, Paul d’une chaise. Découvrez comment réunir leurs récits dans un même chapitre."
+title: "Avec le nouveau rôle de contributeur, chacun peut répondre à la même question"
+description: "Posez les mêmes questions à vos proches dans Life Story AI. Chacun écrit son propre récit et vous retrouvez les réponses à chaque question dans un même chapitre."
+excerpt: "Vos proches reçoivent toute votre liste de questions dès la première invitation. Chacun rédige ses réponses de son côté et vous les retrouvez dans le livre, regroupées par question."
 publishDate: 2026-12-17
 author: Life Story AI
 cover: ../../../assets/landing/example-family-story.webp
@@ -15,54 +15,40 @@ related:
   - personalized-interview-experience-lisa-ai
 ---
 
-**« Comment commençait le déjeuner du dimanche chez Mamie ? »**
+Vous pouvez désormais poser les mêmes questions à plusieurs proches dans Life Story AI. Chaque **contributeur** reçoit un lien personnel vers votre questionnaire complet. Life Story AI consacre un chapitre à chaque question et y rassemble les réponses sous forme de récits distincts.
 
-Alice se souvient de deux petits coups de cuillère en bois sur la rampe. À l’étage, les enfants lâchaient leurs cartes en pleine partie et dévalaient les escaliers.
+Pour un livre sur les dimanches chez Mamie, quelle question poseriez-vous à vos cousins ? Essayons avec **« Comment commençait le déjeuner du dimanche chez Mamie ? »**
 
-Paul, lui, tirait la chaise de Papi près de la fenêtre. Papi disait qu’il aimait la lumière. Paul soupçonne qu’il voulait surtout garder un œil sur la tarte qui refroidissait sur le rebord.
+## Comment envoyer toutes vos questions en une fois ?
 
-Rose était déjà dans la cuisine. Elle avait droit au premier croûton de pain encore chaud, avec un peu de beurre salé.
-
-Tous les trois étaient à la même table. Chacun se rappelle un détail que les autres ont oublié.
-
-Voici un aperçu du nouveau rôle de **contributeur** dans Life Story AI. Prenons l’exemple de Clara et de sa famille imaginaire pour découvrir comment poser les mêmes questions à vos proches et garder les mots de chacun.
-
-## Préparez vos questions
-
-Clara aimerait que ses cousins puissent découvrir toutes ses questions dès qu’ils ouvrent leur invitation. Elle prépare donc sa liste avant de les inviter.
-
-Dans les **Paramètres**, retrouvez votre livre et cliquez sur **Questions de l’entretien** à côté de **Invitez vos proches à participer**. Saisissez une question, puis cliquez sur **Poser**. Recommencez pour chaque question. Vous pouvez composer toute votre liste sans attendre que Lisa vous propose un nouveau sujet.
+Préparez votre liste avant d’inviter vos proches. Dans les **Paramètres**, retrouvez votre livre et cliquez sur **Questions de l’entretien**, à côté de **Invitez vos proches à participer**. Saisissez votre première question, puis cliquez sur **Poser**. Vous pouvez rédiger toute la liste vous-même. Les suggestions de Lisa sont facultatives.
 
 ![Les trois questions de Clara sur le déjeuner du dimanche, avec un lien pour archiver chacune et un champ pour en ajouter une autre](../../../assets/blog/contributors/fr-questions.png)
 
-Chaque contributeur voit **toutes les questions de l’entretien qui ne sont pas archivées**, y compris celles que vous ajouterez plus tard. Avant d’envoyer vos invitations, relisez les anciennes questions. Cliquez sur **Archiver** pour retirer une question de la liste tout en conservant les récits déjà écrits.
+Pensez à relire les anciennes questions. Vos proches verront toutes celles qui sont encore ouvertes, y compris celles que vous ajouterez plus tard. Pour en retirer une de la liste, cliquez sur **Archiver**. Les récits déjà écrits resteront dans le livre.
 
-## Envoyez une invitation à chacun
-
-De retour dans les paramètres d’invitation, indiquez le prénom et l’adresse e-mail de votre proche. Sélectionnez **Contributeur**, puis cliquez sur **Ajouter**. Chaque personne reçoit par e-mail un lien personnel vers le questionnaire.
+Revenez dans les **Paramètres** et renseignez le prénom et l’adresse e-mail de votre proche. Sélectionnez **Contributeur**, puis cliquez sur **Ajouter**. Votre proche recevra son lien personnel par e-mail.
 
 ![Alice, Paul et Rose figurent dans la liste des contributeurs. Le rôle Contributeur est sélectionné pour la prochaine invitation.](../../../assets/blog/contributors/fr-invite.png)
 
-Choisissez **Contributeur** pour un proche qui souhaite raconter ses propres souvenirs. Le rôle de **coauteur** convient à quelqu’un qui vous aide à retravailler l’ensemble du livre. Les coauteurs rédigent avec vous une réponse commune.
+Choisissez **Contributeur** pour que chacun puisse rédiger sa propre réponse. Un **coauteur** rédige avec vous une réponse commune et peut modifier l’ensemble du livre.
 
-Si un proche a besoin d’une nouvelle invitation, ouvrez **Questions de l’entretien** depuis la page du livre, cochez son nom et renvoyez-lui une invitation. Les cases servent à choisir les destinataires de l’e-mail. La liste de questions reste la même pour tous.
+Pour renvoyer une invitation, ouvrez **Questions de l’entretien** depuis la page du livre et cochez le nom du destinataire. Les cases servent à choisir qui recevra un nouvel e-mail. La liste de questions reste la même pour tous.
 
-## Répondez en une fois ou à votre rythme
+## Que voient vos proches ?
 
-Alice ouvre son lien et découvre les trois questions. Elle peut y répondre dans l’ordre qui lui plaît, ajouter une photo ou revenir sur un souvenir. Ici, elle a déjà répondu à deux questions. Il lui en reste une.
+En ouvrant son lien, Alice peut commencer par la question qui lui plaît. Elle peut répondre à tout le questionnaire d’une traite ou y revenir plus tard pour ajouter une photo ou préciser un souvenir.
 
 ![Le questionnaire d’Alice affiche ses deux souvenirs et la dernière question sur ce que faisait la famille après le dessert](../../../assets/blog/contributors/fr-list.png)
 
-Sur cette page, Alice ne voit que ses propres réponses. Paul et Rose peuvent raconter leur dimanche sans avoir lu sa version.
+Sur cette page, Alice ne voit que ses propres réponses. Ses récits s’enregistrent directement dans le livre. **Vous et vos coauteurs pouvez donc les lire et les modifier dès qu’elle commence à écrire.** Lisa s’appuie sur l’ensemble du livre pour proposer des questions complémentaires.
 
-**Les réponses sont enregistrées dans le livre au fil de l’écriture.** Le propriétaire du livre et les coauteurs peuvent les lire et les modifier. Lisa tient compte de l’ensemble du livre pour proposer des questions complémentaires.
+## Comment les réponses apparaissent-elles dans le livre ?
 
-## Retrouvez les souvenirs côte à côte
+Pour Alice, le déjeuner commençait par deux petits coups de cuillère en bois sur la rampe. C’était le signal de Mamie. Les enfants lâchaient leurs cartes en pleine partie et dévalaient les escaliers. Sa cousine Rose, elle, était déjà dans la cuisine à savourer le premier croûton de pain chaud avec du beurre salé.
 
-Chaque réponse devient un récit à part entière. Life Story AI réunit les récits dans un chapitre qui reprend la question comme titre. Voici ce que Clara découvre quand ses trois cousins ont répondu à la première question.
+Voici comment leurs souvenirs rejoignent celui de Paul dans le chapitre *Comment commençait le déjeuner du dimanche chez Mamie ?*
 
 ![Dans le même chapitre, La cuillère en bois d’Alice, La chaise près de la fenêtre de Paul et Le premier croûton de Rose](../../../assets/blog/contributors/fr-chapter.png)
 
-La page du livre indique qui a écrit chaque récit. Pour conserver les signatures à l’impression, cochez **Afficher les auteurs des récits dans le livre** dans les réglages du livre.
-
-Pour commencer, pourquoi ne pas poser une question sur les bruits de la maison ? **« Qu’entendait-on depuis la cuisine quand toute la famille était réunie ? »** L’un se souviendra de la radio. L’autre, de deux petits coups sur la rampe.
+La page du livre indique qui a écrit chaque récit. Si vous souhaitez aussi faire apparaître les noms à l’impression, cochez **Afficher les auteurs des récits dans le livre** dans les réglages du livre.
