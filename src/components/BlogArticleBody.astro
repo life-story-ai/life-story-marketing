@@ -30,10 +30,11 @@ const { center = false } = Astro.props;
 
   .post__content :global(img) {
     display: block;
-    max-width: 100%;
-    /* Override the legacy 70vh cap so tall screenshots scale with the article width. */
-    max-height: none;
+    /* Let either limit scale both dimensions, regardless of Markdown image attributes. */
+    width: auto;
     height: auto;
+    max-width: 100%;
+    max-height: 70vh;
     margin: 1.5rem auto;
     border: 1px solid #e1e6e3;
     border-radius: 12px;
