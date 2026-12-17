@@ -2,9 +2,9 @@
 locale: en
 translationKey: family-contributors
 routeSlug: family-contributors
-title: "One question, three memories, one family chapter"
-description: "Preview the new Contributor role in Life Story AI. Ask your family the same questions and collect their individual stories together in one chapter per question."
-excerpt: "How did Sunday lunch at Grandma’s begin? Alice remembers a wooden spoon. Paul remembers a chair. See how each relative’s answer gets a place in the same chapter."
+title: "Our new Contributor role lets each relative answer the same question"
+description: "Invite relatives to answer the same interview questions in Life Story AI. Each person writes a separate story, and the answers appear together in your book."
+excerpt: "Your relatives can open the full questionnaire from a personal link and answer in their own time. The book brings their stories together by question."
 publishDate: 2026-12-17
 author: Life Story AI
 cover: ../../../assets/landing/example-family-story.webp
@@ -15,54 +15,40 @@ related:
   - personalized-interview-experience-lisa-ai
 ---
 
-**“How did Sunday lunch at Grandma’s begin?”**
+You can now invite several relatives to answer the same questions in Life Story AI. When you invite someone as a **Contributor**, they get a personal link to your full list. Life Story AI gives each question its own chapter and saves each person’s answer there as a separate story.
 
-Alice remembers the sound of a wooden spoon tapping twice on the banister. Upstairs, the children would drop their cards mid-game and race down to lunch.
+Suppose you’re making a book about Sundays at Grandma’s. You ask your cousins, **“How did Sunday lunch at Grandma’s begin?”** Here’s how to collect their answers.
 
-Paul remembers pulling Grandpa’s chair over to the window. Grandpa said he liked the light. Paul suspects he wanted to keep an eye on the pies cooling outside.
+## How to send the whole list at once
 
-Rose was in the kitchen. She got the first slice of warm bread with a little salted butter.
-
-All three were at the same lunch. Each tells you something the others missed.
-
-Here’s a preview of the new **Contributor** role in Life Story AI. We’ll use Clara’s fictional family to show how you can ask everyone the same questions and keep each person’s story in their own words.
-
-## Start with the questions you want to ask
-
-Clara wants her cousins to see all her questions as soon as they open their invitations. So she prepares the list first.
-
-In **Settings**, find your book and follow **Interview questions** next to **Invite your friends and family to participate**. Type a question and choose **Ask**. Repeat for each question you want to include. You can write your own list without waiting for Lisa to suggest the next topic.
+Write your questions before you invite anyone. In **Settings**, find your book and click **Interview questions** next to **Invite your friends and family to participate**. Enter each question and click **Ask**. You can write the whole list yourself. Lisa’s suggestions are optional.
 
 ![Clara’s interview page with three Sunday lunch questions, an Archive link beside each and a field for another question](../../../assets/blog/contributors/en-questions.png)
 
-Everyone invited as a contributor sees **all open interview questions**, including ones you add later. Check earlier questions before inviting people. Use **Archive** to take a question off the list while keeping the stories already written.
+Check the older questions, too. Everyone you invite will see every open interview question, including any you add later. Click **Archive** to remove a question from the list. Any stories people have already written will stay in the book.
 
-## Give each relative their own invitation
-
-Back in the invitation settings, enter a name and email address, select **Contributor** and click **Add**. Each person gets an email with a personal link to the questionnaire.
+Back in **Settings**, enter your relative’s name and email address. Select **Contributor** and click **Add**. Life Story AI emails them their personal link.
 
 ![Alice, Paul and Rose listed as contributors, with Contributor selected in the form for adding another relative](../../../assets/blog/contributors/en-invite.png)
 
-Choose **Contributor** for someone who wants to tell their own version. Choose **Co-author** for someone helping you edit the whole book. Co-authors work on the same shared answer as the book owner.
+Use **Contributor** when you want a separate answer from each person. A **Co-author** shares your answer to each question and can edit the whole book.
 
-If someone needs another invitation, open **Interview questions** from the book page, select their name and send a new invitation. The checkboxes choose who gets the email. Everyone still sees the same questions.
+To resend a link, open **Interview questions** from the book page and tick the person’s name. The checkboxes control who gets a new email. Everyone has the same list.
 
-## Answer in one sitting or come back later
+## What your relatives see
 
-Alice opens her link and sees all three questions. She can answer them in any order, add a photo or come back to edit a memory. Here she’s answered two and has one left.
+When Alice opens her link, she can start with whichever question she likes. She can finish the whole interview in one sitting or come back later to add a photo or change an answer.
 
 ![Alice’s questionnaire with two of three questions answered, her own memories and a link to answer the last question](../../../assets/blog/contributors/en-list.png)
 
-Alice can see only her own answers on this page. Paul and Rose can tell their stories without reading hers first.
+Alice sees only her own answers on this page. **You and your co-authors can read and edit her stories as she writes**, because they save directly to the book. Lisa draws on the whole book when suggesting follow-up questions.
 
-**Answers go straight into the book as you write.** The owner and co-authors can read and edit them. Lisa uses the whole book for context when suggesting follow-up questions.
+## How the answers look in your book
 
-## Read the stories together
+Alice knew lunch was ready when Grandma tapped the banister twice with her wooden spoon. That was the signal to drop the cards mid-game and race downstairs. Her cousin Rose was already in the kitchen, eating the first slice of warm bread with salted butter.
 
-Each answer becomes a separate story. Life Story AI groups the stories under a chapter named after the question. Here’s what Clara sees when all three cousins have answered the first one.
+Here’s how those memories appear alongside Paul’s story in the chapter titled *How did Sunday lunch at Grandma’s begin?*
 
 ![One Sunday lunch chapter with The wooden spoon by Alice, The chair by the window by Paul and The first slice of bread by Rose](../../../assets/blog/contributors/en-chapter.png)
 
-The book page shows who wrote each story. To keep those names on the printed page, turn on **Show story authors in the finished book** in your book settings.
-
-If you’re wondering where to begin, try a question about a sound. **“What could you hear from the kitchen when the family got together?”** Someone might remember the radio. Someone else might remember two taps on the banister.
+The book page shows who wrote each story. If you’d like readers to see those names in print, turn on **Show story authors in the finished book** in your book settings.
