@@ -213,7 +213,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
               {
                 title: 'They tell their story',
                 description:
-                  'When they are ready, they activate the code and answer one question a week, by voice or text. You can help as interviewer or co-author.',
+                  'When they are ready, they activate the code and answer one question a week, by voice or text. From then on, you can follow their progress and read each story as it is written.',
               },
               {
                 title: 'They receive their book',
@@ -226,9 +226,9 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
             ...base.roles,
             titleHtml: "A gift that can become a <span class='highlight'>family project</span>",
             description:
-              'You can give the experience, help ask questions, invite relatives to contribute, or let the recipient write at their own pace.',
+              'You can give the experience, follow the book as it grows, help ask questions, or let the recipient write at their own pace.',
             items: [
-              card('Gift giver', 'Buy the experience and print the gift card, then help the recipient get started whenever they are ready.', 'bookGiftCard', 'Life Story AI printable gift card'),
+              card('Gift giver', 'Give the gift card, then follow along: once it is activated, you can read the stories as they are written and suggest questions.', 'bookGiftCard', 'Life Story AI printable gift card'),
               card('Book author', 'The recipient answers Lisa by voice or text and chooses which memories should become chapters.', 'roleMainAuthor', 'Book author illustration'),
               card('Family contributors', 'Children, siblings, and grandchildren can add questions, stories, and photos from their own point of view.', 'roleCoauthor', 'Family contributor illustration'),
             ],
@@ -249,7 +249,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
             secondaryCta: { label: "It's for me", href: en.start },
             info: `${productFacts.refundDays}-day money-back guarantee if the gift is not used.`,
           },
-          faq: faqSubset(base, ['gift', 'gift-day', 'devices', 'access-start', 'print-time', 'what-am-i-buying', 'for-someone-else', 'refund']),
+          faq: faqSubset(base, ['gift', 'gift-day', 'gift-follow', 'devices', 'access-start', 'print-time', 'what-am-i-buying', 'for-someone-else', 'refund']),
         },
       }),
     fr: (base) =>
@@ -290,7 +290,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
               {
                 title: 'Il raconte son histoire',
                 description:
-                  "Quand il le souhaite, il active le code et répond à une question par semaine, à l'oral ou par écrit. Vous pouvez l'aider en tant qu'interviewer ou co-auteur.",
+                  "Quand il le souhaite, il active le code et répond à une question par semaine, à l'oral ou par écrit. Dès lors, vous suivez l'avancée du livre et lisez chaque histoire au fil de l'écriture.",
               },
               {
                 title: 'Il reçoit son livre',
@@ -303,9 +303,9 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
             ...base.roles,
             titleHtml: "Un cadeau qui peut devenir un <span class='highlight'>projet de famille</span>",
             description:
-              "Vous pouvez offrir l'expérience, aider à poser les questions, inviter des proches à participer, ou laisser la personne écrire à son rythme.",
+              "Vous pouvez offrir l'expérience, suivre l'avancée du livre, aider à poser les questions, ou laisser la personne écrire à son rythme.",
             items: [
-              card("Celui qui offre", "Achetez l'expérience et imprimez la carte cadeau, puis aidez la personne à démarrer quand elle est prête.", 'bookGiftCard', 'Carte cadeau Life Story AI à imprimer'),
+              card("Celui qui offre", "Offrez la carte cadeau, puis suivez le livre : dès l'activation, vous pouvez lire les histoires au fil de l'écriture et proposer des questions.", 'bookGiftCard', 'Carte cadeau Life Story AI à imprimer'),
               card("L'auteur du livre", "La personne répond à Lisa à l'oral ou par écrit et choisit les souvenirs qui deviendront des chapitres.", 'roleMainAuthor', 'Illustration auteur du livre'),
               card('La famille', 'Enfants, frères et sœurs, petits-enfants peuvent ajouter des questions, des histoires et des photos, de leur point de vue.', 'roleCoauthor', 'Illustration contributeurs de la famille'),
             ],
@@ -326,7 +326,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
             secondaryCta: { label: "C'est pour moi", href: fr.start },
             info: `Remboursé sous ${productFacts.refundDays} jours si le cadeau n'est pas utilisé.`,
           },
-          faq: faqSubset(base, ['gift', 'gift-day', 'devices', 'access-start', 'print-time', 'what-am-i-buying', 'for-someone-else', 'refund']),
+          faq: faqSubset(base, ['gift', 'gift-day', 'gift-follow', 'devices', 'access-start', 'print-time', 'what-am-i-buying', 'for-someone-else', 'refund']),
         },
       }),
   },
