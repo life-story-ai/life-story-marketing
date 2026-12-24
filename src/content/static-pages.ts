@@ -195,32 +195,36 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       seoTitle: 'Privacy Policy | Life Story AI',
       seoDescription: 'Read how Life Story AI collects, uses, stores, and protects personal information.',
       heroTitle: 'Privacy Policy',
-      heroSubtitle: 'Last modified: October 31, 2026',
+      heroSubtitle: 'Last modified: December 24, 2026',
       sections: [
         {
           html: `
             <p>The Services are provided by Florian Noirbent, sole proprietor (entrepreneur individuel), located at 5 bis rue des Perrais, 41100 Naveil, France.</p>
             <h3>1. Introduction</h3>
-            <p>At Life Story AI, we respect your privacy and are committed to protecting it. This Privacy Policy outlines our practices concerning the collection, use, and sharing of your personal information. By visiting our website, you accept the practices described in this Policy.</p>
+            <p>At Life Story AI, we respect your privacy and are committed to protecting it. This Privacy Policy outlines our practices concerning the collection, use, and sharing of your personal information, on our website and in our web and mobile apps. By using them, you accept the practices described in this Policy.</p>
             <h3>2. Information We Collect</h3>
             <p><strong>Directly Provided Information:</strong> When you use our services, such as when you create an account or purchase our product, we may ask for personal information like your name, email address, and payment details.</p>
+            <p><strong>Your Stories:</strong> The texts, photos, questions, and answers that you and the people you invite add to a book, and details about the person telling the story, such as their name, gender, and year of birth. When you dictate, the sound from your microphone is turned into text.</p>
             <p><strong>Automatically Collected Information:</strong> We collect information about how you use our services, including the time you spend on our site, the pages you visit, and the links you click on.</p>
             <h3>3. How We Use Your Information</h3>
             <p><strong>Service Provision:</strong> We use your information to provide, maintain, and improve our services, and to process transactions and send transaction notifications.</p>
             <p><strong>Communication:</strong> We may use your information to communicate with you about our services, promotions, and updates.</p>
             <p><strong>Research &amp; Development:</strong> To improve our services and develop new features.</p>
             <h3>4. Data Retention</h3>
-            <p>We retain your personal data for a period of 24 months. After this period, your data will be permanently deleted from our systems.</p>
+            <p>We keep your account and your books for as long as your account is open.</p>
+            <p>When you delete your account, it is closed at once: nobody can sign in to it or open your books, and we stop emailing you. We keep its content, closed, so that the account can be given back to you if it was deleted by mistake. To have your data erased, write to us at the address below. We keep the records of paid orders for as long as accounting rules require.</p>
             <h3>5. Information Sharing</h3>
-            <p>We do not sell, share, or use any third-party services that may have access to your personal information except as described in this policy.</p>
+            <p>We do not sell your personal information. We share it only as described in this policy.</p>
+            <p><strong>Artificial Intelligence:</strong> Life Story AI relies on artificial intelligence run by other companies. We send OpenAI the text of your stories, the questions and your answers, and the details of the book, to suggest questions, corrections, summaries, titles, and chapters. When you dictate, we send Deepgram the sound from your microphone, to turn your speech into text. We do not send them your photos.</p>
+            <p><strong>Service Providers:</strong> These companies process data for us: Cloudinary (storage of photos and covers), Brevo (emails), Twilio (text messages), Stripe, Apple, and Google (payments and sign-in), Cloudprinter (printing and delivery of books), PostHog (usage statistics, including your name and email address), Google Tag Manager and Google Analytics (audience measurement), Sentry (error reports), IP2Location (country of the visitor), Slack (our internal order notifications), and Trustpilot (review invitations after a purchase).</p>
             <p><strong>With Consent:</strong> We may share information with third parties when we have your explicit consent to do so.</p>
             <p><strong>For Legal Reasons:</strong> If required by law or if we believe in good faith that it is necessary to protect our rights or the rights of others.</p>
             <h3>6. Data Security</h3>
             <p>We implement security measures to protect against unauthorized access, alteration, or destruction of your personal information.</p>
             <h3>7. International Data Transfers</h3>
-            <p>We do not store or transfer data internationally.</p>
+            <p>Some of these companies, such as OpenAI and Deepgram, are based in the United States or process data there, so your data can leave the European Union.</p>
             <h3>8. Access &amp; Control of Personal Data</h3>
-            <p>You can access, update, or delete your personal information at any time by logging into your account.</p>
+            <p>You can access and update your personal information, and delete your account, at any time from the settings of your account. To ask for a copy of your data or for its erasure, write to us at the address below.</p>
             <h3>9. Changes to This Policy</h3>
             <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
             <h3>10. Contact Us</h3>
@@ -340,32 +344,36 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       seoTitle: 'Politique de confidentialité | Life Story AI',
       seoDescription: 'Consultez la manière dont Life Story AI collecte, utilise, conserve et protège les données personnelles.',
       heroTitle: 'Politique de confidentialité',
-      heroSubtitle: 'Dernière modification : 31 octobre 2026',
+      heroSubtitle: 'Dernière modification : 24 décembre 2026',
       sections: [
         {
           html: `
-            <p>Chez Life Story AI, nous respectons votre vie privée et nous nous engageons à la protéger. Cette Politique de Confidentialité décrit nos pratiques concernant la collecte, l’utilisation et le partage de vos informations personnelles. En visitant notre site web, vous acceptez les pratiques décrites dans cette Politique.</p>
+            <p>Chez Life Story AI, nous respectons votre vie privée et nous nous engageons à la protéger. Cette Politique de Confidentialité décrit nos pratiques concernant la collecte, l’utilisation et le partage de vos informations personnelles, sur notre site et dans nos applications web et mobiles. En les utilisant, vous acceptez les pratiques décrites dans cette Politique.</p>
             <h3>1. Introduction</h3>
             <p>Les Services sont fournis par Florian Noirbent, entrepreneur individuel, situé au 5 bis rue des Perrais, 41100 Naveil, France.</p>
             <h3>2. Informations que nous collectons</h3>
             <p><strong>Informations fournies directement :</strong> lorsque vous utilisez nos services, comme la création d’un compte ou l’achat de notre produit, nous pouvons vous demander des informations personnelles telles que votre nom, votre adresse e-mail et vos détails de paiement.</p>
+            <p><strong>Vos histoires :</strong> les textes, les photos, les questions et les réponses que vous et les personnes que vous invitez ajoutez à un livre, et des informations sur la personne qui raconte, comme son nom, son genre et son année de naissance. Quand vous dictez, le son de votre micro est transformé en texte.</p>
             <p><strong>Informations collectées automatiquement :</strong> nous collectons des informations sur la façon dont vous utilisez nos services, y compris le temps passé sur notre site, les pages que vous visitez et les liens sur lesquels vous cliquez.</p>
             <h3>3. Comment nous utilisons vos informations</h3>
             <p><strong>Fourniture de service :</strong> nous utilisons vos informations pour fournir, maintenir et améliorer nos services, et pour traiter les transactions et envoyer des notifications liées à ces transactions.</p>
             <p><strong>Communication :</strong> nous pouvons utiliser vos informations pour communiquer avec vous au sujet de nos services, promotions et mises à jour.</p>
             <p><strong>Recherche et développement :</strong> pour améliorer nos services et développer de nouvelles fonctionnalités.</p>
             <h3>4. Conservation des données</h3>
-            <p>Nous conservons vos données personnelles pendant une période de 24 mois. Après cette période, vos données seront définitivement supprimées de nos systèmes.</p>
+            <p>Nous conservons votre compte et vos livres tant que votre compte est ouvert.</p>
+            <p>Quand vous supprimez votre compte, il est fermé immédiatement : plus personne ne peut s’y connecter ni ouvrir vos livres, et nous ne vous envoyons plus d’e-mails. Nous gardons son contenu, fermé, afin de pouvoir vous rendre le compte s’il a été supprimé par erreur. Pour faire effacer vos données, écrivez-nous à l’adresse ci-dessous. Nous conservons les traces des commandes payées aussi longtemps que les règles comptables l’exigent.</p>
             <h3>5. Partage d’informations</h3>
             <p>Nous ne vendons pas vos informations personnelles et ne les partageons qu’aux conditions décrites dans cette politique.</p>
+            <p><strong>Intelligence artificielle :</strong> Life Story AI s’appuie sur l’intelligence artificielle d’autres entreprises. Nous envoyons à OpenAI le texte de vos histoires, les questions et vos réponses, et les informations sur le livre, pour proposer des questions, des corrections, des résumés, des titres et des chapitres. Quand vous dictez, nous envoyons à Deepgram le son de votre micro, pour transformer votre voix en texte. Nous ne leur envoyons pas vos photos.</p>
+            <p><strong>Prestataires :</strong> ces entreprises traitent des données pour nous : Cloudinary (stockage des photos et des couvertures), Brevo (e-mails), Twilio (SMS), Stripe, Apple et Google (paiements et connexion), Cloudprinter (impression et livraison des livres), PostHog (statistiques d’utilisation, avec votre nom et votre adresse e-mail), Google Tag Manager et Google Analytics (mesure d’audience), Sentry (rapports d’erreur), IP2Location (pays du visiteur), Slack (nos notifications internes de commande) et Trustpilot (invitations à donner un avis après un achat).</p>
             <p><strong>Avec consentement :</strong> nous pouvons partager des informations avec des tiers lorsque nous avons votre consentement explicite.</p>
             <p><strong>Pour des raisons légales :</strong> si la loi l’exige ou si nous pensons de bonne foi que cela est nécessaire pour protéger nos droits ou ceux d’autrui.</p>
             <h3>6. Sécurité des données</h3>
             <p>Nous mettons en œuvre des mesures de sécurité pour protéger vos informations personnelles contre l’accès non autorisé, l’altération ou la destruction.</p>
             <h3>7. Transferts de données internationaux</h3>
-            <p>Nous ne stockons ni ne transférons de données à l’international.</p>
+            <p>Certaines de ces entreprises, comme OpenAI et Deepgram, sont établies aux États-Unis ou y traitent des données. Vos données peuvent donc quitter l’Union européenne.</p>
             <h3>8. Accès et contrôle des données personnelles</h3>
-            <p>Vous pouvez accéder à vos informations personnelles, les mettre à jour ou les supprimer à tout moment en vous connectant à votre compte.</p>
+            <p>Vous pouvez consulter et modifier vos informations personnelles, et supprimer votre compte, à tout moment depuis les réglages de votre compte. Pour demander une copie de vos données ou leur effacement, écrivez-nous à l’adresse ci-dessous.</p>
             <h3>9. Modifications de cette politique</h3>
             <p>Nous pouvons mettre à jour cette Politique de Confidentialité de temps à autre. Nous vous informerons de tout changement en publiant la nouvelle version sur cette page.</p>
             <h3>10. Contact</h3>
