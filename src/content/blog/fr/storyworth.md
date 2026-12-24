@@ -2,8 +2,8 @@
 locale: fr
 translationKey: storyworth
 routeSlug: storyworth
-title: "Storyworth ou Life Story AI : comparatif honnête (2026)"
-description: "Storyworth et Life Story AI comparés au 1er décembre 2026 : prix, exemplaires, réponse par téléphone ou à l'oral, langues, pages, points forts de chacun."
+title: "Alternative à Storyworth : Life Story AI ou Storyworth (2026)"
+description: "Vous cherchez une alternative à Storyworth ? Prix, exemplaires supplémentaires, réponses à l'oral, langues et pages comparés, et à qui chacun convient."
 excerpt: "Storyworth et Life Story AI transforment tous deux des questions hebdomadaires en livre imprimé. Nous avons comparé prix, exemplaires supplémentaires, façons de répondre, langues et livres, tels que publiés au 1er décembre 2026, y compris là où Storyworth fait mieux."
 publishDate: 2025-07-30
 updatedDate: 2026-12-01

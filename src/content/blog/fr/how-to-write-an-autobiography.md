@@ -3,7 +3,7 @@ locale: fr
 translationKey: how-to-write-an-autobiography
 routeSlug: how-to-write-an-autobiography
 title: "Comment écrire une autobiographie : 10 étapes et exemples"
-description: "Écrire son autobiographie en 10 étapes : objectif, frise de souvenirs, plan, premier chapitre, relecture. Avec exemples, 30 questions et une FAQ."
+description: "Écrire son autobiographie en 10 étapes : exemple de plan, 30 questions pour réveiller vos souvenirs, et la différence avec une biographie ou des mémoires."
 excerpt: "Une méthode concrète, étape par étape, pour écrire votre autobiographie : de la première liste de souvenirs au livre terminé, avec des exemples, 30 questions pour démarrer et les réponses aux questions les plus fréquentes."
 publishDate: 2023-06-21
 updatedDate: 2026-12-01
@@ -192,6 +192,8 @@ Beaucoup de gens ont les souvenirs, mais pas le temps ni l'envie de tout taper a
 - Les récits sont classés en chapitres, avec des photos en illimité, puis exportés en PDF ou en ePub, ou imprimés en un livre de 250 pages couleur maximum.
 
 D'après la FAQ de l'application, un livre complet demande en général 10 à 20 heures d'enregistrement, soit 3 à 6 après-midi environ. Vous pouvez aussi lire ce qu'apporte [une application IA pour écrire ses mémoires](/blog/ai-memoir-app) et pourquoi un assistant généraliste [convient mal à un récit de vie](/blog/chat-gpt-vs-lifey-ai).
+
+Envie de l'offrir ? [Offrez à un parent ou un grand-parent le livre de sa vie](/fr-cadeau-biographie).
 
 ## Questions fréquentes
 

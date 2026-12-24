@@ -2,8 +2,8 @@
 locale: en
 translationKey: write-your-grandmothers-biography
 routeSlug: write-your-grandmothers-biography
-title: "How to Write Your Grandmother's Biography in 4 Steps"
-description: "Capture your grandmother's story in 4 steps: interview her, organise memories and photos, write, then share it as a book. With 25 interview questions."
+title: "25 Questions to Ask Your Grandmother (and Make a Book of Them)"
+description: "The 25 questions that get a grandmother talking, and four steps to turn her answers and photos into a book the family keeps."
 excerpt: "A practical guide to capturing your grandmother's story, from the first interview to a printed book the whole family can keep, with 25 questions to ask her."
 publishDate: 2023-06-21
 updatedDate: 2026-12-01
@@ -19,7 +19,7 @@ related:
 
 Would you like to preserve your grandmother's life story before the details fade? Writing her biography is a meaningful way to honor someone who shaped your family, and it gives you a reason to spend time with her and listen.
 
-This guide walks you through the process in four steps, from the first conversation to the finished book.
+This guide gives you 25 questions to ask her, then walks you through the process in four steps, from the first conversation to the finished book.
 
 ## Step 1: Gather information and memories
 

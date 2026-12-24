@@ -2,8 +2,8 @@
 locale: en
 translationKey: storyworth
 routeSlug: storyworth
-title: "Storyworth vs Life Story AI: An Honest Comparison (2026)"
-description: "Storyworth vs Life Story AI, checked December 2026: prices, extra copies, phone and voice answers, languages, page limits, and where each one is stronger."
+title: "Storyworth Alternative: Life Story AI vs Storyworth (2026)"
+description: "Looking for a Storyworth alternative? Prices, extra copies, voice answers, languages and page limits compared side by side, and who each one suits."
 excerpt: "Storyworth and Life Story AI both turn weekly questions into a printed book. We compared prices, extra copies, ways to answer, languages and books, as published on December 1, 2026, including where Storyworth is the better choice."
 publishDate: 2025-07-30
 updatedDate: 2026-12-01

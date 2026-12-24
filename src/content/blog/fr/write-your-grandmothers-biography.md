@@ -2,8 +2,8 @@
 locale: fr
 translationKey: write-your-grandmothers-biography
 routeSlug: write-your-grandmothers-biography
-title: "Écrire la biographie de sa grand-mère en 4 étapes"
-description: "Raconter la vie de votre grand-mère en 4 étapes : l'interroger, trier souvenirs et photos, écrire, puis en faire un livre. Avec 25 questions à lui poser."
+title: "25 questions à poser à sa grand-mère (et en faire un livre)"
+description: "Les 25 questions qui font parler une grand-mère, et quatre étapes pour faire de ses réponses et de ses photos un livre que la famille gardera."
 excerpt: "Un guide pratique pour recueillir l'histoire de votre grand-mère, du premier entretien au livre imprimé que toute la famille gardera, avec 25 questions à lui poser."
 publishDate: 2023-06-21
 updatedDate: 2026-12-01
@@ -19,7 +19,7 @@ related:
 
 Vous aimeriez garder une trace de l'histoire de votre grand-mère avant que les détails ne s'effacent ? Écrire sa biographie, c'est rendre hommage à quelqu'un qui a façonné votre famille, et c'est aussi une belle raison de passer du temps avec elle à l'écouter.
 
-Ce guide vous accompagne en quatre étapes, de la première conversation au livre terminé.
+Ce guide vous donne 25 questions à lui poser, puis vous accompagne en quatre étapes, de la première conversation au livre terminé.
 
 ## Étape 1 : rassembler les informations et les souvenirs
 

@@ -2,8 +2,8 @@
 locale: en
 translationKey: how-to-write-an-autobiography
 routeSlug: how-to-write-an-autobiography
-title: "How to Write an Autobiography: 10 Steps With Examples"
-description: "Write your autobiography in 10 clear steps: purpose, timeline, structure, first chapter, revision. With examples, 30 questions to start and a short FAQ."
+title: "How to Write an Autobiography: 10 Steps, Examples, 30 Prompts"
+description: "Start your autobiography today: 10 steps, a sample outline, examples and 30 questions that unlock memories. No writing experience needed."
 excerpt: "A practical, step-by-step method to write your autobiography, from the first list of memories to a finished book, with examples, 30 starter questions and answers to the questions people ask most."
 publishDate: 2023-06-21
 updatedDate: 2026-12-01
@@ -192,6 +192,8 @@ Many people have the memories but not the time or the patience to type them. Spe
 - Stories are organised into chapters, with unlimited photos, then exported as PDF or ePub or printed as a book of up to 250 colour pages.
 
 In the app's FAQ, a complete book usually takes 10 to 20 hours of recording, which is roughly 3 to 6 afternoons. You can also read how an [AI memoir app](/blog/ai-memoir-app) compares with writing alone, and why a general chatbot is [a poor fit for a life story](/blog/chat-gpt-vs-lifey-ai).
+
+Want this as a gift? [Give a parent or grandparent their own life story book](/gift).
 
 ## Frequently asked questions
 
