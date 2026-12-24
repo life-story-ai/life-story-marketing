@@ -56,6 +56,12 @@ const frFaq: FaqItem[] = [
       "La carte cadeau à imprimer, avec son nom et votre message, et son code d'activation. Les deux arrivent dans votre boîte mail dès le paiement : rien à expédier, il suffit d'imprimer la carte ou de la transférer par e-mail. Quand elle le souhaite, la personne crée son compte sur app.life-story.ai, saisit le code et commence à répondre aux questions de Lisa. Le livre imprimé vient ensuite, une fois son histoire écrite.",
   },
   {
+    id: 'gift-follow',
+    question: "Puis-je suivre l'avancée du livre que j'ai offert ?",
+    answer:
+      "Oui. Quand la personne active le cadeau, vous recevez par e-mail un lien vers son livre. Vous pouvez lire les histoires au fil de l'écriture et proposer des questions, sans rien pouvoir modifier. La personne en est informée avant d'activer le cadeau et peut retirer votre accès à tout moment.",
+  },
+  {
     id: 'devices',
     question: 'La personne a-t-elle besoin d’un smartphone ou d’une adresse e-mail ?',
     answer:

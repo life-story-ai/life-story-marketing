@@ -414,6 +414,12 @@ export const enContent: LandingPageContent = {
           "The printable gift card with their name and your message, and their activation code. Both reach your inbox right after checkout, so nothing has to be shipped: print the card or forward it by email. When they are ready, they create an account at app.life-story.ai, enter the code and start answering Lisa's questions. The printed book comes later, once their story is written.",
       },
       {
+        id: 'gift-follow',
+        question: 'Can I follow the progress of the book I gave?',
+        answer:
+          'Yes. When the recipient activates the gift, you receive an email with a link to their book. You can read the stories as they are written and suggest questions, but you cannot change anything. The recipient is told about this before activating the gift, and can remove your access at any time.',
+      },
+      {
         id: 'devices',
         question: 'Does the recipient need a smartphone or an email address?',
         answer:
