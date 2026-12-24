@@ -188,14 +188,14 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
         giftPlans: true,
         overrides: {
           meta: {
-            title: 'Gift a Biography Book for Parents – Life Story AI',
+            title: 'Life Story Book Gift for Parents & Grandparents – Life Story AI',
             description:
-              `Give a parent their own AI biographer and a printed book of their life. Printable gift card by email right after checkout, up to ${maxPages} pages.`,
+              'Give a life story book: an AI biographer asks your parent one question a week and turns the answers into a printed book. Gift card emailed after checkout.',
           },
           hero: {
-            titleHtml: "Gift a biography book they will <span class='highlight'>keep forever</span>",
+            titleHtml: "A life story book gift they will <span class='highlight'>keep forever</span>",
             description:
-              `Give a parent or grandparent their own AI biographer. They answer one question a week, by voice or text, and receive a printed book of their life with their photos, up to ${maxPages} pages.`,
+              `Give a parent or grandparent their own AI biographer. They answer one question a week, by voice or text, and receive a printed life story book with their photos, up to ${maxPages} pages.`,
             cta: { label: `Give Life Story – ${en.price}`, href: en.gift, primary: true },
             secondaryCta: { label: "It's for me", href: en.start },
             info: 'Printable gift card by email right after checkout · Access starts when they activate it',
@@ -265,14 +265,14 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
         giftPlans: true,
         overrides: {
           meta: {
-            title: 'Offrir une biographie : idée cadeau – Life Story AI',
+            title: 'Offrir une biographie : le livre de sa vie en cadeau',
             description:
-              `Offrez à un parent sa biographe IA et le livre imprimé de sa vie. Carte cadeau à imprimer reçue par e-mail dès le paiement, jusqu'à ${maxPages} pages.`,
+              "Une biographe IA pose une question par semaine à l'un de vos parents et fait de ses réponses un livre imprimé. Carte cadeau reçue par e-mail.",
           },
           hero: {
             titleHtml: "Offrez une biographie qu'il <span class='highlight'>gardera toute sa vie</span>",
             description:
-              `Offrez à un parent ou un grand-parent sa propre biographe IA. Il répond à une question par semaine, à l'oral ou par écrit, et reçoit le livre imprimé de sa vie, avec ses photos, jusqu'à ${maxPages} pages.`,
+              `Offrir une biographie à un parent ou un grand-parent, c'est lui offrir sa propre biographe IA. Il répond à une question par semaine, à l'oral ou par écrit, et reçoit le livre imprimé de sa vie, avec ses photos, jusqu'à ${maxPages} pages.`,
             cta: { label: `Offrir Life Story – ${fr.price}`, href: fr.gift, primary: true },
             secondaryCta: { label: "C'est pour moi", href: fr.start },
             info: "Carte cadeau à imprimer, reçue par e-mail dès le paiement · L'accès commence à l'activation",
@@ -392,9 +392,9 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
         ],
         overrides: {
           meta: {
-            title: "Écrire son autobiographie avec l'IA – Life Story AI",
+            title: "Écrire son autobiographie : le livre de votre vie, guidé par l'IA",
             description:
-              `Écrivez votre autobiographie avec une biographe IA : répondez à l'oral ou par écrit, ajoutez vos photos et recevez un livre imprimé de ${maxPages} pages maximum.`,
+              "Racontez votre vie à l'oral ou par écrit. Une biographe IA vous pose les questions, rédige avec vous et vous recevez votre autobiographie imprimée.",
           },
           hero: {
             titleHtml: "Écrivez votre autobiographie avec une <span class='highlight'>biographe IA personnelle</span>",
