@@ -2,7 +2,7 @@
 locale: fr
 translationKey: write-your-grandmothers-biography
 routeSlug: write-your-grandmothers-biography
-title: "25 questions à poser à sa grand-mère (et en faire un livre)"
+title: "Biographie de sa grand-mère : 25 questions à lui poser"
 description: "Les 25 questions qui font parler une grand-mère, et quatre étapes pour faire de ses réponses et de ses photos un livre que la famille gardera."
 excerpt: "Un guide pratique pour recueillir l'histoire de votre grand-mère, du premier entretien au livre imprimé que toute la famille gardera, avec 25 questions à lui poser."
 publishDate: 2023-06-21

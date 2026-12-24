@@ -265,7 +265,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
         giftPlans: true,
         overrides: {
           meta: {
-            title: 'Offrir le livre de sa vie : cadeau pour parents et grands-parents',
+            title: 'Offrir une biographie : le livre de sa vie en cadeau',
             description:
               'Le cadeau qui raconte une vie : une biographe IA pose une question par semaine à votre parent et en fait un livre imprimé. Carte cadeau reçue par e-mail.',
           },

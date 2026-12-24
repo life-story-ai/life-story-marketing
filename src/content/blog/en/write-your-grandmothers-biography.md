@@ -2,7 +2,7 @@
 locale: en
 translationKey: write-your-grandmothers-biography
 routeSlug: write-your-grandmothers-biography
-title: "25 Questions to Ask Your Grandmother (and Make a Book of Them)"
+title: "Your Grandmother's Biography: 25 Questions to Ask Her"
 description: "The 25 questions that get a grandmother talking, and four steps to turn her answers and photos into a book the family keeps."
 excerpt: "A practical guide to capturing your grandmother's story, from the first interview to a printed book the whole family can keep, with 25 questions to ask her."
 publishDate: 2023-06-21
