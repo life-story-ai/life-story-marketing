@@ -195,36 +195,79 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       seoTitle: 'Privacy Policy | Life Story AI',
       seoDescription: 'Read how Life Story AI collects, uses, stores, and protects personal information.',
       heroTitle: 'Privacy Policy',
-      heroSubtitle: 'Last modified: October 31, 2026',
+      heroSubtitle: 'Last modified: December 24, 2026',
       sections: [
         {
           html: `
-            <p>The Services are provided by Florian Noirbent, sole proprietor (entrepreneur individuel), located at 5 bis rue des Perrais, 41100 Naveil, France.</p>
+            <p>Life Story AI is published by Florian Noirbent, sole proprietor (entrepreneur individuel), located at 5 bis rue des Perrais, 41100 Naveil, France (SIREN 990 168 957). He is the controller of the personal data described in this policy.</p>
             <h3>1. Introduction</h3>
-            <p>At Life Story AI, we respect your privacy and are committed to protecting it. This Privacy Policy outlines our practices concerning the collection, use, and sharing of your personal information. By visiting our website, you accept the practices described in this Policy.</p>
+            <p>At Life Story AI, we respect your privacy and are committed to protecting it. This Privacy Policy explains which personal data we collect on our website (life-story.ai) and in our app (app.life-story.ai), why we collect it, which companies receive it, how long we keep it, and what your rights are.</p>
             <h3>2. Information We Collect</h3>
-            <p><strong>Directly Provided Information:</strong> When you use our services, such as when you create an account or purchase our product, we may ask for personal information like your name, email address, and payment details.</p>
-            <p><strong>Automatically Collected Information:</strong> We collect information about how you use our services, including the time you spend on our site, the pages you visit, and the links you click on.</p>
+            <p><strong>Your Account:</strong> Your name, your email address, your password if you set one (stored in hashed form), your language and, if you give it, your phone number. If you sign in with Google, Google tells us your email address.</p>
+            <p><strong>Your Purchases:</strong> What you bought, the amount, the date, and your activation code. For a gift: the name of the person who receives it, your name, and your personal message. For a printed book: the name, postal address, email address, and phone number for the delivery. Your card details are entered with our payment provider, Stripe: we never see or store your card number.</p>
+            <p><strong>Your Stories:</strong> The texts, photos, questions, and answers that you and the people you invite add to a book, and details about the person telling the story, such as their name, gender, and year of birth. A life story often speaks about other people, and can contain sensitive information (health, beliefs, family life): you decide what you write.</p>
+            <p><strong>Your Voice:</strong> When you dictate, the sound from your microphone is turned into text. We do not keep the recording.</p>
+            <p><strong>People You Invite:</strong> The email address of the people you invite to read, write, or ask questions in a book. We use it only to send them the invitation and to give them access. Please make sure these people are happy for you to share it.</p>
+            <p><strong>Automatically Collected Information:</strong> The pages you visit, the links and buttons you click on, the time you spend, your type of device and browser, your IP address, the site you came from and, if you came from an advertisement, the click identifier given by the advertising network (Google, Meta, or TikTok). When you sign in, we record the date, the device, and the approximate place (country, region, city) deduced from your IP address. We also keep a record of the emails we send you and, if you use the support chat, of your messages.</p>
             <h3>3. How We Use Your Information</h3>
-            <p><strong>Service Provision:</strong> We use your information to provide, maintain, and improve our services, and to process transactions and send transaction notifications.</p>
-            <p><strong>Communication:</strong> We may use your information to communicate with you about our services, promotions, and updates.</p>
-            <p><strong>Research &amp; Development:</strong> To improve our services and develop new features.</p>
-            <h3>4. Data Retention</h3>
-            <p>We retain your personal data for a period of 24 months. After this period, your data will be permanently deleted from our systems.</p>
-            <h3>5. Information Sharing</h3>
-            <p>We do not sell, share, or use any third-party services that may have access to your personal information except as described in this policy.</p>
-            <p><strong>With Consent:</strong> We may share information with third parties when we have your explicit consent to do so.</p>
+            <p><strong>Service Provision:</strong> To create your account, help you write your book with the help of artificial intelligence, print and deliver it, take payments, and send you the emails of the service (sign-in links, invitations, questions to answer, purchase confirmations). We do this to perform our contract with you.</p>
+            <p><strong>Measurement, Security &amp; Improvement:</strong> To measure the audience, understand how the service is used, know where our sales come from, find and fix errors, prevent fraud, invite buyers to leave a review, and develop new features. We do this on the basis of our legitimate interest in running and improving the service.</p>
+            <p><strong>Communication:</strong> We may write to you about our services, promotions, and updates. You can object at any time by writing to us.</p>
+            <p><strong>Legal Obligations:</strong> We keep the records that accounting and tax rules require.</p>
+            <p>When we ask for your consent, for example to use your microphone or to connect an AI assistant, you can withdraw it at any time.</p>
+            <h3>4. Artificial Intelligence</h3>
+            <p>Life Story AI relies on artificial intelligence run by other companies.</p>
+            <p><strong>Writing Help:</strong> To suggest questions, corrections, summaries, titles, and chapters, we send OpenAI's models the text of your stories, the questions and your answers, and the details of the book (title, subject, language, and the name, gender, and year of birth of the person telling the story). We do not send them your photos or your email address. The result comes back to your book, where you can keep, change, or delete it. Text written by an AI can contain mistakes: please read it again.</p>
+            <p><strong>Dictation:</strong> When you dictate, your browser sends the sound from your microphone directly to Deepgram, which sends back the text. We do not receive or keep the sound.</p>
+            <p><strong>Copies We Keep:</strong> We keep a copy of each request sent to the AI and of its answer in our own database, to check quality and costs. We also keep a technical log of these requests with our statistics provider, PostHog (model used, duration, size). This log can contain a copy of the text sent to the AI, including passages of your stories.</p>
+            <p>OpenAI and Deepgram process this data under their own terms and privacy commitments.</p>
+            <h3>5. Connected AI Assistants (ChatGPT, Claude)</h3>
+            <p>Where this option is available, you can connect an AI assistant such as ChatGPT (OpenAI) or Claude (Anthropic) to your Life Story AI account. This is optional and only happens if you start it yourself: you add Life Story AI in the assistant, sign in to your account, and approve the access.</p>
+            <p>Once connected, the assistant can, when you ask it, read your books (titles, chapters, stories, and photo captions) and, if you allowed it, add or change chapters, stories, and photos. What the assistant reads is sent to the company that runs it and is then handled under that company's own terms and privacy policy and the settings of your account there, not under this policy. On our side, we record the access you approved and, for each action of the assistant, which one was called, whether it worked, and how long it took.</p>
+            <p>You can disconnect an assistant at any time in the app, in Settings, under "Connected AI apps". It then no longer has access to your books. What it has already read stays subject to its own policy.</p>
+            <h3>6. Who Receives Your Information</h3>
+            <p>We do not sell your personal information. We share it only as described in this policy, with the companies that help us run the service. Each one receives only what it needs:</p>
+            <ul>
+              <li><strong>OpenAI</strong> (writing help): text of your stories, questions, answers, and details of the book.</li>
+              <li><strong>Deepgram</strong> (dictation): the sound from your microphone.</li>
+              <li><strong>OVHcloud</strong> (hosting of the app and its database, in France): all the data of the app.</li>
+              <li><strong>Google</strong>: sign-in with Google if you choose it; storage of our encrypted backups (Google Drive); Google Tag Manager and Google Analytics on the website and in the app (pages visited, device, IP address, cookie identifiers). Google Tag Manager can also load tags that measure the results of our advertising campaigns.</li>
+              <li><strong>GitHub</strong> (hosting of the life-story.ai website): technical connection data, such as your IP address.</li>
+              <li><strong>Cloudinary</strong> (storage of photos, covers, and book files).</li>
+              <li><strong>Stripe</strong> (payments and fraud prevention): your payment details, name, email address, and signals about your device and browsing in the app.</li>
+              <li><strong>Cloudprinter or Lulu</strong> (printing and delivery of books): the book to print and the name, address, email address, and phone number for the delivery. They pass them on to the print shop and the carrier.</li>
+              <li><strong>Brevo</strong> (emails): your name, email address, the content of the emails we send you, and information about your account and your book used to send the right emails. The emails sent to the people you invite contain your name and your message.</li>
+              <li><strong>Twilio and WhatsApp</strong> (question reminders on WhatsApp, when this option is active and you gave us your phone number): your name, phone number, and the question.</li>
+              <li><strong>PostHog</strong> (usage statistics, error reports, and the technical log of AI requests, hosted in the European Union): pages visited and clicks, device, purchases and, when you are signed in, your account identifier, name, email address, and language. PostHog can also record how a visit unfolds on screen so that we can replay it to understand a problem; such a recording can show what is displayed on the page.</li>
+              <li><strong>Sentry</strong> (error reports): technical details of the error, with your account identifier and email address.</li>
+              <li><strong>tawk.to</strong> (support chat, on some pages of the app): your name, email address, phone number, account identifier, information about your use of the app, and your messages.</li>
+              <li><strong>Trustpilot</strong> (review invitations): the name and email address of the buyer, after a purchase.</li>
+              <li><strong>IP2Location</strong> (approximate location at sign-in): your IP address.</li>
+              <li><strong>Slack</strong> (our internal notifications): for an order of printed books, the name and address for the delivery.</li>
+            </ul>
+            <p>Some technical files of our pages are also loaded from other hosts (for example the jQuery library, or images hosted by Umso), which then see your IP address.</p>
+            <p><strong>People You Choose:</strong> The people you invite to a book can read it or add to it, according to the role you give them.</p>
             <p><strong>For Legal Reasons:</strong> If required by law or if we believe in good faith that it is necessary to protect our rights or the rights of others.</p>
-            <h3>6. Data Security</h3>
-            <p>We implement security measures to protect against unauthorized access, alteration, or destruction of your personal information.</p>
             <h3>7. International Data Transfers</h3>
-            <p>We do not store or transfer data internationally.</p>
-            <h3>8. Access &amp; Control of Personal Data</h3>
-            <p>You can access, update, or delete your personal information at any time by logging into your account.</p>
-            <h3>9. Changes to This Policy</h3>
-            <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
-            <h3>10. Contact Us</h3>
-            <p>For any questions about this Privacy Policy, please contact us at <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a>.</p>
+            <p>Our app and its database are hosted in France. Several of the companies listed above, such as OpenAI, Deepgram, Google, Stripe, Cloudinary, Twilio, Sentry, Slack, GitHub, Lulu, and tawk.to, are based in the United States or process data there or in other countries outside the European Union, so your data can leave the European Union. These companies act under their own terms and data protection commitments; a transfer outside the European Union has to be covered by the safeguards provided for by the GDPR, such as an adequacy decision or standard contractual clauses. You can write to us to know more.</p>
+            <h3>8. Cookies and Similar Technologies</h3>
+            <p><strong>Needed for the Service:</strong> A cookie keeps you signed in to the app. Your browser also stores a few preferences (for example that you have already seen an introduction) and, on the website, the source of your visit for the duration of that visit, so that we know where a sale came from.</p>
+            <p><strong>Measurement and Other Services:</strong> PostHog sets a cookie, shared between the website and the app, to recognise your browser from one page to the next. Google Tag Manager and the tools it loads, such as Google Analytics, can set their own cookies. Stripe uses cookies to prevent fraud, and tawk.to uses cookies where the support chat is displayed.</p>
+            <p>You can block or delete cookies in the settings of your browser. Without the sign-in cookie, you cannot use the app.</p>
+            <h3>9. Data Retention</h3>
+            <p>We keep your account and your books for as long as your account is open. We do not delete inactive accounts automatically. We also keep earlier versions of your stories, so that a text can be restored.</p>
+            <p>You can delete your account at any time, with the "Delete account" button where the app offers it, or by writing to us. Deleting an account closes it at once: nobody can sign in to it or open its books. For 30 days we can give it back to you on request. After 30 days, your profile and your books are permanently deleted.</p>
+            <p>Two things are kept after that: the records of paid orders, for as long as accounting rules require, and the texts or photos you added to a book that belongs to someone else, which stay in that book. Deleted data then disappears from our encrypted backups as they expire, which takes up to about two months.</p>
+            <p>The technical records linked to your account (sign-ins, emails sent, AI requests) are kept as long as the account. We keep the records of paid orders for as long as accounting rules require. The companies listed above keep the data they receive for the periods set out in their own policies.</p>
+            <h3>10. Data Security</h3>
+            <p>We implement security measures to protect against unauthorized access, alteration, or destruction of your personal information: encrypted connections, hashed passwords, restricted access to the data, and encrypted backups. No system is perfectly secure; if an incident affects your data, we will tell you as the law requires.</p>
+            <h3>11. Your Rights</h3>
+            <p>You can see and change your personal information in the settings of your account. You also have the right to ask us for a copy of your data, to have it corrected or erased, to limit or object to its use, to receive it in a reusable format, and to withdraw a consent you gave.</p>
+            <p>To use these rights, write to us at the address below, from the email address of your account if possible. We answer within one month. If you think we do not respect your rights, you can lodge a complaint with the French data protection authority, the CNIL (<a href="https://www.cnil.fr">www.cnil.fr</a>), or with the authority of your country.</p>
+            <h3>12. Changes to This Policy</h3>
+            <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page, with its date.</p>
+            <h3>13. Contact Us</h3>
+            <p>For any questions about this Privacy Policy or about your data, please contact Florian Noirbent at <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a>, or by post at the address given at the top of this page.</p>
           `,
         },
       ],
@@ -340,36 +383,79 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       seoTitle: 'Politique de confidentialité | Life Story AI',
       seoDescription: 'Consultez la manière dont Life Story AI collecte, utilise, conserve et protège les données personnelles.',
       heroTitle: 'Politique de confidentialité',
-      heroSubtitle: 'Dernière modification : 31 octobre 2026',
+      heroSubtitle: 'Dernière modification : 24 décembre 2026',
       sections: [
         {
           html: `
-            <p>Chez Life Story AI, nous respectons votre vie privée et nous nous engageons à la protéger. Cette Politique de Confidentialité décrit nos pratiques concernant la collecte, l’utilisation et le partage de vos informations personnelles. En visitant notre site web, vous acceptez les pratiques décrites dans cette Politique.</p>
+            <p>Life Story AI est édité par Florian Noirbent, entrepreneur individuel, situé au 5 bis rue des Perrais, 41100 Naveil, France (SIREN 990 168 957). Il est le responsable du traitement des données personnelles décrites dans cette politique.</p>
             <h3>1. Introduction</h3>
-            <p>Les Services sont fournis par Florian Noirbent, entrepreneur individuel, situé au 5 bis rue des Perrais, 41100 Naveil, France.</p>
+            <p>Chez Life Story AI, nous respectons votre vie privée et nous nous engageons à la protéger. Cette Politique de Confidentialité explique quelles données personnelles nous collectons sur notre site (life-story.ai) et dans notre application (app.life-story.ai), pourquoi nous les collectons, quelles entreprises les reçoivent, combien de temps nous les conservons et quels sont vos droits.</p>
             <h3>2. Informations que nous collectons</h3>
-            <p><strong>Informations fournies directement :</strong> lorsque vous utilisez nos services, comme la création d’un compte ou l’achat de notre produit, nous pouvons vous demander des informations personnelles telles que votre nom, votre adresse e-mail et vos détails de paiement.</p>
-            <p><strong>Informations collectées automatiquement :</strong> nous collectons des informations sur la façon dont vous utilisez nos services, y compris le temps passé sur notre site, les pages que vous visitez et les liens sur lesquels vous cliquez.</p>
+            <p><strong>Votre compte :</strong> votre nom, votre adresse e-mail, votre mot de passe si vous en avez défini un (conservé sous forme hachée), votre langue et, si vous le donnez, votre numéro de téléphone. Si vous vous connectez avec Google, Google nous communique votre adresse e-mail.</p>
+            <p><strong>Vos achats :</strong> ce que vous avez acheté, le montant, la date et votre code d’activation. Pour un cadeau : le nom de la personne qui le reçoit, votre nom et votre message personnel. Pour un livre imprimé : le nom, l’adresse postale, l’adresse e-mail et le numéro de téléphone pour la livraison. Vos données de carte sont saisies auprès de notre prestataire de paiement, Stripe : nous ne voyons et ne conservons jamais votre numéro de carte.</p>
+            <p><strong>Vos histoires :</strong> les textes, les photos, les questions et les réponses que vous et les personnes que vous invitez ajoutez à un livre, et des informations sur la personne qui raconte, comme son nom, son genre et son année de naissance. Un récit de vie parle souvent d’autres personnes et peut contenir des informations sensibles (santé, convictions, vie familiale) : c’est vous qui décidez de ce que vous écrivez.</p>
+            <p><strong>Votre voix :</strong> quand vous dictez, le son de votre micro est transformé en texte. Nous ne conservons pas l’enregistrement.</p>
+            <p><strong>Les personnes que vous invitez :</strong> l’adresse e-mail des personnes que vous invitez à lire, à écrire ou à poser des questions dans un livre. Nous l’utilisons uniquement pour leur envoyer l’invitation et leur donner accès. Assurez-vous que ces personnes sont d’accord pour que vous nous la communiquiez.</p>
+            <p><strong>Informations collectées automatiquement :</strong> les pages que vous visitez, les liens et les boutons sur lesquels vous cliquez, le temps que vous y passez, votre type d’appareil et de navigateur, votre adresse IP, le site d’où vous venez et, si vous venez d’une publicité, l’identifiant de clic fourni par la régie publicitaire (Google, Meta ou TikTok). Quand vous vous connectez, nous enregistrons la date, l’appareil et le lieu approximatif (pays, région, ville) déduit de votre adresse IP. Nous gardons aussi une trace des e-mails que nous vous envoyons et, si vous utilisez le chat d’assistance, de vos messages.</p>
             <h3>3. Comment nous utilisons vos informations</h3>
-            <p><strong>Fourniture de service :</strong> nous utilisons vos informations pour fournir, maintenir et améliorer nos services, et pour traiter les transactions et envoyer des notifications liées à ces transactions.</p>
-            <p><strong>Communication :</strong> nous pouvons utiliser vos informations pour communiquer avec vous au sujet de nos services, promotions et mises à jour.</p>
-            <p><strong>Recherche et développement :</strong> pour améliorer nos services et développer de nouvelles fonctionnalités.</p>
-            <h3>4. Conservation des données</h3>
-            <p>Nous conservons vos données personnelles pendant une période de 24 mois. Après cette période, vos données seront définitivement supprimées de nos systèmes.</p>
-            <h3>5. Partage d’informations</h3>
-            <p>Nous ne vendons pas vos informations personnelles et ne les partageons qu’aux conditions décrites dans cette politique.</p>
-            <p><strong>Avec consentement :</strong> nous pouvons partager des informations avec des tiers lorsque nous avons votre consentement explicite.</p>
+            <p><strong>Fourniture du service :</strong> pour créer votre compte, vous aider à écrire votre livre avec l’aide de l’intelligence artificielle, l’imprimer et le livrer, encaisser les paiements et vous envoyer les e-mails du service (liens de connexion, invitations, questions auxquelles répondre, confirmations d’achat). Nous le faisons pour exécuter le contrat qui nous lie à vous.</p>
+            <p><strong>Mesure, sécurité et amélioration :</strong> pour mesurer l’audience, comprendre comment le service est utilisé, savoir d’où viennent nos ventes, trouver et corriger les erreurs, prévenir la fraude, inviter les acheteurs à laisser un avis et développer de nouvelles fonctionnalités. Nous le faisons sur la base de notre intérêt légitime à faire fonctionner et à améliorer le service.</p>
+            <p><strong>Communication :</strong> nous pouvons vous écrire au sujet de nos services, promotions et mises à jour. Vous pouvez vous y opposer à tout moment en nous écrivant.</p>
+            <p><strong>Obligations légales :</strong> nous conservons les documents que les règles comptables et fiscales exigent.</p>
+            <p>Quand nous vous demandons votre consentement, par exemple pour utiliser votre micro ou pour connecter un assistant IA, vous pouvez le retirer à tout moment.</p>
+            <h3>4. Intelligence artificielle</h3>
+            <p>Life Story AI s’appuie sur l’intelligence artificielle d’autres entreprises.</p>
+            <p><strong>Aide à l’écriture :</strong> pour proposer des questions, des corrections, des résumés, des titres et des chapitres, nous envoyons aux modèles d’OpenAI le texte de vos histoires, les questions et vos réponses, et les informations sur le livre (titre, sujet, langue, ainsi que le nom, le genre et l’année de naissance de la personne qui raconte). Nous ne leur envoyons ni vos photos ni votre adresse e-mail. Le résultat revient dans votre livre, où vous pouvez le garder, le modifier ou le supprimer. Un texte écrit par une IA peut contenir des erreurs : relisez-le.</p>
+            <p><strong>Dictée :</strong> quand vous dictez, votre navigateur envoie le son de votre micro directement à Deepgram, qui renvoie le texte. Nous ne recevons pas ce son et nous ne le conservons pas.</p>
+            <p><strong>Les copies que nous gardons :</strong> nous gardons une copie de chaque demande envoyée à l’IA et de sa réponse dans notre propre base de données, pour contrôler la qualité et les coûts. Nous tenons aussi un journal technique de ces demandes chez notre prestataire de statistiques, PostHog (modèle utilisé, durée, taille). Ce journal peut contenir une copie du texte envoyé à l’IA, y compris des passages de vos histoires.</p>
+            <p>OpenAI et Deepgram traitent ces données selon leurs propres conditions et leurs propres engagements de confidentialité.</p>
+            <h3>5. Assistants IA connectés (ChatGPT, Claude)</h3>
+            <p>Lorsque cette option est disponible, vous pouvez connecter un assistant IA comme ChatGPT (OpenAI) ou Claude (Anthropic) à votre compte Life Story AI. C’est facultatif, et cela n’arrive que si vous le lancez vous-même : vous ajoutez Life Story AI dans l’assistant, vous vous connectez à votre compte et vous approuvez l’accès.</p>
+            <p>Une fois connecté, l’assistant peut, quand vous le lui demandez, lire vos livres (titres, chapitres, histoires et légendes des photos) et, si vous l’avez autorisé, ajouter ou modifier des chapitres, des histoires et des photos. Ce que l’assistant lit est envoyé à l’entreprise qui l’exploite, et relève alors des conditions et de la politique de confidentialité de cette entreprise, ainsi que des réglages de votre compte chez elle, et non de la présente politique. De notre côté, nous enregistrons l’accès que vous avez approuvé et, pour chaque action de l’assistant, laquelle a été appelée, si elle a réussi et combien de temps elle a pris.</p>
+            <p>Vous pouvez déconnecter un assistant à tout moment dans l’application, dans les Paramètres, rubrique « Applications IA connectées ». Il n’a alors plus accès à vos livres. Ce qu’il a déjà lu reste soumis à sa propre politique.</p>
+            <h3>6. Qui reçoit vos informations</h3>
+            <p>Nous ne vendons pas vos informations personnelles. Nous ne les partageons qu’aux conditions décrites dans cette politique, avec les entreprises qui nous aident à faire fonctionner le service. Chacune ne reçoit que ce dont elle a besoin :</p>
+            <ul>
+              <li><strong>OpenAI</strong> (aide à l’écriture) : le texte de vos histoires, les questions, les réponses et les informations sur le livre.</li>
+              <li><strong>Deepgram</strong> (dictée) : le son de votre micro.</li>
+              <li><strong>OVHcloud</strong> (hébergement de l’application et de sa base de données, en France) : toutes les données de l’application.</li>
+              <li><strong>Google</strong> : la connexion avec Google si vous la choisissez ; le stockage de nos sauvegardes chiffrées (Google Drive) ; Google Tag Manager et Google Analytics sur le site et dans l’application (pages visitées, appareil, adresse IP, identifiants de cookies). Google Tag Manager peut aussi charger des balises qui mesurent les résultats de nos campagnes publicitaires.</li>
+              <li><strong>GitHub</strong> (hébergement du site life-story.ai) : des données techniques de connexion, comme votre adresse IP.</li>
+              <li><strong>Cloudinary</strong> (stockage des photos, des couvertures et des fichiers des livres).</li>
+              <li><strong>Stripe</strong> (paiements et prévention de la fraude) : vos données de paiement, votre nom, votre adresse e-mail et des signaux sur votre appareil et votre navigation dans l’application.</li>
+              <li><strong>Cloudprinter ou Lulu</strong> (impression et livraison des livres) : le livre à imprimer, ainsi que le nom, l’adresse, l’adresse e-mail et le numéro de téléphone pour la livraison. Ils les transmettent à l’imprimeur et au transporteur.</li>
+              <li><strong>Brevo</strong> (e-mails) : votre nom, votre adresse e-mail, le contenu des e-mails que nous vous envoyons, et des informations sur votre compte et votre livre qui servent à envoyer les bons e-mails. Les e-mails envoyés aux personnes que vous invitez contiennent votre nom et votre message.</li>
+              <li><strong>Twilio et WhatsApp</strong> (rappels de questions sur WhatsApp, lorsque cette option est active et que vous nous avez donné votre numéro de téléphone) : votre nom, votre numéro de téléphone et la question.</li>
+              <li><strong>PostHog</strong> (statistiques d’utilisation, rapports d’erreur et journal technique des demandes à l’IA, hébergé dans l’Union européenne) : les pages visitées et les clics, l’appareil, les achats et, quand vous êtes connecté, l’identifiant de votre compte, votre nom, votre adresse e-mail et votre langue. PostHog peut aussi enregistrer le déroulement d’une visite à l’écran, pour que nous puissions la revoir et comprendre un problème ; un tel enregistrement peut montrer ce qui est affiché sur la page.</li>
+              <li><strong>Sentry</strong> (rapports d’erreur) : les détails techniques de l’erreur, avec l’identifiant de votre compte et votre adresse e-mail.</li>
+              <li><strong>tawk.to</strong> (chat d’assistance, sur certaines pages de l’application) : votre nom, votre adresse e-mail, votre numéro de téléphone, l’identifiant de votre compte, des informations sur votre utilisation de l’application et vos messages.</li>
+              <li><strong>Trustpilot</strong> (invitations à donner un avis) : le nom et l’adresse e-mail de l’acheteur, après un achat.</li>
+              <li><strong>IP2Location</strong> (lieu approximatif lors de la connexion) : votre adresse IP.</li>
+              <li><strong>Slack</strong> (nos notifications internes) : pour une commande de livres imprimés, le nom et l’adresse de livraison.</li>
+            </ul>
+            <p>Quelques fichiers techniques de nos pages sont aussi chargés depuis d’autres hébergeurs (par exemple la bibliothèque jQuery, ou des images hébergées par Umso), qui voient alors votre adresse IP.</p>
+            <p><strong>Les personnes que vous choisissez :</strong> les personnes que vous invitez dans un livre peuvent le lire ou y contribuer, selon le rôle que vous leur donnez.</p>
             <p><strong>Pour des raisons légales :</strong> si la loi l’exige ou si nous pensons de bonne foi que cela est nécessaire pour protéger nos droits ou ceux d’autrui.</p>
-            <h3>6. Sécurité des données</h3>
-            <p>Nous mettons en œuvre des mesures de sécurité pour protéger vos informations personnelles contre l’accès non autorisé, l’altération ou la destruction.</p>
             <h3>7. Transferts de données internationaux</h3>
-            <p>Nous ne stockons ni ne transférons de données à l’international.</p>
-            <h3>8. Accès et contrôle des données personnelles</h3>
-            <p>Vous pouvez accéder à vos informations personnelles, les mettre à jour ou les supprimer à tout moment en vous connectant à votre compte.</p>
-            <h3>9. Modifications de cette politique</h3>
-            <p>Nous pouvons mettre à jour cette Politique de Confidentialité de temps à autre. Nous vous informerons de tout changement en publiant la nouvelle version sur cette page.</p>
-            <h3>10. Contact</h3>
-            <p>Pour toute question relative à cette Politique de Confidentialité, vous pouvez nous écrire à <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a>.</p>
+            <p>Notre application et sa base de données sont hébergées en France. Plusieurs des entreprises citées ci-dessus, comme OpenAI, Deepgram, Google, Stripe, Cloudinary, Twilio, Sentry, Slack, GitHub, Lulu et tawk.to, sont établies aux États-Unis ou y traitent des données, ou en traitent dans d’autres pays hors de l’Union européenne. Vos données peuvent donc quitter l’Union européenne. Ces entreprises agissent selon leurs propres conditions et leurs propres engagements de protection des données ; un transfert hors de l’Union européenne doit être encadré par les garanties prévues par le RGPD, comme une décision d’adéquation ou des clauses contractuelles types. Vous pouvez nous écrire pour en savoir plus.</p>
+            <h3>8. Cookies et technologies similaires</h3>
+            <p><strong>Nécessaires au service :</strong> un cookie vous garde connecté à l’application. Votre navigateur conserve aussi quelques préférences (par exemple le fait que vous avez déjà vu une introduction) et, sur le site, la provenance de votre visite pendant la durée de cette visite, pour que nous sachions d’où vient une vente.</p>
+            <p><strong>Mesure et autres services :</strong> PostHog dépose un cookie, commun au site et à l’application, pour reconnaître votre navigateur d’une page à l’autre. Google Tag Manager et les outils qu’il charge, comme Google Analytics, peuvent déposer leurs propres cookies. Stripe utilise des cookies pour prévenir la fraude, et tawk.to en utilise là où le chat d’assistance est affiché.</p>
+            <p>Vous pouvez bloquer ou supprimer les cookies dans les réglages de votre navigateur. Sans le cookie de connexion, vous ne pouvez pas utiliser l’application.</p>
+            <h3>9. Conservation des données</h3>
+            <p>Nous conservons votre compte et vos livres tant que votre compte est ouvert. Nous ne supprimons pas automatiquement les comptes inactifs. Nous gardons aussi les versions précédentes de vos histoires, afin de pouvoir rétablir un texte.</p>
+            <p>Vous pouvez supprimer votre compte à tout moment, avec le bouton « Supprimer mon compte » là où l’application le propose, ou en nous écrivant. La suppression ferme le compte immédiatement : plus personne ne peut s’y connecter ni ouvrir ses livres. Pendant 30 jours, nous pouvons vous le rendre sur demande. Après 30 jours, votre profil et vos livres sont définitivement supprimés.</p>
+            <p>Deux éléments sont conservés ensuite : les justificatifs des commandes payées, aussi longtemps que les règles comptables l’exigent, et les textes ou photos que vous avez ajoutés à un livre appartenant à quelqu’un d’autre, qui restent dans ce livre. Les données supprimées disparaissent ensuite de nos sauvegardes chiffrées à mesure que celles-ci expirent, ce qui prend jusqu’à deux mois environ.</p>
+            <p>Les traces techniques liées à votre compte (connexions, e-mails envoyés, demandes à l’IA) sont conservées aussi longtemps que le compte. Nous conservons les traces des commandes payées aussi longtemps que les règles comptables l’exigent. Les entreprises citées ci-dessus conservent les données qu’elles reçoivent pendant les durées prévues par leurs propres politiques.</p>
+            <h3>10. Sécurité des données</h3>
+            <p>Nous mettons en œuvre des mesures de sécurité pour protéger vos informations personnelles contre l’accès non autorisé, l’altération ou la destruction : connexions chiffrées, mots de passe hachés, accès restreint aux données et sauvegardes chiffrées. Aucun système n’est parfaitement sûr ; si un incident touche vos données, nous vous en informerons comme la loi l’exige.</p>
+            <h3>11. Vos droits</h3>
+            <p>Vous pouvez consulter et modifier vos informations personnelles dans les paramètres de votre compte. Vous avez aussi le droit de nous demander une copie de vos données, de les faire rectifier ou effacer, d’en limiter l’utilisation ou de vous y opposer, de les recevoir dans un format réutilisable et de retirer un consentement que vous avez donné.</p>
+            <p>Pour exercer ces droits, écrivez-nous à l’adresse ci-dessous, si possible depuis l’adresse e-mail de votre compte. Nous répondons dans un délai d’un mois. Si vous estimez que nous ne respectons pas vos droits, vous pouvez adresser une réclamation à la CNIL (<a href="https://www.cnil.fr">www.cnil.fr</a>) ou à l’autorité de protection des données de votre pays.</p>
+            <h3>12. Modifications de cette politique</h3>
+            <p>Nous pouvons mettre à jour cette Politique de Confidentialité de temps à autre. Nous vous informerons de tout changement en publiant la nouvelle version sur cette page, avec sa date.</p>
+            <h3>13. Contact</h3>
+            <p>Pour toute question relative à cette Politique de Confidentialité ou à vos données, vous pouvez écrire à Florian Noirbent à <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a>, ou par courrier à l’adresse indiquée en haut de cette page.</p>
           `,
         },
       ],
