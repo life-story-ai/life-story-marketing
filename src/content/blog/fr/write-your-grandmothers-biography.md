@@ -19,7 +19,7 @@ related:
 
 Vous aimeriez garder une trace de l'histoire de votre grand-mère avant que les détails ne s'effacent ? Écrire sa biographie, c'est rendre hommage à quelqu'un qui a façonné votre famille, et c'est aussi une belle raison de passer du temps avec elle à l'écouter.
 
-Ce guide vous donne 25 questions à lui poser, puis vous accompagne en quatre étapes, de la première conversation au livre terminé.
+Ce guide vous accompagne en quatre étapes, de la première conversation au livre terminé, avec 25 questions à lui poser dès la première.
 
 ## Étape 1 : rassembler les informations et les souvenirs
 

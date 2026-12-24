@@ -267,7 +267,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
           meta: {
             title: 'Offrir une biographie : le livre de sa vie en cadeau',
             description:
-              'Le cadeau qui raconte une vie : une biographe IA pose une question par semaine à votre parent et en fait un livre imprimé. Carte cadeau reçue par e-mail.',
+              "Une biographe IA pose une question par semaine à l'un de vos parents et fait de ses réponses un livre imprimé. Carte cadeau reçue par e-mail.",
           },
           hero: {
             titleHtml: "Offrez une biographie qu'il <span class='highlight'>gardera toute sa vie</span>",

@@ -19,7 +19,7 @@ related:
 
 Would you like to preserve your grandmother's life story before the details fade? Writing her biography is a meaningful way to honor someone who shaped your family, and it gives you a reason to spend time with her and listen.
 
-This guide gives you 25 questions to ask her, then walks you through the process in four steps, from the first conversation to the finished book.
+This guide walks you through the process in four steps, from the first conversation to the finished book, with 25 questions to ask her in step 1.
 
 ## Step 1: Gather information and memories
 
