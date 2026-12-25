@@ -248,8 +248,8 @@ export const de: TranslatedPages = {
   },
   structuredData: {
     plans: {
-      starter: { name: 'Life Story AI – Starter', description: `Digitales Buch, ${productFacts.plans.starter.access.de} Zugang, ohne gedrucktes Buch.` },
-      author: { name: 'Life Story AI – Autor', description: `Ein gedrucktes Buch in Farbe, ${productFacts.plans.author.access.de} Zugang, weltweit kostenlose Lieferung.` },
+      starter: { name: 'Life Story AI – Digital', description: `Digitales Buch, ${productFacts.plans.starter.access.de} Zugang, ohne gedrucktes Buch.` },
+      author: { name: 'Life Story AI – Gedrucktes Buch', description: `Ein gedrucktes Buch in Farbe, ${productFacts.plans.author.access.de} Zugang, weltweit kostenlose Lieferung.` },
       family: { name: 'Life Story AI – Familie', description: `Fünf gedruckte Bücher in Farbe, ${productFacts.plans.family.access.de} Zugang, bis zu ${productFacts.plans.family.contributors} Beteiligte.` },
     },
     product: 'Biografie mit Begleitung: Beantworten Sie eine Frage pro Woche, mündlich oder schriftlich. Eine KI-Biografin macht aus den Antworten Kapitel, und Sie erhalten ein gedrucktes Buch.',

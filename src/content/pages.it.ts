@@ -248,8 +248,8 @@ export const it: TranslatedPages = {
   },
   structuredData: {
     plans: {
-      starter: { name: 'Life Story AI – Base', description: `Libro digitale, ${productFacts.plans.starter.access.it} di accesso, nessun libro stampato.` },
-      author: { name: 'Life Story AI – Autore', description: `Un libro stampato a colori, ${productFacts.plans.author.access.it} di accesso, consegna gratuita in tutto il mondo.` },
+      starter: { name: 'Life Story AI – Libro digitale', description: `Libro digitale, ${productFacts.plans.starter.access.it} di accesso, nessun libro stampato.` },
+      author: { name: 'Life Story AI – Libro stampato', description: `Un libro stampato a colori, ${productFacts.plans.author.access.it} di accesso, consegna gratuita in tutto il mondo.` },
       family: { name: 'Life Story AI – Famiglia', description: `Cinque libri stampati a colori, ${productFacts.plans.family.access.it} di accesso, fino a ${productFacts.plans.family.contributors} partecipanti.` },
     },
     product: 'Biografia guidata: si risponde a una domanda a settimana, a voce o per iscritto, una biografa IA trasforma le risposte in capitoli e si riceve un libro stampato.',

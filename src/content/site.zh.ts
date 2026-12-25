@@ -81,7 +81,7 @@ export const zhContent: LandingPageContent = {
       {
         title: '把书捧在手里',
         description:
-          '添加照片，选好封面。故事写好后，作者版和家庭版套餐中包含的纸质书会免费寄往世界各地。',
+          '添加照片，选好封面。故事写好后，纸质版和家庭版套餐中包含的纸质书会免费寄往世界各地。',
       },
     ],
   },
@@ -263,17 +263,17 @@ export const zhContent: LandingPageContent = {
     featuredBadge: '最受欢迎',
     plans: [
       {
-        name: '入门版',
+        name: '电子版',
         description: '先以电子版保存回忆，以后再印成书。',
         price: planPrice('starter', 'zh'),
-        cta: { label: '选择入门版', href: registrationHref({ locale: 'zh', product: 'digital' }) },
+        cta: { label: '选择电子版', href: registrationHref({ locale: 'zh', product: 'digital' }) },
       },
       {
-        name: '作者版',
+        name: '纸质版',
         description: '把您的回忆变成一本精美的纸质书。',
         price: authorPrice,
         featured: true,
-        cta: { label: '选择作者版', href: startHref, primary: true },
+        cta: { label: '选择纸质版', href: startHref, primary: true },
       },
       {
         name: '家庭版',
@@ -375,7 +375,7 @@ export const zhContent: LandingPageContent = {
         id: 'what-am-i-buying',
         question: '我买到的究竟是什么？',
         answer:
-          `您最后得到的是一本真正的书，最多 ${productFacts.printedBookMaxColorPages} 页，印好后寄给您。您可以选择风格、设计封面，并随意修改或删除章节。如果选择入门版套餐，您购买的只是电子版。`,
+          `您最后得到的是一本真正的书，最多 ${productFacts.printedBookMaxColorPages} 页，印好后寄给您。您可以选择风格、设计封面，并随意修改或删除章节。如果选择电子版套餐，您购买的只是电子版。`,
       },
       {
         id: 'lisa',
@@ -391,7 +391,7 @@ export const zhContent: LandingPageContent = {
       {
         id: 'participants',
         question: '一本书可以有多少人参与写作？',
-        answer: '这取决于您的套餐：入门版为单人，作者版为双人，家庭版最多 10 人。所有写作的人都计入，包括所有者。提问人和读者不计入。',
+        answer: '这取决于您的套餐：电子版为单人，纸质版为双人，家庭版最多 10 人。所有写作的人都计入，包括所有者。提问人和读者不计入。',
       },
       {
         id: 'time-to-write',
@@ -427,7 +427,7 @@ export const zhContent: LandingPageContent = {
         id: 'access-start',
         question: '使用期从什么时候开始？',
         answer:
-          `从使用激活码时开始，而不是购买当天。十二月购买、一月激活的礼物，使用期从一月算起：作者版 ${plans.author.access.zh}，入门版 ${plans.starter.access.zh}，家庭版 ${plans.family.access.zh}。`,
+          `从使用激活码时开始，而不是购买当天。十二月购买、一月激活的礼物，使用期从一月算起：纸质版 ${plans.author.access.zh}，电子版 ${plans.starter.access.zh}，家庭版 ${plans.family.access.zh}。`,
       },
       {
         id: 'print-time',

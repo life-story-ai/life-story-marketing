@@ -130,7 +130,7 @@ export const deVariants: Record<LandingVariantKey, LandingVariantFactory> = {
           description: 'Schreiberfahrung ist nicht nötig. Sprechen Sie, wie Sie es gewohnt sind, ändern Sie, was Sie möchten, und erhalten Sie ein gedrucktes Buch, wenn Ihre Geschichte fertig ist.',
           cta: { label: `Mein Buch beginnen – ${links.price}`, href: links.start, primary: true },
           secondaryCta: secondaryGift,
-          info: 'Im Paket Autor enthalten: Zugang zur App, unbegrenzt viele Fotos und ein gedrucktes Exemplar.',
+          info: 'Im Paket „Gedrucktes Buch“ enthalten: Zugang zur App, unbegrenzt viele Fotos und ein gedrucktes Exemplar.',
         },
         faq: faqSubset(base, ['what-is', 'own-texts', 'time-to-write', 'question-limit', 'page-limit', 'digital']),
       },
