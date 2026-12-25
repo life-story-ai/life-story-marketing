@@ -6,7 +6,7 @@
 
 <div align="center">
 
-`Astro 6` `Node 22+` `Static Site` `EN / FR` `Docker Ready`
+`Astro 6` `Node 22+` `Static Site` `EN / FR`
 
 </div>
 
@@ -31,10 +31,10 @@ The codebase keeps the page structure reusable while storing most marketing copy
 - English and French routes with Astro i18n routing
 - Reusable landing-page sections for hero, testimonials, pricing, FAQ, and galleries
 - Typed content model for localized marketing copy
-- Static build output served by Caddy in Docker
+- Static build output served by GitHub Pages
 - Canonical, alternate-language, and social meta tags
 - Built-in GTM and PostHog snippets in the base layout
-- GitHub Actions workflow that builds and pushes a container image to GHCR
+- GitHub Actions workflow that builds and publishes the site
 
 ## Tech Stack
 
@@ -43,15 +43,17 @@ The codebase keeps the page structure reusable while storing most marketing copy
 | Framework | Astro 6 |
 | Language | TypeScript-style Astro modules |
 | Styling | Project CSS in `src/styles/` |
-| Hosting model | Static export |
-| Container runtime | Caddy |
-| CI/CD | GitHub Actions + GHCR |
+| Hosting | GitHub Pages (static export) |
+| CI/CD | GitHub Actions |
 
 ## Quick Start
 
 ### Local development
 
+Images are stored with Git LFS: without `git lfs pull` the build fails.
+
 ```bash
+git lfs pull
 npm install
 npm run dev
 ```
@@ -93,26 +95,8 @@ Shared page assembly lives in `src/components/LandingPage.astro`, and SEO, analy
 |   |-- pages/               # / and /fr routes
 |   `-- styles/              # site styles
 |-- public/                  # public static assets
-|-- .github/workflows/       # Docker build + push pipeline
-|-- Dockerfile               # Astro build -> Caddy static image
-`-- docker-compose.yml       # runtime compose example
+`-- .github/workflows/       # build and publish to GitHub Pages
 ```
-
-## Docker
-
-Build and run locally:
-
-```bash
-docker build -t life-story-marketing .
-docker run --rm -p 8080:80 life-story-marketing
-```
-
-Then open `http://localhost:8080`.
-
-The production image is a two-stage build:
-
-1. Build the Astro site with Node 22 Alpine
-2. Copy `dist/` into a lightweight Caddy image
 
 ## Deployment Notes
 
@@ -120,7 +104,9 @@ The production image is a two-stage build:
 - Output mode is `static`
 - Default locale is English at `/`
 - French lives at `/fr`
-- Pushing to `master` triggers a GitHub Actions workflow that publishes a Docker image to `ghcr.io/tiitan/life-story-marketing`
+- Pushing to `master` publishes the site at once (`.github/workflows/deploy_pages.yml`)
+- The same workflow rebuilds the site every day, so seasonal campaigns start and end on time
+- `public/CNAME` holds the domain name
 
 ## Scripts
 
