@@ -34,22 +34,22 @@ export const it: TranslatedPages = {
     benefits: [
       {
         title: 'Benessere psicologico',
-        description: 'diversi studi mostrano che la scrittura espressiva (storie di vita, diari e così via) ha effetti concreti sulla salute mentale.',
+        description: 'Diversi studi mostrano che la scrittura espressiva (storie di vita, diari e così via) ha effetti concreti sulla salute mentale.',
         alt: 'Illustrazione che rappresenta il benessere psicologico',
       },
       {
         title: 'Comprensione tra generazioni',
-        description: 'scrivere e trasmettere storie di vita ha un ruolo fondamentale nel dialogo tra le generazioni e ne rafforza la solidarietà.',
+        description: 'Scrivere e trasmettere storie di vita ha un ruolo fondamentale nel dialogo tra le generazioni e ne rafforza la solidarietà.',
         alt: 'Illustrazione che rappresenta la comprensione tra generazioni',
       },
       {
         title: 'Legami sociali',
-        description: 'condividere storie personali con altri (familiari, amici o gruppi) crea un terreno comune e una storia condivisa con le persone più vicine.',
+        description: 'Condividere storie personali con altri (familiari, amici o gruppi) crea un terreno comune e una storia condivisa con le persone più vicine.',
         alt: 'Illustrazione che rappresenta i legami sociali',
       },
       {
         title: 'Tutela del patrimonio culturale',
-        description: 'scrivere storie di vita contribuisce alla memoria collettiva e alla tutela del patrimonio culturale immateriale.',
+        description: 'Scrivere storie di vita contribuisce alla memoria collettiva e alla tutela del patrimonio culturale immateriale.',
         alt: 'Illustrazione che rappresenta la tutela del patrimonio culturale',
       },
     ],

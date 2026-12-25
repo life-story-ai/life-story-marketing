@@ -34,22 +34,22 @@ export const pt: TranslatedPages = {
     benefits: [
       {
         title: 'Bem-estar psicológico',
-        description: 'vários estudos mostram que a escrita expressiva (histórias de vida, diários etc.) tem efeitos concretos sobre a saúde mental.',
+        description: 'Vários estudos mostram que a escrita expressiva (histórias de vida, diários etc.) tem efeitos concretos sobre a saúde mental.',
         alt: 'Ilustração que representa o bem-estar psicológico',
       },
       {
         title: 'Compreensão entre gerações',
-        description: 'escrever e transmitir histórias de vida tem um papel essencial no diálogo entre gerações e fortalece a solidariedade entre elas.',
+        description: 'Escrever e transmitir histórias de vida tem um papel essencial no diálogo entre gerações e fortalece a solidariedade entre elas.',
         alt: 'Ilustração que representa a compreensão entre gerações',
       },
       {
         title: 'Laços sociais',
-        description: 'compartilhar histórias pessoais com outras pessoas (família, amigos ou grupos) cria pontos em comum e uma história partilhada com quem está mais perto de você.',
+        description: 'Compartilhar histórias pessoais com outras pessoas (família, amigos ou grupos) cria pontos em comum e uma história partilhada com quem está mais perto de você.',
         alt: 'Ilustração que representa os laços sociais',
       },
       {
         title: 'Preservação do patrimônio cultural',
-        description: 'escrever histórias de vida contribui para a memória coletiva e para a preservação do patrimônio cultural imaterial.',
+        description: 'Escrever histórias de vida contribui para a memória coletiva e para a preservação do patrimônio cultural imaterial.',
         alt: 'Ilustração que representa a preservação do patrimônio cultural',
       },
     ],

@@ -34,22 +34,22 @@ export const es: TranslatedPages = {
     benefits: [
       {
         title: 'Bienestar psicológico',
-        description: 'varios estudios demuestran que la escritura expresiva (relatos de vida, diarios, etc.) tiene efectos tangibles en la salud mental.',
+        description: 'Varios estudios demuestran que la escritura expresiva (relatos de vida, diarios, etc.) tiene efectos tangibles en la salud mental.',
         alt: 'Ilustración que representa el bienestar psicológico',
       },
       {
         title: 'Entendimiento entre generaciones',
-        description: 'escribir y transmitir historias de vida desempeña un papel fundamental en el diálogo entre generaciones y refuerza la solidaridad entre ellas.',
+        description: 'Escribir y transmitir historias de vida desempeña un papel fundamental en el diálogo entre generaciones y refuerza la solidaridad entre ellas.',
         alt: 'Ilustración que representa el entendimiento entre generaciones',
       },
       {
         title: 'Vínculos sociales',
-        description: 'compartir historias personales con los demás (familia, amistades o grupos) crea puntos en común y una historia compartida con las personas más cercanas.',
+        description: 'Compartir historias personales con los demás (familia, amistades o grupos) crea puntos en común y una historia compartida con las personas más cercanas.',
         alt: 'Ilustración que representa los vínculos sociales',
       },
       {
         title: 'Conservación del patrimonio cultural',
-        description: 'escribir historias de vida contribuye a la memoria colectiva y a la conservación del patrimonio cultural inmaterial.',
+        description: 'Escribir historias de vida contribuye a la memoria colectiva y a la conservación del patrimonio cultural inmaterial.',
         alt: 'Ilustración que representa la conservación del patrimonio cultural',
       },
     ],
