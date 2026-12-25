@@ -398,7 +398,7 @@ export const itContent: LandingPageContent = {
       {
         id: 'participants',
         question: 'Quante persone possono partecipare alla scrittura di un libro?',
-        answer: 'Dipende dal piano: una sola con Libro digitale, due con Libro stampato e fino a 10 partecipanti con Famiglia.',
+        answer: 'Dipende dal piano: una sola persona con Libro digitale, due con Libro stampato e fino a 10 partecipanti con Famiglia.',
       },
       {
         id: 'languages',

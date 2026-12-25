@@ -275,20 +275,20 @@ export const esContent: LandingPageContent = {
         name: 'DIGITAL',
         description: 'Conserve sus recuerdos en formato digital. Imprímalos más adelante.',
         price: planPrice('starter', 'es'),
-        cta: { label: 'Elegir Digital', href: registrationHref({ locale: 'es', product: 'digital' }) },
+        cta: { label: 'Elegir «Digital»', href: registrationHref({ locale: 'es', product: 'digital' }) },
       },
       {
         name: 'LIBRO IMPRESO',
         description: 'Convierta sus recuerdos en un precioso libro impreso.',
         price: authorPrice,
         featured: true,
-        cta: { label: 'Elegir Libro impreso', href: startHref, primary: true },
+        cta: { label: 'Elegir «Libro impreso»', href: startHref, primary: true },
       },
       {
         name: 'FAMILIA',
         description: `El gran proyecto familiar. Invite a todos a participar durante ${plans.family.access.es}.`,
         price: planPrice('family', 'es'),
-        cta: { label: 'Elegir Familia', href: registrationHref({ locale: 'es', product: 'premium' }) },
+        cta: { label: 'Elegir «Familia»', href: registrationHref({ locale: 'es', product: 'premium' }) },
       },
     ],
     rows: [

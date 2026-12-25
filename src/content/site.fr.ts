@@ -427,20 +427,20 @@ export const frContent: LandingPageContent = {
         name: 'LIVRE NUMÉRIQUE',
         description: 'Sécurisez vos mémoires en numérique. Imprimez plus tard.',
         price: planPrice('starter', 'fr'),
-        cta: { label: 'Choisir Livre numérique', href: registrationHref({ locale: 'fr', product: 'digital' }) },
+        cta: { label: 'Choisir « Livre numérique »', href: registrationHref({ locale: 'fr', product: 'digital' }) },
       },
       {
         name: 'LIVRE IMPRIMÉ',
         description: 'Transformez vos souvenirs en un magnifique livre.',
         price: authorPrice,
         featured: true,
-        cta: { label: 'Choisir Livre imprimé', href: startHref, primary: true },
+        cta: { label: 'Choisir « Livre imprimé »', href: startHref, primary: true },
       },
       {
         name: 'FAMILLE',
         description: `Le projet familial ultime. Invitez tout le monde à participer pendant ${plans.family.access.fr}.`,
         price: planPrice('family', 'fr'),
-        cta: { label: 'Choisir Famille', href: registrationHref({ locale: 'fr', product: 'premium' }) },
+        cta: { label: 'Choisir « Famille »', href: registrationHref({ locale: 'fr', product: 'premium' }) },
       },
     ],
     rows: [

@@ -274,7 +274,7 @@ export const deContent: LandingPageContent = {
         name: 'DIGITAL',
         description: 'Bewahren Sie Ihre Erinnerungen digital. Drucken können Sie später.',
         price: planPrice('starter', 'de'),
-        cta: { label: 'Digital wählen', href: registrationHref({ locale: 'de', product: 'digital' }) },
+        cta: { label: '„Digital“ wählen', href: registrationHref({ locale: 'de', product: 'digital' }) },
       },
       {
         name: 'GEDRUCKTES BUCH',
@@ -287,7 +287,7 @@ export const deContent: LandingPageContent = {
         name: 'FAMILIE',
         description: `Das große Familienprojekt. Laden Sie alle ein, ${plans.family.access.de} lang mitzumachen.`,
         price: planPrice('family', 'de'),
-        cta: { label: 'Familie wählen', href: registrationHref({ locale: 'de', product: 'premium' }) },
+        cta: { label: '„Familie“ wählen', href: registrationHref({ locale: 'de', product: 'premium' }) },
       },
     ],
     rows: [

@@ -8,7 +8,7 @@ excerpt: "L’application existe maintenant en sept langues. Et quand vous dicte
 publishDate: 2026-12-25T12:34:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/fr/cover-life-story-in-seven-languages.webp
-coverAlt: "La même page d’un livre sur quatre téléphones, en quatre langues"
+coverAlt: "La même page d’un livre sur cinq téléphones, en cinq langues"
 cta: product
 related:
   - talk-with-lisa

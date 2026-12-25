@@ -8,7 +8,7 @@ excerpt: "应用现在有七种语言。您用语音输入时，它知道该听�
 publishDate: 2026-12-25T12:34:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/zh/cover-life-story-in-seven-languages.webp
-coverAlt: "四部手机上显示书的同一页，用的是四种语言"
+coverAlt: "五部手机上显示书的同一页，用的是五种语言"
 cta: product
 related:
   - talk-with-lisa
