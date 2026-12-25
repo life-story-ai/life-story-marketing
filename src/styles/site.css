@@ -1339,6 +1339,10 @@ a:not(.btn):hover {
 
 /* ---------- 404 and press kit ---------- */
 
+.not-found > section[hidden] {
+  display: none;
+}
+
 .not-found__links {
   display: flex;
   flex-wrap: wrap;
