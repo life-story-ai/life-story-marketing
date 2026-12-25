@@ -5,8 +5,11 @@ import type { CampaignDefinition } from './types';
 /**
  * Master switch. Set to `false` to turn every campaign off (banner, theme,
  * hero changes and offers) on the next build.
+ *
+ * Off since the Christmas 2026 campaign ended. That campaign stays below, ready
+ * to be reused: update its id, dates and codes, then set this to `true`.
  */
-export const CAMPAIGNS_ENABLED = true;
+export const CAMPAIGNS_ENABLED = false;
 
 const giftHref = {
   en: registrationHref({ locale: 'en', product: 'standard', gift: true }),
