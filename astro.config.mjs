@@ -1,4 +1,5 @@
 // @ts-check
+import { unified } from '@astrojs/markdown-remark';
 import { defineConfig } from 'astro/config';
 import { normalizeSiteHref } from './src/lib/site-links.js';
 import { withActiveOfferPromo } from './src/campaigns/index.ts';
@@ -49,8 +50,16 @@ export default defineConfig({
   },
   // The host serves pages at URLs ending in "/"; links and canonicals use that form too.
   trailingSlash: 'always',
+  // Keep the spaces that line breaks put between inline elements; Astro 7 drops them by default.
+  compressHTML: true,
+  vite: {
+    build: {
+      // Without a target, media queries use a syntax that iPhones before iOS 16.4 ignore.
+      cssTarget: ['chrome87', 'edge88', 'firefox78', 'safari14'],
+    },
+  },
   markdown: {
-    rehypePlugins: [rehypeNormalizeLegacyLinks],
+    processor: unified({ rehypePlugins: [rehypeNormalizeLegacyLinks] }),
   },
   i18n: {
     defaultLocale: 'en',

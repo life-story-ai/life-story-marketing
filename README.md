@@ -6,7 +6,7 @@
 
 <div align="center">
 
-`Astro 6` `Node 22+` `Static Site` `EN / FR`
+`Astro 7` `Node 22+` `Static Site` `EN / FR`
 
 </div>
 
@@ -40,7 +40,7 @@ The codebase keeps the page structure reusable while storing most marketing copy
 
 | Layer | Choice |
 | :-- | :-- |
-| Framework | Astro 6 |
+| Framework | Astro 7 |
 | Language | TypeScript-style Astro modules |
 | Styling | Project CSS in `src/styles/` |
 | Hosting | GitHub Pages (static export) |
@@ -122,7 +122,7 @@ Shared page assembly lives in `src/components/LandingPage.astro`, and SEO, analy
 This project expects:
 
 ```text
-Node >= 22.12.0
+Node >= 22.23.4
 ```
 
 ## Why This README Exists
