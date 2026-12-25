@@ -360,8 +360,7 @@ export const itContent: LandingPageContent = {
   },
   privacy: {
     title: 'Rispettiamo la sua privacy',
-    description:
-      'Le sue storie appartengono a lei, e non vendiamo mai le sue informazioni personali. Lisa si serve di servizi di intelligenza artificiale specializzati, che la nostra informativa sulla privacy elenca per nome.',
+    descriptionHtml: 'I suoi dati sono protetti e non vengono mai venduti. Le aziende che ci aiutano a fornire il servizio sono elencate nella nostra <a href="/it/privacy-policy/">informativa sulla privacy</a>.',
   },
   finalCta: {
     title: 'Metta al sicuro adesso le storie che contano',
@@ -429,7 +428,7 @@ export const itContent: LandingPageContent = {
         id: 'gift-day',
         question: 'Che cosa riceve la persona il giorno del regalo, per esempio a Natale?',
         answer:
-          'La carta regalo da stampare, con il suo nome e il messaggio che lei ha scritto, e il codice di attivazione. Entrambi arrivano nella sua casella email subito dopo il pagamento, quindi non c’è nulla da spedire: stampi la carta o la inoltri via email. Quando vuole, la persona crea un account su app.life-story.ai, inserisce il codice e inizia a rispondere alle domande di Lisa. Il libro stampato arriva più tardi, quando la storia è scritta.',
+          'La carta regalo da stampare, con il nome della persona e il messaggio che lei ha scritto, e il codice di attivazione. Entrambi arrivano a lei, nella sua casella email, subito dopo il pagamento, quindi non c’è nulla da spedire: stampi la carta o la inoltri via email. Quando vuole, la persona crea un account su app.life-story.ai, inserisce il codice e inizia a rispondere alle domande di Lisa. Il libro stampato arriva più tardi, quando la storia è scritta.',
       },
       {
         id: 'gift-follow',
@@ -503,6 +502,7 @@ export const itContent: LandingPageContent = {
           { label: 'Prezzi', href: '#new-pricing' },
           { label: 'Privacy', href: '/it/privacy-policy' },
           { label: 'Condizioni d’uso', href: '/it/terms-of-service' },
+          { label: 'Note legali', href: '/it/mentions-legales' },
         ],
       },
       {

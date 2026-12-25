@@ -361,8 +361,7 @@ export const deContent: LandingPageContent = {
   },
   privacy: {
     title: 'Wir achten Ihre Privatsphäre',
-    description:
-      'Ihre Geschichten gehören Ihnen, und wir verkaufen Ihre persönlichen Daten niemals. Lisa arbeitet mit spezialisierten Diensten für künstliche Intelligenz, die unsere Datenschutzerklärung namentlich nennt.',
+    descriptionHtml: 'Ihre Daten sind geschützt und werden niemals verkauft. Welche Unternehmen uns beim Betrieb des Dienstes helfen, steht in unserer <a href="/de/privacy-policy/">Datenschutzerklärung</a>.',
   },
   finalCta: {
     title: 'Bewahren Sie jetzt die Geschichten, die zählen',
@@ -504,7 +503,7 @@ export const deContent: LandingPageContent = {
           { label: 'Preise', href: '#new-pricing' },
           { label: 'Datenschutz', href: '/de/privacy-policy' },
           { label: 'Nutzungsbedingungen', href: '/de/terms-of-service' },
-          { label: 'Impressum (Französisch)', href: '/fr/mentions-legales' },
+          { label: 'Impressum', href: '/de/mentions-legales' },
         ],
       },
       {

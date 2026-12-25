@@ -360,8 +360,7 @@ export const ptContent: LandingPageContent = {
   },
   privacy: {
     title: 'Respeitamos sua privacidade',
-    description:
-      'Suas histórias pertencem a você, e nunca vendemos suas informações pessoais. A Lisa trabalha com serviços especializados de inteligência artificial, que nossa política de privacidade cita pelo nome.',
+    descriptionHtml: 'Seus dados são protegidos e nunca são vendidos. As empresas que nos ajudam a prestar o serviço estão listadas na nossa <a href="/pt/privacy-policy/">política de privacidade</a>.',
   },
   finalCta: {
     title: 'Preserve agora as histórias que importam',
@@ -477,7 +476,7 @@ export const ptContent: LandingPageContent = {
       { id: 'support', question: 'Vocês oferecem atendimento ao cliente?', answer: 'Sim. Se tiver algum problema, você pode falar conosco por e-mail ou chat.' },
       {
         id: 'refund',
-        question: 'Qual é a política de devolução?',
+        question: 'Qual é a política de reembolso?',
         answer:
           `Se sua compra não agradar, basta enviar um pedido de reembolso em até ${productFacts.refundDays} dias após a compra. Você receberá o reembolso total. Não podemos reembolsar livros que já foram impressos. No caso de presentes, só quem fez a compra pode pedir o reembolso.`,
       },
@@ -503,6 +502,7 @@ export const ptContent: LandingPageContent = {
           { label: 'Preços', href: '#new-pricing' },
           { label: 'Privacidade', href: '/pt/privacy-policy' },
           { label: 'Termos de uso', href: '/pt/terms-of-service' },
+          { label: 'Aviso legal', href: '/pt/mentions-legales' },
         ],
       },
       {

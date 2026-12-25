@@ -360,7 +360,7 @@ export const zhContent: LandingPageContent = {
   },
   privacy: {
     title: '我们尊重您的隐私',
-    description: '您的故事属于您，我们绝不出售您的个人信息。Lisa 借助专业的人工智能服务来工作，这些服务的名称都列在我们的隐私政策中。',
+    descriptionHtml: '您的数据受到保护，绝不会被出售。协助我们提供服务的公司均列于<a href="/zh/privacy-policy/">隐私政策</a>。',
   },
   finalCta: {
     title: '珍贵的故事，现在就留住',
@@ -434,7 +434,7 @@ export const zhContent: LandingPageContent = {
         id: 'gift-follow',
         question: '我可以了解所送的书的进展吗？',
         answer:
-          '可以。收礼人激活礼物后，您会收到一封邮件，里面有这本书的链接。您可以边写边读新的故事，也可以建议问题，但不能修改任何内容。收礼人在激活礼物之前会得知这一点，并且可以随时取消您的权限。',
+          '可以。收礼人激活礼物后，您会收到一封邮件，里面有这本书的链接。您可以随着对方的写作阅读新的故事，也可以建议问题，但不能修改任何内容。收礼人在激活礼物之前会得知这一点，并且可以随时取消您的权限。',
       },
       {
         id: 'devices',
@@ -502,6 +502,7 @@ export const zhContent: LandingPageContent = {
           { label: '价格', href: '#new-pricing' },
           { label: '隐私政策', href: '/zh/privacy-policy' },
           { label: '服务条款', href: '/zh/terms-of-service' },
+          { label: '法律声明', href: '/zh/mentions-legales' },
         ],
       },
       {

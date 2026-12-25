@@ -299,9 +299,9 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
             <h3>Contact</h3>
             <p>Contact person: Florian Noirbent<br>Email address: <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a></p>
             <h3>Hosting</h3>
-            <p>Heroku<br>415 Mission Street<br>Suite 300<br>San Francisco, CA<br>94105</p>
+            <p>Application and its data: OVH SAS (OVHcloud), 2 rue Kellermann, 59100 Roubaix, France<br>Website: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States</p>
             <h3>Other</h3>
-            <p>Terms of service<br>Privacy policy</p>
+            <p><a href="/terms-of-service/">Terms of service</a><br><a href="/privacy-policy/">Privacy policy</a></p>
           `,
         },
       ],
@@ -466,7 +466,6 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
       kind: 'rich',
       locale: 'fr',
       path: '/fr/mentions-legales',
-      // French legal notice only: /mentions-legales redirects here, so no English alternate.
       title: 'Mentions légales',
       description: 'Informations sur l’éditeur et l’hébergement de Life Story AI.',
       seoTitle: 'Mentions légales | Life Story AI',
@@ -487,9 +486,9 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
             <h3>Contact</h3>
             <p>Personne à contacter : Florian Noirbent<br>Adresse e-mail : <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a></p>
             <h3>Hébergement</h3>
-            <p>Heroku<br>415 Mission Street<br>Suite 300<br>San Francisco, CA<br>94105</p>
+            <p>Application et ses données : OVH SAS (OVHcloud), 2 rue Kellermann, 59100 Roubaix, France<br>Site Web : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis</p>
             <h3>Autres</h3>
-            <p>Conditions d’utilisation du site<br>Politique de confidentialité</p>
+            <p><a href="/fr/terms-of-service/">Conditions d’utilisation du site</a><br><a href="/fr/privacy-policy/">Politique de confidentialité</a></p>
           `,
         },
       ],
@@ -497,14 +496,15 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
   },
 };
 
-/** The pages of a language written in pages.<locale>.ts. The French legal notice has no translation. */
-function translatedStaticPages(locale: TranslatedLocale): Partial<Record<StaticPageKey, StaticPageContent>> {
+/** The pages of a language written in pages.<locale>.ts. */
+function translatedStaticPages(locale: TranslatedLocale): Record<StaticPageKey, StaticPageContent> {
   const pages = translatedPages[locale];
   const base = (page: StaticPageKey) => ({ locale, path: `/${locale}/${page}` });
   const { members, ...team } = pages.team;
   const { subtitle, html, ...vision } = pages.vision;
   const { html: termsHtml, ...terms } = pages.terms;
   const { html: privacyHtml, ...privacy } = pages.privacy;
+  const { html: legalHtml, ...legal } = pages.legalNotice;
   const texts = [members.florian, members.chaib, members.lisa, members.noemie];
 
   return {
@@ -518,6 +518,7 @@ function translatedStaticPages(locale: TranslatedLocale): Partial<Record<StaticP
     vision: { ...vision, ...base('vision'), kind: 'rich', sections: [{ html }] },
     'terms-of-service': { ...terms, ...base('terms-of-service'), kind: 'rich', sections: [{ html: termsHtml }] },
     'privacy-policy': { ...privacy, ...base('privacy-policy'), kind: 'rich', sections: [{ html: privacyHtml }] },
+    'mentions-legales': { ...legal, ...base('mentions-legales'), kind: 'rich', sections: [{ html: legalHtml }] },
   };
 }
 
@@ -528,5 +529,5 @@ export function getStaticPageContent(locale: Locale, page: StaticPageKey): Stati
     throw new Error(`Static page content is not configured for "${page}" in ${locale}.`);
   }
 
-  return { ...content, languagePaths: page === 'mentions-legales' ? undefined : pathsInEveryLanguage(`/${page}`) };
+  return { ...content, languagePaths: pathsInEveryLanguage(`/${page}`) };
 }

@@ -142,12 +142,12 @@ export const it: TranslatedPages = {
     heroTitle: 'Informativa sulla privacy',
     heroSubtitle: 'Ultima modifica: 25 dicembre 2026',
     html: `
-            <p>Life Story AI è pubblicato da Florian Noirbent, imprenditore individuale (entrepreneur individuel), con sede in 5 bis rue des Perrais, 41100 Naveil, Francia (SIREN 990 168 957). È il titolare del trattamento dei dati personali descritti in questa informativa.</p>
+            <p>Life Story AI è pubblicato da Florian Noirbent, imprenditore individuale (entrepreneur individuel), con sede in 5 bis rue des Perrais, 41100 Naveil, Francia (SIREN 990 168 957). Florian Noirbent è il titolare del trattamento dei dati personali descritti in questa informativa.</p>
             <h3>1. Introduzione</h3>
             <p>Noi di Life Story AI rispettiamo la sua privacy e ci impegniamo a proteggerla. Questa Informativa sulla privacy spiega quali dati personali raccogliamo sul nostro sito (life-story.ai) e nella nostra app (app.life-story.ai), perché li raccogliamo, quali aziende li ricevono, per quanto tempo li conserviamo e quali sono i suoi diritti.</p>
             <h3>2. Dati che raccogliamo</h3>
             <p><strong>Il suo account:</strong> Il suo nome, il suo indirizzo email, la sua password se ne imposta una (conservata in forma di hash), la sua lingua e, se lo fornisce, il suo numero di telefono. Se accede con Google, Google ci comunica il suo indirizzo email.</p>
-            <p><strong>I suoi acquisti:</strong> Che cosa ha acquistato, l’importo, la data e il codice di attivazione. Per un regalo: il nome di chi lo riceve, il suo nome e il suo messaggio personale. Per un libro stampato: il nome, l’indirizzo postale, l’indirizzo email e il numero di telefono per la consegna. I dati della carta vengono inseriti presso il nostro fornitore di servizi di pagamento, Stripe: noi non vediamo né conserviamo mai il numero della sua carta.</p>
+            <p><strong>I suoi acquisti:</strong> Che cosa ha acquistato, l’importo, la data e il codice di attivazione. Per un regalo: il nome di chi lo riceve, il nome di chi lo regala (cioè il suo) e il messaggio personale che ha scritto. Per un libro stampato: il nome, l’indirizzo postale, l’indirizzo email e il numero di telefono per la consegna. I dati della carta vengono inseriti presso il nostro fornitore di servizi di pagamento, Stripe: noi non vediamo né conserviamo mai il numero della sua carta.</p>
             <p><strong>Le sue storie:</strong> I testi, le foto, le domande e le risposte che lei e le persone che invita aggiungete a un libro, e i dati della persona che racconta la storia, come il nome, il genere e l’anno di nascita. Una storia di vita parla spesso di altre persone e può contenere informazioni sensibili (salute, convinzioni, vita familiare): è lei a decidere che cosa scrivere.</p>
             <p><strong>La sua voce:</strong> Quando detta, il suono del suo microfono viene trasformato in testo. Non conserviamo la registrazione.</p>
             <p><strong>Le sue conversazioni con Lisa e le note di Lisa:</strong> I messaggi che scambia con Lisa, l’assistente dell’app, e le note che Lisa o lei conservate su un libro. Sono conservati insieme al suo account e al suo libro. Nell’app la sua conversazione è visibile soltanto a lei; le note sono condivise tra le persone che scrivono il libro.</p>
@@ -156,7 +156,7 @@ export const it: TranslatedPages = {
             <p><strong>Dati raccolti automaticamente:</strong> Le pagine che visita, i link e i pulsanti su cui clicca, il tempo che trascorre, il tipo di dispositivo e di browser, il suo indirizzo IP, il sito da cui proviene e, se arriva da una pubblicità, l’identificativo del clic fornito dalla rete pubblicitaria (Google, Meta o TikTok). Quando accede, registriamo la data, il dispositivo e il luogo approssimativo (paese, regione, città) ricavato dal suo indirizzo IP. Conserviamo inoltre traccia delle email che le inviamo e, se usa la chat di assistenza, dei suoi messaggi.</p>
             <h3>3. Come utilizziamo i suoi dati</h3>
             <p><strong>Fornitura del servizio:</strong> Per creare il suo account, aiutarla a scrivere il suo libro con l’aiuto dell’intelligenza artificiale, stamparlo e consegnarlo, riscuotere i pagamenti e inviarle le email del servizio (link di accesso, inviti, domande a cui rispondere, conferme di acquisto). Lo facciamo per eseguire il contratto che abbiamo con lei.</p>
-            <p><strong>Misurazione, sicurezza e miglioramento:</strong> Per misurare il pubblico, capire come viene usato il servizio, sapere da dove provengono le nostre vendite, trovare e correggere gli errori, prevenire le frodi, invitare gli acquirenti a lasciare una recensione e sviluppare nuove funzioni. Lo facciamo sulla base del nostro legittimo interesse a gestire e migliorare il servizio.</p>
+            <p><strong>Misurazione, sicurezza e miglioramento:</strong> Per misurare le visite, capire come viene usato il servizio, sapere da dove provengono le nostre vendite, trovare e correggere gli errori, prevenire le frodi, invitare gli acquirenti a lasciare una recensione e sviluppare nuove funzioni. Lo facciamo sulla base del nostro legittimo interesse a gestire e migliorare il servizio.</p>
             <p><strong>Comunicazioni:</strong> Possiamo scriverle a proposito dei nostri servizi, delle promozioni e delle novità. Può opporsi in qualsiasi momento scrivendoci.</p>
             <p><strong>Obblighi di legge:</strong> Conserviamo i documenti richiesti dalle norme contabili e fiscali.</p>
             <p>Quando le chiediamo il consenso, per esempio per usare il microfono o per collegare un assistente di IA, può revocarlo in qualsiasi momento.</p>
@@ -215,6 +215,30 @@ export const it: TranslatedPages = {
             <p>Possiamo aggiornare di tanto in tanto questa Informativa sulla privacy. La informeremo di eventuali modifiche pubblicando la nuova Informativa sulla privacy in questa pagina, con la relativa data.</p>
             <h3>13. Contatti</h3>
             <p>Per qualsiasi domanda su questa Informativa sulla privacy o sui suoi dati, contatti Florian Noirbent all’indirizzo <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a>, o per posta all’indirizzo indicato all’inizio di questa pagina.</p>
+          `,
+  },
+  legalNotice: {
+    title: 'Note legali',
+    description: 'Informazioni sull’editore e sull’hosting di Life Story AI.',
+    seoTitle: 'Note legali | Life Story AI',
+    seoDescription: 'Editore, contatti e hosting del sito web di Life Story AI.',
+    heroTitle: 'Note legali',
+    html: `
+            <h3>Identificazione dell’editore e del sito web</h3>
+            <ul>
+              <li>Editore: Florian Noirbent, imprenditore individuale (entrepreneur individuel)</li>
+              <li>SIREN: 990 168 957</li>
+              <li>SIRET: 990 168 957 00019</li>
+              <li>Indirizzo: 5 bis rue des Perrais, 41100 Naveil, Francia</li>
+              <li>IVA: IVA non applicabile, articolo 293 B del Codice generale delle imposte francese (CGI)</li>
+              <li>Sito web: <a href="/it">Life Story AI</a></li>
+            </ul>
+            <h3>Contatti</h3>
+            <p>Persona di contatto: Florian Noirbent<br>Indirizzo email: <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a></p>
+            <h3>Hosting</h3>
+            <p>Applicazione e relativi dati: OVH SAS (OVHcloud), 2 rue Kellermann, 59100 Roubaix, Francia<br>Sito web: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Stati Uniti</p>
+            <h3>Altro</h3>
+            <p><a href="/it/terms-of-service/">Condizioni d’uso</a><br><a href="/it/privacy-policy/">Informativa sulla privacy</a></p>
           `,
   },
   structuredData: {

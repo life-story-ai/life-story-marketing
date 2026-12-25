@@ -123,7 +123,7 @@ export const de: TranslatedPages = {
             <h3>5. Änderung und Einstellung unserer Dienste</h3>
             <p>Wir behalten uns das Recht vor, einen Dienst jederzeit zu ändern oder einzustellen. Es steht Ihnen frei, die Nutzung unserer Dienste jederzeit zu beenden.</p>
             <h3>6. Gewährleistungsausschluss</h3>
-            <p>Unsere Dienste werden „wie besehen“ bereitgestellt. Soweit gesetzlich zulässig, schließen wir jede ausdrückliche oder stillschweigende Gewährleistung aus.</p>
+            <p>Unsere Dienste werden in ihrer jeweils vorliegenden Form („as is“) bereitgestellt. Soweit gesetzlich zulässig, schließen wir jede ausdrückliche oder stillschweigende Gewährleistung aus.</p>
             <h3>7. Haftungsbeschränkung</h3>
             <p>Life Story AI haftet nicht für mittelbare Schäden, die sich aus der Nutzung unserer Dienste ergeben.</p>
             <h3>8. Änderung der Bedingungen</h3>
@@ -142,7 +142,7 @@ export const de: TranslatedPages = {
     heroTitle: 'Datenschutzerklärung',
     heroSubtitle: 'Zuletzt geändert: 25. Dezember 2026',
     html: `
-            <p>Life Story AI wird herausgegeben von Florian Noirbent, Einzelunternehmer (entrepreneur individuel), 5 bis rue des Perrais, 41100 Naveil, Frankreich (SIREN 990 168 957). Er ist der Verantwortliche für die Verarbeitung der personenbezogenen Daten, die in dieser Erklärung beschrieben sind.</p>
+            <p>Life Story AI wird angeboten von Florian Noirbent, Einzelunternehmer (entrepreneur individuel), 5 bis rue des Perrais, 41100 Naveil, Frankreich (SIREN 990 168 957). Er ist der Verantwortliche für die Verarbeitung der personenbezogenen Daten, die in dieser Erklärung beschrieben sind.</p>
             <h3>1. Einleitung</h3>
             <p>Wir bei Life Story AI achten Ihre Privatsphäre und verpflichten uns, sie zu schützen. Diese Datenschutzerklärung erläutert, welche personenbezogenen Daten wir auf unserer Website (life-story.ai) und in unserer App (app.life-story.ai) erheben, warum wir sie erheben, welche Unternehmen sie erhalten, wie lange wir sie aufbewahren und welche Rechte Sie haben.</p>
             <h3>2. Daten, die wir erheben</h3>
@@ -150,7 +150,7 @@ export const de: TranslatedPages = {
             <p><strong>Ihre Käufe:</strong> Was Sie gekauft haben, der Betrag, das Datum und Ihr Aktivierungscode. Bei einem Geschenk: der Name der beschenkten Person, Ihr Name und Ihre persönliche Nachricht. Bei einem gedruckten Buch: Name, Postanschrift, E-Mail-Adresse und Telefonnummer für die Lieferung. Ihre Kartendaten geben Sie bei unserem Zahlungsdienstleister Stripe ein: Wir sehen oder speichern Ihre Kartennummer nie.</p>
             <p><strong>Ihre Geschichten:</strong> Die Texte, Fotos, Fragen und Antworten, die Sie und die von Ihnen eingeladenen Personen in ein Buch einfügen, sowie Angaben zu der Person, die erzählt, zum Beispiel Name, Geschlecht und Geburtsjahr. Eine Lebensgeschichte handelt oft auch von anderen Menschen und kann sensible Informationen enthalten (Gesundheit, Überzeugungen, Familienleben): Sie entscheiden, was Sie schreiben.</p>
             <p><strong>Ihre Stimme:</strong> Wenn Sie diktieren, wird der Ton Ihres Mikrofons in Text umgewandelt. Wir bewahren die Aufnahme nicht auf.</p>
-            <p><strong>Ihre Gespräche mit Lisa und Lisas Notizen:</strong> Die Nachrichten, die Sie mit Lisa, der Assistentin der App, austauschen, und die Notizen, die sie oder Sie zu einem Buch festhalten. Sie werden mit Ihrem Konto und Ihrem Buch gespeichert. Ihr Gespräch können in der App nur Sie sehen; die Notizen teilen sich die Personen, die das Buch schreiben.</p>
+            <p><strong>Ihre Gespräche mit Lisa und Lisas Notizen:</strong> Die Nachrichten, die Sie mit Lisa, der Assistentin der App, austauschen, und die Notizen, die sie oder Sie zu einem Buch festhalten. Beides wird mit Ihrem Konto und Ihrem Buch gespeichert. Ihr Gespräch können in der App nur Sie sehen; die Notizen teilen sich die Personen, die das Buch schreiben.</p>
             <p><strong>Das Protokoll eines Buches:</strong> Was in einem Buch getan wurde, von wem und wann: zum Beispiel eine neue oder geänderte Geschichte, die Zahl der hinzugefügten Wörter, ein hinzugefügtes Foto, ein verschobenes Kapitel, eine eingeladene Person. Dieses Protokoll kann den Titel einer Geschichte enthalten, nie ihren Text.</p>
             <p><strong>Personen, die Sie einladen:</strong> Die E-Mail-Adresse der Personen, die Sie einladen, in einem Buch zu lesen, zu schreiben oder Fragen zu stellen. Wir verwenden sie nur, um ihnen die Einladung zu senden und ihnen Zugang zu geben. Bitte vergewissern Sie sich, dass diese Personen mit der Weitergabe einverstanden sind.</p>
             <p><strong>Automatisch erhobene Daten:</strong> Die Seiten, die Sie besuchen, die Links und Schaltflächen, auf die Sie klicken, die Dauer Ihres Besuchs, die Art Ihres Geräts und Browsers, Ihre IP-Adresse, die Website, von der Sie kamen, und, falls Sie über eine Anzeige kamen, die Klick-Kennung des Werbenetzwerks (Google, Meta oder TikTok). Wenn Sie sich anmelden, erfassen wir das Datum, das Gerät und den ungefähren Ort (Land, Region, Stadt), der aus Ihrer IP-Adresse abgeleitet wird. Wir speichern auch, welche E-Mails wir Ihnen senden, und, wenn Sie den Support-Chat nutzen, Ihre Nachrichten.</p>
@@ -182,7 +182,7 @@ export const de: TranslatedPages = {
               <li><strong>GitHub</strong> (Hosting der Website life-story.ai): technische Verbindungsdaten, zum Beispiel Ihre IP-Adresse.</li>
               <li><strong>Cloudinary</strong> (Speicherung von Fotos, Umschlägen und Buchdateien).</li>
               <li><strong>Stripe</strong> (Zahlungen und Betrugsprävention): Ihre Zahlungsdaten, Ihr Name, Ihre E-Mail-Adresse und Signale zu Ihrem Gerät und Ihrem Surfverhalten in der App.</li>
-              <li><strong>Cloudprinter oder Lulu</strong> (Druck und Lieferung der Bücher): das zu druckende Buch sowie Name, Anschrift, E-Mail-Adresse und Telefonnummer für die Lieferung. Sie geben diese Daten an die Druckerei und den Zustelldienst weiter.</li>
+              <li><strong>Cloudprinter oder Lulu</strong> (Druck und Lieferung der Bücher): das zu druckende Buch sowie Name, Anschrift, E-Mail-Adresse und Telefonnummer für die Lieferung. Diese Unternehmen geben die Daten an die Druckerei und den Zustelldienst weiter.</li>
               <li><strong>Brevo</strong> (E-Mails): Ihr Name, Ihre E-Mail-Adresse, der Inhalt der E-Mails, die wir Ihnen senden, und Informationen über Ihr Konto und Ihr Buch, mit denen wir die richtigen E-Mails versenden. Die E-Mails an die Personen, die Sie einladen, enthalten Ihren Namen und Ihre Nachricht.</li>
               <li><strong>Twilio und WhatsApp</strong> (Erinnerungen an Fragen per WhatsApp, wenn diese Option aktiv ist und Sie uns Ihre Telefonnummer gegeben haben): Ihr Name, Ihre Telefonnummer und die Frage.</li>
               <li><strong>PostHog</strong> (Nutzungsstatistik, Fehlerberichte und das technische Protokoll der KI-Anfragen, gehostet in der Europäischen Union): besuchte Seiten und Klicks, Gerät, Käufe und, wenn Sie angemeldet sind, Ihre Kontokennung, Ihr Name, Ihre E-Mail-Adresse und Ihre Sprache. PostHog kann auch aufzeichnen, wie ein Besuch auf dem Bildschirm abläuft, damit wir ihn noch einmal abspielen und ein Problem verstehen können; eine solche Aufzeichnung kann zeigen, was auf der Seite zu sehen ist.</li>
@@ -215,6 +215,30 @@ export const de: TranslatedPages = {
             <p>Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Über Änderungen informieren wir Sie, indem wir die neue Datenschutzerklärung mit ihrem Datum auf dieser Seite veröffentlichen.</p>
             <h3>13. Kontakt</h3>
             <p>Bei Fragen zu dieser Datenschutzerklärung oder zu Ihren Daten wenden Sie sich bitte an Florian Noirbent unter <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a> oder per Post an die oben auf dieser Seite genannte Anschrift.</p>
+          `,
+  },
+  legalNotice: {
+    title: 'Impressum',
+    description: 'Angaben zum Anbieter und zum Hosting von Life Story AI.',
+    seoTitle: 'Impressum | Life Story AI',
+    seoDescription: 'Anbieter, Kontakt und Hosting der Website von Life Story AI.',
+    heroTitle: 'Impressum',
+    html: `
+            <h3>Angaben zum Anbieter und zur Website</h3>
+            <ul>
+              <li>Anbieter: Florian Noirbent, Einzelunternehmer (entrepreneur individuel)</li>
+              <li>SIREN: 990 168 957</li>
+              <li>SIRET: 990 168 957 00019</li>
+              <li>Anschrift: 5 bis rue des Perrais, 41100 Naveil, Frankreich</li>
+              <li>Umsatzsteuer: Es wird keine Umsatzsteuer berechnet (TVA non applicable, Artikel 293 B des französischen Steuergesetzbuchs, CGI)</li>
+              <li>Website: <a href="/de">Life Story AI</a></li>
+            </ul>
+            <h3>Kontakt</h3>
+            <p>Kontaktperson: Florian Noirbent<br>E-Mail-Adresse: <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a></p>
+            <h3>Hosting</h3>
+            <p>App und ihre Daten: OVH SAS (OVHcloud), 2 rue Kellermann, 59100 Roubaix, Frankreich<br>Website: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA</p>
+            <h3>Weiteres</h3>
+            <p><a href="/de/terms-of-service/">Nutzungsbedingungen</a><br><a href="/de/privacy-policy/">Datenschutzerklärung</a></p>
           `,
   },
   structuredData: {

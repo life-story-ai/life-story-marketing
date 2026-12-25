@@ -360,8 +360,7 @@ export const enContent: LandingPageContent = {
   },
   privacy: {
     title: 'We respect your privacy',
-    description:
-      'Your stories belong to you, and we never sell your personal information. Lisa works with specialized artificial intelligence services, which our privacy policy lists by name.',
+    descriptionHtml: 'Your data is protected and never sold. The companies that help us run the service are listed in our <a href="/privacy-policy/">privacy policy</a>.',
   },
   finalCta: {
     title: 'Preserve the stories that matter now',
@@ -503,6 +502,7 @@ export const enContent: LandingPageContent = {
           { label: 'Pricing', href: '#new-pricing' },
           { label: 'Privacy', href: '/privacy-policy' },
           { label: 'Terms of service', href: '/terms-of-service' },
+          { label: 'Legal notice', href: '/mentions-legales' },
         ],
       },
       {

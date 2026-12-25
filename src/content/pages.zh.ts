@@ -169,7 +169,7 @@ export const zh: TranslatedPages = {
             <p><strong>我们保留的副本：</strong>我们会在自己的数据库中保留每次发送给 AI 的请求及其回答的副本，用来检查质量和成本。我们还会在我们的统计服务商 PostHog 处保留这些请求的技术日志（所用模型、时长、大小）。该日志可能包含发送给 AI 的文字的副本，其中包括您故事中的段落。</p>
             <p>OpenAI 和 Deepgram 按照各自的条款和隐私承诺处理这些数据。</p>
             <h3>5. 已连接的 AI 助手（ChatGPT、Claude）</h3>
-            <p>在提供此选项的情况下，您可以把 ChatGPT（OpenAI）或 Claude（Anthropic）等 AI 助手连接到您的 Life Story AI 账户。此功能完全自愿，只有您自己主动操作才会发生：您在助手中添加 Life Story AI，登录您的账户，并批准访问。</p>
+            <p>在提供此选项的情况下，您可以把 ChatGPT（OpenAI）或 Claude（Anthropic）等 AI 助手连接到您的 Life Story AI 账户。此功能是可选的，只有您自己主动操作才会发生：您在助手中添加 Life Story AI，登录您的账户，并批准访问。</p>
             <p>连接后，助手可以应您的要求读取您的书（书名、章节、故事和照片的说明文字）；如果您允许，还可以添加或修改章节、故事和照片。助手读取的内容会发送给运营该助手的公司，此后按照该公司自己的条款和隐私政策以及您在该公司账户中的设置处理，而不再适用本政策。在我们这一方，我们会记录您批准的访问权限，以及助手的每次操作：调用了哪项操作、是否成功、用时多久。</p>
             <p>您可以随时在应用的“设置”中，在“已连接的 AI 应用”下断开助手。此后，它将无法再访问您的书。它已经读取的内容仍受其自身政策的约束。</p>
             <h3>6. 谁会收到您的信息</h3>
@@ -215,6 +215,30 @@ export const zh: TranslatedPages = {
             <p>我们可能会不时更新本隐私政策。如有变更，我们会在本页面发布新的隐私政策并注明日期，以此通知您。</p>
             <h3>13. 联系我们</h3>
             <p>如对本隐私政策或您的数据有任何疑问，请通过 <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a> 联系 Florian Noirbent，或邮寄信件至本页开头所示的地址。</p>
+          `,
+  },
+  legalNotice: {
+    title: '法律声明',
+    description: 'Life Story AI 的发布者和托管信息。',
+    seoTitle: '法律声明 | Life Story AI',
+    seoDescription: 'Life Story AI 网站的发布者、联系方式和托管信息。',
+    heroTitle: '法律声明',
+    html: `
+            <h3>发布者和网站信息</h3>
+            <ul>
+              <li>发布者：个体经营者（entrepreneur individuel）Florian Noirbent</li>
+              <li>SIREN 编号：990 168 957</li>
+              <li>SIRET 编号：990 168 957 00019</li>
+              <li>地址：5 bis rue des Perrais, 41100 Naveil, France（法国）</li>
+              <li>增值税：根据《法国税法总典》（CGI）第 293 B 条，不适用增值税</li>
+              <li>网站：<a href="/zh">Life Story AI</a></li>
+            </ul>
+            <h3>联系方式</h3>
+            <p>联系人：Florian Noirbent<br>邮箱：<a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a></p>
+            <h3>托管服务商</h3>
+            <p>应用及其数据：OVH SAS (OVHcloud), 2 rue Kellermann, 59100 Roubaix, France（法国）<br>网站：GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States（美国）</p>
+            <h3>其他</h3>
+            <p><a href="/zh/terms-of-service/">服务条款</a><br><a href="/zh/privacy-policy/">隐私政策</a></p>
           `,
   },
   structuredData: {

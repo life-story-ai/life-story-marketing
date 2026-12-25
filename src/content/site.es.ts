@@ -188,7 +188,7 @@ export const esContent: LandingPageContent = {
       {
         title: 'Relato libre',
         description:
-          'Cuente la historia de su pareja o de un ser querido, o conserve sus reflexiones, su trayectoria profesional y todo lo que le importa.',
+          'Cuente su historia de pareja o la de un ser querido, o conserve sus reflexiones, su trayectoria profesional y todo lo que le importa.',
         image: 'bookFreeNarrative',
         alt: 'Ejemplo de libro de relato libre',
       },
@@ -362,8 +362,7 @@ export const esContent: LandingPageContent = {
   },
   privacy: {
     title: 'Respetamos su privacidad',
-    description:
-      'Sus historias son suyas, y nunca vendemos su información personal. Lisa trabaja con servicios especializados de inteligencia artificial, que nuestra política de privacidad cita por su nombre.',
+    descriptionHtml: 'Sus datos están protegidos y nunca se venden. Las empresas que nos ayudan a prestar el servicio figuran en nuestra <a href="/es/privacy-policy/">política de privacidad</a>.',
   },
   finalCta: {
     title: 'Conserve hoy las historias que importan',
@@ -396,7 +395,7 @@ export const esContent: LandingPageContent = {
       {
         id: 'for-someone-else',
         question: '¿Puedo escribir la biografía de otra persona, como mi madre o mi abuela?',
-        answer: 'Sí. En ese caso, usted hace de entrevistador y utiliza la aplicación en presencia de esa persona.',
+        answer: 'Sí. En ese caso, usted hace las preguntas y utiliza la aplicación en presencia de esa persona.',
       },
       {
         id: 'participants',
@@ -425,13 +424,13 @@ export const esContent: LandingPageContent = {
         id: 'gift',
         question: '¿Puedo regalar Life Story?',
         answer:
-          'Sí. Justo después del pago, recibirá por correo electrónico una tarjeta regalo para imprimir, con el nombre de la persona y su mensaje, y el código de activación que necesitará para empezar.',
+          'Sí. Justo después del pago, recibirá por correo electrónico una tarjeta regalo para imprimir, con el nombre de la persona y el mensaje de usted, y el código de activación que esa persona necesitará para empezar.',
       },
       {
         id: 'gift-day',
         question: '¿Qué recibe la persona el día del regalo, por ejemplo en Navidad?',
         answer:
-          'La tarjeta regalo para imprimir, con su nombre y el mensaje que usted haya escrito, y su código de activación. Las dos cosas llegan a su correo justo después del pago, así que no hay que esperar ningún envío: imprima la tarjeta o reenvíela por correo electrónico. Cuando lo desee, la persona crea una cuenta en app.life-story.ai, introduce el código y empieza a responder a las preguntas de Lisa. El libro impreso llega más adelante, una vez escrita su historia.',
+          'La tarjeta regalo para imprimir, con el nombre de esa persona y el mensaje que usted haya escrito, y el código de activación. Las dos cosas le llegan a usted por correo electrónico justo después del pago, así que no hay que esperar ningún envío: imprima la tarjeta o reenvíela por correo electrónico. Cuando lo desee, la persona crea una cuenta en app.life-story.ai, introduce el código y empieza a responder a las preguntas de Lisa. El libro impreso llega más adelante, una vez escrita su historia.',
       },
       {
         id: 'gift-follow',
@@ -505,6 +504,7 @@ export const esContent: LandingPageContent = {
           { label: 'Precios', href: '#new-pricing' },
           { label: 'Privacidad', href: '/es/privacy-policy' },
           { label: 'Condiciones de uso', href: '/es/terms-of-service' },
+          { label: 'Aviso legal', href: '/es/mentions-legales' },
         ],
       },
       {

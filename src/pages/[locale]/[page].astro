@@ -1,5 +1,5 @@
 ---
-/** Every page under /es, /de, /it, /pt and /zh but the home page: landing variants, impact, team, vision, terms, privacy. */
+/** Every page under /es, /de, /it, /pt and /zh but the home page: landing variants, impact, team, vision, terms, privacy, legal notice. */
 import ImpactPage from '../../components/ImpactPage.astro';
 import StaticPage from '../../components/StaticPage.astro';
 import VariantLandingPage from '../../components/VariantLandingPage.astro';
@@ -12,9 +12,7 @@ import { translatedLocales } from '../../lib/languages';
 export function getStaticPaths() {
   return translatedLocales.flatMap((locale) => [
     { params: { locale, page: 'impact' }, props: { impact: getImpactPageContent(locale) } },
-    ...staticPageKeys
-      .filter((page) => page !== 'mentions-legales')
-      .map((page) => ({ params: { locale, page }, props: { content: getStaticPageContent(locale, page) } })),
+    ...staticPageKeys.map((page) => ({ params: { locale, page }, props: { content: getStaticPageContent(locale, page) } })),
     ...(Object.keys(landingVariantPaths) as LandingVariantKey[]).map((variant) => ({
       params: { locale, page: landingVariantPath(variant, locale).split('/').pop() },
       props: { variant },

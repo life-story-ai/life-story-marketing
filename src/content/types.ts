@@ -262,7 +262,7 @@ export interface LandingPageContent {
   };
   privacy: {
     title: string;
-    description: string;
+    descriptionHtml: string;
   };
   finalCta: {
     title: string;
@@ -402,6 +402,7 @@ export interface TranslatedPages {
   vision: TranslatedPage & { subtitle: string; html: string };
   terms: TranslatedPage & { html: string };
   privacy: TranslatedPage & { html: string };
+  legalNotice: TranslatedPage & { html: string };
   /** Name and description of each plan for search engines, and of the product. */
   structuredData: { plans: Record<'starter' | 'author' | 'family', { name: string; description: string }>; product: string };
   notFound: { title: string; text: string; home: string; gift: string };
