@@ -139,7 +139,7 @@ export const itContent: LandingPageContent = {
         icon: 'spark',
         title: 'Un ascolto attivo che fa andare avanti la storia',
         description:
-          'Quando si blocca o non sa che cosa scrivere, Lisa la ascolta con attenzione e le fa le domande giuste per andare più a fondo nei ricordi.',
+          'Quando lei si blocca o non sa che cosa scrivere, Lisa la ascolta con attenzione e le fa le domande giuste per andare più a fondo nei ricordi.',
       },
       {
         icon: 'collaboration',
@@ -409,7 +409,7 @@ export const itContent: LandingPageContent = {
         id: 'gift-day',
         question: 'Che cosa riceve la persona il giorno del regalo, per esempio a Natale?',
         answer:
-          'La carta regalo da stampare, con il suo nome e il messaggio che lei ha scritto, e il codice di attivazione. Entrambi arrivano nella sua casella email subito dopo il pagamento, quindi non c’è nulla da spedire: stampi la carta o la inoltri via email. Quando vuole, la persona crea un account su app.life-story.ai, inserisce il codice e inizia a rispondere alle domande di Lisa. Il libro stampato arriva più tardi, quando la storia è scritta.',
+          'La carta regalo da stampare, con il nome della persona e il messaggio che lei ha scritto, e il codice di attivazione. Entrambi arrivano a lei, nella sua casella email, subito dopo il pagamento, quindi non c’è nulla da spedire: stampi la carta o la inoltri via email. Quando vuole, la persona crea un account su app.life-story.ai, inserisce il codice e inizia a rispondere alle domande di Lisa. Il libro stampato arriva più tardi, quando la storia è scritta.',
       },
       {
         id: 'gift-follow',

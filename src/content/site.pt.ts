@@ -457,7 +457,7 @@ export const ptContent: LandingPageContent = {
       { id: 'support', question: 'Vocês oferecem atendimento ao cliente?', answer: 'Sim. Se tiver algum problema, você pode falar conosco por e-mail ou chat.' },
       {
         id: 'refund',
-        question: 'Qual é a política de devolução?',
+        question: 'Qual é a política de reembolso?',
         answer:
           `Se sua compra não agradar, basta enviar um pedido de reembolso em até ${productFacts.refundDays} dias após a compra. Você receberá o reembolso total. Não podemos reembolsar livros que já foram impressos. No caso de presentes, só quem fez a compra pode pedir o reembolso.`,
       },
