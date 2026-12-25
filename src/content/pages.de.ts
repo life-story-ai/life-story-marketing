@@ -107,7 +107,7 @@ export const de: TranslatedPages = {
     seoTitle: 'Nutzungsbedingungen | Life Story AI',
     seoDescription: 'Lesen Sie die Bedingungen, die für die Nutzung der Produkte und Dienste von Life Story AI gelten.',
     heroTitle: 'Nutzungsbedingungen',
-    heroSubtitle: 'Zuletzt aktualisiert: 31. Oktober 2026',
+    heroSubtitle: 'Zuletzt aktualisiert: 25. Dezember 2026',
     html: `
             <p>Vielen Dank, dass Sie unsere Produkte und Dienste nutzen. Die Dienste werden angeboten von Florian Noirbent, Einzelunternehmer (entrepreneur individuel), 5 bis rue des Perrais, 41100 Naveil, Frankreich.</p>
             <h3>1. Annahme der Bedingungen</h3>
@@ -122,15 +122,18 @@ export const de: TranslatedPages = {
             <p><strong>Lizenz für Life Story AI:</strong> Wenn Sie Inhalte übermitteln, räumen Sie Life Story AI eine beschränkte Lizenz ein, diese Inhalte im Rahmen der Erbringung unserer Dienste zu nutzen, zu hosten und zu speichern.</p>
             <h3>5. Änderung und Einstellung unserer Dienste</h3>
             <p>Wir behalten uns das Recht vor, einen Dienst jederzeit zu ändern oder einzustellen. Es steht Ihnen frei, die Nutzung unserer Dienste jederzeit zu beenden.</p>
-            <h3>6. Gewährleistungsausschluss</h3>
+            <h3>6. Erstattungen</h3>
+            <p>Wir erstatten Ihnen den vollen Preis Ihres Pakets, wenn Sie dies innerhalb von 30 Tagen nach dem Kauf verlangen und noch kein Buch gedruckt wurde. Ein Buch, das bereits gedruckt wurde, können wir nicht erstatten. War das Paket ein Geschenk, kann nur die Person die Erstattung verlangen, die es gekauft hat.</p>
+            <p>Um eine Erstattung zu verlangen, schreiben Sie uns per E-Mail oder über den Chat und nennen Sie uns die E-Mail-Adresse, die beim Kauf verwendet wurde. Diese Garantie gilt zusätzlich zu Ihren gesetzlichen Rechten als Verbraucher.</p>
+            <h3>7. Gewährleistungsausschluss</h3>
             <p>Unsere Dienste werden in ihrer jeweils vorliegenden Form („as is“) bereitgestellt. Soweit gesetzlich zulässig, schließen wir jede ausdrückliche oder stillschweigende Gewährleistung aus.</p>
-            <h3>7. Haftungsbeschränkung</h3>
+            <h3>8. Haftungsbeschränkung</h3>
             <p>Life Story AI haftet nicht für mittelbare Schäden, die sich aus der Nutzung unserer Dienste ergeben.</p>
-            <h3>8. Änderung der Bedingungen</h3>
+            <h3>9. Änderung der Bedingungen</h3>
             <p>Wir können diese Bedingungen künftig überarbeiten. Änderungen gelten nicht rückwirkend.</p>
-            <h3>9. Anwendbares Recht</h3>
+            <h3>10. Anwendbares Recht</h3>
             <p>Für alle Streitigkeiten im Zusammenhang mit diesen Bedingungen oder den Diensten gilt französisches Recht.</p>
-            <h3>10. Kontakt</h3>
+            <h3>11. Kontakt</h3>
             <p>Bei Fragen zu diesen Bedingungen schreiben Sie uns bitte an <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a>.</p>
           `,
   },
@@ -202,7 +205,7 @@ export const de: TranslatedPages = {
             <p><strong>Messung und andere Dienste:</strong> PostHog setzt ein Cookie, das Website und App gemeinsam nutzen, um Ihren Browser von einer Seite zur nächsten wiederzuerkennen. Der Google Tag Manager und die Werkzeuge, die er lädt, zum Beispiel Google Analytics, können eigene Cookies setzen. Stripe verwendet Cookies zur Betrugsprävention, und tawk.to verwendet Cookies dort, wo der Support-Chat angezeigt wird.</p>
             <p>Sie können Cookies in den Einstellungen Ihres Browsers blockieren oder löschen. Ohne das Anmelde-Cookie können Sie die App nicht nutzen.</p>
             <h3>9. Aufbewahrung der Daten</h3>
-            <p>Wir bewahren Ihr Konto und Ihre Bücher auf, solange Ihr Konto besteht. Inaktive Konten löschen wir nicht automatisch. Wir bewahren auch frühere Fassungen Ihrer Geschichten auf, damit ein Text wiederhergestellt werden kann. Ihre Gespräche mit Lisa, die Notizen und das Protokoll werden auf dieselbe Weise aufbewahrt, solange das Konto und das Buch bestehen. Wenn Sie ein Gespräch mit „Neu beginnen“ leeren, verschwindet es von Ihrem Bildschirm; gelöscht wird es mit Ihrem Konto.</p>
+            <p>Wir bewahren Ihr Konto und Ihre Bücher auf, solange Ihr Konto besteht. Inaktive Konten löschen wir nicht automatisch. Wir bewahren auch frühere Fassungen Ihrer Geschichten auf, damit ein Text wiederhergestellt werden kann. Ihre Gespräche mit Lisa, die Notizen und das Protokoll werden auf dieselbe Weise aufbewahrt, solange das Konto und das Buch bestehen.</p>
             <p>Sie können Ihr Konto jederzeit löschen, über die Schaltfläche „Konto löschen“, wo die App sie anbietet, oder indem Sie uns schreiben. Mit dem Löschen wird ein Konto sofort geschlossen: Niemand kann sich mehr anmelden oder die Bücher des Kontos öffnen. 30 Tage lang können wir es Ihnen auf Wunsch zurückgeben. Nach 30 Tagen werden Ihr Profil und Ihre Bücher endgültig gelöscht, zusammen mit Ihren Gesprächen mit Lisa, den Notizen Ihrer Bücher und deren Protokollen.</p>
             <p>Zweierlei bleibt danach erhalten: die Unterlagen zu bezahlten Bestellungen, solange die Buchhaltungsvorschriften es verlangen, und die Texte, Fotos oder Notizen, die Sie in ein Buch eingefügt haben, das jemand anderem gehört; sie bleiben in diesem Buch, zusammen mit dem Protokoll dessen, was darin getan wurde. Gelöschte Daten verschwinden dann aus unseren verschlüsselten Sicherungskopien, sobald diese ablaufen, was bis zu etwa zwei Monate dauert.</p>
             <p>Die technischen Aufzeichnungen zu Ihrem Konto (Anmeldungen, gesendete E-Mails, KI-Anfragen) werden so lange aufbewahrt wie das Konto. Die Unterlagen zu bezahlten Bestellungen bewahren wir auf, solange die Buchhaltungsvorschriften es verlangen. Die oben genannten Unternehmen bewahren die Daten, die sie erhalten, für die Zeiträume auf, die in ihren eigenen Datenschutzerklärungen stehen.</p>

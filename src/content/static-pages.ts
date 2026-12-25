@@ -154,7 +154,7 @@ const staticPages: Record<BlogLocale, Record<StaticPageKey, StaticPageContent>> 
       seoTitle: 'Terms of Service | Life Story AI',
       seoDescription: 'Read the terms of service governing the use of Life Story AI products and services.',
       heroTitle: 'Terms of Service',
-      heroSubtitle: 'Last updated: October 31, 2026',
+      heroSubtitle: 'Last updated: December 25, 2026',
       sections: [
         {
           html: `
@@ -171,15 +171,18 @@ const staticPages: Record<BlogLocale, Record<StaticPageKey, StaticPageContent>> 
             <p><strong>License Granted to Life Story AI:</strong> By submitting content, you grant Life Story AI a limited license to use, host, and store this content in the provision of our Services.</p>
             <h3>5. Modification and Termination of Our Services</h3>
             <p>We reserve the right to modify or discontinue a Service at any time. You are free to stop using our Services at any time.</p>
-            <h3>6. Warranty Disclaimer</h3>
+            <h3>6. Refunds</h3>
+            <p>You can get a full refund of your plan if you ask for it within 30 days of the purchase, as long as no book has been printed. We cannot refund a book that has already been printed. If the plan was a gift, only the person who bought it can ask for the refund.</p>
+            <p>To ask for a refund, write to us by email or through the chat, and tell us the email address used for the purchase. This guarantee is in addition to the rights that the law gives you as a consumer.</p>
+            <h3>7. Warranty Disclaimer</h3>
             <p>Our Services are provided "as is." To the extent permitted by law, we exclude all warranties, express or implied.</p>
-            <h3>7. Limitation of Liability</h3>
+            <h3>8. Limitation of Liability</h3>
             <p>Life Story AI shall not be held liable for indirect losses resulting from the use of our Services.</p>
-            <h3>8. Revision of Terms</h3>
+            <h3>9. Revision of Terms</h3>
             <p>We may revise these terms in the future. Changes will not be retroactive.</p>
-            <h3>9. Jurisdiction</h3>
+            <h3>10. Jurisdiction</h3>
             <p>Any dispute related to these Terms or the Services will be governed by the laws of France.</p>
-            <h3>10. Contact Us</h3>
+            <h3>11. Contact Us</h3>
             <p>For any questions regarding these Terms, please contact us at <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a>.</p>
           `,
         },
@@ -258,7 +261,7 @@ const staticPages: Record<BlogLocale, Record<StaticPageKey, StaticPageContent>> 
             <p><strong>Measurement and Other Services:</strong> PostHog sets a cookie, shared between the website and the app, to recognise your browser from one page to the next. Google Tag Manager and the tools it loads, such as Google Analytics, can set their own cookies. Stripe uses cookies to prevent fraud, and tawk.to uses cookies where the support chat is displayed.</p>
             <p>You can block or delete cookies in the settings of your browser. Without the sign-in cookie, you cannot use the app.</p>
             <h3>9. Data Retention</h3>
-            <p>We keep your account and your books for as long as your account is open. We do not delete inactive accounts automatically. We also keep earlier versions of your stories, so that a text can be restored. Your conversations with Lisa, the notes, and the activity log are kept in the same way, for as long as the account and the book. Clearing a conversation with "Start over" removes it from your screen; it is deleted with your account.</p>
+            <p>We keep your account and your books for as long as your account is open. We do not delete inactive accounts automatically. We also keep earlier versions of your stories, so that a text can be restored. Your conversations with Lisa, the notes, and the activity log are kept in the same way, for as long as the account and the book.</p>
             <p>You can delete your account at any time, with the "Delete account" button where the app offers it, or by writing to us. Deleting an account closes it at once: nobody can sign in to it or open its books. For 30 days we can give it back to you on request. After 30 days, your profile and your books are permanently deleted, together with your conversations with Lisa, the notes of your books, and their activity logs.</p>
             <p>Two things are kept after that: the records of paid orders, for as long as accounting rules require, and the texts, photos, or notes you added to a book that belongs to someone else, which stay in that book with the record of what was done in it. Deleted data then disappears from our encrypted backups as they expire, which takes up to about two months.</p>
             <p>The technical records linked to your account (sign-ins, emails sent, AI requests) are kept as long as the account. We keep the records of paid orders for as long as accounting rules require. The companies listed above keep the data they receive for the periods set out in their own policies.</p>
@@ -341,7 +344,7 @@ const staticPages: Record<BlogLocale, Record<StaticPageKey, StaticPageContent>> 
       seoTitle: 'Conditions d’utilisation | Life Story AI',
       seoDescription: 'Consultez les conditions d’utilisation applicables aux produits et services Life Story AI.',
       heroTitle: 'Conditions d’utilisation',
-      heroSubtitle: 'Dernière mise à jour : 31 octobre 2026',
+      heroSubtitle: 'Dernière mise à jour : 25 décembre 2026',
       sections: [
         {
           html: `
@@ -358,15 +361,18 @@ const staticPages: Record<BlogLocale, Record<StaticPageKey, StaticPageContent>> 
             <p><strong>Licence accordée à Life Story AI :</strong> en soumettant du contenu, vous accordez à Life Story AI une licence limitée afin d’utiliser, d’héberger et de stocker ce contenu dans le cadre de la fourniture des Services.</p>
             <h3>5. Modification et interruption des services</h3>
             <p>Nous nous réservons le droit de modifier ou d’interrompre un Service à tout moment. Vous êtes libre d’arrêter d’utiliser nos Services à tout moment.</p>
-            <h3>6. Exclusion de garantie</h3>
+            <h3>6. Remboursements</h3>
+            <p>Vous pouvez obtenir le remboursement intégral de votre formule si vous le demandez dans les 30 jours qui suivent l’achat, tant qu’aucun livre n’a été imprimé. Nous ne pouvons pas rembourser un livre déjà imprimé. Si la formule était un cadeau, seule la personne qui l’a achetée peut demander le remboursement.</p>
+            <p>Pour demander un remboursement, écrivez-nous par e-mail ou par chat, en indiquant l’adresse e-mail utilisée pour l’achat. Ce droit au remboursement s’ajoute aux droits que la loi vous donne en tant que consommateur.</p>
+            <h3>7. Exclusion de garantie</h3>
             <p>Nos Services sont fournis « en l’état ». Dans les limites permises par la loi, nous excluons toute garantie, expresse ou implicite.</p>
-            <h3>7. Limitation de responsabilité</h3>
+            <h3>8. Limitation de responsabilité</h3>
             <p>Life Story AI ne pourra pas être tenu responsable des pertes indirectes résultant de l’utilisation de nos Services.</p>
-            <h3>8. Révision des conditions</h3>
+            <h3>9. Révision des conditions</h3>
             <p>Nous pourrons réviser ces conditions à l’avenir. Les changements ne seront pas rétroactifs.</p>
-            <h3>9. Juridiction</h3>
+            <h3>10. Juridiction</h3>
             <p>Tout litige relatif à ces conditions ou aux Services sera régi par le droit français.</p>
-            <h3>10. Contact</h3>
+            <h3>11. Contact</h3>
             <p>Pour toute question concernant ces conditions, vous pouvez nous contacter à <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a>.</p>
           `,
         },
@@ -445,7 +451,7 @@ const staticPages: Record<BlogLocale, Record<StaticPageKey, StaticPageContent>> 
             <p><strong>Mesure et autres services :</strong> PostHog dépose un cookie, commun au site et à l’application, pour reconnaître votre navigateur d’une page à l’autre. Google Tag Manager et les outils qu’il charge, comme Google Analytics, peuvent déposer leurs propres cookies. Stripe utilise des cookies pour prévenir la fraude, et tawk.to en utilise là où le chat d’assistance est affiché.</p>
             <p>Vous pouvez bloquer ou supprimer les cookies dans les réglages de votre navigateur. Sans le cookie de connexion, vous ne pouvez pas utiliser l’application.</p>
             <h3>9. Conservation des données</h3>
-            <p>Nous conservons votre compte et vos livres tant que votre compte est ouvert. Nous ne supprimons pas automatiquement les comptes inactifs. Nous gardons aussi les versions précédentes de vos histoires, afin de pouvoir rétablir un texte. Vos conversations avec Lisa, les notes et le journal d’activité sont conservés de la même façon, tant que le compte et le livre existent. Effacer une conversation avec « Recommencer » la retire de votre écran ; elle est supprimée avec votre compte.</p>
+            <p>Nous conservons votre compte et vos livres tant que votre compte est ouvert. Nous ne supprimons pas automatiquement les comptes inactifs. Nous gardons aussi les versions précédentes de vos histoires, afin de pouvoir rétablir un texte. Vos conversations avec Lisa, les notes et le journal d’activité sont conservés de la même façon, tant que le compte et le livre existent.</p>
             <p>Vous pouvez supprimer votre compte à tout moment, avec le bouton « Supprimer mon compte » là où l’application le propose, ou en nous écrivant. La suppression ferme le compte immédiatement : plus personne ne peut s’y connecter ni ouvrir ses livres. Pendant 30 jours, nous pouvons vous le rendre sur demande. Après 30 jours, votre profil et vos livres sont définitivement supprimés, ainsi que vos conversations avec Lisa, les notes de vos livres et leurs journaux d’activité.</p>
             <p>Deux éléments sont conservés ensuite : les justificatifs des commandes payées, aussi longtemps que les règles comptables l’exigent, et les textes, photos ou notes que vous avez ajoutés à un livre appartenant à quelqu’un d’autre, qui restent dans ce livre avec la trace de ce qui y a été fait. Les données supprimées disparaissent ensuite de nos sauvegardes chiffrées à mesure que celles-ci expirent, ce qui prend jusqu’à deux mois environ.</p>
             <p>Les traces techniques liées à votre compte (connexions, e-mails envoyés, demandes à l’IA) sont conservées aussi longtemps que le compte. Nous conservons les traces des commandes payées aussi longtemps que les règles comptables l’exigent. Les entreprises citées ci-dessus conservent les données qu’elles reçoivent pendant les durées prévues par leurs propres politiques.</p>
