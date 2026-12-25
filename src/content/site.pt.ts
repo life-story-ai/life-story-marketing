@@ -441,7 +441,7 @@ export const ptContent: LandingPageContent = {
         id: 'devices',
         question: 'A pessoa precisa de um smartphone ou de um endereço de e-mail?',
         answer:
-          'Não é preciso ter smartphone: o Life Story funciona no navegador de um computador, tablet ou telefone, e as respostas podem ser digitadas ou faladas. Já o endereço de e-mail é necessário para criar a conta, e a pergunta da semana da Lisa chega por e-mail. Se sua mãe ou seu pai não tem e-mail, você pode criar a conta e usar o aplicativo em sua companhia, como entrevistador.',
+          'Não é preciso ter smartphone: o Life Story funciona no navegador de um computador, tablet ou telefone, e as respostas podem ser digitadas ou faladas. Já o endereço de e-mail é necessário para criar a conta, e a pergunta da semana da Lisa chega por e-mail. Se sua mãe ou seu pai não tem e-mail, você pode criar a conta e usar o aplicativo junto com ela ou ele, como entrevistador.',
       },
       {
         id: 'access-start',

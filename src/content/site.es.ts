@@ -437,7 +437,7 @@ export const esContent: LandingPageContent = {
         id: 'gift-follow',
         question: '¿Puedo seguir los avances del libro que he regalado?',
         answer:
-          'Sí. Cuando la persona activa el regalo, usted recibe un correo con un enlace a su libro. Puede leer las historias a medida que se escriben y proponer preguntas, pero no puede cambiar nada. Se informa de ello a la persona antes de que active el regalo, y puede retirarle el acceso en cualquier momento.',
+          'Sí. Cuando la persona activa el regalo, usted recibe un correo con un enlace a su libro. Puede leer las historias a medida que se escriben y proponer preguntas, pero no puede cambiar nada. Se informa de ello a la persona antes de que active el regalo, y ella puede retirarle a usted el acceso en cualquier momento.',
       },
       {
         id: 'devices',
@@ -447,7 +447,7 @@ export const esContent: LandingPageContent = {
       },
       {
         id: 'access-start',
-        question: '¿Cuándo empieza el periodo de acceso?',
+        question: '¿Cuándo empieza el período de acceso?',
         answer:
           `Cuando se utiliza el código de activación, no el día de la compra. Un regalo comprado en diciembre y activado en enero da acceso a partir de enero: ${plans.author.access.es} con el plan Autor, ${plans.starter.access.es} con Inicial y ${plans.family.access.es} con Familia.`,
       },
