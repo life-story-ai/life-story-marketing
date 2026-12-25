@@ -1,8 +1,9 @@
 ---
-/** A landing variant page: content, canonical URL, hreflang pair and structured data in one place. */
+/** A landing variant page: content, canonical URL, hreflang links and structured data in one place. */
 import type { LandingVariantKey, Locale } from '../content/types';
 import { getLandingPageVariantContent } from '../content/site';
-import { landingVariantAlternates, landingVariantPath } from '../content/landing-paths';
+import { landingVariantPath, landingVariantPaths } from '../content/landing-paths';
+import { hreflangLinks } from '../lib/i18n';
 import { landingStructuredData } from '../lib/structured-data';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import LandingPage from './LandingPage.astro';
@@ -22,7 +23,7 @@ const canonicalPath = landingVariantPath(variant, locale);
   title={content.meta.title}
   description={content.meta.description}
   canonicalPath={canonicalPath}
-  alternateLinks={landingVariantAlternates(variant)}
+  alternateLinks={hreflangLinks(landingVariantPaths[variant])}
   structuredData={landingStructuredData(locale, canonicalPath)}
 >
   <LandingPage content={content} />

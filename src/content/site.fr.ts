@@ -165,8 +165,6 @@ export const frContent: LandingPageContent = {
     ],
     authCtas: [{ label: 'Connexion', href: 'https://app.life-story.ai/sign_in?locale=fr' }],
     buyCta: { label: `Commencer mon livre – ${authorPrice}`, href: startHref, primary: true },
-    currentLanguage: 'FR',
-    alternateLanguage: { label: 'English', href: '/' },
   },
   hero: {
     titleHtml: "Racontez une vie avec une biographe IA, <span class='highlight'>et recevez-en le livre imprimé</span>",
@@ -513,8 +511,6 @@ export const frContent: LandingPageContent = {
   footer: {
     lines: ['© 2026 Life Story AI', '', 'florian.noirbent@gmail.com', 'Fabriqué en France'],
     socialLinks: [...footerSocials],
-    currentLanguage: 'Français',
-    alternateLanguage: { label: 'English', href: '/' },
     legalLinks: [
       {
         links: [

@@ -1,4 +1,4 @@
-import type { LandingPageContent, Locale } from '../content/types';
+import type { LandingPageContent, Locale, LocalePaths } from '../content/types';
 import { getLandingPageContent } from '../content/site';
 import { localePath, withSitePath } from './i18n';
 import { normalizeSiteHref } from './site-links.js';
@@ -20,7 +20,7 @@ function normalizeFooterGroups(locale: Locale, footer: LandingPageContent['foote
   }));
 }
 
-export function getStaticPageChrome(locale: Locale, alternatePath: string) {
+export function getStaticPageChrome(locale: Locale, languagePaths?: LocalePaths) {
   const landing = getLandingPageContent(locale);
   const homeHref = withSitePath(localePath(locale));
 
@@ -29,18 +29,12 @@ export function getStaticPageChrome(locale: Locale, alternatePath: string) {
     nav: {
       ...landing.nav,
       links: normalizeLinks(locale, landing.nav.links),
-      alternateLanguage: {
-        ...landing.nav.alternateLanguage,
-        href: alternatePath,
-      },
+      languagePaths,
     },
     footer: {
       ...landing.footer,
       legalLinks: normalizeFooterGroups(locale, landing.footer),
-      alternateLanguage: {
-        ...landing.footer.alternateLanguage,
-        href: alternatePath,
-      },
+      languagePaths,
     },
   };
 }

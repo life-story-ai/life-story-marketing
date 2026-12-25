@@ -3,13 +3,15 @@
  * prices in the markup always match the prices on the page. No rating is
  * marked up: the Trustpilot score comes from another site.
  */
-import type { Locale } from '../content/types';
+import type { BlogLocale, Locale } from '../content/types';
 import { imageManifest } from '../content/images';
-import { productFacts, type PlanKey } from '../content/product-facts';
+import { planAmount, productFacts, type PlanKey } from '../content/product-facts';
 import { footerSocials } from '../content/site.shared';
+import { translatedPages } from '../content/translated-pages';
 import { absoluteSiteUrl, localePath } from './i18n';
+import { languages } from './languages';
 
-const planCopy: Record<Locale, Record<PlanKey, { name: string; description: string }>> = {
+const planCopy: Record<BlogLocale, Record<PlanKey, { name: string; description: string }>> = {
   en: {
     starter: { name: 'Life Story AI – Starter', description: `Digital book, ${productFacts.plans.starter.access.en} of access, no printed book.` },
     author: { name: 'Life Story AI – Author', description: `One printed color book, ${productFacts.plans.author.access.en} of access, free worldwide shipping.` },
@@ -22,10 +24,15 @@ const planCopy: Record<Locale, Record<PlanKey, { name: string; description: stri
   },
 };
 
-const productDescription: Record<Locale, string> = {
+const productDescription: Record<BlogLocale, string> = {
   en: 'Guided biography: answer one question a week by voice or text, an AI biographer turns the answers into chapters, and you receive a printed book.',
   fr: 'Biographie guidée : répondez à une question par semaine à l’oral ou par écrit, une biographe IA en fait des chapitres, et vous recevez un livre imprimé.',
 };
+
+function productCopy(locale: Locale) {
+  if (locale === 'en' || locale === 'fr') return { plans: planCopy[locale], product: productDescription[locale] };
+  return translatedPages[locale].structuredData;
+}
 
 export function organizationData() {
   return {
@@ -45,31 +52,30 @@ export function websiteData(locale: Locale) {
     '@type': 'WebSite',
     name: 'Life Story AI',
     url: absoluteSiteUrl(localePath(locale)),
-    inLanguage: locale,
+    inLanguage: languages[locale].tag,
     publisher: { '@id': `${absoluteSiteUrl('/')}#organization` },
   };
 }
 
 /** The product with one Offer per plan, in the currency shown on pages of that locale. */
 export function productData(locale: Locale, pagePath: string) {
-  const currency = locale === 'fr' ? 'EUR' : 'USD';
+  const copy = productCopy(locale);
   const pageUrl = absoluteSiteUrl(pagePath);
 
   return {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: 'Life Story AI',
-    description: productDescription[locale],
+    description: copy.product,
     image: absoluteSiteUrl(imageManifest.heroFamilyBook.src),
     brand: { '@type': 'Brand', name: 'Life Story AI' },
     offers: (Object.keys(productFacts.plans) as PlanKey[]).map((plan) => {
-      const facts = productFacts.plans[plan];
       return {
         '@type': 'Offer',
-        name: planCopy[locale][plan].name,
-        description: planCopy[locale][plan].description,
-        price: String(locale === 'fr' ? facts.priceEur : facts.priceUsd),
-        priceCurrency: currency,
+        name: copy.plans[plan].name,
+        description: copy.plans[plan].description,
+        price: String(planAmount(plan, locale)),
+        priceCurrency: languages[locale].currency,
         availability: 'https://schema.org/InStock',
         url: `${pageUrl}#new-pricing`,
       };

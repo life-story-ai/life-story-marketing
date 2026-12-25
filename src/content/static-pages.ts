@@ -1,4 +1,7 @@
-import type { Locale, StaticPageContent, TeamMemberContent } from './types';
+import type { BlogLocale, Locale, StaticPageContent, TeamMemberContent } from './types';
+import { pathsInEveryLanguage } from '../lib/i18n';
+import type { TranslatedLocale } from '../lib/languages';
+import { translatedPages } from './translated-pages';
 
 export const staticPageKeys = ['team', 'vision', 'terms-of-service', 'privacy-policy', 'mentions-legales'] as const;
 
@@ -31,7 +34,7 @@ const visionHtmlFr = paragraphs([
   'Avec le désir que cela la rende meilleure',
 ]);
 
-const teamMembers: Record<Locale, TeamMemberContent[]> = {
+const teamMembers: Record<BlogLocale, TeamMemberContent[]> = {
   en: [
     {
       name: 'Florian Noirbent',
@@ -116,13 +119,12 @@ const teamMembers: Record<Locale, TeamMemberContent[]> = {
   ],
 };
 
-const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
+const staticPages: Record<BlogLocale, Record<StaticPageKey, StaticPageContent>> = {
   en: {
     team: {
       kind: 'team',
       locale: 'en',
       path: '/team',
-      alternatePath: '/fr/team',
       title: 'Team',
       description: 'Meet the humans and AI behind Life Story AI.',
       seoTitle: 'Team | Life Story AI',
@@ -136,7 +138,6 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       kind: 'rich',
       locale: 'en',
       path: '/vision',
-      alternatePath: '/fr/vision',
       title: 'Vision',
       description: 'Our vision for preserving stories across generations.',
       seoTitle: 'Vision | Life Story AI',
@@ -148,7 +149,6 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       kind: 'rich',
       locale: 'en',
       path: '/terms-of-service',
-      alternatePath: '/fr/terms-of-service',
       title: 'Terms of Service',
       description: 'Terms governing the use of Life Story AI services.',
       seoTitle: 'Terms of Service | Life Story AI',
@@ -189,7 +189,6 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       kind: 'rich',
       locale: 'en',
       path: '/privacy-policy',
-      alternatePath: '/fr/privacy-policy',
       title: 'Privacy Policy',
       description: 'Privacy practices for Life Story AI.',
       seoTitle: 'Privacy Policy | Life Story AI',
@@ -280,7 +279,6 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       kind: 'rich',
       locale: 'en',
       path: '/mentions-legales',
-      alternatePath: '/fr/mentions-legales',
       title: 'Legal Notice',
       description: 'Publisher and hosting information for Life Story AI.',
       seoTitle: 'Legal Notice | Life Story AI',
@@ -314,7 +312,6 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       kind: 'team',
       locale: 'fr',
       path: '/fr/team',
-      alternatePath: '/team',
       title: 'L’équipe',
       description: 'Rencontrez les humains et l’IA derrière Life Story AI.',
       seoTitle: 'L’équipe | Life Story AI',
@@ -328,7 +325,6 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       kind: 'rich',
       locale: 'fr',
       path: '/fr/vision',
-      alternatePath: '/vision',
       title: 'Notre vision',
       description: 'Notre vision pour préserver les histoires entre les générations.',
       seoTitle: 'Notre vision | Life Story AI',
@@ -340,7 +336,6 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       kind: 'rich',
       locale: 'fr',
       path: '/fr/terms-of-service',
-      alternatePath: '/terms-of-service',
       title: 'Conditions d’utilisation',
       description: 'Conditions qui encadrent l’utilisation des services Life Story AI.',
       seoTitle: 'Conditions d’utilisation | Life Story AI',
@@ -381,7 +376,6 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       kind: 'rich',
       locale: 'fr',
       path: '/fr/privacy-policy',
-      alternatePath: '/privacy-policy',
       title: 'Politique de confidentialité',
       description: 'Pratiques de confidentialité de Life Story AI.',
       seoTitle: 'Politique de confidentialité | Life Story AI',
@@ -503,10 +497,36 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
   },
 };
 
-export function getStaticPageContent(locale: Locale, page: string): StaticPageContent {
-  if (!staticPageKeys.includes(page as StaticPageKey)) {
-    throw new Error(`Static page content is not configured for "${page}".`);
+/** The pages of a language written in pages.<locale>.ts. The French legal notice has no translation. */
+function translatedStaticPages(locale: TranslatedLocale): Partial<Record<StaticPageKey, StaticPageContent>> {
+  const pages = translatedPages[locale];
+  const base = (page: StaticPageKey) => ({ locale, path: `/${locale}/${page}` });
+  const { members, ...team } = pages.team;
+  const { subtitle, html, ...vision } = pages.vision;
+  const { html: termsHtml, ...terms } = pages.terms;
+  const { html: privacyHtml, ...privacy } = pages.privacy;
+  const texts = [members.florian, members.chaib, members.lisa, members.noemie];
+
+  return {
+    team: {
+      ...team,
+      ...base('team'),
+      kind: 'team',
+      members: teamMembers.en.map((member, index) => ({ ...member, ...texts[index] })),
+      sections: [{ title: vision.title, subtitle, html }],
+    },
+    vision: { ...vision, ...base('vision'), kind: 'rich', sections: [{ html }] },
+    'terms-of-service': { ...terms, ...base('terms-of-service'), kind: 'rich', sections: [{ html: termsHtml }] },
+    'privacy-policy': { ...privacy, ...base('privacy-policy'), kind: 'rich', sections: [{ html: privacyHtml }] },
+  };
+}
+
+export function getStaticPageContent(locale: Locale, page: StaticPageKey): StaticPageContent {
+  const pages = locale === 'en' || locale === 'fr' ? staticPages[locale] : translatedStaticPages(locale);
+  const content = pages[page];
+  if (!content) {
+    throw new Error(`Static page content is not configured for "${page}" in ${locale}.`);
   }
 
-  return staticPages[locale][page as StaticPageKey];
+  return { ...content, languagePaths: page === 'mentions-legales' ? undefined : pathsInEveryLanguage(`/${page}`) };
 }

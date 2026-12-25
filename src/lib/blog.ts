@@ -1,16 +1,16 @@
 import { getImage } from 'astro:assets';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { imageManifest } from '../content/images';
-import type { Locale } from '../content/types';
+import type { BlogLocale } from '../content/types';
 import { absoluteSiteUrl } from './i18n';
 
 export type BlogPostEntry = CollectionEntry<'blog'>;
 
-export function getBlogIndexPath(locale: Locale) {
+export function getBlogIndexPath(locale: BlogLocale) {
   return locale === 'fr' ? '/fr/blog' : '/blog';
 }
 
-export function getBlogPostPath(locale: Locale, slug: string) {
+export function getBlogPostPath(locale: BlogLocale, slug: string) {
   return `${getBlogIndexPath(locale)}/${slug}`;
 }
 
@@ -18,7 +18,7 @@ export function sortBlogPosts(posts: BlogPostEntry[]) {
   return [...posts].sort((left, right) => right.data.publishDate.getTime() - left.data.publishDate.getTime());
 }
 
-export async function getBlogPostsByLocale(locale: Locale) {
+export async function getBlogPostsByLocale(locale: BlogLocale) {
   const posts = await getCollection('blog', ({ data }) => !data.draft && data.locale === locale);
   return sortBlogPosts(posts);
 }
@@ -31,7 +31,7 @@ export function findTranslatedBlogPost(post: BlogPostEntry, posts: BlogPostEntry
   );
 }
 
-export function formatBlogDate(locale: Locale, publishDate: Date) {
+export function formatBlogDate(locale: BlogLocale, publishDate: Date) {
   const formatted = new Intl.DateTimeFormat(locale === 'fr' ? 'fr-FR' : 'en-US', {
     year: 'numeric',
     month: 'long',
@@ -77,7 +77,7 @@ export function getRelatedBlogPosts(post: BlogPostEntry, posts: BlogPostEntry[],
 }
 
 /** Routes of the article pages of one language, with the props of BlogPostPage. */
-export async function getBlogPostStaticPaths(locale: Locale) {
+export async function getBlogPostStaticPaths(locale: BlogLocale) {
   const allPosts = await getCollection('blog', ({ data }) => !data.draft);
 
   return allPosts

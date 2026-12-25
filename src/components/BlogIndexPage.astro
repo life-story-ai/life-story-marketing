@@ -5,32 +5,26 @@ import Footer from './Footer.astro';
 import Header from './Header.astro';
 import { getBlogUiContent } from '../content/blog.ui';
 import { getLandingPageContent } from '../content/site';
-import type { Locale } from '../content/types';
-import { alternateLocale, localePath, withSitePath } from '../lib/i18n';
+import type { BlogLocale } from '../content/types';
+import { hreflangLinks, localePath, withSitePath } from '../lib/i18n';
 import { getBlogIndexPath, getBlogPostsByLocale } from '../lib/blog';
 
 interface Props {
-  locale: Locale;
+  locale: BlogLocale;
 }
 
 const { locale } = Astro.props;
 const landingContent = getLandingPageContent(locale);
 const posts = await getBlogPostsByLocale(locale);
 const ui = getBlogUiContent(locale);
-const alternatePath = getBlogIndexPath(alternateLocale(locale));
+const languagePaths = { en: getBlogIndexPath('en'), fr: getBlogIndexPath('fr') };
 const nav = {
   ...landingContent.nav,
-  alternateLanguage: {
-    ...landingContent.nav.alternateLanguage,
-    href: alternatePath,
-  },
+  languagePaths,
 };
 const footer = {
   ...landingContent.footer,
-  alternateLanguage: {
-    ...landingContent.footer.alternateLanguage,
-    href: alternatePath,
-  },
+  languagePaths,
 };
 const homeHref = withSitePath(localePath(locale));
 ---
@@ -40,11 +34,7 @@ const homeHref = withSitePath(localePath(locale));
   title={ui.indexTitle}
   description={ui.indexDescription}
   canonicalPath={getBlogIndexPath(locale)}
-  alternateLinks={[
-    { hreflang: 'en', href: getBlogIndexPath('en') },
-    { hreflang: 'fr', href: getBlogIndexPath('fr') },
-    { hreflang: 'x-default', href: getBlogIndexPath('en') },
-  ]}
+  alternateLinks={hreflangLinks(languagePaths)}
   ogType="website"
 >
   <Header content={nav} locale={locale} homeHref={homeHref} anchorHrefPrefix={homeHref} />

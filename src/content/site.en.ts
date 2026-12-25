@@ -24,8 +24,6 @@ export const enContent: LandingPageContent = {
     ],
     authCtas: [{ label: 'Sign in', href: 'https://app.life-story.ai/sign_in' }],
     buyCta: { label: `Start my book – ${authorPrice}`, href: startHref, primary: true },
-    currentLanguage: 'EN',
-    alternateLanguage: { label: 'Français', href: '/fr' },
   },
   hero: {
     titleHtml: "Write a life story with an AI biographer, <span class='highlight'>and hold it as a printed book</span>",
@@ -477,8 +475,6 @@ export const enContent: LandingPageContent = {
   footer: {
     lines: ['© 2026 Life Story AI', '', 'florian.noirbent@gmail.com', 'Made in France'],
     socialLinks: [...footerSocials],
-    currentLanguage: 'English',
-    alternateLanguage: { label: 'Français', href: '/fr' },
     legalLinks: [
       {
         links: [

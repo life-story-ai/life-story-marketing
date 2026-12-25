@@ -1,7 +1,7 @@
 <h1 align="center">Life Story AI Marketing</h1>
 
 <div align="center">
-  Marketing landing page for <strong>Life Story AI</strong>, built with Astro and localized in English and French.
+  Marketing landing page for <strong>Life Story AI</strong>, built with Astro in English, French, Spanish, German, Italian, Portuguese and Simplified Chinese.
 </div>
 
 <div align="center">
@@ -28,7 +28,7 @@ The codebase keeps the page structure reusable while storing most marketing copy
 
 ## What Is In Here
 
-- English and French routes with Astro i18n routing
+- Seven languages with Astro i18n routing (the blog: English and French)
 - Reusable landing-page sections for hero, testimonials, pricing, FAQ, and galleries
 - Typed content model for localized marketing copy
 - Static build output served by GitHub Pages
@@ -73,12 +73,18 @@ Most day-to-day edits happen in the localized content files:
 
 - `src/content/site.en.ts` for English copy
 - `src/content/site.fr.ts` for French copy
+- `src/content/site.<locale>.ts`, `landing-variants.<locale>.ts` and `pages.<locale>.ts` for the home page, the landing pages and the other pages in Spanish (`es`), German (`de`), Italian (`it`), Portuguese as in Brazil (`pt`) and Chinese (`zh`)
 - `src/content/types.ts` for the shared content schema
 
 The routes are intentionally thin:
 
 - `src/pages/index.astro` renders the English page
 - `src/pages/fr/index.astro` renders the French page
+- `src/pages/[locale]/` renders every page of the other languages
+
+A changed text must be changed in every language. A new page gets its translations in `pages.<locale>.ts` and its path in `languagePaths`, which feeds the language menus and the `hreflang` links.
+
+To add a language: its code in `Locale` (`src/content/types.ts`), its line in `src/lib/languages.ts`, its three content files, its lines in `product-facts.ts` and `landing-paths.ts`; the type check (`npx tsc --noEmit -p .`) names the other places. The name of the plans and the currency are those of the app (`docs/languages.md` in the app's repository).
 
 Shared page assembly lives in `src/components/LandingPage.astro`, and SEO, analytics, fonts, and global scripts are handled in `src/layouts/BaseLayout.astro`.
 
@@ -89,10 +95,10 @@ Shared page assembly lives in `src/components/LandingPage.astro`, and SEO, analy
 |-- src/
 |   |-- assets/landing/      # landing visuals, covers, screenshots, video
 |   |-- components/          # reusable section components
-|   |-- content/             # typed EN/FR marketing content
+|   |-- content/             # typed marketing content, one file per language
 |   |-- layouts/             # page shell, meta tags, analytics
 |   |-- lib/                 # locale helpers
-|   |-- pages/               # / and /fr routes
+|   |-- pages/               # /, /fr and /[locale] routes
 |   `-- styles/              # site styles
 |-- public/                  # public static assets
 `-- .github/workflows/       # build and publish to GitHub Pages
@@ -103,7 +109,7 @@ Shared page assembly lives in `src/components/LandingPage.astro`, and SEO, analy
 - `astro.config.mjs` is configured for `https://life-story.ai`
 - Output mode is `static`
 - Default locale is English at `/`
-- French lives at `/fr`
+- French lives at `/fr`, the other languages at `/es`, `/de`, `/it`, `/pt` and `/zh`
 - Pushing to `master` publishes the site at once (`.github/workflows/deploy_pages.yml`)
 - The same workflow rebuilds the site every day, so seasonal campaigns start and end on time
 - `public/CNAME` holds the domain name
