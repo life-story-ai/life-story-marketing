@@ -16,8 +16,8 @@ export const it: TranslatedPages = {
     impact: { label: 'Il nostro impatto', href: '/it/impact' },
     productTruth: {
       customizationDescription: `Dia il tocco finale prima di ricevere un libro stampato fino a ${maxPages} pagine.`,
-      photoTitle: 'Aggiunga foto illimitate',
-      photoDescription: 'Aggiunga tutte le foto che vuole, a colori o in bianco e nero.',
+      photoTitle: 'Metta nelle storie tutte le foto che vuole',
+      photoDescription: 'Le inserisca tra un paragrafo e l’altro, proprio dove servono. Le vecchie foto scure o storte si possono ritoccare nell’app.',
       printedRowLabel: 'Libro stampato',
       printedTooltip: `Fino a ${maxPages} pagine stampate a colori`,
       photoRowLabel: 'Foto',

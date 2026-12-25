@@ -8,8 +8,8 @@ excerpt: "La voix est le moyen le plus simple de recueillir les histoires de fam
 publishDate: 2026-07-06
 updatedDate: 2026-12-01
 author: Life Story AI
-cover: ../../../assets/blog/co-writer-interviewer.png
-coverAlt: Couverture sur l'enregistrement vocal des histoires de famille
+cover: ../../../assets/blog/app-2026/fr-voice.webp
+coverAlt: "Un téléphone écrit une réponse dictée sur l’odeur des dimanches, à côté du livre imprimé"
 cta: gift
 related:
   - turn-voice-recordings-into-a-printed-book
@@ -83,7 +83,7 @@ Mieux encore : faites transcrire les enregistrements pour pouvoir les lire, les 
 Life Story AI réunit les questions, l'enregistrement et l'écriture au même endroit :
 
 - **Lisa, la biographe IA, propose les questions.** Une nouvelle arrive chaque semaine par e-mail, adaptée aux réponses précédentes, et votre proche peut choisir parmi plusieurs questions ou répondre aux vôtres.
-- **Les réponses sont dictées dans l'application et transcrites.** La page d'accueil annonce 7 langues, et l'on peut mélanger les langues dans un même récit, comme nous l'expliquions lors de [la nouvelle reconnaissance vocale](/blog/product-news-july-2025).
+- **Les réponses sont dictées dans l'application et transcrites.** La dictée écoute la langue du livre, [à choisir parmi plus de 100 langues et variantes](/blog/life-story-in-seven-languages).
 - **Vous pouvez être l'intervieweur.** Asseyez-vous à côté de lui et utilisez l'application à sa place, ou invitez les petits-enfants comme [intervieweurs](/blog/co-writer-interviewer) pour qu'ils envoient leurs propres questions.
 - **Les réponses orales deviennent des chapitres lisibles.** Lisa peut mettre la transcription en forme tout en gardant le ton de votre proche, et tout reste modifiable.
 - **Le résultat est un livre imprimé** de 250 pages couleur maximum, avec des photos en illimité.

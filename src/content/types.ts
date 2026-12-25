@@ -1,5 +1,6 @@
 export type Locale = 'en' | 'fr' | 'es' | 'de' | 'it' | 'pt' | 'zh';
-export type BlogLocale = 'en' | 'fr';
+/** The languages whose texts are in the shared content files; the others have files of their own. */
+export type SourceLocale = 'en' | 'fr';
 /** Where a page exists: its path in each language that has it. */
 export type LocalePaths = Partial<Record<Locale, string>>;
 export type LandingVariantKey = 'gift' | 'autobiography' | 'motherBiography' | 'grandmotherBiography' | 'childhoodBook';
@@ -19,24 +20,22 @@ export type ImageKey =
   | 'roleCoauthor'
   | 'roleInterviewer'
   | 'roleSubscriber'
-  | 'lisaBrowser'
-  | 'lisaBrowserEn'
   | 'bookLifeStory'
   | 'bookFamilyHistory'
   | 'bookBirthBook'
   | 'bookFreeNarrative'
   | 'bookTravelBook'
   | 'bookGiftCard'
-  | 'weeklyQuestion'
-  | 'weeklyQuestionEn'
-  | 'rewriteExample'
-  | 'bookCoverEditor'
   | 'stripePayment'
   | 'exampleGift'
   | 'exampleAutobiography'
-  | 'exampleFamilyStory';
+  | 'exampleFamilyStory'
+  | AppScreenKey;
 
-export type VideoKey = 'voiceDemo';
+/** Pictures of the app, one per language: src/assets/landing/app/<screen>-<locale>.webp */
+export type AppScreenKey = `${'lisa' | 'weeklyQuestion' | 'rewrite' | 'cover'}-${Locale}`;
+
+export type VideoKey = `voiceDemo-${Locale}`;
 
 export type PublicImageKey = 'trustpilotStars';
 

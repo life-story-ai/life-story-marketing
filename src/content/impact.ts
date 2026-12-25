@@ -1,8 +1,8 @@
-import type { BlogLocale, ImpactPageContent, Locale } from './types';
+import type { SourceLocale, ImpactPageContent, Locale } from './types';
 import { pathsInEveryLanguage } from '../lib/i18n';
 import { translatedPages } from './translated-pages';
 
-const impactContent: Record<BlogLocale, ImpactPageContent> = {
+const impactContent: Record<SourceLocale, ImpactPageContent> = {
   en: {
     locale: 'en',
     path: '/impact',

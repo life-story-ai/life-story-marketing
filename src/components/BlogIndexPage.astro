@@ -5,19 +5,19 @@ import Footer from './Footer.astro';
 import Header from './Header.astro';
 import { getBlogUiContent } from '../content/blog.ui';
 import { getLandingPageContent } from '../content/site';
-import type { BlogLocale } from '../content/types';
+import type { Locale } from '../content/types';
 import { hreflangLinks, localePath, withSitePath } from '../lib/i18n';
-import { getBlogIndexPath, getBlogPostsByLocale } from '../lib/blog';
+import { blogIndexPaths, getBlogIndexPath, getBlogPostsByLocale } from '../lib/blog';
 
 interface Props {
-  locale: BlogLocale;
+  locale: Locale;
 }
 
 const { locale } = Astro.props;
 const landingContent = getLandingPageContent(locale);
 const posts = await getBlogPostsByLocale(locale);
 const ui = getBlogUiContent(locale);
-const languagePaths = { en: getBlogIndexPath('en'), fr: getBlogIndexPath('fr') };
+const languagePaths = blogIndexPaths;
 const nav = {
   ...landingContent.nav,
   languagePaths,

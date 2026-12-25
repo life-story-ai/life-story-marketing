@@ -3,7 +3,7 @@
  * prices in the markup always match the prices on the page. No rating is
  * marked up: the Trustpilot score comes from another site.
  */
-import type { BlogLocale, Locale } from '../content/types';
+import type { SourceLocale, Locale } from '../content/types';
 import { imageManifest } from '../content/images';
 import { planAmount, productFacts, type PlanKey } from '../content/product-facts';
 import { footerSocials } from '../content/site.shared';
@@ -11,7 +11,7 @@ import { translatedPages } from '../content/translated-pages';
 import { absoluteSiteUrl, localePath } from './i18n';
 import { languages } from './languages';
 
-const planCopy: Record<BlogLocale, Record<PlanKey, { name: string; description: string }>> = {
+const planCopy: Record<SourceLocale, Record<PlanKey, { name: string; description: string }>> = {
   en: {
     starter: { name: 'Life Story AI – Starter', description: `Digital book, ${productFacts.plans.starter.access.en} of access, no printed book.` },
     author: { name: 'Life Story AI – Author', description: `One printed color book, ${productFacts.plans.author.access.en} of access, free worldwide shipping.` },
@@ -24,7 +24,7 @@ const planCopy: Record<BlogLocale, Record<PlanKey, { name: string; description: 
   },
 };
 
-const productDescription: Record<BlogLocale, string> = {
+const productDescription: Record<SourceLocale, string> = {
   en: 'Guided biography: answer one question a week by voice or text, an AI biographer turns the answers into chapters, and you receive a printed book.',
   fr: 'Biographie guidée : répondez à une question par semaine à l’oral ou par écrit, une biographe IA en fait des chapitres, et vous recevez un livre imprimé.',
 };

@@ -76,7 +76,7 @@ export const deContent: LandingPageContent = {
       {
         title: 'Eine Frage pro Woche',
         description:
-          'Mündlich oder schriftlich, in 7 Sprachen. Lisa fragt nach und macht aus den Antworten Kapitel, die Sie bearbeiten können.',
+          'Mündlich oder schriftlich, in mehr als 100 Sprachen und Varianten. Lisa fragt nach und macht aus den Antworten Kapitel, die Sie bearbeiten können.',
       },
       {
         title: 'Das gedruckte Buch',
@@ -111,11 +111,18 @@ export const deContent: LandingPageContent = {
         image: 'roleInterviewer',
         alt: 'Illustration zur Rolle Fragen stellen',
       },
+      {
+        title: 'Mitlesen',
+        description:
+          'Diese Personen lesen die Geschichten beim Entstehen und können Fragen vorschlagen, aber nichts ändern. Wenn Sie Life Story verschenken, können Sie mitlesen, sobald das Geschenk eingelöst ist.',
+        image: 'roleSubscriber',
+        alt: 'Illustration einer Familie, die mitliest',
+      },
     ],
   },
   assistantFeatures: {
     titleHtml: "Lassen Sie sich von Lisa begleiten, Ihrer <span class='highlight'>persönlichen Biografin</span>",
-    description: 'Ihre Mutter oder Ihr Vater braucht nur die Fragen unserer künstlichen Intelligenz zu beantworten.',
+    description: 'Lisa ist unsere künstliche Intelligenz. Sie stellt die Fragen, hört sich die Antworten an und hilft beim Buch, mündlich oder schriftlich.',
     items: [
       {
         icon: 'clipboard',
@@ -137,9 +144,9 @@ export const deContent: LandingPageContent = {
       },
       {
         icon: 'spark',
-        title: 'Lisa hört zu und bringt Ihre Geschichte voran',
+        title: 'Sprechen Sie mit ihr wie mit einem Menschen',
         description:
-          'Wenn Sie nicht weiterkommen oder nicht wissen, was Sie schreiben sollen, hört Lisa aufmerksam zu und fragt einfühlsam nach. So kommen Sie Ihren Erinnerungen Stück für Stück näher.',
+          'Lisa kennt Ihr Buch. Fragen Sie sie, was Sie als Nächstes erzählen könnten, oder bitten Sie sie, eine Geschichte noch einmal zu lesen oder ein Kapitel zu verschieben. Sie zeigt Ihnen, was sie ändern würde, und Sie entscheiden.',
       },
       {
         icon: 'collaboration',
@@ -149,8 +156,8 @@ export const deContent: LandingPageContent = {
       },
     ],
     checks: ['Persönliche Fragen', 'Schnell und einfach antworten', 'Kein Schreibtalent nötig'],
-    image: 'lisaBrowserEn',
-    alt: 'Vorschau der App Life Story AI',
+    image: 'lisa-de',
+    alt: 'Ein Gespräch mit Lisa: Auf die Frage, was als Nächstes erzählt werden kann, schlägt sie eine Geschichte vor',
   },
   bookTypes: {
     title: 'Ein Buch, so einzigartig wie Ihre Geschichte',
@@ -208,23 +215,23 @@ export const deContent: LandingPageContent = {
         title: 'Jede Woche eine Frage von Lisa per E-Mail',
         description:
           'Lisa schickt jede Woche eine neue Frage per E-Mail. Sie brauchen nur zu antworten. Wenn Sie möchten, können Sie auch mehr Fragen beantworten.',
-        image: 'weeklyQuestionEn',
+        image: 'weeklyQuestion-de',
         alt: 'Beispiel für eine Frage der Woche',
       },
       {
         titleHtml: "Nichts tippen, <span class='highlight'>einfach sprechen</span>",
         title: 'Nichts tippen, einfach sprechen',
         description:
-          'Sie müssen nichts tippen. Lisa nimmt alles auf, was gesagt wird, und schreibt es mit, in 7 Sprachen: Französisch, Englisch, Spanisch, Deutsch, Portugiesisch, Italienisch und Niederländisch.',
-        video: 'voiceDemo',
+          'Sie müssen nichts tippen. Sie sprechen, und Ihre Worte erscheinen auf der Seite. Das Diktieren richtet sich nach der Sprache Ihres Buches: Mehr als 100 Sprachen und Varianten stehen zur Auswahl.',
+        video: 'voiceDemo-de',
         alt: 'Vorführung einer gesprochenen Antwort',
       },
       {
-        title: 'Ein Text, der sich schön liest',
+        title: 'Ein Text, der sich gut liest und nach Ihnen klingt',
         description:
-          'Lisa kann alles, was sie festgehalten hat, in einen angenehmen literarischen Stil bringen, der Freude beim Lesen macht. Schreiben muss dafür nicht Ihr Beruf sein.',
-        image: 'rewriteExample',
-        alt: 'Beispiel für einen überarbeiteten Text',
+          'Lisa kann einen Absatz verbessern oder neu schreiben, in dem Stil, den Sie wählen. Lisas Fassung erscheint unter Ihrem Text. Ersetzt wird Ihr Text nur, wenn Sie es möchten.',
+        image: 'rewrite-de',
+        alt: 'Ein Absatz, wie er diktiert wurde, und darunter die Fassung, die Lisa vorschlägt',
       },
     ],
   },
@@ -235,12 +242,12 @@ export const deContent: LandingPageContent = {
       {
         icon: 'cover',
         title: 'Umschlag gestalten',
-        description: 'Wählen Sie den Titel. Laden Sie ein Foto oder Bild für den Umschlag hoch.',
+        description: 'Wählen Sie einen von acht Umschlägen, fügen Sie Ihr Foto und Ihren Titel hinzu, und drehen Sie das Buch auf dem Bildschirm.',
       },
       {
         icon: 'photo',
-        title: 'Fotos in die Kapitel einfügen',
-        description: 'Fügen Sie unbegrenzt viele Fotos hinzu, in Farbe oder Schwarz-Weiß.',
+        title: 'Fotos mitten in den Geschichten',
+        description: 'Fügen Sie so viele Fotos hinzu, wie Sie möchten, zwischen den Absätzen, zu denen sie gehören. Alte, dunkle oder schiefe Fotos können Sie in der App ausbessern.',
       },
       {
         icon: 'edit',
@@ -255,8 +262,8 @@ export const deContent: LandingPageContent = {
           'Erstellen Sie eigene Links, über die Ihre Angehörigen ihre Exemplare direkt bestellen. Die Bücher kommen zu ihnen nach Hause, und Sie verfolgen die Bestellungen in Ihrer Übersicht.',
       },
     ],
-    image: 'bookCoverEditor',
-    alt: 'Vorschau beim Gestalten des Umschlags',
+    image: 'cover-de',
+    alt: 'Drei gedruckte Bücher mit verschiedenen Umschlägen',
   },
   pricing: {
     title: 'Das Schönste, was Sie Ihrer Familie hinterlassen können',
@@ -316,7 +323,7 @@ export const deContent: LandingPageContent = {
       },
       {
         label: 'KI-Biografin',
-        tooltip: 'Mitschrift Ihrer gesprochenen Antworten, persönliche Fragen, Hilfe beim Schreiben und Gestalten und vieles mehr',
+        tooltip: 'Diktieren, persönliche Fragen, Gespräche mit Lisa, Hilfe beim Schreiben und vieles mehr',
         values: ['Inklusive', 'Inklusive', 'Inklusive'],
       },
       {
@@ -354,7 +361,8 @@ export const deContent: LandingPageContent = {
   },
   privacy: {
     title: 'Wir achten Ihre Privatsphäre',
-    description: 'Ihre Daten sind geschützt und werden niemals an andere Personen oder Unternehmen weitergegeben.',
+    description:
+      'Ihre Geschichten gehören Ihnen, und wir verkaufen Ihre persönlichen Daten niemals. Lisa arbeitet mit spezialisierten Diensten für künstliche Intelligenz, die unsere Datenschutzerklärung namentlich nennt.',
   },
   finalCta: {
     title: 'Bewahren Sie jetzt die Geschichten, die zählen',
@@ -382,7 +390,7 @@ export const deContent: LandingPageContent = {
         id: 'lisa',
         question: 'Wer ist Lisa?',
         answer:
-          'Lisa ist die künstliche Intelligenz, die Sie als persönliche Biografin begleitet. Sie schreibt mit, was Sie sagen, bringt Ihre Geschichte in Form und hilft Ihnen mit Fragen weiter, wenn Ihnen gerade nichts einfällt.',
+          'Lisa ist die künstliche Intelligenz, die Sie als persönliche Biografin begleitet. Sie können mit ihr sprechen oder ihr schreiben. Sie stellt Fragen, schlägt vor, was Sie als Nächstes erzählen könnten, hilft beim Text und ordnet die Kapitel. Das letzte Wort haben immer Sie.',
       },
       {
         id: 'for-someone-else',
@@ -393,6 +401,18 @@ export const deContent: LandingPageContent = {
         id: 'participants',
         question: 'Wie viele Personen können an einem Buch mitschreiben?',
         answer: 'Das hängt von Ihrem Paket ab: allein mit Starter, zu zweit mit Autor und bis zu 10 Beteiligte mit Familie.',
+      },
+      {
+        id: 'languages',
+        question: 'Welche Sprachen kann ich verwenden?',
+        answer:
+          'Die App gibt es auf Deutsch, Englisch, Französisch, Spanisch, Italienisch, Portugiesisch und in vereinfachtem Chinesisch. Das Buch selbst können Sie in mehr als 100 Sprachen und Varianten schreiben und diktieren.',
+      },
+      {
+        id: 'several-books',
+        question: 'Kann ich mehrere Bücher haben?',
+        answer:
+          'Ja. Alle Ihre Bücher und die Bücher, die Ihre Familie mit Ihnen teilt, finden Sie in einem einzigen Konto. Jedes Buch hat sein eigenes Paket, und wer an einem bezahlten Buch beteiligt ist, bekommt 30 % Rabatt auf das nächste.',
       },
       {
         id: 'time-to-write',
@@ -453,7 +473,7 @@ export const deContent: LandingPageContent = {
         answer: `Ja. Das gedruckte Buch hat höchstens ${productFacts.printedBookMaxColorPages} Seiten.`,
       },
       { id: 'questions-per-week', question: 'Kann ich mehr als eine Frage pro Woche beantworten?', answer: 'Ja. Sie können pro Woche so viele Fragen beantworten, wie Sie möchten.' },
-      { id: 'photo-limit', question: 'Ist die Zahl der Fotos begrenzt?', answer: 'Nein.' },
+      { id: 'photo-limit', question: 'Ist die Zahl der Fotos begrenzt?', answer: `Nein. Eine Geschichte kann so viele Fotos enthalten, wie Sie möchten, solange das Buch nicht mehr als ${productFacts.printedBookMaxColorPages} Seiten hat.` },
       { id: 'photo-color', question: 'Werden die Fotos in Farbe gedruckt?', answer: 'Ja.' },
       { id: 'support', question: 'Gibt es einen Kundenservice?', answer: 'Ja. Wenn es ein Problem gibt, erreichen Sie uns per E-Mail oder im Chat.' },
       {
@@ -493,7 +513,7 @@ export const deContent: LandingPageContent = {
           { label: 'Häufige Fragen', href: '#faq' },
           { label: 'Über uns', href: '/de/team' },
           { label: 'Vision', href: '/de/vision' },
-          { label: 'Blog (auf Englisch)', href: '/blog' },
+          { label: 'Blog', href: '/blog' },
         ],
       },
       {

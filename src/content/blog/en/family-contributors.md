@@ -21,17 +21,17 @@ Suppose you’re making a book about Sundays at Grandma’s. You ask your cousin
 
 ## How to send the whole list at once
 
-Write your questions before you invite anyone. In **Settings**, find your book and click **Interview questions** next to **Invite your friends and family to participate**. Enter each question and click **Ask**. You can write the whole list yourself. Lisa’s suggestions are optional.
+Write your questions before you invite anyone. Open **People** in the menu of your book and click **Interview questions**. Enter each question and click **Ask**. You can write the whole list yourself. Lisa’s suggestions are optional.
 
-![Clara’s interview page with three Sunday lunch questions, an Archive link beside each and a field for another question](../../../assets/blog/contributors/en-questions.png)
+![Clara’s interview page with three Sunday lunch questions, an Archive link beside each and a field for another question](../../../assets/blog/contributors/en-questions.webp)
 
 Check the older questions, too. Everyone you invite will see every open interview question, including any you add later. Click **Archive** to remove a question from the list. Any stories people have already written will stay in the book.
 
-Back in **Settings**, enter your relative’s name and email address. Select **Contributor** and click **Add**. Life Story AI emails them their personal link.
+Back on the **People** page, enter your relative’s name and email address. Select **Contributor** and click **Add**. Life Story AI emails them their personal link.
 
-![Alice, Paul and Rose listed as contributors, with Contributor selected in the form for adding another relative](../../../assets/blog/contributors/en-invite.png)
+![Alice, Paul and Rose listed as contributors, above the form for inviting another relative](../../../assets/blog/contributors/en-invite.webp)
 
-Use **Contributor** when you want a separate answer from each person. A **Co-author** shares your answer to each question and can edit the whole book.
+Use **Contributor** when you want a separate answer from each person. A **Co-writer** shares your answer to each question and can edit the whole book.
 
 To resend a link, open **Interview questions** from the book page and tick the person’s name. The checkboxes control who gets a new email. Everyone has the same list.
 
@@ -39,9 +39,9 @@ To resend a link, open **Interview questions** from the book page and tick the p
 
 When Alice opens her link, she can start with whichever question she likes. She can finish the whole interview in one sitting or come back later to add a photo or change an answer.
 
-![Alice’s questionnaire with two of three questions answered, her own memories and a link to answer the last question](../../../assets/blog/contributors/en-list.png)
+![Alice’s questionnaire with two of three questions answered, her own memories and a link to answer the last question](../../../assets/blog/contributors/en-list.webp)
 
-Alice sees only her own answers on this page. **You and your co-authors can read and edit her stories as she writes**, because they save directly to the book. Lisa draws on the whole book when suggesting follow-up questions.
+Alice sees only her own answers on this page. **You and your co-writers can read and edit her stories as she writes**, because they save directly to the book. Lisa draws on the whole book when suggesting follow-up questions.
 
 ## How the answers look in your book
 
@@ -49,6 +49,6 @@ Alice knew lunch was ready when Grandma tapped the banister twice with her woode
 
 Here’s how those memories appear alongside Paul’s story in the chapter titled *How did Sunday lunch at Grandma’s begin?*
 
-![One Sunday lunch chapter with The wooden spoon by Alice, The chair by the window by Paul and The first slice of bread by Rose](../../../assets/blog/contributors/en-chapter.png)
+![One Sunday lunch chapter with The wooden spoon by Alice, The chair by the window by Paul and The first slice of bread by Rose](../../../assets/blog/contributors/en-chapter.webp)
 
 The book page shows who wrote each story. If you’d like readers to see those names in print, turn on **Show story authors in the finished book** in your book settings.

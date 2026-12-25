@@ -36,7 +36,7 @@ Informations Meminto au 29 août 2026 (page d'accueil archivée ce jour-là), sa
 | --- | --- | --- |
 | Prix | 49 € en numérique (sans livre imprimé), 99 € avec 1 livre couleur, 199 € avec 5 livres couleur | 99 $ Essential (100 pages et 100 photos au plus), 149 $ Complete (jusqu'à 300 pages, photos illimitées), 397 $ Premium (3 livres imprimés et une version numérique). Sur le site allemand, vu le 1er décembre : 99 €, 149 € et 397 € |
 | Paiement | En une fois, sans abonnement | En une fois, sans abonnement |
-| Langue du service | Application en français et en anglais ; voix transcrite en 7 langues | Site en anglais, allemand, portugais et espagnol, sans version française. Dictée annoncée dans toutes les langues ; traduction automatique des questions dans une langue à choisir dans une liste |
+| Langue du service | Application en 7 langues (français, anglais, espagnol, allemand, italien, portugais, chinois) ; dictée dans plus de 100 langues et variantes | Site en anglais, allemand, portugais et espagnol, sans version française. Dictée annoncée dans toutes les langues ; traduction automatique des questions dans une langue à choisir dans une liste |
 | Livre | Broché A5 (14,8 × 21 cm) tout en couleur, 250 pages au plus | Relié à couverture rigide mate, 14,8 × 21 cm, jusqu'à 480 pages ; 0,50 $ la page à partir de la 301e |
 | Livraison | Gratuite dans le monde entier pour les livres inclus dans la formule | En supplément. Centre d'aide archivé le 14 août : 7,99 $ vers l'Allemagne, 8,99 $ vers le Royaume-Uni, 12,99 $ vers les pays non listés, dont la France |
 | Exemplaires supplémentaires | 59 €, 39 € ou 29 € selon la formule | 49 $ (jusqu'à 100 pages), 59 $ (200 pages), 69 $ (300 pages), d'après la page d'accueil archivée le 12 août |

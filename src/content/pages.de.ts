@@ -16,8 +16,8 @@ export const de: TranslatedPages = {
     impact: { label: 'Wirkung', href: '/de/impact' },
     productTruth: {
       customizationDescription: `Geben Sie Ihrem Buch den letzten Schliff, bevor Sie es gedruckt erhalten, mit bis zu ${maxPages} Seiten.`,
-      photoTitle: 'Unbegrenzt viele Fotos hinzufügen',
-      photoDescription: 'Fügen Sie so viele Fotos hinzu, wie Sie möchten, in Farbe oder Schwarz-Weiß.',
+      photoTitle: 'So viele Fotos in den Geschichten, wie Sie möchten',
+      photoDescription: 'Setzen Sie sie zwischen die Absätze, zu denen sie gehören. Alte, dunkle oder schiefe Fotos können Sie in der App ausbessern.',
       printedRowLabel: 'Gedrucktes Buch',
       printedTooltip: `Bis zu ${maxPages} gedruckte Seiten in Farbe`,
       photoRowLabel: 'Fotos',

@@ -24,7 +24,7 @@ function visitNodes(node, visitor) {
 
 function rehypeNormalizeLegacyLinks() {
   return (tree, file) => {
-    const locale = file.data?.astro?.frontmatter?.locale === 'fr' ? 'fr' : 'en';
+    const locale = file.data?.astro?.frontmatter?.locale ?? 'en';
 
     visitNodes(tree, (node) => {
       if (node.type !== 'element' || node.tagName !== 'a') {

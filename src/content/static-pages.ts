@@ -1,4 +1,4 @@
-import type { BlogLocale, Locale, StaticPageContent, TeamMemberContent } from './types';
+import type { SourceLocale, Locale, StaticPageContent, TeamMemberContent } from './types';
 import { pathsInEveryLanguage } from '../lib/i18n';
 import type { TranslatedLocale } from '../lib/languages';
 import { translatedPages } from './translated-pages';
@@ -34,7 +34,7 @@ const visionHtmlFr = paragraphs([
   'Avec le désir que cela la rende meilleure',
 ]);
 
-const teamMembers: Record<BlogLocale, TeamMemberContent[]> = {
+const teamMembers: Record<SourceLocale, TeamMemberContent[]> = {
   en: [
     {
       name: 'Florian Noirbent',
@@ -119,7 +119,7 @@ const teamMembers: Record<BlogLocale, TeamMemberContent[]> = {
   ],
 };
 
-const staticPages: Record<BlogLocale, Record<StaticPageKey, StaticPageContent>> = {
+const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>> = {
   en: {
     team: {
       kind: 'team',

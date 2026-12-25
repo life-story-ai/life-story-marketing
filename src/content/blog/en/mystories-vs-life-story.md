@@ -44,7 +44,7 @@ MyStories facts as of September 26, 2026 (help-center articles and homepage arch
 | Voice in the book | Voice becomes text; the book has no audio | QR codes in the printed book play the recordings (Premium) |
 | Who takes part | 1, 2 or up to 10 participants depending on the plan | One storyteller per membership; the buyer can add, edit and reorder questions |
 | Time to finish | 6 months, 1 year or 2 years depending on the plan | One year of weekly questions; copies can still be ordered after it ends |
-| Languages | App in English and French; voice transcribed in 7 languages | English plus Danish, Dutch, Finnish, French, German, Italian, Norwegian, Portuguese (Brazil), Spanish and Swedish |
+| Languages | App in 7 languages (English, French, Spanish, German, Italian, Portuguese, Chinese); dictation in more than 100 languages and variants | English plus Danish, Dutch, Finnish, French, German, Italian, Norwegian, Portuguese (Brazil), Spanish and Swedish |
 | Gift | Printable gift card by email right after checkout; no email is sent to the recipient | Gift email sent now or on a date you choose; printable gift card with a QR code |
 | When the clock starts | When the recipient activates the code | When the recipient activates the gift |
 | Digital copy | PDF and ePub on every plan | PDF (listed under Premium) |
@@ -61,7 +61,7 @@ MyStories facts as of September 26, 2026 (help-center articles and homepage arch
 
 **Nothing to install, nothing to remember.** A MyStories storyteller can simply reply to the weekly email, and logs in with a one-time link instead of a password. Life Story AI's storyteller answers in the app, on a phone, tablet or computer.
 
-**More languages.** MyStories lists ten languages besides English, including Danish, Finnish, Norwegian and Swedish. Life Story AI's app is in English and French, although it transcribes voice in seven languages.
+**More languages.** MyStories lists ten languages besides English, including Danish, Finnish, Norwegian and Swedish. Life Story AI's app is in seven languages, with dictation in more than 100 languages and variants.
 
 **A cheaper printed option.** The $79 Basic plan includes a hardcover with black-and-white pages. Life Story AI's cheapest plan with a printed book is $99; its $49 plan is digital only.
 

@@ -76,7 +76,7 @@ export const enContent: LandingPageContent = {
       {
         title: 'Answer one question a week',
         description:
-          'By voice or text, in 7 languages. Lisa asks follow-up questions and turns the answers into chapters you can edit.',
+          'By voice or text, in more than 100 languages and variants. Lisa asks follow-up questions and turns the answers into chapters you can edit.',
       },
       {
         title: 'Hold the printed book',
@@ -93,16 +93,16 @@ export const enContent: LandingPageContent = {
       {
         title: 'Main author',
         description:
-          'Tells the story and can invite other people to participate. This can also be the person who gifted the life story experience and adds the gift recipient as a co-author.',
+          'Tells the story and can invite other people to participate. This can also be the person who gifted the life story experience and adds the gift recipient as a co-writer.',
         image: 'roleMainAuthor',
         alt: 'Main author illustration',
       },
       {
-        title: 'Co-author(s)',
+        title: 'Co-writer(s)',
         description:
           'One or more people who help the main author write. They can add or edit stories and have the same access level as the main author.',
         image: 'roleCoauthor',
-        alt: 'Co-author illustration',
+        alt: 'Co-writer illustration',
       },
       {
         title: 'Interviewer(s)',
@@ -111,11 +111,18 @@ export const enContent: LandingPageContent = {
         image: 'roleInterviewer',
         alt: 'Interviewer illustration',
       },
+      {
+        title: 'Reader(s)',
+        description:
+          'They read the stories as they are written and can suggest questions, but cannot change anything. When you give Life Story, you become a reader of the book as soon as the gift is activated.',
+        image: 'roleSubscriber',
+        alt: 'Family of readers illustration',
+      },
     ],
   },
   assistantFeatures: {
     titleHtml: "Let Lisa guide you, your <span class='highlight'>personal biographer</span>",
-    description: 'Your parent only has to answer the questions asked by our artificial intelligence.',
+    description: 'Lisa is our artificial intelligence. She asks the questions, listens to the answers and helps with the book, by voice or in writing.',
     items: [
       {
         icon: 'clipboard',
@@ -137,9 +144,9 @@ export const enContent: LandingPageContent = {
       },
       {
         icon: 'spark',
-        title: 'Active listening that moves your story forward',
+        title: 'Talk with her as you would with a person',
         description:
-          'When you feel blocked or do not know what to write, Lisa listens actively and asks thoughtful follow-up questions to help you dig deeper into your memories.',
+          'Lisa knows your book. Ask her what to tell next, ask her to read a story again or to move a chapter. She shows you what she would change, and you decide.',
       },
       {
         icon: 'collaboration',
@@ -149,8 +156,8 @@ export const enContent: LandingPageContent = {
       },
     ],
     checks: ['Personalized questions', 'Fast and easy answers', 'No writing skills needed'],
-    image: 'lisaBrowserEn',
-    alt: 'Life Story AI app preview',
+    image: 'lisa-en',
+    alt: 'A conversation with Lisa: the author asks what to tell next, and Lisa suggests a story',
   },
   bookTypes: {
     title: 'Create a book as unique as your story',
@@ -208,23 +215,23 @@ export const enContent: LandingPageContent = {
         title: 'One question from Lisa every week by email',
         description:
           'Lisa sends a new question every week by email. All you have to do is answer it. If you want, you can answer more questions.',
-        image: 'weeklyQuestionEn',
+        image: 'weeklyQuestion-en',
         alt: 'Weekly question example',
       },
       {
         titleHtml: "No typing required, <span class='highlight'>just speak</span>",
         title: 'No typing required, just speak',
         description:
-          'No need to type anything. Lisa records and transcribes everything that is said in 7 languages: French, English, Spanish, German, Portuguese, Italian, and Dutch.',
-        video: 'voiceDemo',
+          'No need to type anything. You speak, and your words appear on the page. Dictation listens for the language of your book: there are more than 100 languages and variants to choose from.',
+        video: 'voiceDemo-en',
         alt: 'Voice response demo',
       },
       {
-        title: 'Literary rewriting for a polished style',
+        title: 'A text that reads well, in your own voice',
         description:
-          'Lisa can rewrite everything she captured into a pleasant literary style that is enjoyable to read. No need to be a professional writer.',
-        image: 'rewriteExample',
-        alt: 'Rewrite example',
+          'Lisa can correct or rewrite a paragraph, in the style you choose. Her version appears under yours, and yours is only replaced if you say so.',
+        image: 'rewrite-en',
+        alt: 'A paragraph as it was dictated, and the version Lisa suggests under it',
       },
     ],
   },
@@ -235,12 +242,12 @@ export const enContent: LandingPageContent = {
       {
         icon: 'cover',
         title: 'Customize the cover',
-        description: 'Choose the title. Upload a photo or image for the cover.',
+        description: 'Choose one of eight covers, add your photo and your title, and turn the book around on the screen.',
       },
       {
         icon: 'photo',
-        title: 'Add photos to the chapters',
-        description: 'Add unlimited photos in color or black and white.',
+        title: 'Put photos inside the stories',
+        description: 'Add as many photos as you like, between the paragraphs where they belong. Old, dark or crooked photos can be repaired in the app.',
       },
       {
         icon: 'edit',
@@ -254,8 +261,8 @@ export const enContent: LandingPageContent = {
           'Generate custom links so your family and friends can order their own copies directly. They receive the books at their door while you track orders from your dashboard.',
       },
     ],
-    image: 'bookCoverEditor',
-    alt: 'Book cover customization preview',
+    image: 'cover-en',
+    alt: 'Three printed books with different covers',
   },
   pricing: {
     title: 'The most beautiful legacy you will leave behind',
@@ -315,7 +322,7 @@ export const enContent: LandingPageContent = {
       },
       {
         label: 'AI biographer',
-        tooltip: 'Audio transcription, personalized questions, writing help, layout support, and more',
+        tooltip: 'Dictation, personalized questions, conversation with Lisa, writing help, and more',
         values: ['Included', 'Included', 'Included'],
       },
       {
@@ -353,7 +360,8 @@ export const enContent: LandingPageContent = {
   },
   privacy: {
     title: 'We respect your privacy',
-    description: 'Your data is protected and never transferred to other individuals or companies.',
+    description:
+      'Your stories belong to you, and we never sell your personal information. Lisa works with specialized artificial intelligence services, which our privacy policy lists by name.',
   },
   finalCta: {
     title: 'Preserve the stories that matter now',
@@ -381,7 +389,7 @@ export const enContent: LandingPageContent = {
         id: 'lisa',
         question: 'Who is Lisa?',
         answer:
-          'Lisa is the artificial intelligence that acts as your personal biographer. She transcribes your voice into text, formats your story, and can guide you with questions whenever you need inspiration.',
+          'Lisa is the artificial intelligence that acts as your personal biographer. You can talk with her by voice or in writing. She asks questions, suggests what to tell next, helps with the text and organizes the chapters, and you always have the last word.',
       },
       {
         id: 'for-someone-else',
@@ -392,6 +400,18 @@ export const enContent: LandingPageContent = {
         id: 'participants',
         question: 'How many people can participate in writing a book?',
         answer: 'It depends on your plan: solo on Starter, duo on Author, and up to 10 participants on Family.',
+      },
+      {
+        id: 'languages',
+        question: 'Which languages can I use?',
+        answer:
+          'The app is available in English, French, Spanish, German, Italian, Portuguese and Simplified Chinese. The book itself can be written and dictated in more than 100 languages and variants.',
+      },
+      {
+        id: 'several-books',
+        question: 'Can I have several books?',
+        answer:
+          'Yes. All your books, and the books your family shares with you, are in the same account. Each book has its own plan, and anyone who takes part in a paid book gets 30% off the next one.',
       },
       {
         id: 'time-to-write',
@@ -452,7 +472,7 @@ export const enContent: LandingPageContent = {
         answer: `Yes. The printed book is limited to a maximum of ${productFacts.printedBookMaxColorPages} pages.`,
       },
       { id: 'questions-per-week', question: 'Can I answer more than one question per week?', answer: 'Yes. You can answer as many questions per week as you want.' },
-      { id: 'photo-limit', question: 'Is there a limit to the number of photos?', answer: 'No.' },
+      { id: 'photo-limit', question: 'Is there a limit to the number of photos?', answer: `No. A story can hold as many photos as you like, as long as the book stays within ${productFacts.printedBookMaxColorPages} pages.` },
       { id: 'photo-color', question: 'Will the photos be printed in color?', answer: 'Yes.' },
       { id: 'support', question: 'Do you offer customer support?', answer: 'Yes. If you run into an issue, you can contact us by email or chat.' },
       {
