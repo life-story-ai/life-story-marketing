@@ -38,8 +38,8 @@ At first, Life Story does the same as your phone or your computer. To choose for
 
 ![The same page on a dark screen](../../../assets/blog/christmas-2026/en/book-dark.webp)
 
-## Why green and gold?
+## Why black, white and green?
 
-We wanted the app to feel like the object you are making: a book, with its cover, its paper and a touch of gold.
+We wanted the app to feel like a page of a book: dark ink on white paper. A touch of green shows you what is selected.
 
 This changes the screen only. The pages of your printed book stay as you prepared them.

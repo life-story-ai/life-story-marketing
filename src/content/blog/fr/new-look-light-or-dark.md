@@ -38,8 +38,8 @@ Au départ, Life Story fait comme votre téléphone ou votre ordinateur. Pour ch
 
 ![La même page sur un écran sombre](../../../assets/blog/christmas-2026/fr/book-dark.webp)
 
-## Pourquoi du vert et de l’or ?
+## Pourquoi du noir, du blanc et du vert ?
 
-Nous voulions que l’application rappelle l’objet que vous êtes en train de créer : un livre, avec sa couverture, son papier et une touche d’or.
+Nous voulions que l’application rappelle la page d’un livre : de l’encre foncée sur du papier blanc. Une touche de vert vous montre ce qui est sélectionné.
 
 Seul l’écran change. Les pages de votre livre imprimé restent telles que vous les avez préparées.

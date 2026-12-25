@@ -8,7 +8,7 @@ excerpt: "Lisa 现在可以和您聊天，也能帮您整理书。一个故事�
 publishDate: 2026-12-25T13:00:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/zh/cover-christmas-update-2026.webp
-coverAlt: "手机和电脑上的新版 Life Story，绿色配金色，旁边是四款新封面"
+coverAlt: "四款新封面并排摆放，上方是挂着彩灯的冷杉枝"
 cta: product
 related:
   - talk-with-lisa
@@ -70,7 +70,7 @@ Life Story AI 全体成员祝您圣诞快乐！
 
 ## 看起来更舒服
 
-字更大，对比更清晰，屏幕可以选浅色或深色。应用现在的样子有点像一本精装书：绿色、纸色，再加一点金色。
+字更大，对比更清晰，屏幕可以选浅色或深色。应用现在的样子有点像一页书：深色的墨字，白色的纸，再加一点绿色。
 
 [了解更多：全新外观，浅色或深色](/blog/new-look-light-or-dark)
 

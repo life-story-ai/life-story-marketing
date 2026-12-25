@@ -38,8 +38,8 @@ Zunächst richtet sich Life Story nach Ihrem Telefon oder Computer. Wenn Sie sel
 
 ![Dieselbe Seite auf dunklem Bildschirm](../../../assets/blog/christmas-2026/de/book-dark.webp)
 
-## Warum Grün und Gold?
+## Warum Schwarz, Weiß und Grün?
 
-Die App soll sich anfühlen wie das, was Sie gerade schaffen: ein Buch mit seinem Umschlag, seinem Papier und einem Hauch von Gold.
+Die App soll an eine Buchseite erinnern: dunkle Tinte auf weißem Papier. Ein Hauch von Grün zeigt Ihnen, was ausgewählt ist.
 
 Das ändert nur den Bildschirm. Die Seiten Ihres gedruckten Buches bleiben so, wie Sie sie vorbereitet haben.

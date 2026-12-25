@@ -8,7 +8,7 @@ excerpt: "Ora Lisa sa conversare e la aiuta nel libro. Le storie accolgono più 
 publishDate: 2026-12-25T13:00:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/it/cover-christmas-update-2026.webp
-coverAlt: "Il nuovo Life Story su un telefono e su un computer, in verde e oro, con quattro nuove copertine"
+coverAlt: "Quattro nuove copertine affiancate, sotto un ramo d’abete con le luci"
 cta: product
 related:
   - talk-with-lisa
@@ -70,7 +70,7 @@ Quando regala Life Story, ora può leggere le storie man mano che vengono scritt
 
 ## Più riposante per gli occhi
 
-Lettere più grandi, un contrasto più netto e la scelta tra schermo chiaro e scuro. Ora l’app ricorda un po’ un libro rilegato: verde, carta e oro.
+Lettere più grandi, un contrasto più netto e la scelta tra schermo chiaro e scuro. Ora l’app ricorda un po’ la pagina di un libro: inchiostro scuro, carta bianca e un tocco di verde.
 
 [Per saperne di più: un nuovo aspetto, chiaro o scuro](/blog/new-look-light-or-dark)
 

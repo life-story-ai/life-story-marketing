@@ -8,7 +8,7 @@ excerpt: "Mit Lisa können Sie jetzt richtige Gespräche führen, und sie hilft 
 publishDate: 2026-12-25T13:00:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/de/cover-christmas-update-2026.webp
-coverAlt: "Das neue Life Story auf einem Telefon und einem Computer, in Grün und Gold, mit vier neuen Umschlägen"
+coverAlt: "Vier neue Umschläge nebeneinander, unter einem Tannenzweig mit Lichtern"
 cta: product
 related:
   - talk-with-lisa
@@ -70,7 +70,7 @@ Wenn Sie Life Story verschenken, können Sie jetzt die Geschichten beim Entstehe
 
 ## Angenehmer für die Augen
 
-Größere Schrift, stärkere Kontraste und die Wahl zwischen hellem und dunklem Bildschirm. Die App sieht jetzt ein wenig aus wie ein gebundenes Buch: Grün, Papier und Gold.
+Größere Schrift, stärkere Kontraste und die Wahl zwischen hellem und dunklem Bildschirm. Die App sieht jetzt ein wenig aus wie eine Buchseite: dunkle Tinte, weißes Papier und ein Hauch von Grün.
 
 [Mehr dazu: Neues Aussehen, hell oder dunkel](/blog/new-look-light-or-dark)
 

@@ -38,8 +38,8 @@ Al principio, Life Story sigue el ajuste de su móvil o de su ordenador. Para el
 
 ![La misma página en una pantalla oscura](../../../assets/blog/christmas-2026/es/book-dark.webp)
 
-## ¿Por qué verde y dorado?
+## ¿Por qué negro, blanco y verde?
 
-Queríamos que la aplicación recordara a lo que usted está creando: un libro, con su portada, su papel y un toque dorado.
+Queríamos que la aplicación recordara la página de un libro: tinta oscura sobre papel blanco. Un toque de verde le muestra lo que está seleccionado.
 
 Esto solo cambia la pantalla. Las páginas de su libro impreso siguen tal como usted las preparó.

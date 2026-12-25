@@ -38,8 +38,8 @@ All’inizio Life Story segue il suo telefono o il suo computer. Per scegliere d
 
 ![La stessa pagina su uno schermo scuro](../../../assets/blog/christmas-2026/it/book-dark.webp)
 
-## Perché il verde e l’oro?
+## Perché il nero, il bianco e il verde?
 
-Volevamo che l’app somigliasse all’oggetto che sta creando: un libro, con la sua copertina, la sua carta e un tocco d’oro.
+Volevamo che l’app ricordasse la pagina di un libro: inchiostro scuro su carta bianca. Un tocco di verde le mostra che cosa è selezionato.
 
 Cambia solo lo schermo. Le pagine del libro stampato restano come le ha preparate.

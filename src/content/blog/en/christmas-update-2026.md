@@ -8,7 +8,7 @@ excerpt: "Lisa can now hold a conversation and help you in the book. Your storie
 publishDate: 2026-12-25T13:00:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/en/cover-christmas-update-2026.webp
-coverAlt: "The new Life Story on a phone and a computer, in green and gold, with four new book covers"
+coverAlt: "Four new book covers side by side, under a fir branch with lights"
 cta: product
 related:
   - talk-with-lisa
@@ -70,7 +70,7 @@ When you give Life Story, you can now read the stories as they are written, and 
 
 ## Easier on the eyes
 
-Larger letters, stronger contrast, and a choice between a light and a dark screen. The app now looks a little like a bound book: green, paper and gold.
+Larger letters, stronger contrast, and a choice between a light and a dark screen. The app now looks a little like a page of a book: dark ink, white paper and a touch of green.
 
 [Read more: a new look, light or dark](/blog/new-look-light-or-dark)
 
