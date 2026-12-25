@@ -353,7 +353,7 @@ export const zhContent: LandingPageContent = {
   },
   privacy: {
     title: '我们尊重您的隐私',
-    description: '您的数据受到保护，绝不会转让给其他个人或公司。',
+    descriptionHtml: '您的数据受到保护，绝不会被出售。协助我们提供服务的公司均列于<a href="/zh/privacy-policy/">隐私政策</a>。',
   },
   finalCta: {
     title: '珍贵的故事，现在就留住',

@@ -263,7 +263,7 @@ export interface LandingPageContent {
   };
   privacy: {
     title: string;
-    description: string;
+    descriptionHtml: string;
   };
   finalCta: {
     title: string;

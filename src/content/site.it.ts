@@ -353,7 +353,7 @@ export const itContent: LandingPageContent = {
   },
   privacy: {
     title: 'Rispettiamo la sua privacy',
-    description: 'I suoi dati sono protetti e non vengono mai ceduti ad altre persone o aziende.',
+    descriptionHtml: 'I suoi dati sono protetti e non vengono mai venduti. Le aziende che ci aiutano a fornire il servizio sono elencate nella nostra <a href="/it/privacy-policy/">informativa sulla privacy</a>.',
   },
   finalCta: {
     title: 'Metta al sicuro adesso le storie che contano',

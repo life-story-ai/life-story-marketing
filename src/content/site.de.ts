@@ -354,7 +354,7 @@ export const deContent: LandingPageContent = {
   },
   privacy: {
     title: 'Wir achten Ihre Privatsphäre',
-    description: 'Ihre Daten sind geschützt und werden niemals an andere Personen oder Unternehmen weitergegeben.',
+    descriptionHtml: 'Ihre Daten sind geschützt und werden niemals verkauft. Welche Unternehmen uns beim Betrieb des Dienstes helfen, steht in unserer <a href="/de/privacy-policy/">Datenschutzerklärung</a>.',
   },
   finalCta: {
     title: 'Bewahren Sie jetzt die Geschichten, die zählen',

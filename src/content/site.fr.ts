@@ -495,7 +495,7 @@ export const frContent: LandingPageContent = {
   },
   privacy: {
     title: 'Nous respectons votre vie privée',
-    description: "Vos données sont protégées et ne sont pas transférées à d'autres individus ou entreprises.",
+    descriptionHtml: 'Vos données sont protégées et ne sont jamais vendues. Les entreprises qui nous aident à fournir le service sont indiquées dans notre <a href="/fr/privacy-policy/">politique de confidentialité</a>.',
   },
   finalCta: {
     title: 'Préservez maintenant les histoires qui comptent',

@@ -299,9 +299,9 @@ const staticPages: Record<BlogLocale, Record<StaticPageKey, StaticPageContent>> 
             <h3>Contact</h3>
             <p>Contact person: Florian Noirbent<br>Email address: <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a></p>
             <h3>Hosting</h3>
-            <p>Heroku<br>415 Mission Street<br>Suite 300<br>San Francisco, CA<br>94105</p>
+            <p>Application and its data: OVH SAS (OVHcloud), 2 rue Kellermann, 59100 Roubaix, France<br>Website: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States</p>
             <h3>Other</h3>
-            <p><a href="/terms-of-service">Terms of service</a><br><a href="/privacy-policy">Privacy policy</a></p>
+            <p><a href="/terms-of-service/">Terms of service</a><br><a href="/privacy-policy/">Privacy policy</a></p>
           `,
         },
       ],
@@ -486,9 +486,9 @@ const staticPages: Record<BlogLocale, Record<StaticPageKey, StaticPageContent>> 
             <h3>Contact</h3>
             <p>Personne à contacter : Florian Noirbent<br>Adresse e-mail : <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a></p>
             <h3>Hébergement</h3>
-            <p>Heroku<br>415 Mission Street<br>Suite 300<br>San Francisco, CA<br>94105</p>
+            <p>Application et ses données : OVH SAS (OVHcloud), 2 rue Kellermann, 59100 Roubaix, France<br>Site Web : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis</p>
             <h3>Autres</h3>
-            <p><a href="/fr/terms-of-service">Conditions d’utilisation du site</a><br><a href="/fr/privacy-policy">Politique de confidentialité</a></p>
+            <p><a href="/fr/terms-of-service/">Conditions d’utilisation du site</a><br><a href="/fr/privacy-policy/">Politique de confidentialité</a></p>
           `,
         },
       ],

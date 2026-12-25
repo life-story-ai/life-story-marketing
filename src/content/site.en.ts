@@ -353,7 +353,7 @@ export const enContent: LandingPageContent = {
   },
   privacy: {
     title: 'We respect your privacy',
-    description: 'Your data is protected and never transferred to other individuals or companies.',
+    descriptionHtml: 'Your data is protected and never sold. The companies that help us run the service are listed in our <a href="/privacy-policy/">privacy policy</a>.',
   },
   finalCta: {
     title: 'Preserve the stories that matter now',

@@ -2,11 +2,13 @@
 interface Props {
   id: string;
   title: string;
-  description: string;
+  description?: string;
+  /** Instead of `description`, when it holds a link. */
+  descriptionHtml?: string;
   waveTop?: boolean;
 }
 
-const { id, title, description, waveTop = false } = Astro.props;
+const { id, title, description, descriptionHtml, waveTop = false } = Astro.props;
 ---
 
 <section id={id} class="section section--titles section--center dark" style="background-color:#fafafa;padding-bottom:120px;padding-top:120px;--pdx-min-height:0px;--wr-max:1440px">
@@ -19,6 +21,6 @@ const { id, title, description, waveTop = false } = Astro.props;
   )}
   <div class="wr">
     <h2 class="color-1 weight-title-h font-title section__title center">{title}</h2>
-    <p class="weight-text section__subtitle center" style="margin-bottom:0">{description}</p>
+    <p class="weight-text section__subtitle center" style="margin-bottom:0">{descriptionHtml ? <Fragment set:html={descriptionHtml} /> : description}</p>
   </div>
 </section>

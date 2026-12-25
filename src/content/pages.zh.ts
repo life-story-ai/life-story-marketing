@@ -236,9 +236,9 @@ export const zh: TranslatedPages = {
             <h3>联系方式</h3>
             <p>联系人：Florian Noirbent<br>邮箱：<a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a></p>
             <h3>托管服务商</h3>
-            <p>Heroku<br>415 Mission Street<br>Suite 300<br>San Francisco, CA<br>94105</p>
+            <p>应用及其数据：OVH SAS (OVHcloud), 2 rue Kellermann, 59100 Roubaix, France（法国）<br>网站：GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States（美国）</p>
             <h3>其他</h3>
-            <p><a href="/zh/terms-of-service">服务条款</a><br><a href="/zh/privacy-policy">隐私政策</a></p>
+            <p><a href="/zh/terms-of-service/">服务条款</a><br><a href="/zh/privacy-policy/">隐私政策</a></p>
           `,
   },
   structuredData: {

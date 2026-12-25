@@ -236,9 +236,9 @@ export const es: TranslatedPages = {
             <h3>Contacto</h3>
             <p>Persona de contacto: Florian Noirbent<br>Correo electrónico: <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a></p>
             <h3>Alojamiento</h3>
-            <p>Heroku<br>415 Mission Street<br>Suite 300<br>San Francisco, CA<br>94105</p>
+            <p>Aplicación y sus datos: OVH SAS (OVHcloud), 2 rue Kellermann, 59100 Roubaix, Francia<br>Sitio web: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Estados Unidos</p>
             <h3>Otros</h3>
-            <p><a href="/es/terms-of-service">Condiciones de uso</a><br><a href="/es/privacy-policy">Política de privacidad</a></p>
+            <p><a href="/es/terms-of-service/">Condiciones de uso</a><br><a href="/es/privacy-policy/">Política de privacidad</a></p>
           `,
   },
   structuredData: {
