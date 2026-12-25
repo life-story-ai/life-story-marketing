@@ -483,6 +483,7 @@ export const zhContent: LandingPageContent = {
           { label: '价格', href: '#new-pricing' },
           { label: '隐私政策', href: '/zh/privacy-policy' },
           { label: '服务条款', href: '/zh/terms-of-service' },
+          { label: '法律声明', href: '/zh/mentions-legales' },
         ],
       },
       {

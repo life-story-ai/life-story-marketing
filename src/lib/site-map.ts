@@ -4,8 +4,6 @@ import { landingVariantPaths } from '../content/landing-paths';
 import type { Locale } from '../content/types';
 import { localeRoot, locales, translatedLocales } from './languages';
 
-const rootStaticPageKeys = staticPageKeys.filter((page) => page !== 'mentions-legales');
-
 interface SitePage {
   path: string;
   /** Files whose last commit dates the page content (for <lastmod>). */
@@ -33,10 +31,10 @@ function sitePages(): SitePage[] {
     { path: '/blog', sources: ['src/content/blog/en'] },
     { path: '/fr/blog', sources: ['src/content/blog/fr'] },
     { path: '/press-kit', sources: ['src/pages/press-kit.astro'] },
-    ...rootStaticPageKeys.map((page) => ({ path: `/${page}`, sources: ['src/content/static-pages.ts'] })),
+    ...staticPageKeys.map((page) => ({ path: `/${page}`, sources: ['src/content/static-pages.ts'] })),
     ...staticPageKeys.map((page) => ({ path: `/fr/${page}`, sources: ['src/content/static-pages.ts'] })),
     ...translatedLocales.flatMap((locale) =>
-      ['impact', ...rootStaticPageKeys].map((page) => ({ path: `/${locale}/${page}`, sources: [`src/content/pages.${locale}.ts`] })),
+      ['impact', ...staticPageKeys].map((page) => ({ path: `/${locale}/${page}`, sources: [`src/content/pages.${locale}.ts`] })),
     ),
   ];
 }

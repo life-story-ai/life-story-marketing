@@ -483,6 +483,7 @@ export const ptContent: LandingPageContent = {
           { label: 'Preços', href: '#new-pricing' },
           { label: 'Privacidade', href: '/pt/privacy-policy' },
           { label: 'Termos de uso', href: '/pt/terms-of-service' },
+          { label: 'Aviso legal', href: '/pt/mentions-legales' },
         ],
       },
       {

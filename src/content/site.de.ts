@@ -484,7 +484,7 @@ export const deContent: LandingPageContent = {
           { label: 'Preise', href: '#new-pricing' },
           { label: 'Datenschutz', href: '/de/privacy-policy' },
           { label: 'Nutzungsbedingungen', href: '/de/terms-of-service' },
-          { label: 'Impressum (Französisch)', href: '/fr/mentions-legales' },
+          { label: 'Impressum', href: '/de/mentions-legales' },
         ],
       },
       {

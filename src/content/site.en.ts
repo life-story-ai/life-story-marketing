@@ -483,6 +483,7 @@ export const enContent: LandingPageContent = {
           { label: 'Pricing', href: '#new-pricing' },
           { label: 'Privacy', href: '/privacy-policy' },
           { label: 'Terms of service', href: '/terms-of-service' },
+          { label: 'Legal notice', href: '/mentions-legales' },
         ],
       },
       {

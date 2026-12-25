@@ -217,6 +217,30 @@ export const zh: TranslatedPages = {
             <p>如对本隐私政策或您的数据有任何疑问，请通过 <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a> 联系 Florian Noirbent，或邮寄信件至本页开头所示的地址。</p>
           `,
   },
+  legalNotice: {
+    title: '法律声明',
+    description: 'Life Story AI 的发布者和托管信息。',
+    seoTitle: '法律声明 | Life Story AI',
+    seoDescription: 'Life Story AI 网站的发布者、联系方式和托管信息。',
+    heroTitle: '法律声明',
+    html: `
+            <h3>发布者和网站信息</h3>
+            <ul>
+              <li>发布者：个体经营者（entrepreneur individuel）Florian Noirbent</li>
+              <li>SIREN 编号：990 168 957</li>
+              <li>SIRET 编号：990 168 957 00019</li>
+              <li>地址：5 bis rue des Perrais, 41100 Naveil, France（法国）</li>
+              <li>增值税：根据《法国税法总典》（CGI）第 293 B 条，不适用增值税</li>
+              <li>网站：<a href="/zh">Life Story AI</a></li>
+            </ul>
+            <h3>联系方式</h3>
+            <p>联系人：Florian Noirbent<br>邮箱：<a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a></p>
+            <h3>托管服务商</h3>
+            <p>Heroku<br>415 Mission Street<br>Suite 300<br>San Francisco, CA<br>94105</p>
+            <h3>其他</h3>
+            <p><a href="/zh/terms-of-service">服务条款</a><br><a href="/zh/privacy-policy">隐私政策</a></p>
+          `,
+  },
   structuredData: {
     plans: {
       starter: { name: 'Life Story AI – 入门版', description: `电子书，使用期 ${productFacts.plans.starter.access.zh}，不含纸质书。` },

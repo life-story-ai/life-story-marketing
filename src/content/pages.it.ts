@@ -217,6 +217,30 @@ export const it: TranslatedPages = {
             <p>Per qualsiasi domanda su questa Informativa sulla privacy o sui suoi dati, contatti Florian Noirbent all’indirizzo <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a>, o per posta all’indirizzo indicato all’inizio di questa pagina.</p>
           `,
   },
+  legalNotice: {
+    title: 'Note legali',
+    description: 'Informazioni sull’editore e sull’hosting di Life Story AI.',
+    seoTitle: 'Note legali | Life Story AI',
+    seoDescription: 'Editore, contatti e hosting del sito web di Life Story AI.',
+    heroTitle: 'Note legali',
+    html: `
+            <h3>Identificazione dell’editore e del sito web</h3>
+            <ul>
+              <li>Editore: Florian Noirbent, imprenditore individuale (entrepreneur individuel)</li>
+              <li>SIREN: 990 168 957</li>
+              <li>SIRET: 990 168 957 00019</li>
+              <li>Indirizzo: 5 bis rue des Perrais, 41100 Naveil, Francia</li>
+              <li>IVA: IVA non applicabile, articolo 293 B del Codice generale delle imposte francese (CGI)</li>
+              <li>Sito web: <a href="/it">Life Story AI</a></li>
+            </ul>
+            <h3>Contatti</h3>
+            <p>Persona di contatto: Florian Noirbent<br>Indirizzo email: <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a></p>
+            <h3>Hosting</h3>
+            <p>Heroku<br>415 Mission Street<br>Suite 300<br>San Francisco, CA<br>94105</p>
+            <h3>Altro</h3>
+            <p><a href="/it/terms-of-service">Condizioni d’uso</a><br><a href="/it/privacy-policy">Informativa sulla privacy</a></p>
+          `,
+  },
   structuredData: {
     plans: {
       starter: { name: 'Life Story AI – Base', description: `Libro digitale, ${productFacts.plans.starter.access.it} di accesso, nessun libro stampato.` },
