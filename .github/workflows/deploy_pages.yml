@@ -35,7 +35,7 @@ jobs:
       - name: Install, build, and upload site
         uses: withastro/action@v5
         with:
-          node-version: 22.12.0
+          node-version: 22.24.0
           # The action restores Astro's cache (node_modules/.astro), which keeps
           # rendered markdown from earlier builds. --force rebuilds it, so
           # campaign promo codes in blog links appear and disappear on time.

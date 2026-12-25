@@ -1,3 +1,4 @@
+import { getImage } from 'astro:assets';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { imageManifest } from '../content/images';
 import type { Locale } from '../content/types';
@@ -75,15 +76,40 @@ export function getRelatedBlogPosts(post: BlogPostEntry, posts: BlogPostEntry[],
   return picked.slice(0, count);
 }
 
+/** Routes of the article pages of one language, with the props of BlogPostPage. */
+export async function getBlogPostStaticPaths(locale: Locale) {
+  const allPosts = await getCollection('blog', ({ data }) => !data.draft);
+
+  return allPosts
+    .filter((post) => post.data.locale === locale)
+    .map((post) => ({
+      params: { slug: post.data.routeSlug },
+      props: {
+        post,
+        translatedPost: findTranslatedBlogPost(post, allPosts),
+        relatedPosts: getRelatedBlogPosts(post, allPosts),
+      },
+    }));
+}
+
+/** Light JPEG of the cover for link previews: messaging apps often skip heavy images. */
+export async function getBlogShareImage(post: BlogPostEntry) {
+  const { cover } = post.data;
+  const width = Math.min(cover.width, 1200);
+  const height = Math.round((cover.height * width) / cover.width);
+  // JPEG has no transparency, so transparent covers get the white of the page.
+  const { src } = await getImage({ src: cover, width, height, format: 'jpg', background: '#ffffff' });
+
+  return { src, width, height };
+}
+
 const organization = {
   '@type': 'Organization',
   name: 'Life Story AI',
   url: absoluteSiteUrl('/'),
 };
 
-export function getBlogPostingStructuredData(post: BlogPostEntry, canonicalPath: string) {
-  const { cover } = post.data;
-
+export function getBlogPostingStructuredData(post: BlogPostEntry, canonicalPath: string, image: { src: string; width: number; height: number }) {
   return {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
@@ -91,9 +117,9 @@ export function getBlogPostingStructuredData(post: BlogPostEntry, canonicalPath:
     description: post.data.description,
     image: {
       '@type': 'ImageObject',
-      url: absoluteSiteUrl(cover.src),
-      width: cover.width,
-      height: cover.height,
+      url: absoluteSiteUrl(image.src),
+      width: image.width,
+      height: image.height,
     },
     datePublished: post.data.publishDate.toISOString(),
     dateModified: getBlogPostModifiedDate(post).toISOString(),
