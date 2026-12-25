@@ -1,0 +1,83 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BlogArticleBody from './BlogArticleBody.astro';
+import BlogArticleHeader from './BlogArticleHeader.astro';
+import BlogCta from './BlogCta.astro';
+import BlogRelatedPosts from './BlogRelatedPosts.astro';
+import Footer from './Footer.astro';
+import Header from './Header.astro';
+import { getBlogUiContent } from '../content/blog.ui';
+import { getLandingPageContent } from '../content/site';
+import { alternateLocale, localePath, withSitePath } from '../lib/i18n';
+import {
+  getBlogIndexPath,
+  getBlogPostingStructuredData,
+  getBlogPostPath,
+  getBlogShareImage,
+  type BlogPostEntry,
+} from '../lib/blog';
+
+interface Props {
+  post: BlogPostEntry;
+  translatedPost: BlogPostEntry | null;
+  relatedPosts: BlogPostEntry[];
+}
+
+const { post, translatedPost, relatedPosts } = Astro.props;
+const { Content } = await render(post);
+const { locale } = post.data;
+const ui = getBlogUiContent(locale);
+const landingContent = getLandingPageContent(locale);
+const translatedPath = translatedPost ? getBlogPostPath(translatedPost.data.locale, translatedPost.data.routeSlug) : null;
+const alternatePath = translatedPath ?? getBlogIndexPath(alternateLocale(locale));
+const nav = {
+  ...landingContent.nav,
+  alternateLanguage: {
+    ...landingContent.nav.alternateLanguage,
+    href: alternatePath,
+  },
+};
+const footer = {
+  ...landingContent.footer,
+  alternateLanguage: {
+    ...landingContent.footer.alternateLanguage,
+    href: alternatePath,
+  },
+};
+const canonicalPath = getBlogPostPath(locale, post.data.routeSlug);
+const homeHref = withSitePath(localePath(locale));
+const englishPath = locale === 'en' ? canonicalPath : translatedPath;
+const frenchPath = locale === 'fr' ? canonicalPath : translatedPath;
+const alternateLinks = [
+  ...(englishPath ? [{ hreflang: 'en', href: englishPath }] : []),
+  ...(frenchPath ? [{ hreflang: 'fr', href: frenchPath }] : []),
+  { hreflang: 'x-default', href: englishPath ?? canonicalPath },
+];
+const shareImage = await getBlogShareImage(post);
+const structuredData = getBlogPostingStructuredData(post, canonicalPath, shareImage);
+---
+
+<BaseLayout
+  locale={locale}
+  title={post.data.title}
+  description={post.data.description}
+  canonicalPath={canonicalPath}
+  alternateLinks={alternateLinks}
+  ogImage={shareImage.src}
+  ogImageWidth={shareImage.width}
+  ogImageHeight={shareImage.height}
+  ogType="article"
+  structuredData={structuredData}
+>
+  <Header content={nav} locale={locale} homeHref={homeHref} anchorHrefPrefix={homeHref} />
+  <main>
+    <BlogArticleHeader post={post} ui={ui} />
+    <BlogArticleBody>
+      <Content />
+    </BlogArticleBody>
+    <BlogRelatedPosts posts={relatedPosts} ui={ui} />
+    <BlogCta cta={ui.cta[post.data.cta]} />
+  </main>
+  <Footer content={footer} locale={locale} anchorHrefPrefix={homeHref} />
+</BaseLayout>
