@@ -26,16 +26,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           lfs: true
           # Full history: the sitemap dates each page with its last content commit.
           fetch-depth: 0
 
       - name: Install, build, and upload site
-        uses: withastro/action@v5
+        uses: withastro/action@v6
         with:
-          node-version: 22.24.0
+          node-version: 24.24.0
           # The action restores Astro's cache (node_modules/.astro), which keeps
           # rendered markdown from earlier builds. --force rebuilds it, so
           # campaign promo codes in blog links appear and disappear on time.
@@ -51,4 +51,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
