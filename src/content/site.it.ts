@@ -81,7 +81,7 @@ export const itContent: LandingPageContent = {
       {
         title: 'Il libro stampato tra le mani',
         description:
-          'Aggiunga le foto e scelga la copertina. Quando la storia è pronta, il libro incluso nei piani Autore e Famiglia viene spedito gratis in tutto il mondo.',
+          'Aggiunga le foto e scelga la copertina. Quando la storia è pronta, il libro incluso nei piani Libro stampato e Famiglia viene spedito gratis in tutto il mondo.',
       },
     ],
   },
@@ -263,17 +263,17 @@ export const itContent: LandingPageContent = {
     featuredBadge: 'Il più scelto',
     plans: [
       {
-        name: 'BASE',
+        name: 'LIBRO DIGITALE',
         description: 'Metta al sicuro i suoi ricordi in digitale. Potrà stamparli più tardi.',
         price: planPrice('starter', 'it'),
-        cta: { label: 'Scegli Base', href: registrationHref({ locale: 'it', product: 'digital' }) },
+        cta: { label: 'Scegli Libro digitale', href: registrationHref({ locale: 'it', product: 'digital' }) },
       },
       {
-        name: 'AUTORE',
+        name: 'LIBRO STAMPATO',
         description: 'Trasformi i suoi ricordi in un bellissimo libro stampato.',
         price: authorPrice,
         featured: true,
-        cta: { label: 'Scegli Autore', href: startHref, primary: true },
+        cta: { label: 'Scegli Libro stampato', href: startHref, primary: true },
       },
       {
         name: 'FAMIGLIA',
@@ -375,7 +375,7 @@ export const itContent: LandingPageContent = {
         id: 'what-am-i-buying',
         question: 'Che cosa acquisto esattamente?',
         answer:
-          `Il prodotto finale è un vero libro, fino a ${productFacts.printedBookMaxColorPages} pagine, stampato e spedito a casa sua. Può scegliere lo stile, personalizzare la copertina e modificare o eliminare i capitoli come preferisce. Con il piano Base acquista solo la versione digitale.`,
+          `Il prodotto finale è un vero libro, fino a ${productFacts.printedBookMaxColorPages} pagine, stampato e spedito a casa sua. Può scegliere lo stile, personalizzare la copertina e modificare o eliminare i capitoli come preferisce. Con il piano Libro digitale acquista solo la versione digitale.`,
       },
       {
         id: 'lisa',
@@ -391,7 +391,7 @@ export const itContent: LandingPageContent = {
       {
         id: 'participants',
         question: 'Quante persone possono partecipare alla scrittura di un libro?',
-        answer: 'Dipende dal piano: una sola con Base, due con Autore e fino a 10 partecipanti con Famiglia. Contano tutte le persone che scrivono, compreso il proprietario. Gli intervistatori e i lettori non contano.',
+        answer: 'Dipende dal piano: una sola persona con Libro digitale, due con Libro stampato e fino a 10 partecipanti con Famiglia. Contano tutte le persone che scrivono, compreso il proprietario. Gli intervistatori e i lettori non contano.',
       },
       {
         id: 'time-to-write',
@@ -427,7 +427,7 @@ export const itContent: LandingPageContent = {
         id: 'access-start',
         question: 'Quando inizia il periodo di accesso?',
         answer:
-          `Quando si usa il codice di attivazione, non il giorno dell’acquisto. Un regalo acquistato a dicembre e attivato a gennaio dà accesso a partire da gennaio: ${plans.author.access.it} con il piano Autore, ${plans.starter.access.it} con Base e ${plans.family.access.it} con Famiglia.`,
+          `Quando si usa il codice di attivazione, non il giorno dell’acquisto. Un regalo acquistato a dicembre e attivato a gennaio dà accesso a partire da gennaio: ${plans.author.access.it} con il piano Libro stampato, ${plans.starter.access.it} con Libro digitale e ${plans.family.access.it} con Famiglia.`,
       },
       {
         id: 'print-time',

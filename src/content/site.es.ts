@@ -81,7 +81,7 @@ export const esContent: LandingPageContent = {
       {
         title: 'El libro impreso, en sus manos',
         description:
-          'Añada fotos y elija la portada. Cuando la historia esté lista, el libro incluido en los planes Autor y Familia se envía gratis a cualquier país del mundo.',
+          'Añada fotos y elija la portada. Cuando la historia esté lista, el libro incluido en los planes Libro impreso y Familia se envía gratis a cualquier país del mundo.',
       },
     ],
   },
@@ -263,23 +263,23 @@ export const esContent: LandingPageContent = {
     featuredBadge: 'El más elegido',
     plans: [
       {
-        name: 'INICIAL',
+        name: 'DIGITAL',
         description: 'Conserve sus recuerdos en formato digital. Imprímalos más adelante.',
         price: planPrice('starter', 'es'),
-        cta: { label: 'Elegir Inicial', href: registrationHref({ locale: 'es', product: 'digital' }) },
+        cta: { label: 'Elegir «Digital»', href: registrationHref({ locale: 'es', product: 'digital' }) },
       },
       {
-        name: 'AUTOR',
+        name: 'LIBRO IMPRESO',
         description: 'Convierta sus recuerdos en un precioso libro impreso.',
         price: authorPrice,
         featured: true,
-        cta: { label: 'Elegir Autor', href: startHref, primary: true },
+        cta: { label: 'Elegir «Libro impreso»', href: startHref, primary: true },
       },
       {
         name: 'FAMILIA',
         description: `El gran proyecto familiar. Invite a todos a participar durante ${plans.family.access.es}.`,
         price: planPrice('family', 'es'),
-        cta: { label: 'Elegir Familia', href: registrationHref({ locale: 'es', product: 'premium' }) },
+        cta: { label: 'Elegir «Familia»', href: registrationHref({ locale: 'es', product: 'premium' }) },
       },
     ],
     rows: [
@@ -375,7 +375,7 @@ export const esContent: LandingPageContent = {
         id: 'what-am-i-buying',
         question: '¿Qué compro exactamente?',
         answer:
-          `El producto final es un libro de verdad, de hasta ${productFacts.printedBookMaxColorPages} páginas, que imprimimos y le enviamos. Puede elegir el estilo, personalizar la portada y editar o quitar capítulos a su gusto. Con el plan Inicial, compra únicamente la versión digital.`,
+          `El producto final es un libro de verdad, de hasta ${productFacts.printedBookMaxColorPages} páginas, que imprimimos y le enviamos. Puede elegir el estilo, personalizar la portada y editar o quitar capítulos a su gusto. Con el plan Digital, compra únicamente la versión digital.`,
       },
       {
         id: 'lisa',
@@ -391,7 +391,7 @@ export const esContent: LandingPageContent = {
       {
         id: 'participants',
         question: '¿Cuántas personas pueden participar en la escritura de un libro?',
-        answer: 'Depende del plan: una persona con Inicial, dos con Autor y hasta 10 participantes con Familia. Cuentan todas las personas que escriben, incluido el propietario. Los entrevistadores y los lectores no cuentan.',
+        answer: 'Depende del plan: una persona con Digital, dos con Libro impreso y hasta 10 participantes con Familia. Cuentan todas las personas que escriben, incluido el propietario. Los entrevistadores y los lectores no cuentan.',
       },
       {
         id: 'time-to-write',
@@ -427,7 +427,7 @@ export const esContent: LandingPageContent = {
         id: 'access-start',
         question: '¿Cuándo empieza el período de acceso?',
         answer:
-          `Cuando se utiliza el código de activación, no el día de la compra. Un regalo comprado en diciembre y activado en enero da acceso a partir de enero: ${plans.author.access.es} con el plan Autor, ${plans.starter.access.es} con Inicial y ${plans.family.access.es} con Familia.`,
+          `Cuando se utiliza el código de activación, no el día de la compra. Un regalo comprado en diciembre y activado en enero da acceso a partir de enero: ${plans.author.access.es} con el plan Libro impreso, ${plans.starter.access.es} con Digital y ${plans.family.access.es} con Familia.`,
       },
       {
         id: 'print-time',

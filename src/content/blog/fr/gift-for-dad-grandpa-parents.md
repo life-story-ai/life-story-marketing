@@ -40,8 +40,8 @@ Beaucoup de pères et de grands-pères ne sont pas non plus des écrivains dans 
 
 | Situation | Formule |
 | --- | --- |
-| Vous voulez essayer et imprimer plus tard | Starter, 49 € : livre numérique (PDF et ePub), 6 mois, 1 auteur |
-| Un narrateur, un livre imprimé | Auteur, 99 € : 1 livre couleur, 1 an, le narrateur plus un invité |
+| Vous voulez essayer et imprimer plus tard | Livre numérique, 49 € : fichiers PDF et ePub, 6 mois, 1 auteur |
+| Un narrateur, un livre imprimé | Livre imprimé, 99 € : 1 livre couleur, 1 an, le narrateur plus un invité |
 | Plusieurs frères et sœurs, ou les deux parents, et un exemplaire pour chacun | Famille, 199 € : 5 livres couleur, 2 ans, jusqu'à 10 participants |
 
 Les exemplaires supplémentaires coûtent 59 €, 39 € ou 29 € selon la formule, Les livres inclus sont livrés gratuitement dans le monde entier ; les commandes suivantes, y compris celles des proches, paient 9,90 € de livraison par commande. Un livre imprimé compte jusqu'à 250 pages couleur, avec des photos en illimité. Si le cadeau n'est jamais utilisé, vous pouvez demander un remboursement dans les 30 jours suivant l'achat.

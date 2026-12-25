@@ -81,7 +81,7 @@ export const ptContent: LandingPageContent = {
       {
         title: 'O livro impresso nas mãos',
         description:
-          'Adicione fotos e escolha a capa. Quando a história estiver pronta, o livro incluído nos planos Autor e Família é entregue sem custo em todo o mundo.',
+          'Adicione fotos e escolha a capa. Quando a história estiver pronta, o livro incluído nos planos Livro impresso e Família é entregue sem custo em todo o mundo.',
       },
     ],
   },
@@ -263,17 +263,17 @@ export const ptContent: LandingPageContent = {
     featuredBadge: 'Mais escolhido',
     plans: [
       {
-        name: 'ESSENCIAL',
+        name: 'DIGITAL',
         description: 'Guarde suas memórias em formato digital. Imprima depois.',
         price: planPrice('starter', 'pt'),
-        cta: { label: 'Escolher Essencial', href: registrationHref({ locale: 'pt', product: 'digital' }) },
+        cta: { label: 'Escolher Digital', href: registrationHref({ locale: 'pt', product: 'digital' }) },
       },
       {
-        name: 'AUTOR',
+        name: 'LIVRO IMPRESSO',
         description: 'Transforme suas memórias em um belo livro impresso.',
         price: authorPrice,
         featured: true,
-        cta: { label: 'Escolher Autor', href: startHref, primary: true },
+        cta: { label: 'Escolher Livro impresso', href: startHref, primary: true },
       },
       {
         name: 'FAMÍLIA',
@@ -375,7 +375,7 @@ export const ptContent: LandingPageContent = {
         id: 'what-am-i-buying',
         question: 'O que exatamente estou comprando?',
         answer:
-          `O produto final é um livro de verdade, com até ${productFacts.printedBookMaxColorPages} páginas, impresso e enviado para você. Você pode escolher o estilo, personalizar a capa e editar ou remover capítulos como quiser. No plano Essencial, você compra apenas a versão digital.`,
+          `O produto final é um livro de verdade, com até ${productFacts.printedBookMaxColorPages} páginas, impresso e enviado para você. Você pode escolher o estilo, personalizar a capa e editar ou remover capítulos como quiser. No plano Digital, você compra apenas a versão digital.`,
       },
       {
         id: 'lisa',
@@ -391,7 +391,7 @@ export const ptContent: LandingPageContent = {
       {
         id: 'participants',
         question: 'Quantas pessoas podem participar da escrita de um livro?',
-        answer: 'Depende do seu plano: uma pessoa no Essencial, duas no Autor e até 10 participantes no Família. Contam todas as pessoas que escrevem, incluindo o proprietário. Entrevistadores e leitores não contam.',
+        answer: 'Depende do seu plano: uma pessoa no Digital, duas no Livro impresso e até 10 participantes no Família. Contam todas as pessoas que escrevem, incluindo o proprietário. Entrevistadores e leitores não contam.',
       },
       {
         id: 'time-to-write',
@@ -427,7 +427,7 @@ export const ptContent: LandingPageContent = {
         id: 'access-start',
         question: 'Quando começa o período de acesso?',
         answer:
-          `Quando o código de ativação é usado, não no dia da compra. Um presente comprado em dezembro e ativado em janeiro dá acesso a partir de janeiro: ${plans.author.access.pt} no plano Autor, ${plans.starter.access.pt} no Essencial e ${plans.family.access.pt} no Família.`,
+          `Quando o código de ativação é usado, não no dia da compra. Um presente comprado em dezembro e ativado em janeiro dá acesso a partir de janeiro: ${plans.author.access.pt} no plano Livro impresso, ${plans.starter.access.pt} no Digital e ${plans.family.access.pt} no Família.`,
       },
       {
         id: 'print-time',

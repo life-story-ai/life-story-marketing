@@ -77,7 +77,7 @@ MyStories facts as of September 26, 2026 (help-center articles and homepage arch
 
 **Photos.** Life Story AI sets no limit on photos. MyStories prints up to 20 photos per story.
 
-**A cheaper start, and more formats.** The $49 Starter plan gives six months to write and export the book as a PDF or ePub; a printed copy can be ordered later for $59, plus €9.90 shipping.
+**A cheaper start, and more formats.** The $49 Digital plan gives six months to write and export the book as a PDF or ePub; a printed copy can be ordered later for $59, plus €9.90 shipping.
 
 **More time if you need it.** The $199 plan gives two years. MyStories sends questions for one year.
 

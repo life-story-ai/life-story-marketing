@@ -248,8 +248,8 @@ export const zh: TranslatedPages = {
   },
   structuredData: {
     plans: {
-      starter: { name: 'Life Story AI – 入门版', description: `电子书，使用期 ${productFacts.plans.starter.access.zh}，不含纸质书。` },
-      author: { name: 'Life Story AI – 作者版', description: `一本彩色纸质书，使用期 ${productFacts.plans.author.access.zh}，全球免运费。` },
+      starter: { name: 'Life Story AI – 电子版', description: `电子书，使用期 ${productFacts.plans.starter.access.zh}，不含纸质书。` },
+      author: { name: 'Life Story AI – 纸质版', description: `一本彩色纸质书，使用期 ${productFacts.plans.author.access.zh}，全球免运费。` },
       family: { name: 'Life Story AI – 家庭版', description: `五本彩色纸质书，使用期 ${productFacts.plans.family.access.zh}，最多 ${productFacts.plans.family.contributors} 人参与。` },
     },
     product: '有人引导的传记：每周用语音或文字回答一个问题，AI 传记作家把回答写成章节，最后您会收到一本纸质书。',
