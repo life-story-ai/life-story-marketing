@@ -25,7 +25,7 @@ export const esVariants: Record<LandingVariantKey, LandingVariantFactory> = {
             'Regale una biografía: una biógrafa de IA hace una pregunta por semana y convierte las respuestas en un libro impreso. Tarjeta regalo por correo al pagar.',
         },
         hero: {
-          titleHtml: "Regale el libro de su vida, un recuerdo <span class='highlight'>para siempre</span>",
+          titleHtml: "Regale el libro de una vida, un recuerdo <span class='highlight'>para siempre</span>",
           description:
             `Regale a sus padres o abuelos su propia biógrafa de IA. Responden a una pregunta por semana, por voz o por escrito, y reciben el libro impreso de su vida, con sus fotos y hasta ${maxPages} páginas.`,
           cta: { label: `Regalar Life Story – ${links.price}`, href: links.gift, primary: true },
