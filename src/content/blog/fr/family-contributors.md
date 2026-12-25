@@ -21,13 +21,13 @@ Pour un livre sur les dimanches chez Mamie, quelle question poseriez-vous à vos
 
 ## Comment envoyer toutes vos questions en une fois ?
 
-Préparez votre liste avant d’inviter vos proches. Dans le menu de votre livre, ouvrez **Participants**, puis cliquez sur **Questions de l’entretien**. Saisissez votre première question, puis cliquez sur **Poser**. Vous pouvez rédiger toute la liste vous-même. Les suggestions de Lisa sont facultatives.
+Préparez votre liste avant d’inviter vos proches. Dans le menu de votre livre, ouvrez **Inviter la famille**, puis cliquez sur **Questions de l’entretien**. Saisissez votre première question, puis cliquez sur **Poser**. Vous pouvez rédiger toute la liste vous-même. Les suggestions de Lisa sont facultatives.
 
 ![Les trois questions de Clara sur le déjeuner du dimanche, avec un lien pour archiver chacune et un champ pour en ajouter une autre](../../../assets/blog/contributors/fr-questions.webp)
 
 Pensez à relire les anciennes questions. Vos proches verront toutes celles qui sont encore ouvertes, y compris celles que vous ajouterez plus tard. Pour en retirer une de la liste, cliquez sur **Archiver**. Les récits déjà écrits resteront dans le livre.
 
-Revenez à la page **Participants** et renseignez le prénom et l’adresse e-mail de votre proche. Sélectionnez **Contributeur**, puis cliquez sur **Ajouter**. Votre proche recevra son lien personnel par e-mail.
+Revenez à la page **Inviter la famille** et renseignez le prénom et l’adresse e-mail de votre proche. Sélectionnez **Contributeur**, puis cliquez sur **Ajouter**. Votre proche recevra son lien personnel par e-mail.
 
 ![Alice, Paul et Rose figurent dans la liste des contributeurs, au-dessus du formulaire pour inviter un autre proche](../../../assets/blog/contributors/fr-invite.webp)
 

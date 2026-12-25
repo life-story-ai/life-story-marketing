@@ -29,7 +29,7 @@ La liste est à gauche de l’écran. Sur un téléphone, appuyez sur le bouton 
 
 ![La liste des livres, avec le menu du livre ouvert](../../../assets/blog/christmas-2026/fr/books-phone.webp)
 
-Appuyez sur un livre pour l’ouvrir. Son menu est toujours le même : histoires, Lisa, photos, titre et couverture, aperçu et commande, participants, paramètres.
+Appuyez sur un livre pour l’ouvrir. Son menu est toujours le même : histoires, Lisa, photos, titre et couverture, aperçu et commande, inviter la famille, paramètres.
 
 ## 30 % de remise sur votre prochain livre
 

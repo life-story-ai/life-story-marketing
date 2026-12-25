@@ -9,7 +9,7 @@ publishDate: 2025-05-16
 updatedDate: 2026-12-01
 author: Life Story AI
 cover: ../../../assets/blog/app-2026/en-people.webp
-coverAlt: "The People page of a book, with a co-writer, a reader and an interviewer, next to the printed book"
+coverAlt: "The Invite family page of a book, with a co-writer, a reader and an interviewer, next to the printed book"
 related:
   - personalized-interview-experience-lisa-ai
   - record-family-stories-by-voice
@@ -58,7 +58,7 @@ Your life story becomes a dialogue, not just a monologue.
 
 ## How to invite someone
 
-[Sign in to Life Story AI](https://app.life-story.ai/sign_in), open **People** in the menu of your book, and add the person's name and email address, choosing whether they join as a co-writer or an interviewer.
+[Sign in to Life Story AI](https://app.life-story.ai/sign_in), open **Invite family** in the menu of your book, and add the person's name and email address, choosing whether they join as a co-writer or an interviewer.
 
 The number of people you can invite depends on your plan: the Printed book plan is a duo (you and one guest), and the Family plan allows up to 10 participants. See the [plans and prices](/#new-pricing).
 

@@ -26,7 +26,7 @@ Hay recuerdos que llegan por la mañana y otros que llegan ya de noche. Life Sto
 
 ## Más fácil de usar
 
-Todas las páginas de su libro tienen ahora el mismo menú, con siete apartados: **Historias, Lisa, Fotos, Título y portada, Vista previa y pedidos, Participantes, Ajustes del libro**. En el ordenador está a la izquierda. En el móvil, se abre con el botón de arriba.
+Todas las páginas de su libro tienen ahora el mismo menú, con siete apartados: **Historias, Lisa, Fotos, Título y portada, Vista previa y pedidos, Invitar a la familia, Ajustes del libro**. En el ordenador está a la izquierda. En el móvil, se abre con el botón de arriba.
 
 ![La página de un libro en un ordenador, con el menú a la izquierda](../../../assets/blog/christmas-2026/es/book.webp)
 

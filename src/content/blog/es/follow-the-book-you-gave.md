@@ -43,4 +43,4 @@ Antes de activar el regalo, se informa a la persona de que usted podrá leer su 
 
 ## Conviene saberlo
 
-Esto vale para los regalos que se activen a partir de ahora. Si el suyo se activó antes, el autor puede invitarle: en el menú del libro, tiene que elegir **Participantes**, escribir el correo electrónico de usted y elegir **Lector**.
+Esto vale para los regalos que se activen a partir de ahora. Si el suyo se activó antes, el autor puede invitarle: en el menú del libro, tiene que elegir **Invitar a la familia**, escribir el correo electrónico de usted y elegir **Lector**.

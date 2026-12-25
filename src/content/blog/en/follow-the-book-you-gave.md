@@ -43,4 +43,4 @@ The person is told, before they activate the gift, that you will be able to read
 
 ## Good to know
 
-This works for gifts activated from now on. If your gift was activated earlier, the author can invite you: in the menu of the book, choose **People**, enter your email address, and choose **Reader**.
+This works for gifts activated from now on. If your gift was activated earlier, the author can invite you: in the menu of the book, choose **Invite family**, enter your email address, and choose **Reader**.

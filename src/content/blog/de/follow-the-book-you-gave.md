@@ -43,4 +43,4 @@ Die beschenkte Person erfährt vor dem Einlösen, dass Sie ihr Buch lesen könne
 
 ## Gut zu wissen
 
-Das gilt für Geschenke, die ab jetzt eingelöst werden. Wurde Ihr Geschenk schon früher eingelöst, kann die beschenkte Person Sie einladen: im Menü des Buches **Beteiligte** wählen, Ihre E-Mail-Adresse eingeben und die Rolle **Mitlesen** auswählen.
+Das gilt für Geschenke, die ab jetzt eingelöst werden. Wurde Ihr Geschenk schon früher eingelöst, kann die beschenkte Person Sie einladen: im Menü des Buches **Familie einladen** wählen, Ihre E-Mail-Adresse eingeben und die Rolle **Mitlesen** auswählen.

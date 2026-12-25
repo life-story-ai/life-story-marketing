@@ -26,7 +26,7 @@ Certi ricordi arrivano al mattino, altri la sera tardi. Life Story deve essere c
 
 ## Più facile orientarsi
 
-Ora ogni pagina del libro ha lo stesso menu, con sette voci: **Storie, Lisa, Foto, Titolo e copertina, Anteprima e ordini, Partecipanti, Impostazioni del libro**. Sul computer è a sinistra. Sul telefono si apre con il pulsante in alto.
+Ora ogni pagina del libro ha lo stesso menu, con sette voci: **Storie, Lisa, Foto, Titolo e copertina, Anteprima e ordini, Invita la famiglia, Impostazioni del libro**. Sul computer è a sinistra. Sul telefono si apre con il pulsante in alto.
 
 ![La pagina di un libro su un computer, con il menu a sinistra](../../../assets/blog/christmas-2026/it/book.webp)
 

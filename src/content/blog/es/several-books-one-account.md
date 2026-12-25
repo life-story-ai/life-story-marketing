@@ -29,7 +29,7 @@ La lista está a la izquierda de la pantalla. En el móvil, pulse el botón del 
 
 ![La lista de libros, con el menú del libro abierto](../../../assets/blog/christmas-2026/es/books-phone.webp)
 
-Pulse un libro para abrirlo. El menú es siempre el mismo: historias, Lisa, fotos, título y portada, vista previa y pedidos, participantes, ajustes.
+Pulse un libro para abrirlo. El menú es siempre el mismo: historias, Lisa, fotos, título y portada, vista previa y pedidos, invitar a la familia, ajustes.
 
 ## Un 30 % de descuento en su próximo libro
 

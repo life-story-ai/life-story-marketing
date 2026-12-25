@@ -29,7 +29,7 @@ Die Liste steht links auf dem Bildschirm. Auf dem Telefon klicken Sie oben auf d
 
 ![Die Liste der Bücher, mit dem Menü des geöffneten Buches](../../../assets/blog/christmas-2026/de/books-phone.webp)
 
-Klicken Sie auf ein Buch, um es zu öffnen. Das Menü ist immer dasselbe: Geschichten, Lisa, Fotos, Titel und Umschlag, Vorschau und Bestellung, Beteiligte, Bucheinstellungen.
+Klicken Sie auf ein Buch, um es zu öffnen. Das Menü ist immer dasselbe: Geschichten, Lisa, Fotos, Titel und Umschlag, Vorschau und Bestellung, Familie einladen, Bucheinstellungen.
 
 ## 30 % Rabatt auf Ihr nächstes Buch
 

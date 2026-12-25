@@ -26,7 +26,7 @@ Manche Erinnerungen kommen am Morgen, andere spät am Abend. Life Story soll zu 
 
 ## Leichter zurechtfinden
 
-Jede Seite Ihres Buches hat jetzt dasselbe Menü mit sieben Einträgen: **Geschichten, Lisa, Fotos, Titel und Umschlag, Vorschau und Bestellung, Beteiligte, Bucheinstellungen**. Am Computer steht es links. Auf dem Telefon öffnen Sie es mit der Schaltfläche oben.
+Jede Seite Ihres Buches hat jetzt dasselbe Menü mit sieben Einträgen: **Geschichten, Lisa, Fotos, Titel und Umschlag, Vorschau und Bestellung, Familie einladen, Bucheinstellungen**. Am Computer steht es links. Auf dem Telefon öffnen Sie es mit der Schaltfläche oben.
 
 ![Die Seite eines Buches am Computer, mit dem Menü auf der linken Seite](../../../assets/blog/christmas-2026/de/book.webp)
 

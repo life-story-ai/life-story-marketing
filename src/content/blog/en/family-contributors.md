@@ -21,13 +21,13 @@ Suppose you’re making a book about Sundays at Grandma’s. You ask your cousin
 
 ## How to send the whole list at once
 
-Write your questions before you invite anyone. Open **People** in the menu of your book and click **Interview questions**. Enter each question and click **Ask**. You can write the whole list yourself. Lisa’s suggestions are optional.
+Write your questions before you invite anyone. Open **Invite family** in the menu of your book and click **Interview questions**. Enter each question and click **Ask**. You can write the whole list yourself. Lisa’s suggestions are optional.
 
 ![Clara’s interview page with three Sunday lunch questions, an Archive link beside each and a field for another question](../../../assets/blog/contributors/en-questions.webp)
 
 Check the older questions, too. Everyone you invite will see every open interview question, including any you add later. Click **Archive** to remove a question from the list. Any stories people have already written will stay in the book.
 
-Back on the **People** page, enter your relative’s name and email address. Select **Contributor** and click **Add**. Life Story AI emails them their personal link.
+Back on the **Invite family** page, enter your relative’s name and email address. Select **Contributor** and click **Add**. Life Story AI emails them their personal link.
 
 ![Alice, Paul and Rose listed as contributors, above the form for inviting another relative](../../../assets/blog/contributors/en-invite.webp)
 

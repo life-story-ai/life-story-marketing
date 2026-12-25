@@ -26,7 +26,7 @@ Algumas memórias chegam de manhã, outras tarde da noite. Ler no Life Story dev
 
 ## Mais fácil de se orientar
 
-Todas as páginas do seu livro agora têm o mesmo menu, com sete itens: **Histórias, Lisa, Fotos, Título e capa, Prévia e pedidos, Participantes, Configurações do livro**. No computador, ele fica à esquerda. No telefone, abre com o botão no alto da tela.
+Todas as páginas do seu livro agora têm o mesmo menu, com sete itens: **Histórias, Lisa, Fotos, Título e capa, Prévia e pedidos, Convidar a família, Configurações do livro**. No computador, ele fica à esquerda. No telefone, abre com o botão no alto da tela.
 
 ![A página de um livro em um computador, com o menu à esquerda](../../../assets/blog/christmas-2026/pt/book.webp)
 

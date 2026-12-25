@@ -26,7 +26,7 @@ Some memories come in the morning, others late in the evening. Life Story should
 
 ## Easier to find your way
 
-Every page of your book now has the same menu, with seven entries: **Stories, Lisa, Photos, Title and cover, Preview and order, People, Book settings**. On a computer it is on the left. On a phone, it opens with the button at the top.
+Every page of your book now has the same menu, with seven entries: **Stories, Lisa, Photos, Title and cover, Preview and order, Invite family, Book settings**. On a computer it is on the left. On a phone, it opens with the button at the top.
 
 ![The page of a book on a computer, with the menu on the left](../../../assets/blog/christmas-2026/en/book.webp)
 

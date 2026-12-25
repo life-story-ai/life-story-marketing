@@ -43,4 +43,4 @@ Avant d’activer le cadeau, la personne est prévenue que vous pourrez lire son
 
 ## Bon à savoir
 
-Cela vaut pour les cadeaux activés à partir de maintenant. Si le vôtre a été activé plus tôt, l’auteur peut vous inviter : dans le menu du livre, il choisit **Participants**, saisit votre adresse e-mail et choisit **Lecteur**.
+Cela vaut pour les cadeaux activés à partir de maintenant. Si le vôtre a été activé plus tôt, l’auteur peut vous inviter : dans le menu du livre, il choisit **Inviter la famille**, saisit votre adresse e-mail et choisit **Lecteur**.

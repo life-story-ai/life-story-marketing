@@ -26,7 +26,7 @@ Certains souvenirs viennent le matin, d’autres tard le soir. Life Story doit s
 
 ## Plus facile de s’y retrouver
 
-Toutes les pages de votre livre ont maintenant le même menu, avec sept entrées : **Histoires, Lisa, Photos, Titre et couverture, Aperçu et commande, Participants, Paramètres du livre**. Sur un ordinateur, il est à gauche. Sur un téléphone, il s’ouvre avec le bouton du haut.
+Toutes les pages de votre livre ont maintenant le même menu, avec sept entrées : **Histoires, Lisa, Photos, Titre et couverture, Aperçu et commande, Inviter la famille, Paramètres du livre**. Sur un ordinateur, il est à gauche. Sur un téléphone, il s’ouvre avec le bouton du haut.
 
 ![La page d’un livre sur un ordinateur, avec le menu à gauche](../../../assets/blog/christmas-2026/fr/book.webp)
 

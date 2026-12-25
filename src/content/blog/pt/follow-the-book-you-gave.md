@@ -43,4 +43,4 @@ Antes de ativar o presente, a pessoa é avisada de que você poderá ler o livro
 
 ## Bom saber
 
-Isso vale para os presentes ativados a partir de agora. Se o seu foi ativado antes, o autor pode convidar você: no menu do livro, ele escolhe **Participantes**, digita seu endereço de e-mail e escolhe **Leitor**.
+Isso vale para os presentes ativados a partir de agora. Se o seu foi ativado antes, o autor pode convidar você: no menu do livro, ele escolhe **Convidar a família**, digita seu endereço de e-mail e escolhe **Leitor**.

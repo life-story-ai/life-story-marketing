@@ -43,4 +43,4 @@ Prima di attivare il regalo, la persona viene informata che lei potrà leggere i
 
 ## Buono a sapersi
 
-Questo vale per i regali attivati da adesso in poi. Se il suo regalo è stato attivato prima, l’autore può invitarla: nel menu del libro sceglie **Partecipanti**, inserisce l’indirizzo email di chi ha fatto il regalo e sceglie **Lettore**.
+Questo vale per i regali attivati da adesso in poi. Se il suo regalo è stato attivato prima, l’autore può invitarla: nel menu del libro sceglie **Invita la famiglia**, inserisce l’indirizzo email di chi ha fatto il regalo e sceglie **Lettore**.

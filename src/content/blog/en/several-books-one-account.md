@@ -29,7 +29,7 @@ The list is on the left of the screen. On a phone, press the menu button at the 
 
 ![The list of books, with the menu of the open book](../../../assets/blog/christmas-2026/en/books-phone.webp)
 
-Press a book to open it. Its menu is always the same: stories, Lisa, photos, title and cover, preview and order, people, settings.
+Press a book to open it. Its menu is always the same: stories, Lisa, photos, title and cover, preview and order, invite family, settings.
 
 ## 30% off your next book
 

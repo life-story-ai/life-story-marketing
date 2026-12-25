@@ -29,7 +29,7 @@ L’elenco si trova a sinistra dello schermo. Sul telefono, prema il pulsante de
 
 ![L’elenco dei libri, con il menu del libro aperto](../../../assets/blog/christmas-2026/it/books-phone.webp)
 
-Prema su un libro per aprirlo. Il menu è sempre lo stesso: storie, Lisa, foto, titolo e copertina, anteprima e ordini, partecipanti, impostazioni.
+Prema su un libro per aprirlo. Il menu è sempre lo stesso: storie, Lisa, foto, titolo e copertina, anteprima e ordini, invita la famiglia, impostazioni.
 
 ## Il 30% di sconto sul prossimo libro
 
