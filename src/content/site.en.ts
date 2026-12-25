@@ -81,7 +81,7 @@ export const enContent: LandingPageContent = {
       {
         title: 'Hold the printed book',
         description:
-          'Add photos and choose the cover. When the story is ready, the book included in the Author and Family plans ships free worldwide.',
+          'Add photos and choose the cover. When the story is ready, the book included in the Printed book and Family plans ships free worldwide.',
       },
     ],
   },
@@ -270,17 +270,17 @@ export const enContent: LandingPageContent = {
     featuredBadge: 'Most popular',
     plans: [
       {
-        name: 'STARTER',
+        name: 'DIGITAL',
         description: 'Secure your memories digitally. Print later.',
         price: planPrice('starter', 'en'),
-        cta: { label: 'Choose Starter', href: registrationHref({ locale: 'en', product: 'digital' }) },
+        cta: { label: 'Choose Digital', href: registrationHref({ locale: 'en', product: 'digital' }) },
       },
       {
-        name: 'AUTHOR',
+        name: 'PRINTED BOOK',
         description: 'Turn your memories into a beautiful printed book.',
         price: authorPrice,
         featured: true,
-        cta: { label: 'Choose Author', href: startHref, primary: true },
+        cta: { label: 'Choose Printed book', href: startHref, primary: true },
       },
       {
         name: 'FAMILY',
@@ -382,7 +382,7 @@ export const enContent: LandingPageContent = {
         id: 'what-am-i-buying',
         question: 'What exactly am I buying?',
         answer:
-          `The final product is a real book of up to ${productFacts.printedBookMaxColorPages} pages, printed and shipped to you. You can choose the style, customize the cover, and edit or remove chapters as you wish. On the Starter plan, you buy the digital version only.`,
+          `The final product is a real book of up to ${productFacts.printedBookMaxColorPages} pages, printed and shipped to you. You can choose the style, customize the cover, and edit or remove chapters as you wish. On the Digital plan, you buy the digital version only.`,
       },
       {
         id: 'lisa',
@@ -398,7 +398,7 @@ export const enContent: LandingPageContent = {
       {
         id: 'participants',
         question: 'How many people can participate in writing a book?',
-        answer: 'It depends on your plan: solo on Starter, duo on Author, and up to 10 participants on Family.',
+        answer: 'It depends on your plan: solo on Digital, duo on Printed book, and up to 10 participants on Family.',
       },
       {
         id: 'languages',
@@ -446,7 +446,7 @@ export const enContent: LandingPageContent = {
         id: 'access-start',
         question: 'When does the access period start?',
         answer:
-          `When the activation code is used, not on the day of purchase. A gift bought in December and activated in January gives access from January: ${plans.author.access.en} on the Author plan, ${plans.starter.access.en} on Starter and ${plans.family.access.en} on Family.`,
+          `When the activation code is used, not on the day of purchase. A gift bought in December and activated in January gives access from January: ${plans.author.access.en} on the Printed book plan, ${plans.starter.access.en} on Digital and ${plans.family.access.en} on Family.`,
       },
       {
         id: 'print-time',

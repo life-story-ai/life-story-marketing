@@ -40,8 +40,8 @@ Many fathers and grandfathers are also not natural writers, and few would sit do
 
 | Situation | Plan |
 | --- | --- |
-| You want to try it and print later | Starter, $49: digital book (PDF and ePub), 6 months, 1 author |
-| One storyteller, one printed book | Author, $99: 1 colour book, 1 year, the storyteller plus one guest |
+| You want to try it and print later | Digital, $49: PDF and ePub files, 6 months, 1 author |
+| One storyteller, one printed book | Printed book, $99: 1 colour book, 1 year, the storyteller plus one guest |
 | Several siblings, or both parents, and copies for everyone | Family, $199: 5 colour books, 2 years, up to 10 participants |
 
 Extra copies cost $59, $39 or $29 depending on the plan. Books included in a plan ship free worldwide; later orders, including those placed by relatives, pay €9.90 shipping per order. Printed books hold up to 250 colour pages, with unlimited photos. If the recipient never uses the gift, you can ask for a refund within 30 days of purchase.

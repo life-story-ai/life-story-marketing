@@ -60,6 +60,6 @@ Your life story becomes a dialogue, not just a monologue.
 
 [Sign in to Life Story AI](https://app.life-story.ai/sign_in), open **People** in the menu of your book, and add the person's name and email address, choosing whether they join as a co-writer or an interviewer.
 
-The number of people you can invite depends on your plan: the Author plan is a duo (you and one guest), and the Family plan allows up to 10 participants. See the [plans and prices](/#new-pricing).
+The number of people you can invite depends on your plan: the Printed book plan is a duo (you and one guest), and the Family plan allows up to 10 participants. See the [plans and prices](/#new-pricing).
 
 Let your story grow with the people who know it best.

@@ -81,7 +81,7 @@ export const deContent: LandingPageContent = {
       {
         title: 'Das gedruckte Buch',
         description:
-          'Fügen Sie Fotos hinzu und wählen Sie den Umschlag. Wenn die Geschichte fertig ist, liefern wir das Buch, das in den Paketen Autor und Familie enthalten ist, weltweit kostenlos.',
+          'Fügen Sie Fotos hinzu und wählen Sie den Umschlag. Wenn die Geschichte fertig ist, liefern wir das Buch, das in den Paketen „Gedrucktes Buch“ und „Familie“ enthalten ist, weltweit kostenlos.',
       },
     ],
   },
@@ -271,17 +271,17 @@ export const deContent: LandingPageContent = {
     featuredBadge: 'Am beliebtesten',
     plans: [
       {
-        name: 'STARTER',
+        name: 'DIGITAL',
         description: 'Bewahren Sie Ihre Erinnerungen digital. Drucken können Sie später.',
         price: planPrice('starter', 'de'),
-        cta: { label: 'Starter wählen', href: registrationHref({ locale: 'de', product: 'digital' }) },
+        cta: { label: 'Digital wählen', href: registrationHref({ locale: 'de', product: 'digital' }) },
       },
       {
-        name: 'AUTOR',
+        name: 'GEDRUCKTES BUCH',
         description: 'Machen Sie aus Ihren Erinnerungen ein schönes gedrucktes Buch.',
         price: authorPrice,
         featured: true,
-        cta: { label: 'Autor wählen', href: startHref, primary: true },
+        cta: { label: '„Gedrucktes Buch“ wählen', href: startHref, primary: true },
       },
       {
         name: 'FAMILIE',
@@ -383,7 +383,7 @@ export const deContent: LandingPageContent = {
         id: 'what-am-i-buying',
         question: 'Was genau kaufe ich?',
         answer:
-          `Am Ende steht ein echtes Buch mit bis zu ${productFacts.printedBookMaxColorPages} Seiten, das wir drucken und Ihnen zuschicken. Sie können den Stil wählen, den Umschlag gestalten und Kapitel nach Wunsch ändern oder entfernen. Mit dem Paket Starter kaufen Sie nur die digitale Fassung.`,
+          `Am Ende steht ein echtes Buch mit bis zu ${productFacts.printedBookMaxColorPages} Seiten, das wir drucken und Ihnen zuschicken. Sie können den Stil wählen, den Umschlag gestalten und Kapitel nach Wunsch ändern oder entfernen. Mit dem Paket „Digital“ kaufen Sie nur die digitale Fassung.`,
       },
       {
         id: 'lisa',
@@ -399,7 +399,7 @@ export const deContent: LandingPageContent = {
       {
         id: 'participants',
         question: 'Wie viele Personen können an einem Buch mitschreiben?',
-        answer: 'Das hängt von Ihrem Paket ab: allein mit Starter, zu zweit mit Autor und bis zu 10 Beteiligte mit Familie.',
+        answer: 'Das hängt von Ihrem Paket ab: allein mit „Digital“, zu zweit mit „Gedrucktes Buch“ und bis zu 10 Beteiligte mit „Familie“.',
       },
       {
         id: 'languages',
@@ -447,7 +447,7 @@ export const deContent: LandingPageContent = {
         id: 'access-start',
         question: 'Wann beginnt die Zugangszeit?',
         answer:
-          `Wenn der Aktivierungscode eingelöst wird, nicht am Tag des Kaufs. Ein Geschenk, das im Dezember gekauft und im Januar eingelöst wird, gilt ab Januar: ${plans.author.access.de} mit dem Paket Autor, ${plans.starter.access.de} mit Starter und ${plans.family.access.de} mit Familie.`,
+          `Wenn der Aktivierungscode eingelöst wird, nicht am Tag des Kaufs. Ein Geschenk, das im Dezember gekauft und im Januar eingelöst wird, gilt ab Januar: ${plans.author.access.de} mit dem Paket „Gedrucktes Buch“, ${plans.starter.access.de} mit „Digital“ und ${plans.family.access.de} mit „Familie“.`,
       },
       {
         id: 'print-time',

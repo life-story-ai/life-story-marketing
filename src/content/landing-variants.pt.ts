@@ -130,7 +130,7 @@ export const ptVariants: Record<LandingVariantKey, LandingVariantFactory> = {
           description: 'Não é preciso ter experiência com a escrita. Fale naturalmente, edite como quiser e receba um livro impresso quando sua história estiver pronta.',
           cta: { label: `Começar meu livro – ${links.price}`, href: links.start, primary: true },
           secondaryCta: secondaryGift,
-          info: 'Inclui acesso ao aplicativo, fotos ilimitadas e um exemplar impresso no plano Autor.',
+          info: 'Inclui acesso ao aplicativo, fotos ilimitadas e um exemplar impresso no plano Livro impresso.',
         },
         faq: faqSubset(base, ['what-is', 'own-texts', 'time-to-write', 'question-limit', 'page-limit', 'digital']),
       },

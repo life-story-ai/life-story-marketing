@@ -19,7 +19,7 @@ const frFaq: FaqItem[] = [
     id: 'what-am-i-buying',
     question: "Qu'est-ce que j'achète au final ?",
     answer:
-      `Le produit final est un vrai livre pouvant contenir jusqu'à ${productFacts.printedBookMaxColorPages} pages, imprimé et envoyé par courrier. Vous pouvez choisir le style de votre biographie, personnaliser la couverture et éditer ou supprimer des chapitres à votre guise. Sur l'offre Découverte, vous achetez uniquement la version numérique.`,
+      `Le produit final est un vrai livre pouvant contenir jusqu'à ${productFacts.printedBookMaxColorPages} pages, imprimé et envoyé par courrier. Vous pouvez choisir le style de votre biographie, personnaliser la couverture et éditer ou supprimer des chapitres à votre guise. Sur l'offre Livre numérique, vous achetez uniquement la version numérique.`,
   },
   {
     id: 'lisa',
@@ -35,7 +35,7 @@ const frFaq: FaqItem[] = [
   {
     id: 'participants',
     question: "Combien de personnes peuvent participer à la rédaction d'un livre ?",
-    answer: "Cela dépend de votre offre : solo sur l'offre Découverte, duo sur l'offre Auteur, jusqu'à 10 participants sur l'offre Famille.",
+    answer: "Cela dépend de votre offre : solo sur l'offre Livre numérique, duo sur l'offre Livre imprimé, jusqu'à 10 participants sur l'offre Famille.",
   },
   {
     id: 'languages',
@@ -83,7 +83,7 @@ const frFaq: FaqItem[] = [
     id: 'access-start',
     question: "Quand commence la période d'accès ?",
     answer:
-      `À l'activation du code, et non le jour de l'achat. Un cadeau acheté en décembre et activé en janvier donne accès à partir de janvier : ${plans.author.access.fr} avec l'offre Auteur, ${plans.starter.access.fr} avec l'offre Découverte et ${plans.family.access.fr} avec l'offre Famille.`,
+      `À l'activation du code, et non le jour de l'achat. Un cadeau acheté en décembre et activé en janvier donne accès à partir de janvier : ${plans.author.access.fr} avec l'offre Livre imprimé, ${plans.starter.access.fr} avec l'offre Livre numérique et ${plans.family.access.fr} avec l'offre Famille.`,
   },
   {
     id: 'print-time',
@@ -234,7 +234,7 @@ export const frContent: LandingPageContent = {
       {
         title: 'Le livre imprimé',
         description:
-          "Ajoutez des photos et choisissez la couverture. Quand l'histoire est prête, le livre inclus dans les offres Auteur et Famille est livré gratuitement partout dans le monde.",
+          "Ajoutez des photos et choisissez la couverture. Quand l'histoire est prête, le livre inclus dans les offres Livre imprimé et Famille est livré gratuitement partout dans le monde.",
       },
     ],
   },
@@ -424,17 +424,17 @@ export const frContent: LandingPageContent = {
     featuredBadge: 'Le plus choisi',
     plans: [
       {
-        name: 'DÉCOUVERTE',
+        name: 'LIVRE NUMÉRIQUE',
         description: 'Sécurisez vos mémoires en numérique. Imprimez plus tard.',
         price: planPrice('starter', 'fr'),
-        cta: { label: 'Choisir Découverte', href: registrationHref({ locale: 'fr', product: 'digital' }) },
+        cta: { label: 'Choisir Livre numérique', href: registrationHref({ locale: 'fr', product: 'digital' }) },
       },
       {
-        name: 'AUTEUR',
+        name: 'LIVRE IMPRIMÉ',
         description: 'Transformez vos souvenirs en un magnifique livre.',
         price: authorPrice,
         featured: true,
-        cta: { label: 'Choisir Auteur', href: startHref, primary: true },
+        cta: { label: 'Choisir Livre imprimé', href: startHref, primary: true },
       },
       {
         name: 'FAMILLE',

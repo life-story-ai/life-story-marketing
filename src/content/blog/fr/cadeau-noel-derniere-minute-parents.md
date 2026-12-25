@@ -95,8 +95,8 @@ Si vous hésitez avec un carnet à compléter, du type « Raconte-moi ton histoi
 
 | Formule | Prix | Ce que reçoit la famille |
 | --- | --- | --- |
-| Découverte | 49 € | Six mois d'accès et le livre en PDF ou ePub. Pas d'exemplaire imprimé inclus ; il peut être commandé plus tard pour 59 €, plus 9,90 € de livraison. |
-| Auteur | 99 € | Un an d'accès, un livre imprimé en couleur, une seconde personne peut participer. Exemplaire supplémentaire : 39 €. |
+| Livre numérique | 49 € | Six mois d'accès et le livre en PDF ou ePub. Pas d'exemplaire imprimé inclus ; il peut être commandé plus tard pour 59 €, plus 9,90 € de livraison. |
+| Livre imprimé | 99 € | Un an d'accès, un livre imprimé en couleur, une seconde personne peut participer. Exemplaire supplémentaire : 39 €. |
 | Famille | 199 € | Deux ans d'accès, cinq livres imprimés en couleur, jusqu'à dix participants. Exemplaire supplémentaire : 29 €. |
 
 La livraison des livres inclus dans la formule est gratuite, partout dans le monde. Le livre imprimé est un livre broché au format A5, tout en couleur, de 250 pages au maximum.
@@ -118,7 +118,7 @@ C'est la bonne question à se poser pour tout cadeau qui demande quelque chose �
 
 **Il est mal choisi si** personne n'en reparle après Noël, ou si votre proche a l'impression qu'on lui demande une rédaction. Dites-lui qu'il suffit de parler.
 
-**S'il ne le fera pas seul,** faites-le avec lui. Vous pouvez tenir le rôle de l'intervieweur : assis à côté de lui (ou au téléphone), vous posez les questions et vous enregistrez ses réponses. Avec la formule Auteur, deux personnes peuvent travailler sur le même livre, et les après-midi passés ainsi sont un cadeau en eux-mêmes.
+**S'il ne le fera pas seul,** faites-le avec lui. Vous pouvez tenir le rôle de l'intervieweur : assis à côté de lui (ou au téléphone), vous posez les questions et vous enregistrez ses réponses. Avec la formule Livre imprimé, deux personnes peuvent travailler sur le même livre, et les après-midi passés ainsi sont un cadeau en eux-mêmes.
 
 **Si cela ne prend pas,** l'achat est remboursé intégralement dans les 30 jours qui suivent la date d'achat. Seul l'acheteur peut demander le remboursement, et un livre déjà imprimé ne peut pas être remboursé. Pour un cadeau acheté le 20 décembre, ce délai s'arrête le 19 janvier : mieux vaut donc aider votre proche à démarrer dès les premières semaines de janvier.
 

@@ -60,6 +60,6 @@ Votre histoire de vie devient un dialogue, et non plus un monologue.
 
 [Connectez-vous à Life Story AI](https://app.life-story.ai/sign_in?locale=fr), ouvrez **Participants** dans le menu de votre livre et ajoutez le prénom et l'adresse e-mail de la personne, en choisissant si elle rejoint le livre comme co-auteur ou comme intervieweur.
 
-Le nombre de personnes que vous pouvez inviter dépend de votre formule : la formule Auteur fonctionne en duo (vous et un invité), la formule Famille accepte jusqu'à 10 participants. Voir les [formules et prix](/fr#new-pricing).
+Le nombre de personnes que vous pouvez inviter dépend de votre formule : la formule Livre imprimé fonctionne en duo (vous et un invité), la formule Famille accepte jusqu'à 10 participants. Voir les [formules et prix](/fr#new-pricing).
 
 Faites grandir votre histoire avec les personnes qui la connaissent le mieux.

@@ -65,7 +65,7 @@ Storyworth facts as published on storyworth.com on December 1, 2026.
 
 **Extra copies and shipping.** Extra copies cost $39 on the $99 plan and $29 on the $199 plan, against $79 for a colour Storyworth copy; after the first order, Life Story AI adds €9.90 shipping per order. The $199 plan includes five colour books. Books included in a plan ship free worldwide; Storyworth ships free in the US only. Relatives can also [order their own copies](/blog/product-news-july-2025) from a link, without you handling a bulk order.
 
-**A cheaper start.** The $49 Starter plan gives six months to write and export the book as PDF or ePub, and you can order printed copies later ($59 each).
+**A cheaper start.** The $49 Digital plan gives six months to write and export the book as PDF or ePub, and you can order printed copies later ($59 each).
 
 **Different kinds of book.** When you set up the book, you choose its subject (family history, full life story, personal memoir, birth and baby book, travel stories, life milestones, professional story or a journal, among others) and the questions adapt to it.
 
