@@ -34,7 +34,7 @@ You can also:
 - remove **red eyes**
 - **sharpen** a blurry photo
 
-![The photo editor, with its six tools beside the picture](../../../assets/blog/christmas-2026/en/photo-after.webp)
+![The photo editor, with its six tools under the picture](../../../assets/blog/christmas-2026/en/photo-after.webp)
 
 ## A word about sharpening
 

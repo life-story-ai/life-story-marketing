@@ -36,7 +36,7 @@ Apra **Impostazioni** e cerchi **App di IA collegate**. Poi prema il pulsante de
 
 - **Muse**: si apre con un messaggio già scritto. Lo invii, poi acceda a Life Story.
 - **Claude**: si apre con tutto già compilato. Confermi, poi acceda a Life Story.
-- **ChatGPT**: serve qualche passaggio in più, su un computer, e solo alcuni dei suoi piani a pagamento lo permettono. La pagina le spiega che cosa fare.
+- **ChatGPT**: serve qualche passaggio in più, su un computer, e solo alcuni dei suoi piani a pagamento lo permettono. La pagina le spiega che cosa fare. Con alcuni piani può leggere le sue storie, ma non modificarle.
 
 ## Prima di collegarlo
 

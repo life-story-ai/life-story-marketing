@@ -36,14 +36,14 @@ Lisa stellt ihre Fragen in dieser Sprache und schreibt auch darin.
 
 ## Weniger Fehler beim Diktieren
 
-Wenn Sie diktieren, achtet Life Story jetzt auf die Sprache Ihres Buches. In unseren Tests mit Aufnahmen von Menschen, die laut vorlesen, gab es dadurch auf Englisch etwa halb so viele falsche Wörter und auf Französisch etwa 40 % weniger.
+Wenn Sie diktieren, achtet Life Story jetzt auf die Sprache Ihres Buches. In unseren Tests mit Aufnahmen von Menschen, die laut vorlesen, gab es dadurch nur noch etwa halb so viele falsche Wörter.
 
 Außerdem haben wir zwei Kleinigkeiten geändert, die viel ausmachen:
 
 - Wenn Ihre Verbindung kurz abbricht, geht das Diktieren von selbst weiter.
 - Der Bildschirm Ihres Telefons bleibt an, solange Sie sprechen.
 
-Wenn Sie einen Satz in einer anderen Sprache sagen, wird das beim Diktieren meistens erkannt.
+Wenn Sie in einer anderen Sprache zu diktieren beginnen, wird das meistens nach ein paar Sekunden erkannt.
 
 ## Ein Tipp für eine gute Aufnahme
 

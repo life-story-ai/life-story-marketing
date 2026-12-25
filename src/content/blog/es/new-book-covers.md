@@ -44,4 +44,4 @@ Pulse **Proponer una nueva descripción** y Lisa le propondrá unas líneas sobr
 
 ¿La foto está un poco oscura? [Repárela primero](/blog/repair-old-family-photos).
 
-Puede cambiar la portada tantas veces como quiera, hasta que pida el libro.
+Puede cambiar la portada tantas veces como quiera. Mírela una vez más antes de hacer el pedido.

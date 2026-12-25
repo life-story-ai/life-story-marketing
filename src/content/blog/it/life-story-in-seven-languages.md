@@ -36,14 +36,14 @@ Lisa fa le domande in quella lingua, e in quella lingua scrive.
 
 ## Una dettatura che fa meno errori
 
-Quando detta, Life Story ora ascolta la lingua del suo libro. Nelle nostre prove, con registrazioni di persone che leggono ad alta voce, le parole sbagliate sono diminuite di circa la metà in inglese e di circa il 40% in francese.
+Quando detta, Life Story ora ascolta la lingua del suo libro. Nelle nostre prove, con registrazioni di persone che leggono ad alta voce, le parole sbagliate sono diminuite di circa la metà.
 
 Abbiamo cambiato anche due piccole cose che fanno una grande differenza:
 
 - se la connessione cade per un momento, la dettatura riprende da sola
 - lo schermo del telefono resta acceso mentre parla
 
-Se dice una frase in un’altra lingua, di solito la dettatura se ne accorge.
+Se comincia a dettare in un’altra lingua, di solito la dettatura se ne accorge dopo qualche secondo.
 
 ## Un consiglio per registrare bene
 

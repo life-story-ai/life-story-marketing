@@ -36,14 +36,14 @@ C’est dans cette langue que Lisa pose ses questions et qu’elle écrit.
 
 ## Une dictée qui fait moins d’erreurs
 
-Quand vous dictez, Life Story écoute maintenant la langue de votre livre. Lors de nos essais, avec des enregistrements de personnes qui lisent à voix haute, les mots mal compris ont baissé d’environ 40 % en français, et de moitié en anglais.
+Quand vous dictez, Life Story écoute maintenant la langue de votre livre. Lors de nos essais, avec des enregistrements de personnes qui lisent à voix haute, cela a réduit d’environ la moitié les mots mal compris.
 
 Nous avons aussi changé deux petites choses qui comptent beaucoup :
 
 - si la connexion se coupe un instant, la dictée reprend toute seule
 - l’écran de votre téléphone reste allumé pendant que vous parlez
 
-Si vous dites une phrase dans une autre langue, la dictée s’en rend compte en général.
+Si vous commencez à dicter dans une autre langue, la dictée s’en rend compte en général après quelques secondes.
 
 ## Un conseil pour bien dicter
 

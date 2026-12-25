@@ -36,7 +36,7 @@ Wenn er verbunden ist, können Sie ihn zum Beispiel um Folgendes bitten:
 
 - **Muse**: Es öffnet sich mit einer fertigen Nachricht. Senden Sie sie, und melden Sie sich dann bei Life Story an.
 - **Claude**: Es öffnet sich, und alles ist schon ausgefüllt. Bestätigen Sie, und melden Sie sich dann bei Life Story an.
-- **ChatGPT**: Hier sind ein paar Schritte mehr nötig, an einem Computer, und es geht nur mit einigen der kostenpflichtigen Tarife. Auf der Seite steht, was zu tun ist.
+- **ChatGPT**: Hier sind ein paar Schritte mehr nötig, an einem Computer, und es geht nur mit einigen der kostenpflichtigen Tarife. Auf der Seite steht, was zu tun ist. Mit manchen Tarifen kann ChatGPT Ihre Geschichten lesen, aber nicht ändern.
 
 ## Bevor Sie ihn verbinden
 

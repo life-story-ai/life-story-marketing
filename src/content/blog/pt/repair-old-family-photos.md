@@ -34,7 +34,7 @@ Você também pode:
 - corrigir os **olhos vermelhos**
 - **dar nitidez** a uma foto borrada
 
-![O editor de fotos, com as seis ferramentas ao lado da imagem](../../../assets/blog/christmas-2026/pt/photo-after.webp)
+![O editor de fotos, com as seis ferramentas abaixo da imagem](../../../assets/blog/christmas-2026/pt/photo-after.webp)
 
 ## Um aviso sobre a nitidez
 

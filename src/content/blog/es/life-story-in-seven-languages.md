@@ -36,14 +36,14 @@ Lisa hace las preguntas en ese idioma, y también escribe en él.
 
 ## Un dictado que se equivoca menos
 
-Cuando usted dicta, Life Story escucha ahora en el idioma de su libro. En nuestras pruebas, con grabaciones de personas que leían en voz alta, las palabras equivocadas se redujeron más o menos a la mitad en inglés y alrededor de un 40 % en francés.
+Cuando usted dicta, Life Story escucha ahora en el idioma de su libro. En nuestras pruebas, con grabaciones de personas que leían en voz alta, las palabras equivocadas se redujeron más o menos a la mitad.
 
 También hemos cambiado dos detalles que se notan mucho:
 
 - si la conexión se corta un momento, el dictado se reanuda solo
 - la pantalla del móvil sigue encendida mientras usted habla
 
-Si dice una frase en otro idioma, el dictado suele darse cuenta.
+Si empieza a dictar en otro idioma, el dictado suele darse cuenta a los pocos segundos.
 
 ## Un consejo para grabar bien
 

@@ -34,7 +34,7 @@ También puede:
 - quitar los **ojos rojos**
 - **dar nitidez** a una foto borrosa
 
-![El editor de fotos, con sus seis herramientas junto a la imagen](../../../assets/blog/christmas-2026/es/photo-after.webp)
+![El editor de fotos, con sus seis herramientas debajo de la imagen](../../../assets/blog/christmas-2026/es/photo-after.webp)
 
 ## Unas palabras sobre la nitidez
 

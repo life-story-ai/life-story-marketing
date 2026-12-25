@@ -20,7 +20,7 @@ Früher hat Lisa Ihnen eine Frage geschickt und auf Ihre Antwort gewartet. Jetzt
 
 ## Wo Sie Lisa finden
 
-Öffnen Sie Ihr Buch, und wählen Sie im Menü **Lisa**. Oder klicken Sie auf den runden Knopf mit ihrem Porträt, den Sie auf jeder Seite des Buches finden. Lisa öffnet sich neben Ihrem Text, und Sie können beim Schreiben mit ihr sprechen.
+Öffnen Sie Ihr Buch, und wählen Sie im Menü **Lisa**. Oder klicken Sie auf den runden Knopf mit ihrem Porträt, den Sie auf jeder Seite des Buches finden. Dann öffnet sich Lisa neben Ihrem Text, und Sie können beim Schreiben mit ihr sprechen.
 
 ![Das Gespräch mit Lisa auf einem Telefon, mit einem Vorschlag für die nächste Geschichte](../../../assets/blog/christmas-2026/de/lisa-phone.webp)
 
@@ -57,6 +57,6 @@ Die anderen Beteiligten können nicht lesen, was Sie mit Lisa besprechen. Unser 
 
 ## Lisas Energie
 
-Lisa hat jeden Tag eine bestimmte Menge Energie. Ein kleiner Balken im Menü zeigt sie an. Sie reicht für ein langes Gespräch. Wenn sie aufgebraucht ist, ist Lisa am nächsten Morgen wieder da. In der Zwischenzeit können Sie weiter schreiben, diktieren und Fotos hinzufügen.
+Lisa hat jeden Tag eine bestimmte Menge Energie. Ein kleiner Balken im Menü zeigt sie an. Sie reicht für ein langes Gespräch. Wenn sie aufgebraucht ist, sagt Ihnen die App, wann Lisa wieder da ist. In der Zwischenzeit können Sie weiter schreiben, diktieren und Fotos hinzufügen.
 
 [Melden Sie sich an, und begrüßen Sie Lisa](https://app.life-story.ai/sign_in?locale=de)

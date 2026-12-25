@@ -411,7 +411,7 @@ export const itContent: LandingPageContent = {
         id: 'several-books',
         question: 'Posso avere più libri?',
         answer:
-          'Sì. Tutti i suoi libri, e quelli che i familiari condividono con lei, sono nello stesso account. Ogni libro ha il proprio piano, e chi partecipa a un libro acquistato ha il 30% di sconto sul prossimo.',
+          'Sì. Tutti i suoi libri, e quelli che i familiari condividono con lei, sono nello stesso account. Ogni libro ha il proprio piano, e chi partecipa a un libro acquistato ha il 30% di sconto sul prossimo. Acceda e prema Inizia un nuovo libro: lì trova i prezzi ridotti.',
       },
       {
         id: 'time-to-write',

@@ -44,4 +44,4 @@ Appuyez sur **Proposer une nouvelle description**, et Lisa écrit quelques ligne
 
 Votre photo est un peu sombre ? [Réparez-la d’abord](/blog/repair-old-family-photos).
 
-Vous pouvez changer de couverture aussi souvent que vous le souhaitez, jusqu’à la commande du livre.
+Vous pouvez changer de couverture aussi souvent que vous le souhaitez. Regardez-la une dernière fois avant de commander.

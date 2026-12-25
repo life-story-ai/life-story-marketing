@@ -412,7 +412,7 @@ export const deContent: LandingPageContent = {
         id: 'several-books',
         question: 'Kann ich mehrere Bücher haben?',
         answer:
-          'Ja. Alle Ihre Bücher und die Bücher, die Ihre Familie mit Ihnen teilt, finden Sie in einem einzigen Konto. Jedes Buch hat sein eigenes Paket, und wer an einem bezahlten Buch beteiligt ist, bekommt 30 % Rabatt auf das nächste.',
+          'Ja. Alle Ihre Bücher und die Bücher, die Ihre Familie mit Ihnen teilt, finden Sie in einem einzigen Konto. Jedes Buch hat sein eigenes Paket, und wer an einem bezahlten Buch beteiligt ist, bekommt 30 % Rabatt auf das nächste. Melden Sie sich an, und klicken Sie auf Neues Buch beginnen: Dort sehen Sie die reduzierten Preise.',
       },
       {
         id: 'time-to-write',

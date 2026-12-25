@@ -44,4 +44,4 @@ Prema **Proponi una nuova descrizione**, e Lisa scrive qualche riga sul suo libr
 
 La foto è un po’ scura? [Prima la ritocchi](/blog/repair-old-family-photos).
 
-Può cambiare la copertina tutte le volte che vuole, finché non ordina il libro.
+Può cambiare la copertina tutte le volte che vuole. La guardi ancora una volta prima di ordinare.

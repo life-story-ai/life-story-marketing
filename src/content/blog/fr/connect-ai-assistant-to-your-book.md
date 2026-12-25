@@ -36,7 +36,7 @@ Ouvrez les **Paramètres** et cherchez **Applications IA connectées**. Appuyez 
 
 - **Muse** : il s’ouvre avec un message déjà écrit. Envoyez-le, puis connectez-vous à Life Story.
 - **Claude** : il s’ouvre avec tout déjà rempli. Confirmez, puis connectez-vous à Life Story.
-- **ChatGPT** : il faut quelques étapes de plus, sur un ordinateur, et seuls certains abonnements payants le permettent. La page vous dit quoi faire.
+- **ChatGPT** : il faut quelques étapes de plus, sur un ordinateur, et seuls certains abonnements payants le permettent. La page vous dit quoi faire. Avec certains abonnements, il peut lire vos histoires, mais pas les modifier.
 
 ## Avant de vous lancer
 

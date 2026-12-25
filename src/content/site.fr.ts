@@ -47,7 +47,7 @@ const frFaq: FaqItem[] = [
     id: 'several-books',
     question: 'Puis-je avoir plusieurs livres ?',
     answer:
-      'Oui. Tous vos livres, et ceux que vos proches partagent avec vous, sont dans le même compte. Chaque livre a sa propre formule, et toute personne qui participe à un livre payé a 30 % de remise sur le suivant.',
+      'Oui. Tous vos livres, et ceux que vos proches partagent avec vous, sont dans le même compte. Chaque livre a sa propre formule, et toute personne qui participe à un livre payé a 30 % de remise sur le suivant. Connectez-vous et appuyez sur Commencer un nouveau livre : les prix réduits y sont affichés.',
   },
   {
     id: 'time-to-write',

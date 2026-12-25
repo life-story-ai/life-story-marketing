@@ -34,7 +34,7 @@ Sie können außerdem:
 - **rote Augen** entfernen
 - ein unscharfes Foto **schärfen**
 
-![Die Seite zum Bearbeiten eines Fotos, mit den sechs Werkzeugen neben dem Bild](../../../assets/blog/christmas-2026/de/photo-after.webp)
+![Die Seite zum Bearbeiten eines Fotos, mit den sechs Werkzeugen unter dem Bild](../../../assets/blog/christmas-2026/de/photo-after.webp)
 
 ## Ein Wort zum Schärfen
 

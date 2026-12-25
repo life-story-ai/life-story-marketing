@@ -20,7 +20,7 @@ Lisa used to send you a question, and wait for your answer. Now you can have a r
 
 ## Where to find her
 
-Open your book and choose **Lisa** in the menu. You can also press the round button with her portrait, on any page of the book. She opens beside your text, so you can talk with her while you write.
+Open your book and choose **Lisa** in the menu. You can also press the round button with her portrait, on any page of the book. There, she opens beside your text, so you can talk with her while you write.
 
 ![Lisa’s conversation on a phone, with a suggestion for the next story](../../../assets/blog/christmas-2026/en/lisa-phone.webp)
 
@@ -57,6 +57,6 @@ The other people of your book cannot read what you say to Lisa. Our team can rea
 
 ## Lisa’s energy
 
-Lisa has a certain amount of energy each day, shown by a small bar in the menu. It is enough for a long conversation. If it runs out, she comes back the next morning. In the meantime, you can still write, dictate and add photos.
+Lisa has a certain amount of energy each day, shown by a small bar in the menu. It is enough for a long conversation. If it runs out, the app tells you when she will be back. In the meantime, you can still write, dictate and add photos.
 
 [Sign in and say hello to Lisa](https://app.life-story.ai/sign_in)

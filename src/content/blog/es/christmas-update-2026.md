@@ -3,7 +3,7 @@ locale: es
 translationKey: christmas-update-2026
 routeSlug: christmas-update-2026
 title: "Nuestro regalo de Navidad: un Life Story completamente nuevo"
-description: "La mayor actualización de Life Story AI: hable con Lisa, ponga varias fotos en una historia, repare fotos antiguas, escriba en siete idiomas y mucho más."
+description: "La mayor actualización de Life Story AI: hable con Lisa, ponga varias fotos en una historia, repare fotos antiguas, use la aplicación en siete idiomas y mucho más."
 excerpt: "Ahora Lisa puede conversar con usted y ayudarle en el libro. En cada historia caben varias fotos, las imágenes antiguas recuperan la luz y toda la aplicación se lee mejor."
 publishDate: 2026-12-25T13:00:00Z
 author: Life Story AI

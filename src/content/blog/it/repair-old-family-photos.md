@@ -34,7 +34,7 @@ Può anche:
 - togliere gli **occhi rossi**
 - **rendere nitida** una foto sfocata
 
-![La pagina per ritoccare la foto, con i sei strumenti accanto all’immagine](../../../assets/blog/christmas-2026/it/photo-after.webp)
+![La pagina per ritoccare la foto, con i sei strumenti sotto l’immagine](../../../assets/blog/christmas-2026/it/photo-after.webp)
 
 ## Due parole sulla nitidezza
 

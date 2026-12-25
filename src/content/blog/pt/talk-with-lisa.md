@@ -20,7 +20,7 @@ Antes, a Lisa enviava uma pergunta e esperava sua resposta. Agora vocês podem c
 
 ## Onde encontrar a Lisa
 
-Abra seu livro e escolha **Lisa** no menu. Você também pode clicar no botão redondo com o retrato dela, em qualquer página do livro. A conversa se abre ao lado do seu texto, e assim você fala com ela enquanto escreve.
+Abra seu livro e escolha **Lisa** no menu. Você também pode clicar no botão redondo com o retrato dela, em qualquer página do livro. Por esse botão, a conversa se abre ao lado do seu texto, e assim você fala com ela enquanto escreve.
 
 ![A conversa com a Lisa em um telefone, com uma sugestão para a próxima história](../../../assets/blog/christmas-2026/pt/lisa-phone.webp)
 
@@ -57,6 +57,6 @@ As outras pessoas do livro não podem ler o que você diz à Lisa. Nossa equipe 
 
 ## A energia da Lisa
 
-A Lisa tem uma certa quantidade de energia por dia, indicada por uma pequena barra no menu. É o bastante para uma longa conversa. Se a energia acabar, ela volta na manhã seguinte. Enquanto isso, você ainda pode escrever, ditar e adicionar fotos.
+A Lisa tem uma certa quantidade de energia por dia, indicada por uma pequena barra no menu. É o bastante para uma longa conversa. Se a energia acabar, o aplicativo avisa quando ela volta. Enquanto isso, você ainda pode escrever, ditar e adicionar fotos.
 
 [Entre e dê um oi para a Lisa](https://app.life-story.ai/sign_in?locale=pt)

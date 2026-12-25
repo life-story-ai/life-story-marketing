@@ -34,7 +34,7 @@ related:
 - **去红眼**
 - 让模糊的照片**变清晰**
 
-![照片编辑页面，图片旁边有六个工具](../../../assets/blog/christmas-2026/zh/photo-after.webp)
+![照片编辑页面，图片下方有六个工具](../../../assets/blog/christmas-2026/zh/photo-after.webp)
 
 ## 关于“变清晰”，有一点要说明
 

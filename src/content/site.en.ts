@@ -411,7 +411,7 @@ export const enContent: LandingPageContent = {
         id: 'several-books',
         question: 'Can I have several books?',
         answer:
-          'Yes. All your books, and the books your family shares with you, are in the same account. Each book has its own plan, and anyone who takes part in a paid book gets 30% off the next one.',
+          'Yes. All your books, and the books your family shares with you, are in the same account. Each book has its own plan, and anyone who takes part in a paid book gets 30% off the next one. Sign in and press Start a new book: the reduced prices are shown there.',
       },
       {
         id: 'time-to-write',

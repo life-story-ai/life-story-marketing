@@ -34,7 +34,7 @@ Vous pouvez aussi :
 - corriger les **yeux rouges**
 - **rendre plus nette** une photo floue
 
-![L’éditeur de photos, avec ses six outils à côté de l’image](../../../assets/blog/christmas-2026/fr/photo-after.webp)
+![L’éditeur de photos, avec ses six outils sous l’image](../../../assets/blog/christmas-2026/fr/photo-after.webp)
 
 ## Un mot sur la netteté
 

@@ -413,7 +413,7 @@ export const esContent: LandingPageContent = {
         id: 'several-books',
         question: '¿Puedo tener varios libros?',
         answer:
-          'Sí. Todos sus libros, y los que su familia comparte con usted, están en la misma cuenta. Cada libro tiene su propio plan, y quien participa en un libro de pago tiene un 30 % de descuento en el siguiente.',
+          'Sí. Todos sus libros, y los que su familia comparte con usted, están en la misma cuenta. Cada libro tiene su propio plan, y quien participa en un libro de pago tiene un 30 % de descuento en el siguiente. Inicie sesión y pulse Empezar otro libro: allí verá los precios rebajados.',
       },
       {
         id: 'time-to-write',

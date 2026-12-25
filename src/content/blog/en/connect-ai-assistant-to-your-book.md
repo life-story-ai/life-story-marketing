@@ -36,7 +36,7 @@ Open **Settings** and find **Connected AI apps**. Then press the button of your 
 
 - **Muse**: it opens with a message already written. Send it, then sign in to Life Story.
 - **Claude**: it opens with everything filled in. Confirm, then sign in to Life Story.
-- **ChatGPT**: this takes a few more steps, on a computer, and only some of its paid plans allow it. The page tells you what to do.
+- **ChatGPT**: this takes a few more steps, on a computer, and only some of its paid plans allow it. The page tells you what to do. With some plans, it can read your stories but not change them.
 
 ## Before you connect
 

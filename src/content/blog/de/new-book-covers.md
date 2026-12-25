@@ -44,4 +44,4 @@ Klicken Sie auf **Neue Beschreibung vorschlagen**, und Lisa schlägt Ihnen ein p
 
 Ist Ihr Foto ein wenig dunkel? [Bessern Sie es zuerst aus](/blog/repair-old-family-photos).
 
-Sie können den Umschlag so oft ändern, wie Sie möchten, bis Sie das Buch bestellen.
+Sie können den Umschlag so oft ändern, wie Sie möchten. Sehen Sie ihn sich vor der Bestellung noch einmal an.

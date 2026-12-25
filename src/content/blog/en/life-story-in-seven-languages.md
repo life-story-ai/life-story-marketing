@@ -36,14 +36,14 @@ Lisa asks her questions in that language, and writes in it.
 
 ## Dictation that makes fewer mistakes
 
-When you dictate, Life Story now listens for the language of your book. In our tests with recordings of people reading aloud, this cut the wrong words by about half in English, and by about 40% in French.
+When you dictate, Life Story now listens for the language of your book. In our tests with recordings of people reading aloud, this cut the wrong words by about half.
 
 We also changed two small things that make a big difference:
 
 - if your connection drops for a moment, dictation starts again by itself
 - the screen of your phone stays on while you speak
 
-If you say a sentence in another language, dictation usually notices it.
+If you start dictating in another language, dictation usually notices after a few seconds.
 
 ## A tip for a good recording
 

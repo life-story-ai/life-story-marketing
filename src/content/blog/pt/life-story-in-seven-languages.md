@@ -36,14 +36,14 @@ Seu livro pode estar em um idioma diferente do aplicativo. Há mais de 100 idiom
 
 ## Um ditado que erra menos
 
-Quando você dita, o Life Story agora escuta no idioma do seu livro. Em nossos testes, com gravações de pessoas lendo em voz alta, as palavras erradas caíram para cerca da metade em inglês e diminuíram cerca de 40% em francês.
+Quando você dita, o Life Story agora escuta no idioma do seu livro. Em nossos testes, com gravações de pessoas lendo em voz alta, as palavras erradas caíram para cerca da metade.
 
 Também mudamos duas pequenas coisas que fazem uma grande diferença:
 
 - se a conexão cair por um instante, o ditado recomeça sozinho
 - a tela do seu telefone fica acesa enquanto você fala
 
-Se você disser uma frase em outro idioma, o ditado costuma perceber.
+Se você começar a ditar em outro idioma, o ditado costuma perceber depois de alguns segundos.
 
 ## Uma dica para uma boa gravação
 

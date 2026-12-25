@@ -44,4 +44,4 @@ Press **Suggest a new description**, and Lisa proposes a few lines about your bo
 
 Is your photo a little dark? [Repair it first](/blog/repair-old-family-photos).
 
-You can change the cover as often as you want, until you order the book.
+You can change the cover as often as you want. Look at it once more before you order.

@@ -44,4 +44,4 @@ Clique em **Sugerir uma nova descrição**, e a Lisa propõe algumas linhas sobr
 
 Sua foto está um pouco escura? [Melhore-a primeiro](/blog/repair-old-family-photos).
 
-Você pode mudar a capa quantas vezes quiser, até fazer o pedido do livro.
+Você pode mudar a capa quantas vezes quiser. Olhe para ela mais uma vez antes de fazer o pedido.

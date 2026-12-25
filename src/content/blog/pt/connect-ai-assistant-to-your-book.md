@@ -36,7 +36,7 @@ Abra **Configurações** e procure **Aplicativos de IA conectados**. Depois, cli
 
 - **Muse**: ele abre com uma mensagem já escrita. Envie-a e depois entre no Life Story.
 - **Claude**: ele abre com tudo preenchido. Confirme e depois entre no Life Story.
-- **ChatGPT**: são necessárias mais algumas etapas, em um computador, e só alguns dos planos pagos dele permitem isso. A página explica o que fazer.
+- **ChatGPT**: são necessárias mais algumas etapas, em um computador, e só alguns dos planos pagos dele permitem isso. A página explica o que fazer. Em alguns planos, ele pode ler suas histórias, mas não alterá-las.
 
 ## Antes de conectar
 
