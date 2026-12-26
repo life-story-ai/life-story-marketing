@@ -313,7 +313,7 @@ export const itContent: LandingPageContent = {
       },
       {
         label: 'Partecipanti',
-        tooltip: 'Il numero di autori o intervistatori che possono accedere all’app',
+        tooltip: 'Il numero di persone che scrivono nel libro, il proprietario compreso. Può invitare quanti intervistatori e lettori vuole',
         values: [
           `Individuale, ${plans.starter.contributors} autore`,
           '👥 <strong>In due (lei + 1 ospite)</strong>',
@@ -323,7 +323,7 @@ export const itContent: LandingPageContent = {
       {
         label: 'Biografa IA',
         tooltip: 'Dettatura, domande personalizzate, conversazione con Lisa, aiuto nella scrittura e altro ancora',
-        values: ['Inclusa', 'Inclusa', 'Inclusa'],
+        values: ['Inclusa', 'Inclusa, <strong>limite giornaliero di IA doppio</strong>', 'Inclusa, <strong>limite giornaliero di IA doppio</strong>'],
       },
       {
         label: 'Durata dell’accesso',
@@ -398,7 +398,7 @@ export const itContent: LandingPageContent = {
       {
         id: 'participants',
         question: 'Quante persone possono partecipare alla scrittura di un libro?',
-        answer: 'Dipende dal piano: una sola persona con Libro digitale, due con Libro stampato e fino a 10 partecipanti con Famiglia.',
+        answer: 'Dipende dal piano: una sola persona con Libro digitale, due con Libro stampato e fino a 10 partecipanti con Famiglia. Contano tutte le persone che scrivono, compreso il proprietario. Gli intervistatori e i lettori non contano.',
       },
       {
         id: 'languages',

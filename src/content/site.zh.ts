@@ -313,7 +313,7 @@ export const zhContent: LandingPageContent = {
       },
       {
         label: '参与人数',
-        tooltip: '可以使用应用的作者或提问人的数量',
+        tooltip: '在书中写作的人数，包括您自己。提问人和读者可以邀请任意多位',
         values: [
           `单人，${plans.starter.contributors} 位作者`,
           '👥 <strong>双人（您和 1 位受邀者）</strong>',
@@ -323,7 +323,7 @@ export const zhContent: LandingPageContent = {
       {
         label: 'AI 传记作家',
         tooltip: '语音输入、专属问题、与 Lisa 对话、写作帮助等',
-        values: ['包含', '包含', '包含'],
+        values: ['包含', '包含，<strong>每日 AI 用量上限加倍</strong>', '包含，<strong>每日 AI 用量上限加倍</strong>'],
       },
       {
         label: '使用期',
@@ -398,7 +398,7 @@ export const zhContent: LandingPageContent = {
       {
         id: 'participants',
         question: '一本书可以有多少人参与写作？',
-        answer: '这取决于您的套餐：电子版为单人，纸质版为双人，家庭版最多 10 人。',
+        answer: '这取决于您的套餐：电子版为单人，纸质版为双人，家庭版最多 10 人。所有写作的人都计入，包括所有者。提问人和读者不计入。',
       },
       {
         id: 'languages',

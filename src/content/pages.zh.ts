@@ -170,6 +170,7 @@ export const zh: TranslatedPages = {
             <p><strong>与 Lisa 的对话：</strong>您与 Lisa 交谈时，我们会向 OpenAI 的模型发送您的消息和她的回复、书的笔记，以及她回答您所需要的内容：书的资料、她阅读的故事、当前打开的页面、书的近期活动摘要、您的姓名，以及参与这本书的人的姓名和身份。在需要帮助您或解决问题时，我们的团队可以阅读对话。如果您请 Lisa 把问题转给我们的团队，她会向我们发送一份简短的摘要。</p>
             <p><strong>您的照片：</strong>为了让 Lisa 和您的故事摘要知道照片上有什么，我们会向 OpenAI 的模型发送您故事里的照片和封面照片。AI 会用文字描述每张照片，我们把这段描述与照片一起保存。AI 收到的指示是：绝不说出或猜测照片中的人是谁。描述可能有错误。删除照片时，描述也会一起删除。</p>
             <p><strong>语音输入：</strong>您使用语音输入时，您的浏览器会把麦克风录到的声音直接发送给 Deepgram，由其返回文字。我们不会收到或保留这些声音。</p>
+            <p><strong>手稿和录音：</strong>当您把书页照片或录音发给 Lisa 以便写成故事时，OpenAI 会收到书页照片和文字，Deepgram 会收到录音。这些文件会经过为我们存储文件的 Cloudinary。我们会在读完后删除这些文件，最迟不超过一周，并将其文字与您的对话一起保存。</p>
             <p><strong>我们保留的副本：</strong>我们会在自己的数据库中保留每次发送给 AI 的请求及其回答的副本，用来检查质量和成本。我们还会在我们的统计服务商 PostHog 处保留这些请求的技术日志（所用模型、时长、大小）。该日志可能包含发送给 AI 的文字的副本，其中包括您故事中的段落。</p>
             <p>OpenAI 和 Deepgram 按照各自的条款和隐私承诺处理这些数据。</p>
             <h3>5. 已连接的 AI 助手（ChatGPT、Claude）</h3>
@@ -180,7 +181,7 @@ export const zh: TranslatedPages = {
             <p>我们不出售您的个人信息。我们只按照本政策所述，与帮助我们运营服务的公司共享这些信息。每家公司只会收到其所需要的内容：</p>
             <ul>
               <li><strong>OpenAI</strong>（写作帮助和与 Lisa 的对话）：您的故事文字、问题、回答、书的资料、您与 Lisa 的对话、书的笔记，以及您故事里的照片和封面照片。</li>
-              <li><strong>Deepgram</strong>（语音输入）：麦克风录到的声音。</li>
+              <li><strong>Deepgram</strong>（语音输入和录音）：麦克风录到的声音，以及您发给 Lisa 的录音。</li>
               <li><strong>OVHcloud</strong>（在法国托管应用及其数据库）：应用的全部数据。</li>
               <li><strong>Google</strong>：如果您选择，使用 Google 登录；存储我们的加密备份（Google Drive）；网站和应用中的 Google Tag Manager 和 Google Analytics（访问的页面、设备、IP 地址、Cookie 标识符）。Google Tag Manager 还可能加载用于衡量我们广告活动效果的标签。</li>
               <li><strong>GitHub</strong>（托管 life-story.ai 网站）：技术性连接数据，例如您的 IP 地址。</li>

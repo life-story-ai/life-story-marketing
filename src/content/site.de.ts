@@ -314,7 +314,7 @@ export const deContent: LandingPageContent = {
       },
       {
         label: 'Beteiligte',
-        tooltip: 'Wie viele Personen zum Schreiben oder Fragenstellen Zugang zur App haben',
+        tooltip: 'Wie viele Personen am Buch schreiben, Sie eingeschlossen. Zum Fragenstellen und Mitlesen können Sie beliebig viele einladen',
         values: [
           `Solo, ${plans.starter.contributors} Person`,
           '👥 <strong>Duo (Sie + 1 Person)</strong>',
@@ -324,7 +324,7 @@ export const deContent: LandingPageContent = {
       {
         label: 'KI-Biografin',
         tooltip: 'Diktieren, persönliche Fragen, Gespräche mit Lisa, Hilfe beim Schreiben und vieles mehr',
-        values: ['Inklusive', 'Inklusive', 'Inklusive'],
+        values: ['Inklusive', 'Inklusive, <strong>doppeltes tägliches KI-Limit</strong>', 'Inklusive, <strong>doppeltes tägliches KI-Limit</strong>'],
       },
       {
         label: 'Zugang zur App',
@@ -399,7 +399,7 @@ export const deContent: LandingPageContent = {
       {
         id: 'participants',
         question: 'Wie viele Personen können an einem Buch mitschreiben?',
-        answer: 'Das hängt von Ihrem Paket ab: allein mit „Digital“, zu zweit mit „Gedrucktes Buch“ und bis zu 10 Beteiligte mit „Familie“.',
+        answer: 'Das hängt von Ihrem Paket ab: allein mit „Digital“, zu zweit mit „Gedrucktes Buch“ und bis zu 10 Beteiligte mit „Familie“. Gezählt werden alle, die schreiben, auch die Person, der das Buch gehört. Wer nur Fragen stellt oder mitliest, zählt nicht.',
       },
       {
         id: 'languages',
