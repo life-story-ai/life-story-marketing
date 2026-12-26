@@ -5,7 +5,7 @@ routeSlug: talk-with-lisa
 title: "Converse com a Lisa: ela conhece seu livro e ajuda você a escrever"
 description: "Escreva ou fale com a Lisa, sua biógrafa de IA. Ela lê seu livro, sugere a próxima história, corrige textos e organiza capítulos, sempre com sua aprovação."
 excerpt: "Até agora, a Lisa fazia as perguntas. Agora você pode responder a ela, pedir ajuda e deixar com ela as pequenas tarefas do livro."
-publishDate: 2026-12-25T12:54:00Z
+publishDate: 2026-12-26T12:54:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/pt/cover-talk-with-lisa.webp
 coverAlt: "A Lisa aberta ao lado de uma história, em um computador"

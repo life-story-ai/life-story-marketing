@@ -5,7 +5,7 @@ routeSlug: photos-inside-your-stories
 title: "把照片放进故事里，讲到哪儿就放在哪儿"
 description: "现在，一个故事可以放多张照片，就在段落之间，还能配上说明文字。看看怎么放，以及印成书后是什么样子。"
 excerpt: "以前的规矩是：一个故事，一张照片，单独一页。您希望能多放几张，现在，正文里想放多少张都可以。"
-publishDate: 2026-12-25T12:44:00Z
+publishDate: 2026-12-26T12:44:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/zh/cover-photos-inside-your-stories.webp
 coverAlt: "一个故事，两个段落之间有一组三张照片"

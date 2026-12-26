@@ -5,7 +5,7 @@ routeSlug: talk-with-lisa
 title: "和 Lisa 聊聊：她了解您的书，也能帮您写"
 description: "给 AI 传记作家 Lisa 写字或说话。她会读您的书，建议下一个故事，修改文字，移动章节，每一步都先征得您的同意。"
 excerpt: "以前总是 Lisa 提问。现在，您可以和她对话，请她帮忙，把书里的小事交给她。"
-publishDate: 2026-12-25T12:54:00Z
+publishDate: 2026-12-26T12:54:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/zh/cover-talk-with-lisa.webp
 coverAlt: "电脑上，Lisa 的对话在一个故事旁边打开"

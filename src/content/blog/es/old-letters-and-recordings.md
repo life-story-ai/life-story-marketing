@@ -5,7 +5,7 @@ routeSlug: old-letters-and-recordings
 title: "Sus cartas antiguas y sus grabaciones se convierten en historias"
 description: "Envíe a Lisa fotos de páginas manuscritas o grabaciones de la familia. Ella las pasa a texto, le pregunta qué quiere y añade las historias al libro cuando usted dice que sí."
 excerpt: "Una carta en un cajón, el cuaderno de una abuela, la voz de un hermano en un móvil: ahora Lisa puede convertirlos en historias para su libro."
-publishDate: 2026-12-25T12:57:00Z
+publishDate: 2026-12-26T12:57:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/es/cover-old-letters-and-recordings.webp
 coverAlt: "Una página de un cuaderno antiguo y, al lado, la conversación con Lisa en un móvil, con dos historias añadidas al libro"

@@ -5,7 +5,7 @@ routeSlug: several-books-one-account
 title: "Plusieurs livres dans un seul compte, et 30 % de remise sur le suivant"
 description: "Gardez tous vos livres dans un seul compte Life Story, à côté de ceux que vos proches partagent avec vous. Et profitez de 30 % de remise sur le prochain."
 excerpt: "Votre enfance, la vie de votre mère, les recettes de la famille : tous vos livres sont maintenant au même endroit. Et le prochain coûte moins cher."
-publishDate: 2026-12-25T12:29:00Z
+publishDate: 2026-12-26T12:29:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/fr/cover-several-books-one-account.webp
 coverAlt: "La liste des livres sur un téléphone : mes livres, et les livres partagés avec moi"

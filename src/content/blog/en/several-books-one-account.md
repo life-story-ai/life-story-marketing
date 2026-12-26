@@ -5,7 +5,7 @@ routeSlug: several-books-one-account
 title: "Several books in one account, and 30% off the next one"
 description: "Keep all your books in one Life Story account, next to the books your family shares with you. If you take part in a paid book, your next one is 30% off."
 excerpt: "Your childhood, your mother’s life, the family cookbook: all your books now live in the same place. And the next one costs less."
-publishDate: 2026-12-25T12:29:00Z
+publishDate: 2026-12-26T12:29:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/en/cover-several-books-one-account.webp
 coverAlt: "The list of books on a phone: my books, and the books shared with me"

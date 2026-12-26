@@ -6,7 +6,7 @@ title: "Transformer des enregistrements vocaux en livre imprimé"
 description: "Faire d'enregistrements de famille un livre imprimé en 6 étapes : rassembler, transcrire, corriger, bâtir les chapitres, illustrer, imprimer."
 excerpt: "Les enregistrements vocaux renferment des histoires précieuses, mais rares sont les familles qui réécoutent des heures d'audio. Six étapes pour en faire un livre que l'on lira vraiment, avec un exemple de correction d'une réponse orale."
 publishDate: 2026-07-06
-updatedDate: 2026-12-25
+updatedDate: 2026-12-26
 author: Life Story AI
 cover: ../../../assets/blog/product-news-july-2025.png
 coverAlt: Livre de vie imprimé à partir d'enregistrements vocaux

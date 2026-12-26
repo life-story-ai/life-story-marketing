@@ -5,7 +5,7 @@ routeSlug: connect-ai-assistant-to-your-book
 title: "已经在用 Muse、Claude 或 ChatGPT？把它连接到您的书"
 description: "把 Muse、Claude 或 ChatGPT 连接到 Life Story AI，让您的助手为您阅读、修改或添加书里的故事。您可以随时断开连接。"
 excerpt: "如果您平时就和 AI 助手聊天，现在它也能打开您的书：给您读故事、修改故事，或添加新的故事。"
-publishDate: 2026-12-25T12:04:00Z
+publishDate: 2026-12-26T12:04:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/zh/cover-connect-ai-assistant-to-your-book.webp
 coverAlt: "设置中连接 Muse、Claude 和 ChatGPT 的按钮"

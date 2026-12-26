@@ -5,7 +5,7 @@ routeSlug: preview-and-track-your-book
 title: "Tournez les pages avant de commander, puis suivez le colis"
 description: "Voyez votre livre de vie page par page avant l’impression, deux pages à la fois, puis suivez votre commande de l’imprimeur jusqu’à votre porte."
 excerpt: "Lisez votre livre à l’écran comme s’il était ouvert sur la table. Puis, une fois commandé, voyez où il en est à chaque étape."
-publishDate: 2026-12-25T12:09:00Z
+publishDate: 2026-12-26T12:09:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/fr/cover-preview-and-track-your-book.webp
 coverAlt: "L’aperçu d’un livre, ouvert sur deux pages"

@@ -5,7 +5,7 @@ routeSlug: new-book-covers
 title: "Vier neue Umschläge für Ihr Buch: Welcher ist Ihrer?"
 description: "Fotoalbum, Jahresringe, Wildblumen und Luftpost: vier neue Umschläge für Ihre Lebensgeschichte, jeder rund um Ihr eigenes Foto. Probieren Sie sie aus."
 excerpt: "Ein Album, die Ringe eines Baumes, Wildblumen oder ein Luftpostbrief: Wählen Sie den Umschlag, der zu Ihrer Geschichte passt, und fügen Sie Ihr eigenes Foto hinzu."
-publishDate: 2026-12-25T12:14:00Z
+publishDate: 2026-12-26T12:14:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/de/cover-new-book-covers.webp
 coverAlt: "Die vier neuen Umschläge nebeneinander"

@@ -5,7 +5,7 @@ routeSlug: start-your-book-with-lisa
 title: "Iniziare il libro con una conversazione, non con un modulo"
 description: "Ora un nuovo libro comincia con una chiacchierata: Lisa fa qualche domanda semplice, lei risponde a voce o per iscritto, e i primi capitoli sono pronti."
 excerpt: "Lisa saluta, chiede di chi parla il libro e a chi è destinato, e prepara i primi capitoli. A lei basta rispondere."
-publishDate: 2026-12-25T12:49:00Z
+publishDate: 2026-12-26T12:49:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/it/cover-start-your-book-with-lisa.webp
 coverAlt: "Lisa fa le prime domande su un nuovo libro"

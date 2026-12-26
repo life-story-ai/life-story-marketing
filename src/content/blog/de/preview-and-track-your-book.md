@@ -5,7 +5,7 @@ routeSlug: preview-and-track-your-book
 title: "Erst im Buch blättern, dann bestellen und die Sendung verfolgen"
 description: "Sehen Sie sich Ihr Buch vor dem Druck Seite für Seite an, und verfolgen Sie dann Ihre Bestellung von der Druckerei bis zu Ihnen nach Hause."
 excerpt: "Lesen Sie Ihr Buch auf dem Bildschirm, als läge es offen auf dem Tisch. Und nach der Bestellung sehen Sie bei jedem Schritt, wo es gerade ist."
-publishDate: 2026-12-25T12:09:00Z
+publishDate: 2026-12-26T12:09:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/de/cover-preview-and-track-your-book.webp
 coverAlt: "Die Vorschau eines Buches, aufgeschlagen auf einer Doppelseite"

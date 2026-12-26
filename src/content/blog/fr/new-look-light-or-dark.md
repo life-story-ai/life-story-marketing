@@ -5,7 +5,7 @@ routeSlug: new-look-light-or-dark
 title: "Un nouveau visage : des lettres plus grandes, un écran clair ou sombre"
 description: "Life Story AI change de visage et se lit plus facilement : texte plus grand, contraste plus net, même menu partout, écran clair ou sombre selon vos goûts."
 excerpt: "Des lettres plus grandes, un contraste plus net, et le choix entre clair et sombre. Nous avons redessiné chaque page pour reposer vos yeux."
-publishDate: 2026-12-25T12:19:00Z
+publishDate: 2026-12-26T12:19:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/fr/cover-new-look-light-or-dark.webp
 coverAlt: "La même page d’un livre sur deux téléphones, l’un clair, l’autre sombre"

@@ -5,7 +5,7 @@ routeSlug: follow-the-book-you-gave
 title: "Vous avez offert un livre ? Regardez-le grandir"
 description: "Quand la personne active le Life Story que vous avez offert, vous pouvez lire ses histoires au fil de l’écriture, proposer des questions et commander un exemplaire."
 excerpt: "Un cadeau que l’on peut suivre : lisez chaque histoire au fil de l’écriture, proposez une question, et commandez votre exemplaire quand le livre est prêt."
-publishDate: 2026-12-25T12:24:00Z
+publishDate: 2026-12-26T12:24:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/fr/cover-follow-the-book-you-gave.webp
 coverAlt: "Un livre ouvert par un lecteur, avec les boutons pour proposer une question et commander un exemplaire"

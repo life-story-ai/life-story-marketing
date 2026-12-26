@@ -5,7 +5,7 @@ routeSlug: christmas-update-2026
 title: "Unser Weihnachtsgeschenk für Sie: ein ganz neues Life Story"
 description: "Das größte Update von Life Story AI: mit Lisa sprechen, mehrere Fotos pro Geschichte, alte Bilder ausbessern, sieben Sprachen und vieles mehr."
 excerpt: "Mit Lisa können Sie jetzt richtige Gespräche führen, und sie hilft Ihnen im Buch. Ihre Geschichten fassen mehrere Fotos, alte Bilder werden wieder hell, und die ganze App ist besser lesbar."
-publishDate: 2026-12-25T13:00:00Z
+publishDate: 2026-12-26T13:00:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/de/cover-christmas-update-2026.webp
 coverAlt: "Vier neue Umschläge nebeneinander, unter einem Tannenzweig mit Lichtern"

@@ -5,7 +5,7 @@ routeSlug: new-book-covers
 title: "Quatre nouvelles couvertures : laquelle ressemble à votre livre ?"
 description: "Album photo, Au fil des ans, Fleurs des champs et Par avion : quatre nouvelles couvertures pour votre livre de vie, chacune composée autour de votre photo."
 excerpt: "Un album, les cernes d’un arbre, des fleurs des champs ou une lettre par avion : choisissez la couverture qui ressemble à votre histoire, et ajoutez votre photo."
-publishDate: 2026-12-25T12:14:00Z
+publishDate: 2026-12-26T12:14:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/fr/cover-new-book-covers.webp
 coverAlt: "Les quatre nouvelles couvertures côte à côte"

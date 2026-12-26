@@ -5,7 +5,7 @@ routeSlug: talk-with-lisa
 title: "Sprechen Sie mit Lisa: Sie kennt Ihr Buch und hilft Ihnen beim Schreiben"
 description: "Schreiben Sie Lisa oder sprechen Sie mit ihr. Sie liest Ihr Buch, schlägt Geschichten vor, verbessert Texte und ordnet Kapitel, wenn Sie zustimmen."
 excerpt: "Bisher hat Lisa die Fragen gestellt. Jetzt können Sie sich mit ihr unterhalten, sie um Hilfe bitten und ihr die kleinen Arbeiten am Buch überlassen."
-publishDate: 2026-12-25T12:54:00Z
+publishDate: 2026-12-26T12:54:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/de/cover-talk-with-lisa.webp
 coverAlt: "Lisa, geöffnet neben einer Geschichte, auf einem Computer"

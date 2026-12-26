@@ -5,7 +5,7 @@ routeSlug: old-letters-and-recordings
 title: "Le vecchie lettere e le registrazioni diventano storie"
 description: "Invii a Lisa foto di pagine scritte a mano o registrazioni di famiglia. Lisa ne ricava il testo, le chiede che cosa desidera e aggiunge le storie solo dopo il suo sì."
 excerpt: "Una lettera in un cassetto, il quaderno di una nonna, la voce di un fratello su un telefono: ora Lisa può farne delle storie per il suo libro."
-publishDate: 2026-12-25T12:57:00Z
+publishDate: 2026-12-26T12:57:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/it/cover-old-letters-and-recordings.webp
 coverAlt: "Una pagina di un vecchio quaderno e, accanto, la conversazione con Lisa su un telefono, con due storie aggiunte al libro"

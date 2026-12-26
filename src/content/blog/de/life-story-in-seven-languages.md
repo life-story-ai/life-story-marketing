@@ -5,7 +5,7 @@ routeSlug: life-story-in-seven-languages
 title: "Life Story spricht jetzt sieben Sprachen und hört besser zu"
 description: "Life Story AI gibt es auf Deutsch und in sechs weiteren Sprachen. Diktieren können Sie Ihre Geschichten in mehr als 100 Sprachen und Varianten."
 excerpt: "Die App gibt es jetzt in sieben Sprachen. Und beim Diktieren weiß sie, auf welche Sprache sie achten muss, und macht deshalb weniger Fehler."
-publishDate: 2026-12-25T12:34:00Z
+publishDate: 2026-12-26T12:34:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/de/cover-life-story-in-seven-languages.webp
 coverAlt: "Dieselbe Seite eines Buches auf fünf Telefonen, in fünf Sprachen"

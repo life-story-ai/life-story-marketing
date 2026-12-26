@@ -5,7 +5,7 @@ routeSlug: life-story-in-seven-languages
 title: "Life Story 会说七种语言了，也听得更准"
 description: "Life Story AI 现在支持英语、法语、西班牙语、德语、意大利语、葡萄牙语和中文，您还可以用 100 多种语言和地区变体口述故事。"
 excerpt: "应用现在有七种语言。您用语音输入时，它知道该听哪种语言，所以出错更少。"
-publishDate: 2026-12-25T12:34:00Z
+publishDate: 2026-12-26T12:34:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/zh/cover-life-story-in-seven-languages.webp
 coverAlt: "五部手机上显示书的同一页，用的是五种语言"

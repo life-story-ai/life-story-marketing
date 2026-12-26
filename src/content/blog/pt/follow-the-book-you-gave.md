@@ -5,7 +5,7 @@ routeSlug: follow-the-book-you-gave
 title: "Você deu um livro? Agora pode ver a história crescer"
 description: "Quando alguém ativa o Life Story que você deu, você pode ler as histórias à medida que são escritas, sugerir perguntas e pedir seu próprio exemplar."
 excerpt: "Um presente que você pode acompanhar: leia cada história à medida que é escrita, sugira uma pergunta e peça seu exemplar quando o livro ficar pronto."
-publishDate: 2026-12-25T12:24:00Z
+publishDate: 2026-12-26T12:24:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/pt/cover-follow-the-book-you-gave.webp
 coverAlt: "Um livro aberto por um leitor, com os botões para sugerir uma pergunta e pedir um exemplar"

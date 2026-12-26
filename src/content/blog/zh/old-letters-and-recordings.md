@@ -5,7 +5,7 @@ routeSlug: old-letters-and-recordings
 title: "旧信和录音，也能变成书里的故事"
 description: "把手写书页的照片或家人的录音发给 Lisa。她会转成文字，问您想怎么写，等您同意后再把故事放进书里。"
 excerpt: "抽屉里的一封信，外婆的笔记本，手机里弟弟的声音：现在 Lisa 可以把它们变成您书里的故事。"
-publishDate: 2026-12-25T12:57:00Z
+publishDate: 2026-12-26T12:57:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/zh/cover-old-letters-and-recordings.webp
 coverAlt: "一页旧笔记本，旁边是手机上和 Lisa 的对话，两个故事已经加入书中"

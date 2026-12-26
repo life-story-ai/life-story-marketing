@@ -5,7 +5,7 @@ routeSlug: repair-old-family-photos
 title: "¿Oscura, torcida o descolorida? Repare sus fotos de familia antiguas con un botón"
 description: "Mejore una foto antigua con un botón, enderécela, recórtela, quite los ojos rojos o dele nitidez sin salir de Life Story. El original siempre se conserva."
 excerpt: "Con los años, las fotos pierden la luz. Ahora puede devolvérsela sin salir de su libro, y el original queda a salvo."
-publishDate: 2026-12-25T12:39:00Z
+publishDate: 2026-12-26T12:39:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/es/cover-repair-old-family-photos.webp
 coverAlt: "La misma foto escolar antes y después: oscura en un lado, clara en el otro"

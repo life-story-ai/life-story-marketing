@@ -5,7 +5,7 @@ routeSlug: several-books-one-account
 title: "Più libri in un solo account, e il 30% di sconto sul prossimo"
 description: "Tutti i suoi libri in un solo account Life Story, accanto a quelli condivisi con lei. Se partecipa a un libro acquistato, il prossimo costa il 30% in meno."
 excerpt: "La sua infanzia, la vita di sua madre, le ricette di famiglia: ora tutti i suoi libri stanno nello stesso posto. E il prossimo costa meno."
-publishDate: 2026-12-25T12:29:00Z
+publishDate: 2026-12-26T12:29:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/it/cover-several-books-one-account.webp
 coverAlt: "L’elenco dei libri su un telefono: i miei libri e quelli condivisi con me"

@@ -5,7 +5,7 @@ routeSlug: new-book-covers
 title: "Four new covers for your book: which one is yours?"
 description: "Photo album, Tree rings, Wildflowers and Airmail: four new covers for your life story book, each made around your own photo. See them and try them."
 excerpt: "An album, the rings of a tree, wildflowers or an airmail letter: choose the cover that looks like your story, and add your own photo."
-publishDate: 2026-12-25T12:14:00Z
+publishDate: 2026-12-26T12:14:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/en/cover-new-book-covers.webp
 coverAlt: "The four new covers side by side"

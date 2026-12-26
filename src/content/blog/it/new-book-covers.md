@@ -5,7 +5,7 @@ routeSlug: new-book-covers
 title: "Quattro nuove copertine per il suo libro: qual è la sua?"
 description: "Album di foto, Anelli del tempo, Fiori di campo e Posta aerea: quattro nuove copertine per il suo libro, create intorno a una sua foto. Le provi."
 excerpt: "Un album, gli anelli di un albero, i fiori di campo o una lettera arrivata per posta aerea: scelga la copertina che somiglia alla sua storia e aggiunga una sua foto."
-publishDate: 2026-12-25T12:14:00Z
+publishDate: 2026-12-26T12:14:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/it/cover-new-book-covers.webp
 coverAlt: "Le quattro nuove copertine una accanto all’altra"

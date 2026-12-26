@@ -5,7 +5,7 @@ routeSlug: several-books-one-account
 title: "一个账户，多本书，下一本优惠 30%"
 description: "把您所有的书放在同一个 Life Story 账户里，家人与您共享的书也在旁边。只要参与了一本付费的书，下一本就优惠 30%。"
 excerpt: "您的童年、妈妈的一生、家里的菜谱：所有的书现在都在同一个地方，而且下一本更便宜。"
-publishDate: 2026-12-25T12:29:00Z
+publishDate: 2026-12-26T12:29:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/zh/cover-several-books-one-account.webp
 coverAlt: "手机上的书籍列表：我的书，以及与我共享的书"

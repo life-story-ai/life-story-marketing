@@ -5,7 +5,7 @@ routeSlug: talk-with-lisa
 title: "Talk with Lisa: she knows your book, and she can help you write it"
 description: "Write or speak to Lisa, your AI biographer. She reads your book, suggests the next story, corrects a text and moves chapters, always with your agreement."
 excerpt: "Until now, Lisa asked the questions. Now you can answer her, ask her for help, and let her do the small jobs in your book."
-publishDate: 2026-12-25T12:54:00Z
+publishDate: 2026-12-26T12:54:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/en/cover-talk-with-lisa.webp
 coverAlt: "Lisa open beside a story, on a computer"

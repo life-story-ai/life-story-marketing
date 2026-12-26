@@ -5,7 +5,7 @@ routeSlug: repair-old-family-photos
 title: "Dunkel, schief oder verblasst? Alte Familienfotos mit einem Klick verbessern"
 description: "Alte Fotos mit einem Klick verbessern, gerade richten, zuschneiden, schärfen und rote Augen entfernen, direkt in Life Story. Das Original bleibt erhalten."
 excerpt: "Alte Fotos verlieren mit den Jahren ihr Licht. Jetzt können Sie es zurückholen, ohne Ihr Buch zu verlassen, und das Original bleibt sicher aufbewahrt."
-publishDate: 2026-12-25T12:39:00Z
+publishDate: 2026-12-26T12:39:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/de/cover-repair-old-family-photos.webp
 coverAlt: "Dasselbe Schulfoto vorher und nachher: auf der einen Seite dunkel, auf der anderen klar"

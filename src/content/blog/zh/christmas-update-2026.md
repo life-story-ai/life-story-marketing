@@ -5,7 +5,7 @@ routeSlug: christmas-update-2026
 title: "送给您的圣诞礼物：全新的 Life Story"
 description: "Life Story AI 迄今最大的一次更新：和 Lisa 聊天，一个故事放多张照片，修复老照片，支持七种语言，还有更多新变化。"
 excerpt: "Lisa 现在可以和您聊天，也能帮您整理书。一个故事可以放多张照片，老照片重现光彩，整个应用也更容易看清。"
-publishDate: 2026-12-25T13:00:00Z
+publishDate: 2026-12-26T13:00:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/zh/cover-christmas-update-2026.webp
 coverAlt: "四款新封面并排摆放，上方是挂着彩灯的冷杉枝"

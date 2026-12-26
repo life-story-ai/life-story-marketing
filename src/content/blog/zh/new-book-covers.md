@@ -5,7 +5,7 @@ routeSlug: new-book-covers
 title: "四款新封面，哪一款是您的？"
 description: "相册、年轮、野花和航空信封：为您的人生故事书准备的四款新封面，每一款都围绕您自己的照片来设计。欢迎来看看、试试。"
 excerpt: "一本相册、一棵树的年轮、一片野花，或一封航空信：选一款像您的故事的封面，再配上您自己的照片。"
-publishDate: 2026-12-25T12:14:00Z
+publishDate: 2026-12-26T12:14:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/zh/cover-new-book-covers.webp
 coverAlt: "四款新封面并排摆放"

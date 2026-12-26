@@ -5,7 +5,7 @@ routeSlug: several-books-one-account
 title: "Vários livros em uma só conta, e 30% de desconto no próximo"
 description: "Reúna seus livros em uma só conta, ao lado dos que sua família compartilha com você. Quem participa de um livro pago tem 30% de desconto no próximo."
 excerpt: "Sua infância, a vida da sua mãe, as receitas da família: todos os seus livros agora ficam no mesmo lugar. E o próximo custa menos."
-publishDate: 2026-12-25T12:29:00Z
+publishDate: 2026-12-26T12:29:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/pt/cover-several-books-one-account.webp
 coverAlt: "A lista de livros em um telefone: meus livros e os livros compartilhados comigo"

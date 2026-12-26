@@ -6,7 +6,7 @@ title: "How to Turn Voice Recordings Into a Printed Book"
 description: "Turn family voice recordings into a printed book in 6 steps: gather, transcribe, edit lightly, build chapters, add photos, print. With an editing example."
 excerpt: "Voice recordings hold priceless stories, but few families ever listen to hours of audio. Here are six steps to turn them into a book people will actually read, with an example of how to edit a spoken answer."
 publishDate: 2026-07-06
-updatedDate: 2026-12-25
+updatedDate: 2026-12-26
 author: Life Story AI
 cover: ../../../assets/blog/product-news-july-2025.png
 coverAlt: Cover image for turning voice recordings into a book

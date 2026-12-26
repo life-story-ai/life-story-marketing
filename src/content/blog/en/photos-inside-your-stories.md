@@ -5,7 +5,7 @@ routeSlug: photos-inside-your-stories
 title: "Put your photos inside your stories, right where they belong"
 description: "Your stories can now hold several photos, between the paragraphs, with captions. See how to place them and how they will look in the printed book."
 excerpt: "One story, one photo, on a separate page: that was the rule. You asked for more, and now you can place as many photos as you like in the text."
-publishDate: 2026-12-25T12:44:00Z
+publishDate: 2026-12-26T12:44:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/en/cover-photos-inside-your-stories.webp
 coverAlt: "A story with a group of three photos between two paragraphs"

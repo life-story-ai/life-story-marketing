@@ -5,7 +5,7 @@ routeSlug: photos-inside-your-stories
 title: "Coloque suas fotos dentro das histórias, bem no lugar certo"
 description: "Suas histórias agora aceitam várias fotos com legendas, entre os parágrafos. Veja como colocá-las e como vão ficar no livro impresso."
 excerpt: "Uma história, uma foto, em uma página separada: essa era a regra. Vocês pediram mais, e agora você pode colocar quantas fotos quiser no texto."
-publishDate: 2026-12-25T12:44:00Z
+publishDate: 2026-12-26T12:44:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/pt/cover-photos-inside-your-stories.webp
 coverAlt: "Uma história com um grupo de três fotos entre dois parágrafos"

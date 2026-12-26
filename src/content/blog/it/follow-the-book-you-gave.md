@@ -5,7 +5,7 @@ routeSlug: follow-the-book-you-gave
 title: "Ha regalato un libro? Ora può vederlo crescere"
 description: "Quando il Life Story che ha regalato viene attivato, può leggere le storie man mano che vengono scritte, proporre domande e ordinare la sua copia."
 excerpt: "Un regalo da seguire: legga ogni storia man mano che viene scritta, proponga una domanda e ordini la sua copia quando il libro è pronto."
-publishDate: 2026-12-25T12:24:00Z
+publishDate: 2026-12-26T12:24:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/it/cover-follow-the-book-you-gave.webp
 coverAlt: "Un libro aperto da un lettore, con i pulsanti per proporre una domanda e ordinare una copia"

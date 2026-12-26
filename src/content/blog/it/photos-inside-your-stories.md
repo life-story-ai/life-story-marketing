@@ -5,7 +5,7 @@ routeSlug: photos-inside-your-stories
 title: "Le foto dentro le storie, proprio dove servono"
 description: "Ora le storie possono avere più foto, tra un paragrafo e l’altro, con le didascalie. Ecco come inserirle e come appariranno nel libro stampato."
 excerpt: "Una storia, una foto, su una pagina a parte: era questa la regola. Ci avete chiesto di più, e ora può mettere nel testo tutte le foto che vuole."
-publishDate: 2026-12-25T12:44:00Z
+publishDate: 2026-12-26T12:44:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/it/cover-photos-inside-your-stories.webp
 coverAlt: "Una storia con un gruppo di tre foto tra due paragrafi"

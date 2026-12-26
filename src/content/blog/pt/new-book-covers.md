@@ -5,7 +5,7 @@ routeSlug: new-book-covers
 title: "Quatro novas capas para seu livro: qual é a sua?"
 description: "Álbum de fotos, Anéis do tempo, Flores do campo e Correio aéreo: quatro novas capas criadas em torno da sua foto. Veja como são e experimente."
 excerpt: "Um álbum, os anéis de uma árvore, flores do campo ou uma carta por correio aéreo: escolha a capa que combina com sua história e adicione sua própria foto."
-publishDate: 2026-12-25T12:14:00Z
+publishDate: 2026-12-26T12:14:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/pt/cover-new-book-covers.webp
 coverAlt: "As quatro novas capas lado a lado"

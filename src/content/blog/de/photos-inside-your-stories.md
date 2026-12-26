@@ -5,7 +5,7 @@ routeSlug: photos-inside-your-stories
 title: "Ihre Fotos mitten in der Geschichte, genau da, wo sie hingehören"
 description: "Ihre Geschichten fassen jetzt mehrere Fotos, zwischen den Absätzen und mit Bildtext. So fügen Sie sie ein, und so sehen sie im gedruckten Buch aus."
 excerpt: "Eine Geschichte, ein Foto, auf einer eigenen Seite: So war es bisher. Sie haben sich mehr gewünscht, und jetzt passen so viele Fotos in den Text, wie Sie möchten."
-publishDate: 2026-12-25T12:44:00Z
+publishDate: 2026-12-26T12:44:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/de/cover-photos-inside-your-stories.webp
 coverAlt: "Eine Geschichte mit einer Gruppe von drei Fotos zwischen zwei Absätzen"

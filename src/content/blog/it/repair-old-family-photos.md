@@ -5,7 +5,7 @@ routeSlug: repair-old-family-photos
 title: "Scure, storte o sbiadite? Ritoccare le vecchie foto di famiglia con un solo tocco"
 description: "Migliori una vecchia foto con un tocco, la raddrizzi, la ritagli, tolga gli occhi rossi o la renda più nitida in Life Story. L’originale resta sempre."
 excerpt: "Con gli anni le vecchie foto perdono la luce. Ora può ritrovarla senza uscire dal suo libro, e l’originale resta al sicuro."
-publishDate: 2026-12-25T12:39:00Z
+publishDate: 2026-12-26T12:39:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/it/cover-repair-old-family-photos.webp
 coverAlt: "La stessa foto di scuola prima e dopo: scura da una parte, chiara dall’altra"

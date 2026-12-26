@@ -5,7 +5,7 @@ routeSlug: new-look-light-or-dark
 title: "全新外观：字更大，屏幕可选浅色或深色"
 description: "Life Story AI 换了新外观，更容易看清：字更大，对比更清晰，每一页的菜单都一样，屏幕还可以选浅色或深色。"
 excerpt: "字更大，对比更清晰，浅色深色随您选。我们重新设计了每一个页面，让您看着更舒服。"
-publishDate: 2026-12-25T12:19:00Z
+publishDate: 2026-12-26T12:19:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/zh/cover-new-look-light-or-dark.webp
 coverAlt: "两部手机上显示书的同一页，一部浅色，一部深色"

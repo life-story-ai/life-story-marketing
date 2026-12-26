@@ -5,7 +5,7 @@ routeSlug: old-letters-and-recordings
 title: "Your old letters and recordings become stories"
 description: "Send Lisa photos of handwritten pages or family recordings. She turns them into text, asks what you want, and adds the stories to your book once you say yes."
 excerpt: "A letter in a drawer, a grandmother’s notebook, a brother’s voice on a phone: Lisa can now turn them into stories for your book."
-publishDate: 2026-12-25T12:57:00Z
+publishDate: 2026-12-26T12:57:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/en/cover-old-letters-and-recordings.webp
 coverAlt: "A page of an old notebook, and beside it Lisa’s conversation on a phone, with two stories added to the book"

@@ -5,7 +5,7 @@ routeSlug: follow-the-book-you-gave
 title: "You gave a book? Now you can watch it grow"
 description: "When someone activates the Life Story you gave them, you can read the stories as they are written, suggest questions and order your own copy."
 excerpt: "A gift you can follow: read each story as it is written, suggest a question, and order your own copy when the book is ready."
-publishDate: 2026-12-25T12:24:00Z
+publishDate: 2026-12-26T12:24:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/en/cover-follow-the-book-you-gave.webp
 coverAlt: "A book opened by a reader, with the buttons to suggest a question and order a copy"

@@ -5,7 +5,7 @@ routeSlug: start-your-book-with-lisa
 title: "Comece seu livro com uma conversa, não com um formulário"
 description: "Um novo livro agora começa com uma conversa: a Lisa faz perguntas simples, você responde por voz ou texto, e ela prepara os primeiros capítulos."
 excerpt: "A Lisa dá as boas-vindas, pergunta sobre quem é o livro e para quem ele é, e prepara seus primeiros capítulos. Você só precisa responder."
-publishDate: 2026-12-25T12:49:00Z
+publishDate: 2026-12-26T12:49:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/pt/cover-start-your-book-with-lisa.webp
 coverAlt: "A Lisa fazendo as primeiras perguntas sobre um novo livro"

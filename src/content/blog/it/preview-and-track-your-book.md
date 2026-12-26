@@ -5,7 +5,7 @@ routeSlug: preview-and-track-your-book
 title: "Sfogliare il libro prima di ordinarlo, poi seguire il pacco"
 description: "Guardi il suo libro pagina per pagina prima della stampa, due pagine alla volta, poi segua l’ordine dalla stampa fino a casa sua."
 excerpt: "Legga il suo libro sullo schermo come se fosse aperto sul tavolo. Poi, dopo l’ordine, veda a che punto è, passo dopo passo."
-publishDate: 2026-12-25T12:09:00Z
+publishDate: 2026-12-26T12:09:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/it/cover-preview-and-track-your-book.webp
 coverAlt: "L’anteprima di un libro, aperto su due pagine"

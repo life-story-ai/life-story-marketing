@@ -5,7 +5,7 @@ routeSlug: connect-ai-assistant-to-your-book
 title: "Já usa o Muse, o Claude ou o ChatGPT? Conecte-o ao seu livro"
 description: "Conecte o Muse, o Claude ou o ChatGPT ao Life Story AI e peça que leia, corrija ou adicione histórias ao seu livro. Você pode desconectar quando quiser."
 excerpt: "Se você já conversa com um assistente de IA, ele agora pode abrir seu livro: para ler uma história para você, corrigi-la ou adicionar uma nova."
-publishDate: 2026-12-25T12:04:00Z
+publishDate: 2026-12-26T12:04:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/pt/cover-connect-ai-assistant-to-your-book.webp
 coverAlt: "Os botões para conectar o Muse, o Claude e o ChatGPT, nas configurações"

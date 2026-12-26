@@ -5,7 +5,7 @@ routeSlug: follow-the-book-you-gave
 title: "送出了一本书？现在您可以看着它慢慢写成"
 description: "对方激活您送的 Life Story 后，每写好一个故事您都能读到，可以建议问题，还可以给自己订购一本。"
 excerpt: "一份可以一路关注的礼物：每写好一个故事就能读到，可以建议问题，书做好后还能给自己订购一本。"
-publishDate: 2026-12-25T12:24:00Z
+publishDate: 2026-12-26T12:24:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/zh/cover-follow-the-book-you-gave.webp
 coverAlt: "读者打开的一本书，页面上有建议问题和订购的按钮"

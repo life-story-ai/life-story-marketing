@@ -5,7 +5,7 @@ routeSlug: repair-old-family-photos
 title: "Dark, crooked or faded? Repair your old family photos in one press"
 description: "Improve an old photo in one press, straighten it, crop it, remove red eyes or make it sharper, without leaving Life Story. The original is always kept."
 excerpt: "Old photos lose their light over the years. You can now bring it back without leaving your book, and the original stays safe."
-publishDate: 2026-12-25T12:39:00Z
+publishDate: 2026-12-26T12:39:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/en/cover-repair-old-family-photos.webp
 coverAlt: "The same school photo before and after: dark on one side, clear on the other"

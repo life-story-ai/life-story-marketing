@@ -5,7 +5,7 @@ routeSlug: preview-and-track-your-book
 title: "Pase las páginas antes de pedir el libro y siga después el paquete"
 description: "Vea el libro de su vida página a página antes de imprimirlo, de dos en dos, y siga después el pedido desde la imprenta hasta la puerta de su casa."
 excerpt: "Lea su libro en la pantalla como si lo tuviera abierto sobre la mesa. Y, una vez pedido, vea en qué punto está en cada momento."
-publishDate: 2026-12-25T12:09:00Z
+publishDate: 2026-12-26T12:09:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/es/cover-preview-and-track-your-book.webp
 coverAlt: "La vista previa de un libro, abierto por dos páginas"

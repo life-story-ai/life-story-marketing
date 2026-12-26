@@ -5,7 +5,7 @@ routeSlug: old-letters-and-recordings
 title: "Aus alten Briefen und Aufnahmen werden Geschichten"
 description: "Senden Sie Lisa Fotos von handgeschriebenen Seiten oder Aufnahmen. Sie macht Text daraus, fragt nach Ihren Wünschen und fügt die Geschichten erst nach Ihrem Ja hinzu."
 excerpt: "Ein Brief in der Schublade, das Heft der Großmutter, die Stimme des Bruders auf dem Telefon: Lisa kann daraus jetzt Geschichten für Ihr Buch machen."
-publishDate: 2026-12-25T12:57:00Z
+publishDate: 2026-12-26T12:57:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/de/cover-old-letters-and-recordings.webp
 coverAlt: "Eine Seite aus einem alten Heft und daneben das Gespräch mit Lisa auf einem Telefon, mit zwei neuen Geschichten im Buch"

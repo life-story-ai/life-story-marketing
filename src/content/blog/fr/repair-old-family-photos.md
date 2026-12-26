@@ -5,7 +5,7 @@ routeSlug: repair-old-family-photos
 title: "Sombre, penchée, passée ? Réparez vos vieilles photos en un geste"
 description: "Améliorez une vieille photo en un geste, redressez-la, recadrez-la, corrigez les yeux rouges ou le flou, sans quitter Life Story. L’original est conservé."
 excerpt: "Les vieilles photos perdent leur lumière avec les années. Vous pouvez la leur rendre sans quitter votre livre, et l’original reste à l’abri."
-publishDate: 2026-12-25T12:39:00Z
+publishDate: 2026-12-26T12:39:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/fr/cover-repair-old-family-photos.webp
 coverAlt: "La même photo de classe avant et après : sombre d’un côté, claire de l’autre"

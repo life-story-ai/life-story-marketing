@@ -5,7 +5,7 @@ routeSlug: new-look-light-or-dark
 title: "Neues Aussehen: größere Schrift und ein heller oder dunkler Bildschirm"
 description: "Life Story AI ist jetzt besser lesbar: größere Schrift, stärkere Kontraste, überall dasselbe Menü und ein heller oder dunkler Bildschirm nach Wunsch."
 excerpt: "Größere Schrift, stärkere Kontraste und die Wahl zwischen Hell und Dunkel. Wir haben jede Seite neu gestaltet, damit das Lesen angenehm ist."
-publishDate: 2026-12-25T12:19:00Z
+publishDate: 2026-12-26T12:19:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/de/cover-new-look-light-or-dark.webp
 coverAlt: "Dieselbe Seite eines Buches auf zwei Telefonen, einmal hell und einmal dunkel"

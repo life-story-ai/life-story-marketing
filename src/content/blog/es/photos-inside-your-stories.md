@@ -5,7 +5,7 @@ routeSlug: photos-inside-your-stories
 title: "Ponga sus fotos dentro de las historias, justo donde corresponde"
 description: "Ahora en cada historia caben varias fotos, entre los párrafos y con pie de foto. Vea cómo colocarlas y cómo quedarán en el libro impreso."
 excerpt: "Una historia, una foto, en una página aparte: esa era la norma. Ustedes nos pedían más, y ahora puede poner en el texto todas las fotos que quiera."
-publishDate: 2026-12-25T12:44:00Z
+publishDate: 2026-12-26T12:44:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/es/cover-photos-inside-your-stories.webp
 coverAlt: "Una historia con un grupo de tres fotos entre dos párrafos"

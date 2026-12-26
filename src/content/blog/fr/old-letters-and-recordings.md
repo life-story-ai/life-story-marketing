@@ -5,7 +5,7 @@ routeSlug: old-letters-and-recordings
 title: "Vos vieilles lettres et vos enregistrements deviennent des histoires"
 description: "Envoyez à Lisa des photos de pages manuscrites ou des enregistrements. Elle en fait un texte, vous demande ce que vous voulez, et l’ajoute à votre livre après votre accord."
 excerpt: "Une lettre dans un tiroir, le cahier d’une grand-mère, la voix d’un frère sur un téléphone : Lisa peut maintenant en faire des histoires pour votre livre."
-publishDate: 2026-12-25T12:57:00Z
+publishDate: 2026-12-26T12:57:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/fr/cover-old-letters-and-recordings.webp
 coverAlt: "Une page d’un vieux cahier et, à côté, la conversation de Lisa sur un téléphone, avec deux histoires ajoutées au livre"

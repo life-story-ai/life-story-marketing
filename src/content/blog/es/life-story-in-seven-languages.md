@@ -5,7 +5,7 @@ routeSlug: life-story-in-seven-languages
 title: "Life Story ya habla siete idiomas, y escucha mejor"
 description: "Use Life Story AI en español, inglés, francés, alemán, italiano, portugués o chino, y dicte sus historias en más de 100 idiomas y variantes."
 excerpt: "La aplicación ya existe en siete idiomas. Y cuando usted dicta, sabe qué idioma tiene que escuchar, así que se equivoca menos."
-publishDate: 2026-12-25T12:34:00Z
+publishDate: 2026-12-26T12:34:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/es/cover-life-story-in-seven-languages.webp
 coverAlt: "La misma página de un libro en cinco móviles, en cinco idiomas"

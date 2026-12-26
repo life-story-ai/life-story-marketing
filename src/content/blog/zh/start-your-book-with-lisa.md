@@ -5,7 +5,7 @@ routeSlug: start-your-book-with-lisa
 title: "写书从聊天开始，不用填表"
 description: "现在，一本新书从聊天开始：Lisa 问几个简单的问题，您用语音或文字回答，她就为您准备好最初的几个章节。"
 excerpt: "Lisa 会先问候您，问问这本书写谁、写给谁，再为您准备好最初的几个章节。您只需要回答。"
-publishDate: 2026-12-25T12:49:00Z
+publishDate: 2026-12-26T12:49:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/zh/cover-start-your-book-with-lisa.webp
 coverAlt: "Lisa 正在问关于一本新书的第一批问题"

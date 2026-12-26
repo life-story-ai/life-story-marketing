@@ -5,7 +5,7 @@ routeSlug: follow-the-book-you-gave
 title: "Sie haben ein Buch verschenkt? Jetzt können Sie zusehen, wie es wächst"
 description: "Wird Ihr Geschenk eingelöst, können Sie die Geschichten beim Entstehen lesen, Fragen vorschlagen und Ihr eigenes Exemplar bestellen."
 excerpt: "Ein Geschenk, das Sie begleiten können: Lesen Sie jede Geschichte, sobald sie entsteht, schlagen Sie eine Frage vor, und bestellen Sie Ihr eigenes Exemplar, wenn das Buch fertig ist."
-publishDate: 2026-12-25T12:24:00Z
+publishDate: 2026-12-26T12:24:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/de/cover-follow-the-book-you-gave.webp
 coverAlt: "Ein Buch, wie man es beim Mitlesen sieht, mit den Schaltflächen Frage vorschlagen und Exemplar bestellen"

@@ -5,7 +5,7 @@ routeSlug: new-book-covers
 title: "Cuatro portadas nuevas para su libro: ¿cuál es la suya?"
 description: "Álbum de fotos, Anillos de árbol, Flores silvestres y Correo aéreo: cuatro portadas nuevas para el libro de su vida, creadas en torno a su propia foto."
 excerpt: "Un álbum, los anillos de un árbol, flores silvestres o una carta por avión: elija la portada que más se parezca a su historia y añada su propia foto."
-publishDate: 2026-12-25T12:14:00Z
+publishDate: 2026-12-26T12:14:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/es/cover-new-book-covers.webp
 coverAlt: "Las cuatro portadas nuevas, una al lado de otra"

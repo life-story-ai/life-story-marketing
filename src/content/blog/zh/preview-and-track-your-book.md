@@ -5,7 +5,7 @@ routeSlug: preview-and-track-your-book
 title: "订购前先翻一翻，寄出后查物流"
 description: "印刷之前，一页一页地看您的人生故事书，一次两页；订购以后，从印刷厂到您家门口，一路跟踪订单。"
 excerpt: "在屏幕上读您的书，就像它摊开在桌上一样。订购以后，每一步到了哪里都能看到。"
-publishDate: 2026-12-25T12:09:00Z
+publishDate: 2026-12-26T12:09:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/zh/cover-preview-and-track-your-book.webp
 coverAlt: "一本书的预览，翻开的两页"

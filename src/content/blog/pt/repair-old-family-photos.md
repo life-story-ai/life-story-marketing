@@ -5,7 +5,7 @@ routeSlug: repair-old-family-photos
 title: "Escuras, tortas ou desbotadas? Recupere suas fotos antigas com um clique"
 description: "Melhore uma foto antiga com um clique, endireite, corte, corrija olhos vermelhos ou dê nitidez, sem sair do Life Story. A original é sempre guardada."
 excerpt: "Com os anos, as fotos antigas perdem a luz. Agora você pode recuperá-la sem sair do seu livro, e a original continua guardada."
-publishDate: 2026-12-25T12:39:00Z
+publishDate: 2026-12-26T12:39:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/pt/cover-repair-old-family-photos.webp
 coverAlt: "A mesma foto da escola antes e depois: escura de um lado, clara do outro"

@@ -5,7 +5,7 @@ routeSlug: repair-old-family-photos
 title: "太暗、歪了、褪色了？按一下，修复家里的老照片"
 description: "不用离开 Life Story，按一下就能改善老照片，还可以拉直、裁剪、去红眼，或让照片变清晰。原图始终保留。"
 excerpt: "老照片年头久了，会慢慢变暗。现在不用离开您的书，就能让它重现光彩，原图也不会丢。"
-publishDate: 2026-12-25T12:39:00Z
+publishDate: 2026-12-26T12:39:00Z
 author: Life Story AI
 cover: ../../../assets/blog/christmas-2026/zh/cover-repair-old-family-photos.webp
 coverAlt: "同一张学校照片修复前后的对比：一边很暗，一边清楚明亮"
