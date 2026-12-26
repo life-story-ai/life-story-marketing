@@ -8,8 +8,8 @@ excerpt: "Kindred Tales and Life Story AI both offer weekly prompts, an AI biogr
 publishDate: 2026-07-06
 updatedDate: 2026-12-01
 author: Life Story AI
-cover: ../../../assets/blog/personalized-interview-experience-lisa-ai.png
-coverAlt: Family story interview experience cover
+cover: ../../../assets/blog/christmas-2026/en/cover-start-your-book-with-lisa.webp
+coverAlt: "A first conversation with Lisa about a new book, on a computer and on a phone"
 cta: gift
 related:
   - storyworth

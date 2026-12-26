@@ -7,11 +7,12 @@ import BlogCta from './BlogCta.astro';
 import BlogRelatedPosts from './BlogRelatedPosts.astro';
 import Footer from './Footer.astro';
 import Header from './Header.astro';
+import type { LocalePaths } from '../content/types';
 import { getBlogUiContent } from '../content/blog.ui';
 import { getLandingPageContent } from '../content/site';
 import { hreflangLinks, localePath, withSitePath } from '../lib/i18n';
 import {
-  getBlogIndexPath,
+  blogIndexPaths,
   getBlogPostingStructuredData,
   getBlogPostPath,
   getBlogShareImage,
@@ -20,20 +21,18 @@ import {
 
 interface Props {
   post: BlogPostEntry;
-  translatedPost: BlogPostEntry | null;
+  articlePaths: LocalePaths;
   relatedPosts: BlogPostEntry[];
 }
 
-const { post, translatedPost, relatedPosts } = Astro.props;
+const { post, articlePaths, relatedPosts } = Astro.props;
 const { Content } = await render(post);
 const { locale } = post.data;
 const ui = getBlogUiContent(locale);
 const landingContent = getLandingPageContent(locale);
-const translatedPath = translatedPost ? getBlogPostPath(translatedPost.data.locale, translatedPost.data.routeSlug) : null;
 const canonicalPath = getBlogPostPath(locale, post.data.routeSlug);
-const otherLocale = locale === 'fr' ? 'en' : 'fr';
 // Without a translation, the menu goes to the blog of the other language.
-const languagePaths = { [otherLocale]: translatedPath ?? getBlogIndexPath(otherLocale) };
+const languagePaths = { ...blogIndexPaths, ...articlePaths };
 const nav = {
   ...landingContent.nav,
   languagePaths,
@@ -43,7 +42,7 @@ const footer = {
   languagePaths,
 };
 const homeHref = withSitePath(localePath(locale));
-const alternateLinks = hreflangLinks({ [locale]: canonicalPath, ...(translatedPath ? { [otherLocale]: translatedPath } : {}) });
+const alternateLinks = hreflangLinks(articlePaths);
 const shareImage = await getBlogShareImage(post);
 const structuredData = getBlogPostingStructuredData(post, canonicalPath, shareImage);
 ---

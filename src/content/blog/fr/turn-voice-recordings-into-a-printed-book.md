@@ -6,7 +6,7 @@ title: "Transformer des enregistrements vocaux en livre imprimé"
 description: "Faire d'enregistrements de famille un livre imprimé en 6 étapes : rassembler, transcrire, corriger, bâtir les chapitres, illustrer, imprimer."
 excerpt: "Les enregistrements vocaux renferment des histoires précieuses, mais rares sont les familles qui réécoutent des heures d'audio. Six étapes pour en faire un livre que l'on lira vraiment, avec un exemple de correction d'une réponse orale."
 publishDate: 2026-07-06
-updatedDate: 2026-12-01
+updatedDate: 2026-12-26
 author: Life Story AI
 cover: ../../../assets/blog/product-news-july-2025.png
 coverAlt: Livre de vie imprimé à partir d'enregistrements vocaux
@@ -56,14 +56,15 @@ Choisissez un format, une photo de couverture et un titre, puis relisez un PDF a
 
 ## Avec Life Story AI
 
-Life Story AI est conçu pour de nouveaux enregistrements plutôt que pour d'anciens fichiers :
+Life Story AI accepte les enregistrements que vous avez déjà, et vous aide à en faire de nouveaux :
 
+- **Vous envoyez vos fichiers audio à Lisa**, la biographe IA. Elle les met par écrit, vous vérifiez le texte, et elle en fait une ou plusieurs histoires après votre accord. Voyez [comment de vieux enregistrements deviennent des histoires](/blog/old-letters-and-recordings).
 - **Votre proche parle dans l'application** et sa réponse est transcrite. Il peut aussi écrire.
-- **Lisa, la biographe IA, pose les questions** et peut réécrire une réponse orale en prose plus claire tout en gardant le ton de la personne. Vous pouvez modifier chaque mot ou garder l'original.
+- **Lisa pose les questions** et peut réécrire une réponse orale en prose plus claire tout en gardant le ton de la personne. Vous pouvez modifier chaque mot ou garder l'original.
 - **Les récits sont organisés en chapitres**, avec titres, table des matières, photos illimitées et légendes.
 - **Vous imprimez un livre couleur** de 250 pages maximum, et les proches peuvent commander leur propre exemplaire depuis un lien.
 
-Life Story AI n'importe pas de fichiers audio existants. Si vous avez déjà des transcriptions, vous pouvez les coller comme récits puis continuer avec de nouvelles questions enregistrées. Et il ne conserve que le texte : si vous voulez que chaque chapitre porte un QR code qui fait réentendre l'enregistrement, un service comme Remento le propose ; voir notre [comparatif avec Remento](/blog/remento-alternative).
+Si vous avez déjà des transcriptions, vous pouvez les coller comme récits puis continuer avec de nouvelles questions enregistrées. Life Story AI ne conserve que le texte : si vous voulez que chaque chapitre porte un QR code qui fait réentendre l'enregistrement, un service comme Remento le propose ; voir notre [comparatif avec Remento](/blog/remento-alternative).
 
 Si vous faites un livre à partir de vos propres souvenirs, commencez par la page [écrire son autobiographie](/autobiographie) ou par notre guide [pour écrire une autobiographie](/blog/how-to-write-an-autobiography). Si les enregistrements sont ceux d'un parent ou d'un grand-parent et que le projet est un cadeau, la [page cadeau](/fr-cadeau-biographie) est le meilleur point de départ.
 

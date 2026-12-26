@@ -1,4 +1,9 @@
-import type { BlogLocale } from './types';
+import type { Locale } from './types';
+import { es } from './blog.ui.es';
+import { de } from './blog.ui.de';
+import { it } from './blog.ui.it';
+import { pt } from './blog.ui.pt';
+import { zh } from './blog.ui.zh';
 
 export type BlogCtaVariant = 'gift' | 'product';
 
@@ -23,7 +28,7 @@ export interface BlogUiContent {
   cta: Record<BlogCtaVariant, BlogCtaContent>;
 }
 
-const blogUiContent: Record<BlogLocale, BlogUiContent> = {
+const blogUiContent: Record<Locale, BlogUiContent> = {
   en: {
     indexTitle: 'All about biography, autobiography, memoir and life stories',
     indexDescription: 'Biography tips, practical guides, and product insights.',
@@ -82,8 +87,13 @@ const blogUiContent: Record<BlogLocale, BlogUiContent> = {
       },
     },
   },
+  es,
+  de,
+  it,
+  pt,
+  zh,
 };
 
-export function getBlogUiContent(locale: BlogLocale) {
+export function getBlogUiContent(locale: Locale) {
   return blogUiContent[locale];
 }

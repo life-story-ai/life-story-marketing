@@ -1,0 +1,16 @@
+---
+import BlogPostPage from '../../../components/BlogPostPage.astro';
+import { getBlogPostStaticPaths } from '../../../lib/blog';
+import { translatedLocales } from '../../../lib/languages';
+
+export async function getStaticPaths() {
+  const paths = await Promise.all(
+    translatedLocales.map(async (locale) =>
+      (await getBlogPostStaticPaths(locale)).map(({ params, props }) => ({ params: { ...params, locale }, props })),
+    ),
+  );
+  return paths.flat();
+}
+---
+
+<BlogPostPage {...Astro.props} />

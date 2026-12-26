@@ -8,8 +8,8 @@ excerpt: "Voice is the easiest way to collect family stories. Here is how to pre
 publishDate: 2026-07-06
 updatedDate: 2026-12-01
 author: Life Story AI
-cover: ../../../assets/blog/co-writer-interviewer.png
-coverAlt: Cover image for recording family stories by voice
+cover: ../../../assets/blog/app-2026/en-voice.webp
+coverAlt: "A phone writing down a spoken answer about the smell of Sundays, next to the printed book"
 cta: gift
 related:
   - turn-voice-recordings-into-a-printed-book
@@ -83,7 +83,7 @@ Better still, have the recordings transcribed so they can be read, searched and 
 Life Story AI combines the questions, the recording and the writing in one place:
 
 - **Lisa, the AI biographer, suggests the questions.** A new one arrives every week by email, adapted to earlier answers, and your loved one can choose among several or answer your own.
-- **Answers are spoken in the app and transcribed.** The homepage lists 7 languages, and you can mix languages in the same story, as we explained when [the speech engine was upgraded](/blog/product-news-july-2025).
+- **Answers are spoken in the app and transcribed.** Dictation listens for the language of the book, with [more than 100 languages and variants to choose from](/blog/life-story-in-seven-languages).
 - **You can be the interviewer.** Sit beside them and use the app for them, or invite grandchildren as [interviewers](/blog/co-writer-interviewer) who send their own questions.
 - **Spoken answers become readable chapters.** Lisa can tidy the transcription into prose while keeping the storyteller's tone, and everything can be edited.
 - **The result is a printed book** of up to 250 colour pages, with unlimited photos.

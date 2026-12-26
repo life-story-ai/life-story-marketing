@@ -97,7 +97,7 @@ We would rather you chose the right service than ours. Here is where the others 
 ## Where Life Story AI is stronger
 
 - **Free delivery wherever the book goes.** Shipping of the books included in a plan is free worldwide. That matters for Ireland, New Zealand, South Africa or anywhere else family has ended up.
-- **An AI biographer that helps with the writing.** Lisa asks follow-up questions and can turn a spoken answer into a readable chapter, in English or French, with voice transcribed in seven languages.
+- **An AI biographer that helps with the writing.** Lisa asks follow-up questions and can turn a spoken answer into a readable chapter, in an app that speaks seven languages, with dictation in more than 100 languages and variants.
 - **The lowest published price for a color extra copy.** $39 on the $99 plan and $29 on the $199 plan, which includes five color books. The next cheapest in this article is My Life in a Book at $40; Storyworth charges $79 for a color copy and $39 for a black-and-white one. This holds for copies bought with the plan. On a later reorder Life Story AI adds €9.90 shipping per order, so a single reprint sent to the UK costs less at My Life in a Book ($40 plus $5).
 - **Several people in one book.** Two people can work on a $99 book and up to ten on a $199 book.
 - **A $49 digital-only plan**, if you want the stories written first and printing decided later.

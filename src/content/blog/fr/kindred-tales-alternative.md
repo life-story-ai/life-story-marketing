@@ -8,8 +8,8 @@ excerpt: "Kindred Tales et Life Story AI proposent tous deux une question par se
 publishDate: 2026-07-06
 updatedDate: 2026-12-01
 author: Life Story AI
-cover: ../../../assets/blog/personalized-interview-experience-lisa-ai.png
-coverAlt: Couverture sur l'expérience d'entretien IA personnalisée
+cover: ../../../assets/blog/christmas-2026/fr/cover-start-your-book-with-lisa.webp
+coverAlt: "Une première conversation avec Lisa à propos d’un nouveau livre, sur ordinateur et sur téléphone"
 cta: gift
 related:
   - storyworth

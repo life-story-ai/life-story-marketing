@@ -36,8 +36,3 @@ export type TranslatedLocale = (typeof translatedLocales)[number];
 export function localeRoot(locale: Locale) {
   return locale === 'en' ? '/' : `/${locale}`;
 }
-
-/** The blog only exists in English and French: the other languages link to the English one. */
-export function blogLocale(locale: Locale): 'en' | 'fr' {
-  return locale === 'fr' ? 'fr' : 'en';
-}

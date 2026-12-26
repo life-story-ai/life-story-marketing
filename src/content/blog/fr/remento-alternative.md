@@ -8,8 +8,8 @@ excerpt: "Remento transforme des réponses enregistrées en livre relié, avec d
 publishDate: 2026-07-06
 updatedDate: 2026-12-01
 author: Life Story AI
-cover: ../../../assets/blog/co-writer-interviewer.png
-coverAlt: Couverture sur l'entretien de récit familial
+cover: ../../../assets/blog/app-2026/fr-voice.webp
+coverAlt: "Un téléphone écrit une réponse dictée sur l’odeur des dimanches, à côté du livre imprimé"
 cta: gift
 related:
   - storyworth
@@ -42,7 +42,7 @@ Informations Remento telles que publiées sur remento.co au 1er décembre 2026.
 | La voix dans le livre | La voix est transformée en texte | Un QR code par chapitre fait écouter l'enregistrement d'origine |
 | Famille | 1, 2 ou jusqu'à 10 participants, coauteurs ou intervieweurs | Collaborateurs illimités qui proposent des questions et votent ; chaque narrateur supplémentaire coûte 99 $ et a son propre livre |
 | Photos | Illimitées | Ajout à tout moment, y compris depuis Google Drive, Dropbox, Facebook et Instagram |
-| Langues | Application en français et en anglais ; voix transcrite en 7 langues | Speech-to-Story en anglais et en espagnol |
+| Langues | Application en 7 langues (français, anglais, espagnol, allemand, italien, portugais, chinois) ; dictée dans plus de 100 langues et variantes | Speech-to-Story en anglais et en espagnol |
 | Livraison des livres inclus | Gratuite dans le monde entier | Gratuite aux États-Unis ; 32 autres pays à partir de 10 $ |
 | Après la première période | Accès de 6 mois, 1 an ou 2 ans selon la formule | Renouvellement à 99 $ par an ou 12 $ par mois pour continuer à enregistrer |
 | Cadeau | Carte cadeau à imprimer avec un message personnel | E-mail envoyé au destinataire à la date choisie, ou carte à imprimer |

@@ -39,7 +39,7 @@ Storyworth facts as published on storyworth.com on December 1, 2026.
 | AI help | Lisa asks personalised and follow-up questions, transcribes voice and can rewrite in several styles | "Magic Interviews": a guided phone interviewer that asks follow-up questions (colour plans, English only); personalised questions and a proofreader on the colour plan |
 | Voice in the book | Voice is turned into text | A QR code in the book plays the recorded phone call |
 | Several writers | Co-authors and interviewers: 1, 2 or up to 10 participants depending on the plan | One storyteller per subscription; the $199 plan allows several storytellers; on colour plans, Family Calls let a relative join a phone call and both voices are kept |
-| Languages | App in English and French; voice transcribed in 7 languages | Site in English and Spanish; stories can be written in any language; phone recordings in 35 languages |
+| Languages | App in 7 languages (English, French, Spanish, German, Italian, Portuguese, Chinese); dictation in more than 100 languages and variants | Site in English and Spanish; stories can be written in any language; phone recordings in 35 languages |
 | Shipping of included books | Free worldwide | Free in the US; international shipping is charged |
 | Access | 6 months, 1 year or 2 years depending on the plan | One year of questions; the $199 plan renews at $99 a year |
 | Gift | Printable gift card with a personal message | Printable gift card, or a gift email sent on a date you choose |

@@ -1,11 +1,13 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { languages } from './lib/languages';
+import type { Locale } from './content/types';
 
 const blog = defineCollection({
   loader: glob({ base: './src/content/blog', pattern: '**/*.{md,mdx}' }),
   schema: ({ image }) =>
     z.object({
-      locale: z.enum(['en', 'fr']),
+      locale: z.enum(Object.keys(languages) as [Locale, ...Locale[]]),
       translationKey: z.string(),
       routeSlug: z.string(),
       title: z.string(),

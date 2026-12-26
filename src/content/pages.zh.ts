@@ -16,8 +16,8 @@ export const zh: TranslatedPages = {
     impact: { label: '社会影响', href: '/zh/impact' },
     productTruth: {
       customizationDescription: `纸质书最多 ${maxPages} 页。收到之前，再添上最后几笔。`,
-      photoTitle: '照片数量不限',
-      photoDescription: '想加多少照片都可以，彩色或黑白均可。',
+      photoTitle: '想放多少照片，就在故事里放多少',
+      photoDescription: '就放在讲到它们的段落之间。太暗、拍歪的老照片，可以在应用里修复。',
       printedRowLabel: '纸质书',
       printedTooltip: `最多 ${maxPages} 页，彩色印刷`,
       photoRowLabel: '照片',

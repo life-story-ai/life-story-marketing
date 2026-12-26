@@ -86,7 +86,7 @@ Si vous hésitez avec un carnet à compléter, du type « Raconte-moi ton histoi
 **Ensuite.** Le destinataire crée son compte et saisit le code quand il le souhaite. La durée d'accès démarre le jour de l'activation, pas le jour de l'achat : une carte ouverte le 25 décembre et activée mi-janvier ne fait rien perdre. Puis :
 
 - Lisa, la biographe IA, envoie une question par semaine par e-mail. On peut répondre plus souvent si on en a envie.
-- On répond à la voix ou au clavier. La voix est transcrite en sept langues : français, anglais, espagnol, allemand, portugais, italien et néerlandais.
+- On répond à la voix ou au clavier. La voix est transcrite dans plus de 100 langues et variantes.
 - Lisa pose des questions de relance et peut réécrire une réponse orale en un chapitre agréable à lire. L'auteur peut tout modifier ou supprimer.
 - Les photos sont illimitées.
 - Une fois le récit terminé, le livre est imprimé et envoyé par la poste.

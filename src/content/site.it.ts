@@ -76,7 +76,7 @@ export const itContent: LandingPageContent = {
       {
         title: 'Una domanda a settimana',
         description:
-          'Si risponde a voce o per iscritto, in 7 lingue. Lisa fa altre domande per approfondire e trasforma le risposte in capitoli che si possono modificare.',
+          'Si risponde a voce o per iscritto, in più di 100 lingue e varianti. Lisa fa altre domande per approfondire e trasforma le risposte in capitoli che si possono modificare.',
       },
       {
         title: 'Il libro stampato tra le mani',
@@ -111,11 +111,18 @@ export const itContent: LandingPageContent = {
         image: 'roleInterviewer',
         alt: 'Illustrazione degli intervistatori',
       },
+      {
+        title: 'Lettori',
+        description:
+          'Leggono le storie man mano che vengono scritte e possono proporre domande, ma non possono modificare nulla. Chi regala Life Story diventa lettore del libro appena il regalo viene attivato.',
+        image: 'roleSubscriber',
+        alt: 'Illustrazione di una famiglia di lettori',
+      },
     ],
   },
   assistantFeatures: {
     titleHtml: "Si lasci guidare da Lisa, la sua <span class='highlight'>biografa personale</span>",
-    description: 'A suo padre o a sua madre basta rispondere alle domande della nostra intelligenza artificiale.',
+    description: 'Lisa è la nostra intelligenza artificiale. Fa le domande, ascolta le risposte e aiuta a creare il libro, a voce o per iscritto.',
     items: [
       {
         icon: 'clipboard',
@@ -137,9 +144,15 @@ export const itContent: LandingPageContent = {
       },
       {
         icon: 'spark',
-        title: 'Un ascolto attivo che fa andare avanti la storia',
+        title: 'Le parli come a una persona',
         description:
-          'Quando lei si blocca o non sa che cosa scrivere, Lisa la ascolta con attenzione e le fa le domande giuste per andare più a fondo nei ricordi.',
+          'Lisa conosce il suo libro. Può chiederle che cosa raccontare adesso, farle rileggere una storia o farle spostare un capitolo. Lisa le mostra che cosa cambierebbe, e la decisione resta a lei.',
+      },
+      {
+        icon: 'edit',
+        title: 'Contano anche le vecchie lettere e le registrazioni',
+        description:
+          'Invii a Lisa la foto di una pagina scritta a mano, o una registrazione. Lisa ne ricava il testo, lei lo controlla e, dopo il suo sì, diventa una storia del libro.',
       },
       {
         icon: 'collaboration',
@@ -149,8 +162,8 @@ export const itContent: LandingPageContent = {
       },
     ],
     checks: ['Domande personalizzate', 'Risposte facili e veloci', 'Non serve saper scrivere bene'],
-    image: 'lisaBrowserEn',
-    alt: 'Anteprima dell’app Life Story AI',
+    image: 'lisa-it',
+    alt: 'Una conversazione con Lisa: l’autrice chiede che cosa raccontare adesso, e Lisa propone una storia',
   },
   bookTypes: {
     title: 'Un libro unico, come la sua storia',
@@ -208,23 +221,23 @@ export const itContent: LandingPageContent = {
         title: 'Ogni settimana una domanda di Lisa via email',
         description:
           'Ogni settimana Lisa invia una nuova domanda via email. Basta rispondere. E se vuole, può rispondere a più domande.',
-        image: 'weeklyQuestionEn',
+        image: 'weeklyQuestion-it',
         alt: 'Esempio di domanda della settimana',
       },
       {
         titleHtml: "Niente da scrivere, <span class='highlight'>basta parlare</span>",
         title: 'Niente da scrivere, basta parlare',
         description:
-          'Non serve scrivere nulla. Lisa registra e trascrive tutto ciò che viene detto, in 7 lingue: francese, inglese, spagnolo, tedesco, portoghese, italiano e olandese.',
-        video: 'voiceDemo',
+          'Non serve scrivere nulla: lei parla, e le sue parole appaiono sulla pagina. La dettatura ascolta la lingua del suo libro, da scegliere tra più di 100 lingue e varianti.',
+        video: 'voiceDemo-it',
         alt: 'Dimostrazione di una risposta a voce',
       },
       {
-        title: 'Una riscrittura letteraria, per uno stile curato',
+        title: 'Un testo piacevole da leggere, con la sua voce',
         description:
-          'Lisa può riscrivere tutto ciò che ha raccolto in uno stile letterario piacevole da leggere. Non serve essere scrittori di professione.',
-        image: 'rewriteExample',
-        alt: 'Esempio di riscrittura',
+          'Lisa può correggere o riscrivere un paragrafo, nello stile che sceglie lei. La nuova versione appare sotto il suo testo, che viene sostituito solo se lo decide lei.',
+        image: 'rewrite-it',
+        alt: 'Un paragrafo così come è stato dettato e, sotto, la versione proposta da Lisa',
       },
     ],
   },
@@ -235,12 +248,12 @@ export const itContent: LandingPageContent = {
       {
         icon: 'cover',
         title: 'Personalizzi la copertina',
-        description: 'Scelga il titolo. Carichi una foto o un’immagine per la copertina.',
+        description: 'Scelga una delle otto copertine, aggiunga la sua foto e il titolo, e faccia girare il libro sullo schermo.',
       },
       {
         icon: 'photo',
-        title: 'Aggiunga foto ai capitoli',
-        description: 'Aggiunga foto illimitate, a colori o in bianco e nero.',
+        title: 'Metta le foto dentro le storie',
+        description: 'Aggiunga tutte le foto che vuole, tra un paragrafo e l’altro, proprio dove servono. Le vecchie foto scure o storte si possono ritoccare nell’app.',
       },
       {
         icon: 'edit',
@@ -254,8 +267,8 @@ export const itContent: LandingPageContent = {
           'Crei link personalizzati con cui familiari e amici possono ordinare direttamente la propria copia. Loro ricevono il libro a casa, lei segue gli ordini dalla sua pagina personale.',
       },
     ],
-    image: 'bookCoverEditor',
-    alt: 'Anteprima della personalizzazione della copertina',
+    image: 'cover-it',
+    alt: 'Tre libri stampati con copertine diverse',
   },
   pricing: {
     title: 'L’eredità più bella che lascerà a chi ama',
@@ -315,7 +328,7 @@ export const itContent: LandingPageContent = {
       },
       {
         label: 'Biografa IA',
-        tooltip: 'Trascrizione della voce, domande personalizzate, aiuto nella scrittura e nell’impaginazione, e altro ancora',
+        tooltip: 'Dettatura, domande personalizzate, conversazione con Lisa, aiuto nella scrittura e altro ancora',
         values: ['Inclusa', 'Inclusa, <strong>limite giornaliero di IA doppio</strong>', 'Inclusa, <strong>limite giornaliero di IA doppio</strong>'],
       },
       {
@@ -381,7 +394,7 @@ export const itContent: LandingPageContent = {
         id: 'lisa',
         question: 'Chi è Lisa?',
         answer:
-          'Lisa è l’intelligenza artificiale che le fa da biografa personale. Trascrive la sua voce, dà forma alla sua storia e può guidarla con le sue domande ogni volta che le manca l’ispirazione.',
+          'Lisa è l’intelligenza artificiale che le fa da biografa personale. Può parlarle a voce o scriverle. Lisa fa domande, propone che cosa raccontare dopo, aiuta con il testo e organizza i capitoli, ma l’ultima parola è sempre di chi scrive.',
       },
       {
         id: 'for-someone-else',
@@ -392,6 +405,18 @@ export const itContent: LandingPageContent = {
         id: 'participants',
         question: 'Quante persone possono partecipare alla scrittura di un libro?',
         answer: 'Dipende dal piano: una sola persona con Libro digitale, due con Libro stampato e fino a 10 partecipanti con Famiglia. Contano tutte le persone che scrivono, compreso il proprietario. Gli intervistatori e i lettori non contano.',
+      },
+      {
+        id: 'languages',
+        question: 'Quali lingue posso usare?',
+        answer:
+          'L’app è disponibile in italiano, inglese, francese, spagnolo, tedesco, portoghese e cinese semplificato. Il libro si può scrivere e dettare in più di 100 lingue e varianti.',
+      },
+      {
+        id: 'several-books',
+        question: 'Posso avere più libri?',
+        answer:
+          'Sì. Tutti i suoi libri, e quelli che i familiari condividono con lei, sono nello stesso account. Ogni libro ha il proprio piano, e chi partecipa a un libro acquistato ha il 30% di sconto sul prossimo. Acceda e prema Inizia un nuovo libro: lì trova i prezzi ridotti.',
       },
       {
         id: 'time-to-write',
@@ -445,6 +470,12 @@ export const itContent: LandingPageContent = {
         question: 'Posso scrivere testi o storie miei?',
         answer: 'Sì. I consigli e le domande di Lisa sono facoltativi: può raccontare la storia che vuole.',
       },
+      {
+        id: 'old-letters',
+        question: 'Ho già delle lettere, un diario o delle registrazioni. Posso usarli?',
+        answer:
+          'Sì. Invii a Lisa le foto delle pagine, scritte a mano o a macchina, oppure i file audio. Lisa ne ricava il testo e le chiede come lo desidera: una storia o più di una, le sue parole così come sono o corrette. La scrittura a mano è difficile da leggere e qualche errore può restare, perciò legga prima il testo. Niente viene aggiunto al libro prima del suo sì.',
+      },
       { id: 'question-limit', question: 'C’è un limite al numero di domande?', answer: 'No. Può rispondere a tutte le domande che vuole.' },
       {
         id: 'page-limit',
@@ -452,7 +483,7 @@ export const itContent: LandingPageContent = {
         answer: `Sì. Il libro stampato può avere al massimo ${productFacts.printedBookMaxColorPages} pagine.`,
       },
       { id: 'questions-per-week', question: 'Posso rispondere a più di una domanda a settimana?', answer: 'Sì. Può rispondere ogni settimana a tutte le domande che vuole.' },
-      { id: 'photo-limit', question: 'C’è un limite al numero di foto?', answer: 'No.' },
+      { id: 'photo-limit', question: 'C’è un limite al numero di foto?', answer: `No. Una storia può contenere tutte le foto che vuole, purché il libro non superi le ${productFacts.printedBookMaxColorPages} pagine.` },
       { id: 'photo-color', question: 'Le foto vengono stampate a colori?', answer: 'Sì.' },
       { id: 'support', question: 'Offrite un’assistenza clienti?', answer: 'Sì. In caso di problemi può contattarci via email o in chat.' },
       {
@@ -492,7 +523,7 @@ export const itContent: LandingPageContent = {
           { label: 'Domande frequenti', href: '#faq' },
           { label: 'Chi siamo', href: '/it/team' },
           { label: 'La nostra visione', href: '/it/vision' },
-          { label: 'Blog (in inglese)', href: '/blog' },
+          { label: 'Blog', href: '/blog' },
         ],
       },
       {

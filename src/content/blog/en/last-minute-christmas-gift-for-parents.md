@@ -84,7 +84,7 @@ It suits a parent who likes to tell stories and who is comfortable with email on
 **Afterwards.** The recipient creates an account and enters the code whenever they are ready. The period of access starts on the day the code is activated, not on the day you paid, so a card opened on December 25 and activated in mid-January loses nothing. Then:
 
 - Lisa, the AI biographer, sends one question a week by email. They can answer more often if they like.
-- They answer by voice or by typing. Voice answers are transcribed in seven languages: English, French, Spanish, German, Portuguese, Italian and Dutch.
+- They answer by voice or by typing. Voice answers are transcribed in more than 100 languages and variants.
 - Lisa asks follow-up questions and can rewrite a spoken answer into a readable chapter. The storyteller can edit or remove anything.
 - They can add as many photos as they want.
 - When the stories are done, the book is printed and posted to them.

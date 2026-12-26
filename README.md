@@ -28,7 +28,7 @@ The codebase keeps the page structure reusable while storing most marketing copy
 
 ## What Is In Here
 
-- Seven languages with Astro i18n routing (the blog: English and French)
+- Seven languages with Astro i18n routing (older blog articles: English and French only)
 - Reusable landing-page sections for hero, testimonials, pricing, FAQ, and galleries
 - Typed content model for localized marketing copy
 - Static build output served by GitHub Pages

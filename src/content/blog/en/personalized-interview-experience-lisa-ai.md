@@ -7,8 +7,8 @@ description: "March 2025: Lisa now starts by asking about your book project, the
 excerpt: "Lisa now offers a more personalized interview experience, designed from real biographer interviews to help you write more kinds of nonfiction stories."
 publishDate: 2025-03-24
 author: Life Story AI
-cover: ../../../assets/blog/personalized-interview-experience-lisa-ai.png
-coverAlt: Product news - March 2025 cover
+cover: ../../../assets/blog/christmas-2026/en/cover-start-your-book-with-lisa.webp
+coverAlt: "A first conversation with Lisa about a new book, on a computer and on a phone"
 related:
   - product-news-feb25
   - co-writer-interviewer
