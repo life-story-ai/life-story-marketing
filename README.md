@@ -84,6 +84,8 @@ The routes are intentionally thin:
 
 A changed text must be changed in every language. A new page gets its translations in `pages.<locale>.ts` and its path in `languagePaths`, which feeds the language menus and the `hreflang` links.
 
+The English home page sends visitors on to the home page in the language of their browser, or in the one last chosen in a language menu (`HomeLanguageRedirect.astro`). No other page does.
+
 To add a language: its code in `Locale` (`src/content/types.ts`), its line in `src/lib/languages.ts`, its three content files, its lines in `product-facts.ts` and `landing-paths.ts`; the type check (`npx tsc --noEmit -p .`) names the other places. The name of the plans and the currency are those of the app (`docs/languages.md` in the app's repository).
 
 Shared page assembly lives in `src/components/LandingPage.astro`, and SEO, analytics, fonts, and global scripts are handled in `src/layouts/BaseLayout.astro`.

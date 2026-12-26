@@ -12,6 +12,7 @@ const content = getLandingPageContent('en');
   locale="en"
   title={content.meta.title}
   description={content.meta.description}
+  redirectToLanguage
   structuredData={landingStructuredData('en', localePath('en'), { home: true })}
 >
   <LandingPage content={content} />

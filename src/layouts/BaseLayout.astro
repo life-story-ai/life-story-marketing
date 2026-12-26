@@ -5,6 +5,7 @@ import { absoluteSiteUrl, hreflangLinks, localePath, pathsInEveryLanguage, withS
 import { languages } from '../lib/languages';
 import { getCampaignDocumentAttributes } from '../campaigns';
 import CampaignGuard from '../components/CampaignGuard.astro';
+import HomeLanguageRedirect from '../components/HomeLanguageRedirect.astro';
 import montserratLatinUrl from '../assets/fonts/montserrat-latin.woff2?url';
 import rubikLatinUrl from '../assets/fonts/rubik-latin.woff2?url';
 // The GTM and PostHog snippets are inlined at build time so the browser does not wait for two
@@ -29,6 +30,8 @@ interface Props {
   structuredData?: Record<string, unknown> | Array<Record<string, unknown>>;
   /** Error pages: noindex, no canonical and no alternates. */
   noindex?: boolean;
+  /** The English home page: sends visitors on to their language. */
+  redirectToLanguage?: boolean;
 }
 
 const {
@@ -42,6 +45,7 @@ const {
   ogImageHeight = 630,
   ogType = 'website',
   noindex = false,
+  redirectToLanguage = false,
   structuredData,
 } = Astro.props;
 const canonical = absoluteSiteUrl(canonicalPath ?? localePath(locale));
@@ -61,6 +65,7 @@ const campaignAttributes = getCampaignDocumentAttributes(locale);
 // Trustpilot rating that is not shown on the page, which Google's review rules forbid.
 const structuredDataItems = structuredData ? (Array.isArray(structuredData) ? structuredData : [structuredData]) : [];
 const { tag, openGraph } = languages[locale];
+const statistics = (snippet: string) => (redirectToLanguage ? `if (!window.lifeStoryLeaving) {\n${snippet}\n}` : snippet);
 ---
 
 <!doctype html>
@@ -69,6 +74,7 @@ const { tag, openGraph } = languages[locale];
     <meta charset="utf-8" />
     <meta http-equiv="x-ua-compatible" content="ie=edge" />
     <meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no" />
+    {redirectToLanguage && <HomeLanguageRedirect />}
     <meta name="generator" content={Astro.generator} />
     <title>{title}</title>
     <meta name="description" content={description} />
@@ -93,9 +99,9 @@ const { tag, openGraph } = languages[locale];
     {!noindex && resolvedAlternateLinks.map((link) => <link rel="alternate" hreflang={link.hreflang} href={link.href} />)}
     <link rel="preload" href={montserratLatinUrl} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={rubikLatinUrl} as="font" type="font/woff2" crossorigin />
-    <script is:inline data-cs-category="performance" set:html={gtmSnippet}></script>
+    <script is:inline data-cs-category="performance" set:html={statistics(gtmSnippet)}></script>
     {structuredDataItems.map((item) => <script type="application/ld+json" set:html={JSON.stringify(item)}></script>)}
-    <script is:inline set:html={posthogSnippet}></script>
+    <script is:inline set:html={statistics(posthogSnippet)}></script>
   </head>
   <body>
     <slot />
