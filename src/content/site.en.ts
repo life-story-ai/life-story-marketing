@@ -306,7 +306,7 @@ export const enContent: LandingPageContent = {
       },
       {
         label: 'Participants',
-        tooltip: 'The number of authors or interviewers who can access the app',
+        tooltip: 'The number of people who write in the book, you included. You can invite as many interviewers and readers as you like',
         values: [
           `Solo, ${plans.starter.contributors} author`,
           '👥 <strong>Duo (you + 1 guest)</strong>',
@@ -316,7 +316,7 @@ export const enContent: LandingPageContent = {
       {
         label: 'AI biographer',
         tooltip: 'Audio transcription, personalized questions, writing help, layout support, and more',
-        values: ['Included', 'Included', 'Included'],
+        values: ['Included', 'Included, <strong>double daily AI limit</strong>', 'Included, <strong>double daily AI limit</strong>'],
       },
       {
         label: 'Access duration',
@@ -391,7 +391,7 @@ export const enContent: LandingPageContent = {
       {
         id: 'participants',
         question: 'How many people can participate in writing a book?',
-        answer: 'It depends on your plan: solo on Starter, duo on Author, and up to 10 participants on Family.',
+        answer: 'It depends on your plan: solo on Starter, duo on Author, and up to 10 participants on Family. Everyone who writes counts, the owner included. Interviewers and readers do not count.',
       },
       {
         id: 'time-to-write',
