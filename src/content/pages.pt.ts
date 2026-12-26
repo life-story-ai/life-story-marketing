@@ -16,8 +16,8 @@ export const pt: TranslatedPages = {
     impact: { label: 'Impacto', href: '/pt/impact' },
     productTruth: {
       customizationDescription: `Dê o toque final antes de receber um livro impresso de até ${maxPages} páginas.`,
-      photoTitle: 'Adicione fotos sem limite',
-      photoDescription: 'Adicione quantas fotos quiser, em cores ou em preto e branco.',
+      photoTitle: 'Coloque quantas fotos quiser nas histórias',
+      photoDescription: 'Coloque-as entre os parágrafos, no lugar certo. Fotos antigas, escuras ou tortas podem ser recuperadas no aplicativo.',
       printedRowLabel: 'Livro impresso',
       printedTooltip: `Até ${maxPages} páginas impressas em cores`,
       photoRowLabel: 'Fotos',
@@ -248,8 +248,8 @@ export const pt: TranslatedPages = {
   },
   structuredData: {
     plans: {
-      starter: { name: 'Life Story AI – Essencial', description: `Livro digital, ${productFacts.plans.starter.access.pt} de acesso, sem livro impresso.` },
-      author: { name: 'Life Story AI – Autor', description: `Um livro impresso em cores, ${productFacts.plans.author.access.pt} de acesso, entrega grátis em todo o mundo.` },
+      starter: { name: 'Life Story AI – Digital', description: `Livro digital, ${productFacts.plans.starter.access.pt} de acesso, sem livro impresso.` },
+      author: { name: 'Life Story AI – Livro impresso', description: `Um livro impresso em cores, ${productFacts.plans.author.access.pt} de acesso, entrega grátis em todo o mundo.` },
       family: { name: 'Life Story AI – Família', description: `Cinco livros impressos em cores, ${productFacts.plans.family.access.pt} de acesso, até ${productFacts.plans.family.contributors} participantes.` },
     },
     product: 'Biografia guiada: responda a uma pergunta por semana, por voz ou texto; uma biógrafa de IA transforma as respostas em capítulos, e você recebe um livro impresso.',

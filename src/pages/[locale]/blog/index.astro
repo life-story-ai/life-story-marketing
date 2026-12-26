@@ -1,0 +1,12 @@
+---
+import BlogIndexPage from '../../../components/BlogIndexPage.astro';
+import { translatedLocales } from '../../../lib/languages';
+
+export function getStaticPaths() {
+  return translatedLocales.map((locale) => ({ params: { locale } }));
+}
+
+const { locale } = Astro.params;
+---
+
+<BlogIndexPage locale={locale} />

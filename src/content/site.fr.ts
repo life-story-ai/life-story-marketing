@@ -19,13 +19,13 @@ const frFaq: FaqItem[] = [
     id: 'what-am-i-buying',
     question: "Qu'est-ce que j'achète au final ?",
     answer:
-      `Le produit final est un vrai livre pouvant contenir jusqu'à ${productFacts.printedBookMaxColorPages} pages, imprimé et envoyé par courrier. Vous pouvez choisir le style de votre biographie, personnaliser la couverture et éditer ou supprimer des chapitres à votre guise. Sur l'offre Découverte, vous achetez uniquement la version numérique.`,
+      `Le produit final est un vrai livre pouvant contenir jusqu'à ${productFacts.printedBookMaxColorPages} pages, imprimé et envoyé par courrier. Vous pouvez choisir le style de votre biographie, personnaliser la couverture et éditer ou supprimer des chapitres à votre guise. Sur l'offre Livre numérique, vous achetez uniquement la version numérique.`,
   },
   {
     id: 'lisa',
     question: 'Qui est Lisa ?',
     answer:
-      "Lisa est l'intelligence artificielle qui joue le rôle de biographe personnel. Elle transcrit votre voix en texte, formate votre histoire et peut vous guider avec des questions si vous manquez d'inspiration.",
+      "Lisa est l'intelligence artificielle qui joue le rôle de biographe personnelle. Vous pouvez lui parler, à l'oral ou par écrit. Elle pose des questions, propose quoi raconter ensuite, aide pour le texte et organise les chapitres, et vous avez toujours le dernier mot.",
   },
   {
     id: 'for-someone-else',
@@ -35,7 +35,19 @@ const frFaq: FaqItem[] = [
   {
     id: 'participants',
     question: "Combien de personnes peuvent participer à la rédaction d'un livre ?",
-    answer: "Cela dépend de votre offre : solo sur l'offre Découverte, duo sur l'offre Auteur, jusqu'à 10 participants sur l'offre Famille. Toutes les personnes qui écrivent comptent, propriétaire compris. Les intervieweurs et les lecteurs ne comptent pas.",
+    answer: "Cela dépend de votre offre : solo sur l'offre Livre numérique, duo sur l'offre Livre imprimé, jusqu'à 10 participants sur l'offre Famille. Toutes les personnes qui écrivent comptent, propriétaire compris. Les intervieweurs et les lecteurs ne comptent pas.",
+  },
+  {
+    id: 'languages',
+    question: 'Quelles langues puis-je utiliser ?',
+    answer:
+      "L'application existe en français, anglais, espagnol, allemand, italien, portugais et chinois simplifié. Le livre lui-même peut être écrit et dicté dans plus de 100 langues et variantes.",
+  },
+  {
+    id: 'several-books',
+    question: 'Puis-je avoir plusieurs livres ?',
+    answer:
+      'Oui. Tous vos livres, et ceux que vos proches partagent avec vous, sont dans le même compte. Chaque livre a sa propre formule, et toute personne qui participe à un livre payé a 30 % de remise sur le suivant. Connectez-vous et appuyez sur Commencer un nouveau livre : les prix réduits y sont affichés.',
   },
   {
     id: 'time-to-write',
@@ -71,7 +83,7 @@ const frFaq: FaqItem[] = [
     id: 'access-start',
     question: "Quand commence la période d'accès ?",
     answer:
-      `À l'activation du code, et non le jour de l'achat. Un cadeau acheté en décembre et activé en janvier donne accès à partir de janvier : ${plans.author.access.fr} avec l'offre Auteur, ${plans.starter.access.fr} avec l'offre Découverte et ${plans.family.access.fr} avec l'offre Famille.`,
+      `À l'activation du code, et non le jour de l'achat. Un cadeau acheté en décembre et activé en janvier donne accès à partir de janvier : ${plans.author.access.fr} avec l'offre Livre imprimé, ${plans.starter.access.fr} avec l'offre Livre numérique et ${plans.family.access.fr} avec l'offre Famille.`,
   },
   {
     id: 'print-time',
@@ -108,7 +120,7 @@ const frFaq: FaqItem[] = [
   {
     id: 'photo-limit',
     question: 'Y a-t-il une limite sur le nombre de photos ?',
-    answer: 'Non.',
+    answer: `Non. Une histoire peut contenir autant de photos que vous le souhaitez, tant que le livre ne dépasse pas ${productFacts.printedBookMaxColorPages} pages.`,
   },
   {
     id: 'photo-color',
@@ -217,12 +229,12 @@ export const frContent: LandingPageContent = {
       {
         title: 'Une question par semaine',
         description:
-          "À l'oral ou par écrit, en 7 langues. Lisa pose des questions de relance et transforme les réponses en chapitres modifiables.",
+          "À l'oral ou par écrit, dans plus de 100 langues et variantes. Lisa pose des questions de relance et transforme les réponses en chapitres modifiables.",
       },
       {
         title: 'Le livre imprimé',
         description:
-          "Ajoutez des photos et choisissez la couverture. Quand l'histoire est prête, le livre inclus dans les offres Auteur et Famille est livré gratuitement partout dans le monde.",
+          "Ajoutez des photos et choisissez la couverture. Quand l'histoire est prête, le livre inclus dans les offres Livre imprimé et Famille est livré gratuitement partout dans le monde.",
       },
     ],
   },
@@ -252,11 +264,18 @@ export const frContent: LandingPageContent = {
         image: 'roleInterviewer',
         alt: 'Illustration interviewers',
       },
+      {
+        title: 'Lecteur(s)',
+        description:
+          "Lisent les histoires au fil de l'écriture et peuvent proposer des questions, sans rien modifier. Si vous offrez Life Story, vous devenez lecteur du livre dès que le cadeau est activé.",
+        image: 'roleSubscriber',
+        alt: 'Illustration famille de lecteurs',
+      },
     ],
   },
   assistantFeatures: {
     titleHtml: "Laissez-vous guider par Lisa, votre <span class='highlight'>biographe personnelle</span>",
-    description: "Votre parent n'a qu'à répondre aux questions de notre intelligence artificielle.",
+    description: "Lisa est notre intelligence artificielle. Elle pose les questions, écoute les réponses et aide à faire le livre, à l'oral ou par écrit.",
     items: [
       {
         icon: 'clipboard',
@@ -278,9 +297,9 @@ export const frContent: LandingPageContent = {
       },
       {
         icon: 'spark',
-        title: "L'écoute active qui fait avancer votre récit",
+        title: 'Parlez-lui comme à une personne',
         description:
-          'Quand vous êtes bloqué ou ne savez plus quoi écrire, Lisa vous écoute activement et pose des questions de relance réfléchies pour vous aider à creuser plus profondément dans vos souvenirs.',
+          "Lisa connaît votre livre. Demandez-lui quoi raconter ensuite, de relire une histoire ou de déplacer un chapitre. Elle vous montre ce qu'elle changerait, et c'est vous qui décidez.",
       },
       {
         icon: 'collaboration',
@@ -290,8 +309,8 @@ export const frContent: LandingPageContent = {
       },
     ],
     checks: ['Questions personnalisées', 'Réponses faciles et rapides', "Pas besoin d'être Victor Hugo"],
-    image: 'lisaBrowser',
-    alt: "Capture de l'application Life Story AI",
+    image: 'lisa-fr',
+    alt: 'Une conversation avec Lisa : l’autrice demande quoi raconter ensuite, et Lisa propose une histoire',
   },
   bookTypes: {
     title: 'Créez un livre unique, comme votre histoire',
@@ -349,23 +368,23 @@ export const frContent: LandingPageContent = {
         title: 'Une question de Lisa chaque semaine par e-mail',
         description:
           "Lisa envoie chaque semaine une nouvelle question par e-mail. Tout ce que vous avez à faire, c'est y répondre. Si vous le souhaitez, vous pouvez répondre à plus de questions.",
-        image: 'weeklyQuestion',
+        image: 'weeklyQuestion-fr',
         alt: 'Exemple de question hebdomadaire',
       },
       {
         titleHtml: "Pas de texte à taper, <span class='highlight'>il suffit de parler</span>",
         title: 'Pas de texte à taper, il suffit de parler',
         description:
-          'Pas la peine de taper quoi que ce soit : Lisa enregistre et transcrit tout ce qui est dit en 7 langues : français, anglais, espagnol, allemand, portugais, italien et néerlandais.',
-        video: 'voiceDemo',
+          'Pas la peine de taper quoi que ce soit : vous parlez, et vos mots apparaissent sur la page. La dictée écoute la langue de votre livre, à choisir parmi plus de 100 langues et variantes.',
+        video: 'voiceDemo-fr',
         alt: 'Démonstration de réponse vocale',
       },
       {
-        title: 'Réécriture pour un style littéraire',
+        title: 'Un texte agréable à lire, avec votre voix',
         description:
-          "Lisa vous propose de remettre en forme dans un style agréable à lire tout ce qu'elle a noté. Pas besoin d'être Balzac.",
-        image: 'rewriteExample',
-        alt: 'Exemple de réécriture littéraire',
+          "Lisa peut corriger ou réécrire un paragraphe, dans le style de votre choix. Sa version s'affiche sous la vôtre, et la vôtre n'est remplacée que si vous le décidez. Pas besoin d'être Balzac.",
+        image: 'rewrite-fr',
+        alt: 'Un paragraphe tel que dicté, et la version proposée par Lisa en dessous',
       },
     ],
   },
@@ -376,12 +395,12 @@ export const frContent: LandingPageContent = {
       {
         icon: 'cover',
         title: 'Personnalisez la couverture',
-        description: 'Choisissez le titre. Importez une photo ou une image pour la couverture.',
+        description: "Choisissez l'une des huit couvertures, ajoutez votre photo et votre titre, puis faites tourner le livre à l'écran.",
       },
       {
         icon: 'photo',
-        title: 'Ajoutez des photos dans les chapitres',
-        description: "Ajoutez des photos sans limite en couleur ou en noir et blanc.",
+        title: 'Placez vos photos dans les histoires',
+        description: "Ajoutez autant de photos que vous le souhaitez, entre les paragraphes, là où vous en parlez. Les vieilles photos sombres ou penchées se réparent dans l'application.",
       },
       {
         icon: 'edit',
@@ -396,8 +415,8 @@ export const frContent: LandingPageContent = {
           'Générez des liens personnalisés pour que votre famille et vos amis puissent commander directement leurs propres exemplaires. Ils reçoivent les livres à leur porte pendant que vous suivez les commandes depuis votre tableau de bord.',
       },
     ],
-    image: 'bookCoverEditor',
-    alt: 'Aperçu de personnalisation de couverture',
+    image: 'cover-fr',
+    alt: 'Trois livres imprimés avec des couvertures différentes',
   },
   pricing: {
     title: 'Le plus bel héritage que vous laisserez à vos proches',
@@ -405,23 +424,23 @@ export const frContent: LandingPageContent = {
     featuredBadge: 'Le plus choisi',
     plans: [
       {
-        name: 'DÉCOUVERTE',
+        name: 'LIVRE NUMÉRIQUE',
         description: 'Sécurisez vos mémoires en numérique. Imprimez plus tard.',
         price: planPrice('starter', 'fr'),
-        cta: { label: 'Choisir Découverte', href: registrationHref({ locale: 'fr', product: 'digital' }) },
+        cta: { label: 'Choisir « Livre numérique »', href: registrationHref({ locale: 'fr', product: 'digital' }) },
       },
       {
-        name: 'AUTEUR',
+        name: 'LIVRE IMPRIMÉ',
         description: 'Transformez vos souvenirs en un magnifique livre.',
         price: authorPrice,
         featured: true,
-        cta: { label: 'Choisir Auteur', href: startHref, primary: true },
+        cta: { label: 'Choisir « Livre imprimé »', href: startHref, primary: true },
       },
       {
         name: 'FAMILLE',
         description: `Le projet familial ultime. Invitez tout le monde à participer pendant ${plans.family.access.fr}.`,
         price: planPrice('family', 'fr'),
-        cta: { label: 'Choisir Famille', href: registrationHref({ locale: 'fr', product: 'premium' }) },
+        cta: { label: 'Choisir « Famille »', href: registrationHref({ locale: 'fr', product: 'premium' }) },
       },
     ],
     rows: [
@@ -457,7 +476,7 @@ export const frContent: LandingPageContent = {
       },
       {
         label: 'Biographe IA',
-        tooltip: "Transcription audio, questions personnalisées, aide à l'écriture et mise en page, et bien plus encore",
+        tooltip: "Dictée, questions personnalisées, conversation avec Lisa, aide à l'écriture, et bien plus encore",
         values: ['Inclus', 'Inclus, <strong>limite quotidienne d’IA doublée</strong>', 'Inclus, <strong>limite quotidienne d’IA doublée</strong>'],
       },
       {

@@ -39,7 +39,7 @@ Storyworth facts as published on storyworth.com on December 1, 2026.
 | AI help | Lisa asks personalised and follow-up questions, transcribes voice and can rewrite in several styles | "Magic Interviews": a guided phone interviewer that asks follow-up questions (colour plans, English only); personalised questions and a proofreader on the colour plan |
 | Voice in the book | Voice is turned into text | A QR code in the book plays the recorded phone call |
 | Several writers | Co-authors and interviewers: 1, 2 or up to 10 participants depending on the plan | One storyteller per subscription; the $199 plan allows several storytellers; on colour plans, Family Calls let a relative join a phone call and both voices are kept |
-| Languages | App in English and French; voice transcribed in 7 languages | Site in English and Spanish; stories can be written in any language; phone recordings in 35 languages |
+| Languages | App in 7 languages (English, French, Spanish, German, Italian, Portuguese, Chinese); dictation in more than 100 languages and variants | Site in English and Spanish; stories can be written in any language; phone recordings in 35 languages |
 | Shipping of included books | Free worldwide | Free in the US; international shipping is charged |
 | Access | 6 months, 1 year or 2 years depending on the plan | One year of questions; the $199 plan renews at $99 a year |
 | Gift | Printable gift card with a personal message | Printable gift card, or a gift email sent on a date you choose |
@@ -65,7 +65,7 @@ Storyworth facts as published on storyworth.com on December 1, 2026.
 
 **Extra copies and shipping.** Extra copies cost $39 on the $99 plan and $29 on the $199 plan, against $79 for a colour Storyworth copy; after the first order, Life Story AI adds €9.90 shipping per order. The $199 plan includes five colour books. Books included in a plan ship free worldwide; Storyworth ships free in the US only. Relatives can also [order their own copies](/blog/product-news-july-2025) from a link, without you handling a bulk order.
 
-**A cheaper start.** The $49 Starter plan gives six months to write and export the book as PDF or ePub, and you can order printed copies later ($59 each).
+**A cheaper start.** The $49 Digital plan gives six months to write and export the book as PDF or ePub, and you can order printed copies later ($59 each).
 
 **Different kinds of book.** When you set up the book, you choose its subject (family history, full life story, personal memoir, birth and baby book, travel stories, life milestones, professional story or a journal, among others) and the questions adapt to it.
 

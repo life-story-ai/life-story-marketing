@@ -8,8 +8,8 @@ excerpt: "Remento turns recorded answers into a hardcover book with QR codes to 
 publishDate: 2026-07-06
 updatedDate: 2026-12-01
 author: Life Story AI
-cover: ../../../assets/blog/co-writer-interviewer.png
-coverAlt: Family story interview experience cover
+cover: ../../../assets/blog/app-2026/en-voice.webp
+coverAlt: "A phone writing down a spoken answer about the smell of Sundays, next to the printed book"
 cta: gift
 related:
   - storyworth
@@ -42,7 +42,7 @@ Remento facts as published on remento.co on December 1, 2026.
 | Voice in the book | Voice is turned into text | A QR code per chapter plays the original recording |
 | Family | 1, 2 or up to 10 participants, as co-authors or interviewers | Unlimited collaborators who can suggest and vote on questions; each extra storyteller costs $99 and gets a separate book |
 | Photos | Unlimited | Uploads at any time, including from Google Drive, Dropbox, Facebook and Instagram |
-| Languages | App in English and French; voice transcribed in 7 languages | Speech-to-Story in English and Spanish |
+| Languages | App in 7 languages (English, French, Spanish, German, Italian, Portuguese, Chinese); dictation in more than 100 languages and variants | Speech-to-Story in English and Spanish |
 | Shipping of included books | Free worldwide | Free in the US; 32 other countries from $10 |
 | After the first period | Access for 6 months, 1 year or 2 years depending on the plan | Renewal at $99 a year or $12 a month to keep recording |
 | Gift | Printable gift card with a personal message | Gift email sent on the date you choose, or a printable card |
@@ -70,7 +70,7 @@ Remento facts as published on remento.co on December 1, 2026.
 
 **Several writers in one book.** A co-author can add and edit stories in the same book, which suits couples or siblings telling a shared family story. With Remento, each additional storyteller costs $99 and gets a separate book.
 
-**A smaller first step.** The $49 Starter plan lets you write and export a digital book (PDF or ePub) and print later.
+**A smaller first step.** The $49 Digital plan lets you write and export a digital book (PDF or ePub) and print later.
 
 ## Which one fits your family?
 

@@ -1,4 +1,5 @@
-import { blogLocale, localeRoot } from './languages.ts';
+import { existsSync } from 'node:fs';
+import { localeRoot } from './languages.ts';
 
 const LEGACY_ORIGIN = 'https://life-story.ai';
 const configuredSiteUrl = process.env.SITE_URL ?? 'https://life-story.ai/';
@@ -44,10 +45,16 @@ function localePath(locale, path) {
   return root === '/' ? path : `${root}${path}`;
 }
 
+/** Older articles only exist in English and French: the other languages link to the English one. */
+function articleLocale(locale, slug) {
+  const name = slug.replace(/\/$/, '');
+  return locale === 'fr' || existsSync(`src/content/blog/${locale}/${name}.md`) ? locale : 'en';
+}
+
 function localizeGenericPath(locale, path) {
   const blogMatch = path.match(/^\/blog\/(.+)$/);
   if (blogMatch) {
-    return localePath(blogLocale(locale), `/blog/${blogMatch[1]}`);
+    return localePath(articleLocale(locale, blogMatch[1]), `/blog/${blogMatch[1]}`);
   }
 
   const explicitFrBlogMatch = path.match(/^\/fr\/blog\/(.+)$/);
@@ -61,7 +68,7 @@ function localizeGenericPath(locale, path) {
     case '/fr':
       return '/fr';
     case '/blog':
-      return localePath(blogLocale(locale), '/blog');
+      return localePath(locale, '/blog');
     case '/team':
     case '/fr/team':
       return localePath(locale, '/team');

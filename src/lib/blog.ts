@@ -1,16 +1,17 @@
 import { getImage } from 'astro:assets';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { imageManifest } from '../content/images';
-import type { BlogLocale } from '../content/types';
-import { absoluteSiteUrl } from './i18n';
+import type { Locale, LocalePaths } from '../content/types';
+import { absoluteSiteUrl, pathsInEveryLanguage } from './i18n';
+import { languages, localeRoot } from './languages';
 
 export type BlogPostEntry = CollectionEntry<'blog'>;
 
-export function getBlogIndexPath(locale: BlogLocale) {
-  return locale === 'fr' ? '/fr/blog' : '/blog';
+export function getBlogIndexPath(locale: Locale) {
+  return locale === 'en' ? '/blog' : `${localeRoot(locale)}/blog`;
 }
 
-export function getBlogPostPath(locale: BlogLocale, slug: string) {
+export function getBlogPostPath(locale: Locale, slug: string) {
   return `${getBlogIndexPath(locale)}/${slug}`;
 }
 
@@ -18,21 +19,24 @@ export function sortBlogPosts(posts: BlogPostEntry[]) {
   return [...posts].sort((left, right) => right.data.publishDate.getTime() - left.data.publishDate.getTime());
 }
 
-export async function getBlogPostsByLocale(locale: BlogLocale) {
+export async function getBlogPostsByLocale(locale: Locale) {
   const posts = await getCollection('blog', ({ data }) => !data.draft && data.locale === locale);
   return sortBlogPosts(posts);
 }
 
-export function findTranslatedBlogPost(post: BlogPostEntry, posts: BlogPostEntry[]) {
-  return (
-    posts.find(
-      (candidate) => candidate.id !== post.id && candidate.data.translationKey === post.data.translationKey && candidate.data.locale !== post.data.locale,
-    ) ?? null
+/** The addresses of an article in every language that has it, its own included. */
+export function getArticlePaths(post: BlogPostEntry, posts: BlogPostEntry[]): LocalePaths {
+  return Object.fromEntries(
+    posts
+      .filter((candidate) => candidate.data.translationKey === post.data.translationKey)
+      .map((candidate) => [candidate.data.locale, getBlogPostPath(candidate.data.locale, candidate.data.routeSlug)]),
   );
 }
 
-export function formatBlogDate(locale: BlogLocale, publishDate: Date) {
-  const formatted = new Intl.DateTimeFormat(locale === 'fr' ? 'fr-FR' : 'en-US', {
+export const blogIndexPaths = pathsInEveryLanguage('/blog');
+
+export function formatBlogDate(locale: Locale, publishDate: Date) {
+  const formatted = new Intl.DateTimeFormat(locale === 'en' ? 'en-US' : languages[locale].tag, {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
@@ -77,7 +81,7 @@ export function getRelatedBlogPosts(post: BlogPostEntry, posts: BlogPostEntry[],
 }
 
 /** Routes of the article pages of one language, with the props of BlogPostPage. */
-export async function getBlogPostStaticPaths(locale: BlogLocale) {
+export async function getBlogPostStaticPaths(locale: Locale) {
   const allPosts = await getCollection('blog', ({ data }) => !data.draft);
 
   return allPosts
@@ -86,7 +90,7 @@ export async function getBlogPostStaticPaths(locale: BlogLocale) {
       params: { slug: post.data.routeSlug },
       props: {
         post,
-        translatedPost: findTranslatedBlogPost(post, allPosts),
+        articlePaths: getArticlePaths(post, allPosts),
         relatedPosts: getRelatedBlogPosts(post, allPosts),
       },
     }));
@@ -134,7 +138,7 @@ export function getBlogPostingStructuredData(post: BlogPostEntry, canonicalPath:
       },
     },
     mainEntityOfPage: absoluteSiteUrl(canonicalPath),
-    inLanguage: post.data.locale,
+    inLanguage: languages[post.data.locale].tag,
     isPartOf: {
       '@type': 'Blog',
       url: absoluteSiteUrl(getBlogIndexPath(post.data.locale)),

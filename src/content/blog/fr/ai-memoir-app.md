@@ -55,7 +55,7 @@ Life Story AI a été conçu pour ce type de projet. Voici comment il répond à
 
 - **Les questions :** Lisa, la biographe IA, commence par vous interroger sur votre projet (quelle histoire, pour qui, sur quel thème), puis vous envoie une question par semaine par e-mail. Vous pouvez en traiter davantage, choisir parmi plusieurs questions, en passer une ou écrire les vôtres.
 - **La continuité :** Lisa s'appuie sur vos réponses précédentes pour choisir les questions suivantes et vous relance quand vous bloquez.
-- **L'oral ou l'écrit :** vous pouvez dicter vos réponses, qui sont transcrites. La page d'accueil annonce 7 langues de transcription, dont le français, l'anglais et l'espagnol.
+- **L'oral ou l'écrit :** vous pouvez dicter vos réponses, qui sont transcrites. La dictée propose plus de 100 langues et variantes, dont le français, l'anglais et l'espagnol.
 - **L'aide à l'écriture :** Lisa peut réécrire une réponse dans un style soigné, ou dans un style romantique, poétique, humoristique ou à la troisième personne. Vous gardez la main et pouvez tout modifier.
 - **L'organisation :** les récits sont regroupés en chapitres avec une table des matières, et vous pouvez ajouter des titres et des légendes de photos.
 - **La famille :** selon la formule, 1, 2 ou jusqu'à 10 personnes participent, comme coauteurs ou comme intervieweurs qui vous envoient leurs questions.

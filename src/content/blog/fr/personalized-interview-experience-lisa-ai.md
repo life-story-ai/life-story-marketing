@@ -7,8 +7,8 @@ description: "Mars 2025 : Lisa commence par vous interroger sur votre projet, pu
 excerpt: "Lisa propose désormais une expérience d'entretien plus personnalisée, conçue à partir d'entretiens menés par des biographes, pour vous aider à écrire bien plus de récits de non-fiction."
 publishDate: 2025-03-24
 author: Life Story AI
-cover: ../../../assets/blog/personalized-interview-experience-lisa-ai.png
-coverAlt: Couverture des nouveautés produit de mars 2025
+cover: ../../../assets/blog/christmas-2026/fr/cover-start-your-book-with-lisa.webp
+coverAlt: "Une première conversation avec Lisa à propos d’un nouveau livre, sur ordinateur et sur téléphone"
 related:
   - product-news-feb25
   - co-writer-interviewer

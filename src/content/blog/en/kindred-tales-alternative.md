@@ -8,8 +8,8 @@ excerpt: "Kindred Tales and Life Story AI both offer weekly prompts, an AI biogr
 publishDate: 2026-07-06
 updatedDate: 2026-12-01
 author: Life Story AI
-cover: ../../../assets/blog/personalized-interview-experience-lisa-ai.png
-coverAlt: Family story interview experience cover
+cover: ../../../assets/blog/christmas-2026/en/cover-start-your-book-with-lisa.webp
+coverAlt: "A first conversation with Lisa about a new book, on a computer and on a phone"
 cta: gift
 related:
   - storyworth
@@ -62,13 +62,13 @@ Kindred Tales facts as published on kindredtales.net on December 1, 2026.
 
 ## Where Life Story AI is stronger
 
-**Several copies included, shipped anywhere.** The $199 Family plan includes five colour books, and extra copies cost $39 on the Author plan and $29 on the Family plan, against $49 at Kindred Tales, but Life Story AI adds €9.90 shipping per order after the first, so a single extra copy costs about the same. Books included in Life Story AI plans ship free worldwide; Kindred Tales ships free in the US only.
+**Several copies included, shipped anywhere.** The $199 Family plan includes five colour books, and extra copies cost $39 on the Printed book plan and $29 on the Family plan, against $49 at Kindred Tales, but Life Story AI adds €9.90 shipping per order after the first, so a single extra copy costs about the same. Books included in Life Story AI plans ship free worldwide; Kindred Tales ships free in the US only.
 
 **Roles for relatives.** Besides co-authors, Life Story AI has an [interviewer role](/blog/co-writer-interviewer): a grandchild can send questions to the storyteller without seeing the book, and each answer becomes a new story.
 
 **The AI biographer on every plan.** Lisa is included from the $49 plan upward. She also offers several rewriting styles, from a light correction to a more literary or a third-person version. You can see how a purpose-built biographer differs from a general chatbot in our article on [ChatGPT and life stories](/blog/chat-gpt-vs-lifey-ai).
 
-**A digital-only start.** The $49 Starter plan gives six months to write and export the book as PDF or ePub; printed copies can be ordered later.
+**A digital-only start.** The $49 Digital plan gives six months to write and export the book as PDF or ePub; printed copies can be ordered later.
 
 ## Which one should you choose?
 

@@ -37,8 +37,8 @@ const chrome: Record<Locale, VariantChrome> = {
     impact: { label: 'Impact', href: '/impact' },
     productTruth: {
       customizationDescription: `Add the finishing touch before receiving a printed book of up to ${maxPages} pages.`,
-      photoTitle: 'Add unlimited photos',
-      photoDescription: 'Add as many photos as you need, in color or black and white.',
+      photoTitle: 'Put as many photos as you like in the stories',
+      photoDescription: 'Place them between the paragraphs where they belong. Old, dark or crooked photos can be repaired in the app.',
       printedRowLabel: 'Printed book',
       printedTooltip: `Up to ${maxPages} printed color pages`,
       photoRowLabel: 'Photos',
@@ -56,8 +56,8 @@ const chrome: Record<Locale, VariantChrome> = {
     impact: { label: 'Impact', href: '/fr/impact' },
     productTruth: {
       customizationDescription: `Ajoutez la touche finale avant de recevoir un livre imprimé de ${maxPages} pages maximum.`,
-      photoTitle: 'Ajoutez des photos sans limite',
-      photoDescription: 'Ajoutez autant de photos que vous le souhaitez, en couleur ou en noir et blanc.',
+      photoTitle: 'Placez autant de photos que vous le souhaitez dans les histoires',
+      photoDescription: "Placez-les entre les paragraphes, là où vous en parlez. Les vieilles photos sombres ou penchées se réparent dans l'application.",
       printedRowLabel: 'Livre imprimé',
       printedTooltip: `Jusqu'à ${maxPages} pages imprimées en couleur`,
       photoRowLabel: 'Photos',

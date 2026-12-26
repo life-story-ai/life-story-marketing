@@ -8,8 +8,8 @@ excerpt: "Kindred Tales et Life Story AI proposent tous deux une question par se
 publishDate: 2026-07-06
 updatedDate: 2026-12-01
 author: Life Story AI
-cover: ../../../assets/blog/personalized-interview-experience-lisa-ai.png
-coverAlt: Couverture sur l'expérience d'entretien IA personnalisée
+cover: ../../../assets/blog/christmas-2026/fr/cover-start-your-book-with-lisa.webp
+coverAlt: "Une première conversation avec Lisa à propos d’un nouveau livre, sur ordinateur et sur téléphone"
 cta: gift
 related:
   - storyworth
@@ -62,7 +62,7 @@ Informations Kindred Tales telles que publiées sur kindredtales.net au 1er déc
 
 ## Là où Life Story AI fait mieux
 
-**Plusieurs exemplaires inclus, livrés partout.** La formule Famille à 199 € inclut cinq livres couleur, et les exemplaires supplémentaires coûtent 39 € avec la formule Auteur et 29 € avec la formule Famille, contre 49 $ chez Kindred Tales, mais Life Story AI ajoute 9,90 € de livraison par commande après la première : pour un seul exemplaire, le prix est donc comparable. Les livres inclus dans les formules Life Story AI sont livrés gratuitement dans le monde entier ; Kindred Tales ne livre gratuitement qu'aux États-Unis.
+**Plusieurs exemplaires inclus, livrés partout.** La formule Famille à 199 € inclut cinq livres couleur, et les exemplaires supplémentaires coûtent 39 € avec la formule Livre imprimé et 29 € avec la formule Famille, contre 49 $ chez Kindred Tales, mais Life Story AI ajoute 9,90 € de livraison par commande après la première : pour un seul exemplaire, le prix est donc comparable. Les livres inclus dans les formules Life Story AI sont livrés gratuitement dans le monde entier ; Kindred Tales ne livre gratuitement qu'aux États-Unis.
 
 **Des rôles pour les proches.** En plus des coauteurs, Life Story AI propose un [rôle d'intervieweur](/blog/co-writer-interviewer) : un petit-enfant peut envoyer ses questions au narrateur sans voir le livre, et chaque réponse devient un nouveau récit.
 
@@ -70,7 +70,7 @@ Informations Kindred Tales telles que publiées sur kindredtales.net au 1er déc
 
 **En français.** L'application et les questions de Lisa sont disponibles en français, avec des prix en euros.
 
-**Un départ en numérique.** La formule Starter à 49 € donne six mois pour écrire et exporter le livre en PDF ou en ePub ; les exemplaires imprimés peuvent être commandés plus tard.
+**Un départ en numérique.** La formule Livre numérique à 49 € donne six mois pour écrire et exporter le livre en PDF ou en ePub ; les exemplaires imprimés peuvent être commandés plus tard.
 
 ## Lequel choisir ?
 

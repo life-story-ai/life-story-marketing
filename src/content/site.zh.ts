@@ -76,12 +76,12 @@ export const zhContent: LandingPageContent = {
       {
         title: '每周回答一个问题',
         description:
-          '说出来或写下来都可以，支持中文等多种语言。Lisa 会接着追问，并把回答写成章节，您可以随时修改。',
+          '说出来或写下来都可以，支持 100 多种语言和地区变体。Lisa 会接着追问，并把回答写成章节，您可以随时修改。',
       },
       {
         title: '把书捧在手里',
         description:
-          '添加照片，选好封面。故事写好后，作者版和家庭版套餐中包含的纸质书会免费寄往世界各地。',
+          '添加照片，选好封面。故事写好后，纸质版和家庭版套餐中包含的纸质书会免费寄往世界各地。',
       },
     ],
   },
@@ -111,11 +111,18 @@ export const zhContent: LandingPageContent = {
         image: 'roleInterviewer',
         alt: '提问人插图',
       },
+      {
+        title: '读者',
+        description:
+          '每写好一个故事，他们都能读到，还可以建议问题，但不能修改任何内容。如果您把 Life Story 送给别人，礼物一激活，您就会成为这本书的读者。',
+        image: 'roleSubscriber',
+        alt: '一家读者的插图',
+      },
     ],
   },
   assistantFeatures: {
     titleHtml: "让 Lisa 来引导您，她是您的<span class='highlight'>专属传记作家</span>",
-    description: '您的父母只需要回答人工智能提出的问题。',
+    description: 'Lisa 是我们的人工智能。她提出问题，倾听回答，帮您把书做好，说话或打字都可以。',
     items: [
       {
         icon: 'clipboard',
@@ -137,9 +144,9 @@ export const zhContent: LandingPageContent = {
       },
       {
         icon: 'spark',
-        title: '用心倾听，让故事继续',
+        title: '像和人聊天一样和她说话',
         description:
-          '当您写不下去，或不知道写什么时，Lisa 会用心倾听，再提出有启发的问题，帮您唤起更深处的回忆。',
+          'Lisa 了解您的书。可以问她接下来讲什么，请她再读一遍某个故事，或让她移动一个章节。她会先给您看她想怎么改，由您来决定。',
       },
       {
         icon: 'collaboration',
@@ -149,8 +156,8 @@ export const zhContent: LandingPageContent = {
       },
     ],
     checks: ['专属问题', '回答轻松快捷', '不需要写作功底'],
-    image: 'lisaBrowserEn',
-    alt: 'Life Story AI 应用界面预览',
+    image: 'lisa-zh',
+    alt: '和 Lisa 的对话：作者问接下来讲什么，Lisa 建议了一个故事',
   },
   bookTypes: {
     title: '做一本和您的故事一样独特的书',
@@ -208,23 +215,23 @@ export const zhContent: LandingPageContent = {
         title: 'Lisa 每周通过邮件提一个问题',
         description:
           'Lisa 每周都会通过邮件发来一个新问题，您只需要回答。如果愿意，也可以多回答几个。',
-        image: 'weeklyQuestionEn',
+        image: 'weeklyQuestion-zh',
         alt: '每周问题示例',
       },
       {
         titleHtml: "不用打字，<span class='highlight'>说出来就行</span>",
         title: '不用打字，说出来就行',
         description:
-          '您什么都不用输入。Lisa 会听您讲述，并把您说的话全部转成文字。支持中文、英语、法语、西班牙语、德语、葡萄牙语、意大利语、荷兰语等多种语言。',
-        video: 'voiceDemo',
+          '您什么都不用输入。您一开口，说的话就会出现在页面上。语音输入会按照您的书所用的语言来听，有 100 多种语言和地区变体可以选择。',
+        video: 'voiceDemo-zh',
         alt: '语音回答演示',
       },
       {
-        title: '润色文字，读来更有文采',
+        title: '文字好读，还是您自己的口吻',
         description:
-          'Lisa 可以把您讲述的内容改写得优美流畅，让人读来愉快。您不必是专业作家。',
-        image: 'rewriteExample',
-        alt: '文字润色示例',
+          'Lisa 可以按您选的风格修改或改写一个段落。她的版本会显示在您的下面，只有您同意，才会替换您原来的文字。',
+        image: 'rewrite-zh',
+        alt: '一段口述的原文，下面是 Lisa 建议的版本',
       },
     ],
   },
@@ -235,12 +242,12 @@ export const zhContent: LandingPageContent = {
       {
         icon: 'cover',
         title: '设计封面',
-        description: '写好书名，再上传一张照片或图片作为封面。',
+        description: '从八款封面中选一款，配上您的照片和书名，还可以在屏幕上转动这本书看一看。',
       },
       {
         icon: 'photo',
-        title: '为章节配上照片',
-        description: '照片数量不限，彩色或黑白都可以。',
+        title: '把照片放进故事里',
+        description: '想放多少张都可以，就放在讲到它们的段落之间。太暗、拍歪的老照片，可以在应用里修复。',
       },
       {
         icon: 'edit',
@@ -254,8 +261,8 @@ export const zhContent: LandingPageContent = {
           '生成专属链接，亲友就可以直接订购自己的一本，书会送到他们家门口。您可以在自己的页面上查看订单进展。',
       },
     ],
-    image: 'bookCoverEditor',
-    alt: '书籍封面设计预览',
+    image: 'cover-zh',
+    alt: '三本封面各不相同的纸质书',
   },
   pricing: {
     title: '留给家人最美的传承',
@@ -263,17 +270,17 @@ export const zhContent: LandingPageContent = {
     featuredBadge: '最受欢迎',
     plans: [
       {
-        name: '入门版',
+        name: '电子版',
         description: '先以电子版保存回忆，以后再印成书。',
         price: planPrice('starter', 'zh'),
-        cta: { label: '选择入门版', href: registrationHref({ locale: 'zh', product: 'digital' }) },
+        cta: { label: '选择电子版', href: registrationHref({ locale: 'zh', product: 'digital' }) },
       },
       {
-        name: '作者版',
+        name: '纸质版',
         description: '把您的回忆变成一本精美的纸质书。',
         price: authorPrice,
         featured: true,
-        cta: { label: '选择作者版', href: startHref, primary: true },
+        cta: { label: '选择纸质版', href: startHref, primary: true },
       },
       {
         name: '家庭版',
@@ -315,7 +322,7 @@ export const zhContent: LandingPageContent = {
       },
       {
         label: 'AI 传记作家',
-        tooltip: '语音转文字、专属问题、写作帮助、排版协助等',
+        tooltip: '语音输入、专属问题、与 Lisa 对话、写作帮助等',
         values: ['包含', '包含，<strong>每日 AI 用量上限加倍</strong>', '包含，<strong>每日 AI 用量上限加倍</strong>'],
       },
       {
@@ -375,13 +382,13 @@ export const zhContent: LandingPageContent = {
         id: 'what-am-i-buying',
         question: '我买到的究竟是什么？',
         answer:
-          `您最后得到的是一本真正的书，最多 ${productFacts.printedBookMaxColorPages} 页，印好后寄给您。您可以选择风格、设计封面，并随意修改或删除章节。如果选择入门版套餐，您购买的只是电子版。`,
+          `您最后得到的是一本真正的书，最多 ${productFacts.printedBookMaxColorPages} 页，印好后寄给您。您可以选择风格、设计封面，并随意修改或删除章节。如果选择电子版套餐，您购买的只是电子版。`,
       },
       {
         id: 'lisa',
         question: 'Lisa 是谁？',
         answer:
-          'Lisa 是人工智能，也是您的专属传记作家。她会把您说的话转成文字，为故事排版，还会在您需要灵感时用问题引导您。',
+          'Lisa 是人工智能，也是您的专属传记作家。您可以用语音或文字和她聊天。她会提问，建议接下来讲什么，帮您修改文字、整理章节，而最后总是由您决定。',
       },
       {
         id: 'for-someone-else',
@@ -391,7 +398,19 @@ export const zhContent: LandingPageContent = {
       {
         id: 'participants',
         question: '一本书可以有多少人参与写作？',
-        answer: '这取决于您的套餐：入门版为单人，作者版为双人，家庭版最多 10 人。所有写作的人都计入，包括所有者。提问人和读者不计入。',
+        answer: '这取决于您的套餐：电子版为单人，纸质版为双人，家庭版最多 10 人。所有写作的人都计入，包括所有者。提问人和读者不计入。',
+      },
+      {
+        id: 'languages',
+        question: '我可以使用哪些语言？',
+        answer:
+          '应用有英语、法语、西班牙语、德语、意大利语、葡萄牙语和简体中文版本。书本身可以用 100 多种语言和地区变体来写作和语音输入。',
+      },
+      {
+        id: 'several-books',
+        question: '我可以有好几本书吗？',
+        answer:
+          '可以。您所有的书，以及家人与您共享的书，都在同一个账户里。每本书有各自的套餐；只要参与了一本付费的书，下一本就可以优惠 30%。登录后点按“开始写新书”，就能看到优惠后的价格。',
       },
       {
         id: 'time-to-write',
@@ -427,7 +446,7 @@ export const zhContent: LandingPageContent = {
         id: 'access-start',
         question: '使用期从什么时候开始？',
         answer:
-          `从使用激活码时开始，而不是购买当天。十二月购买、一月激活的礼物，使用期从一月算起：作者版 ${plans.author.access.zh}，入门版 ${plans.starter.access.zh}，家庭版 ${plans.family.access.zh}。`,
+          `从使用激活码时开始，而不是购买当天。十二月购买、一月激活的礼物，使用期从一月算起：纸质版 ${plans.author.access.zh}，电子版 ${plans.starter.access.zh}，家庭版 ${plans.family.access.zh}。`,
       },
       {
         id: 'print-time',
@@ -452,7 +471,7 @@ export const zhContent: LandingPageContent = {
         answer: `有。纸质书最多 ${productFacts.printedBookMaxColorPages} 页。`,
       },
       { id: 'questions-per-week', question: '一周可以回答不止一个问题吗？', answer: '可以。每周想回答多少个问题都可以。' },
-      { id: 'photo-limit', question: '照片的数量有限制吗？', answer: '没有。' },
+      { id: 'photo-limit', question: '照片的数量有限制吗？', answer: `没有。一个故事想放多少张照片都可以，只要整本书不超过 ${productFacts.printedBookMaxColorPages} 页。` },
       { id: 'photo-color', question: '照片会印成彩色的吗？', answer: '会。' },
       { id: 'support', question: '有客户支持吗？', answer: '有。如果遇到问题，您可以通过邮件或在线聊天联系我们。' },
       {
@@ -492,7 +511,7 @@ export const zhContent: LandingPageContent = {
           { label: '常见问题', href: '#faq' },
           { label: '关于我们', href: '/zh/team' },
           { label: '愿景', href: '/zh/vision' },
-          { label: '博客（英文）', href: '/blog' },
+          { label: '博客', href: '/blog' },
         ],
       },
       {

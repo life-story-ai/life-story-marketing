@@ -2,6 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { staticPageKeys } from '../content/static-pages';
 import { landingVariantPaths } from '../content/landing-paths';
 import type { Locale } from '../content/types';
+import { getBlogIndexPath } from './blog';
 import { localeRoot, locales, translatedLocales } from './languages';
 
 interface SitePage {
@@ -28,8 +29,7 @@ function sitePages(): SitePage[] {
     ...variants,
     { path: '/impact', sources: ['src/content/impact.ts'] },
     { path: '/fr/impact', sources: ['src/content/impact.ts'] },
-    { path: '/blog', sources: ['src/content/blog/en'] },
-    { path: '/fr/blog', sources: ['src/content/blog/fr'] },
+    ...locales.map((locale) => ({ path: getBlogIndexPath(locale), sources: [`src/content/blog/${locale}`] })),
     { path: '/press-kit', sources: ['src/pages/press-kit.astro'] },
     ...staticPageKeys.map((page) => ({ path: `/${page}`, sources: ['src/content/static-pages.ts'] })),
     ...staticPageKeys.map((page) => ({ path: `/fr/${page}`, sources: ['src/content/static-pages.ts'] })),

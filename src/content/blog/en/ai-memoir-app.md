@@ -55,7 +55,7 @@ Life Story AI was built for this kind of project. Here is how it answers the che
 
 - **Questions:** Lisa, the AI biographer, first asks about your project (whose story, for whom, which theme), then sends one question a week by email. You can answer more if you like, choose among several questions, skip one or write your own.
 - **Continuity:** Lisa bases the next questions on your previous answers and asks follow-up questions when you are stuck.
-- **Voice or text:** you can speak your answers; they are transcribed. The homepage lists 7 languages for transcription, including English, French and Spanish.
+- **Voice or text:** you can speak your answers; they are transcribed. You can choose from more than 100 languages and variants for dictation, including English, French and Spanish.
 - **Writing help:** Lisa can rewrite an answer in a polished style, or in a romantic, poetic, humorous or third-person style. You keep control and can edit anything.
 - **Organisation:** stories are grouped into chapters with a table of contents, and you can add titles and photo captions.
 - **Family:** depending on the plan, 1, 2 or up to 10 people can take part, as co-authors or as interviewers who send you questions.

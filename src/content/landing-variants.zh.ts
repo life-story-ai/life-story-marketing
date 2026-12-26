@@ -130,7 +130,7 @@ export const zhVariants: Record<LandingVariantKey, LandingVariantFactory> = {
           description: '不需要写作经验。像平时一样说话，随意修改，故事写好后，就能收到一本纸质书。',
           cta: { label: `开始写我的书 – ${links.price}`, href: links.start, primary: true },
           secondaryCta: secondaryGift,
-          info: '作者版套餐包含应用使用期、不限数量的照片和一本纸质书。',
+          info: '纸质版套餐包含应用使用期、不限数量的照片和一本纸质书。',
         },
         faq: faqSubset(base, ['what-is', 'own-texts', 'time-to-write', 'question-limit', 'page-limit', 'digital']),
       },

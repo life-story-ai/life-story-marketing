@@ -8,8 +8,8 @@ excerpt: "Life Story AI now lets you invite loved ones to help write your story 
 publishDate: 2025-05-16
 updatedDate: 2026-12-01
 author: Life Story AI
-cover: ../../../assets/blog/co-writer-interviewer.png
-coverAlt: Co-writer and interviewer feature cover
+cover: ../../../assets/blog/app-2026/en-people.webp
+coverAlt: "The Invite family page of a book, with a co-writer, a reader and an interviewer, next to the printed book"
 related:
   - personalized-interview-experience-lisa-ai
   - record-family-stories-by-voice
@@ -58,8 +58,8 @@ Your life story becomes a dialogue, not just a monologue.
 
 ## How to invite someone
 
-[Sign in to Life Story AI](https://app.life-story.ai/sign_in), open **Settings**, and add the person's email address in the section for sharing your book, choosing whether they join as a co-author or an interviewer.
+[Sign in to Life Story AI](https://app.life-story.ai/sign_in), open **Invite family** in the menu of your book, and add the person's name and email address, choosing whether they join as a co-writer or an interviewer.
 
-The number of people you can invite depends on your plan: the Author plan is a duo (you and one guest), and the Family plan allows up to 10 participants. See the [plans and prices](/#new-pricing).
+The number of people you can invite depends on your plan: the Printed book plan is a duo (you and one guest), and the Family plan allows up to 10 participants. See the [plans and prices](/#new-pricing).
 
 Let your story grow with the people who know it best.

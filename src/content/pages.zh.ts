@@ -16,8 +16,8 @@ export const zh: TranslatedPages = {
     impact: { label: '社会影响', href: '/zh/impact' },
     productTruth: {
       customizationDescription: `纸质书最多 ${maxPages} 页。收到之前，再添上最后几笔。`,
-      photoTitle: '照片数量不限',
-      photoDescription: '想加多少照片都可以，彩色或黑白均可。',
+      photoTitle: '想放多少照片，就在故事里放多少',
+      photoDescription: '就放在讲到它们的段落之间。太暗、拍歪的老照片，可以在应用里修复。',
       printedRowLabel: '纸质书',
       printedTooltip: `最多 ${maxPages} 页，彩色印刷`,
       photoRowLabel: '照片',
@@ -248,8 +248,8 @@ export const zh: TranslatedPages = {
   },
   structuredData: {
     plans: {
-      starter: { name: 'Life Story AI – 入门版', description: `电子书，使用期 ${productFacts.plans.starter.access.zh}，不含纸质书。` },
-      author: { name: 'Life Story AI – 作者版', description: `一本彩色纸质书，使用期 ${productFacts.plans.author.access.zh}，全球免运费。` },
+      starter: { name: 'Life Story AI – 电子版', description: `电子书，使用期 ${productFacts.plans.starter.access.zh}，不含纸质书。` },
+      author: { name: 'Life Story AI – 纸质版', description: `一本彩色纸质书，使用期 ${productFacts.plans.author.access.zh}，全球免运费。` },
       family: { name: 'Life Story AI – 家庭版', description: `五本彩色纸质书，使用期 ${productFacts.plans.family.access.zh}，最多 ${productFacts.plans.family.contributors} 人参与。` },
     },
     product: '有人引导的传记：每周用语音或文字回答一个问题，AI 传记作家把回答写成章节，最后您会收到一本纸质书。',

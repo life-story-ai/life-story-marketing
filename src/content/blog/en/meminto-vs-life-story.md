@@ -44,7 +44,7 @@ Meminto facts as of August 29, 2026 (its homepage as archived that day), unless 
 | Voice in the book | Voice becomes text; the book has no audio | QR codes in the book play the voice recordings and videos |
 | Time to finish | 6 months, 1 year or 2 years depending on the plan | Up to 2 years; 6 more months for $25.90 |
 | Photos | Unlimited on every plan | 100 on Essential, unlimited on Complete and Premium |
-| Languages | App in English and French; voice transcribed in 7 languages | Site in English, German, Portuguese and Spanish; "Speak in any language" for speech-to-text; questions can be machine-translated into a language picked from a list |
+| Languages | App in 7 languages (English, French, Spanish, German, Italian, Portuguese, Chinese); dictation in more than 100 languages and variants | Site in English, German, Portuguese and Spanish; "Speak in any language" for speech-to-text; questions can be machine-translated into a language picked from a list |
 | Before you commit | 30-day refund | Nine-question mini book (August 29 homepage), described as free on the pricing page archived September 26; 30-day money-back guarantee |
 | Gift | Printable gift card by email right after checkout | E-card that can be scheduled, printable gift card, or a gift box (homepage archived August 12) |
 | Kinds of book | Autobiography, biography of a relative, free-form story | Life story, plus childhood, love story, memorial, wedding, travel, family yearbook and blank books |
@@ -73,7 +73,7 @@ Meminto facts as of August 29, 2026 (its homepage as archived that day), unless 
 
 **Several people in one book.** Two people can work on a $99 book and up to ten on a $199 book, as co-authors or as interviewers who send questions.
 
-**A cheaper start.** The $49 Starter plan gives six months to write and export the book as a PDF or ePub; a printed copy can be ordered later for $59, plus €9.90 shipping.
+**A cheaper start.** The $49 Digital plan gives six months to write and export the book as a PDF or ePub; a printed copy can be ordered later for $59, plus €9.90 shipping.
 
 ## What the same book costs
 
@@ -119,7 +119,7 @@ No. Both Meminto and Life Story AI are one-time purchases. Meminto sells a six-m
 No. The printed book is a full-color A5 paperback of up to 250 pages.
 
 **Can I use Meminto in French?**
-Meminto's site and language menu offer English, German, Portuguese and Spanish. Its help desk says the questions can be translated automatically into a language picked from a list; we could not confirm that French is on it. Life Story AI's app is available in English and French.
+Meminto's site and language menu offer English, German, Portuguese and Spanish. Its help desk says the questions can be translated automatically into a language picked from a list; we could not confirm that French is on it. Life Story AI's app is available in seven languages: English, French, Spanish, German, Italian, Portuguese and Chinese.
 
 **Which one keeps the audio?**
 Meminto, through QR codes in the printed book. Life Story AI keeps the written text only.

@@ -16,8 +16,8 @@ export const de: TranslatedPages = {
     impact: { label: 'Wirkung', href: '/de/impact' },
     productTruth: {
       customizationDescription: `Geben Sie Ihrem Buch den letzten Schliff, bevor Sie es gedruckt erhalten, mit bis zu ${maxPages} Seiten.`,
-      photoTitle: 'Unbegrenzt viele Fotos hinzufügen',
-      photoDescription: 'Fügen Sie so viele Fotos hinzu, wie Sie möchten, in Farbe oder Schwarz-Weiß.',
+      photoTitle: 'So viele Fotos in den Geschichten, wie Sie möchten',
+      photoDescription: 'Setzen Sie sie zwischen die Absätze, zu denen sie gehören. Alte, dunkle oder schiefe Fotos können Sie in der App ausbessern.',
       printedRowLabel: 'Gedrucktes Buch',
       printedTooltip: `Bis zu ${maxPages} gedruckte Seiten in Farbe`,
       photoRowLabel: 'Fotos',
@@ -248,8 +248,8 @@ export const de: TranslatedPages = {
   },
   structuredData: {
     plans: {
-      starter: { name: 'Life Story AI – Starter', description: `Digitales Buch, ${productFacts.plans.starter.access.de} Zugang, ohne gedrucktes Buch.` },
-      author: { name: 'Life Story AI – Autor', description: `Ein gedrucktes Buch in Farbe, ${productFacts.plans.author.access.de} Zugang, weltweit kostenlose Lieferung.` },
+      starter: { name: 'Life Story AI – Digital', description: `Digitales Buch, ${productFacts.plans.starter.access.de} Zugang, ohne gedrucktes Buch.` },
+      author: { name: 'Life Story AI – Gedrucktes Buch', description: `Ein gedrucktes Buch in Farbe, ${productFacts.plans.author.access.de} Zugang, weltweit kostenlose Lieferung.` },
       family: { name: 'Life Story AI – Familie', description: `Fünf gedruckte Bücher in Farbe, ${productFacts.plans.family.access.de} Zugang, bis zu ${productFacts.plans.family.contributors} Beteiligte.` },
     },
     product: 'Biografie mit Begleitung: Beantworten Sie eine Frage pro Woche, mündlich oder schriftlich. Eine KI-Biografin macht aus den Antworten Kapitel, und Sie erhalten ein gedrucktes Buch.',

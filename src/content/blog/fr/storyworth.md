@@ -41,7 +41,7 @@ Informations Storyworth telles que publiées sur storyworth.com au 1er décembre
 | Aide de l'IA | Lisa pose des questions personnalisées, relance, transcrit la voix et peut réécrire dans plusieurs styles | « Magic Interviews » : un intervieweur guidé par téléphone qui pose des questions de relance (formules couleur, en anglais uniquement) ; questions personnalisées et correcteur sur la formule couleur |
 | La voix dans le livre | La voix est transformée en texte | Un QR code dans le livre fait écouter l'appel enregistré |
 | Plusieurs auteurs | Coauteurs et intervieweurs : 1, 2 ou jusqu'à 10 participants selon la formule | Un narrateur par abonnement ; la formule à 199 $ permet plusieurs narrateurs ; avec les formules couleur, les « Family Calls » permettent à un proche de se joindre à l'appel, et les deux voix sont conservées |
-| Langues | Application en français et en anglais ; voix transcrite en 7 langues | Site en anglais et en espagnol ; récits rédigeables dans n'importe quelle langue ; enregistrements téléphoniques dans 35 langues |
+| Langues | Application en 7 langues (français, anglais, espagnol, allemand, italien, portugais, chinois) ; dictée dans plus de 100 langues et variantes | Site en anglais et en espagnol ; récits rédigeables dans n'importe quelle langue ; enregistrements téléphoniques dans 35 langues |
 | Livraison des livres inclus | Gratuite dans le monde entier | Gratuite aux États-Unis ; payante à l'international |
 | Durée d'accès | 6 mois, 1 an ou 2 ans selon la formule | Un an de questions ; la formule à 199 $ se renouvelle à 99 $ par an |
 | Cadeau | Carte cadeau à imprimer avec un message personnel | Carte cadeau à imprimer, ou e-mail de cadeau envoyé à la date choisie |
@@ -69,7 +69,7 @@ Informations Storyworth telles que publiées sur storyworth.com au 1er décembre
 
 **En français.** L'application Life Story AI et les questions de Lisa sont disponibles en français, avec des prix en euros. Storyworth n'existe qu'en anglais et en espagnol.
 
-**Un premier pas moins cher.** La formule Starter à 49 € donne six mois pour écrire et exporter le livre en PDF ou en ePub ; vous pouvez commander des exemplaires imprimés plus tard (59 € l'unité).
+**Un premier pas moins cher.** La formule Livre numérique à 49 € donne six mois pour écrire et exporter le livre en PDF ou en ePub ; vous pouvez commander des exemplaires imprimés plus tard (59 € l'unité).
 
 **Différents types de livres.** À la création du livre, vous choisissez son sujet (histoire de famille, récit de toute une vie, mémoires personnels, livre de naissance, récits de voyage, grandes étapes de la vie, parcours professionnel ou journal, entre autres) et les questions s'y adaptent.
 

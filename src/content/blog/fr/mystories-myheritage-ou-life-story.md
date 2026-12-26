@@ -46,7 +46,7 @@ Informations MyStories au 26 septembre 2026 (articles du centre d'aide et page d
 | La voix dans le livre | La voix devient du texte ; pas d'audio dans le livre | Des QR codes imprimés permettent d'écouter les enregistrements (Premium) |
 | Qui participe | 1, 2 ou jusqu'à 10 participants selon la formule | Un narrateur par abonnement ; l'acheteur peut ajouter, modifier et réordonner les questions |
 | Durée | 6 mois, 1 an ou 2 ans selon la formule | Un an de questions hebdomadaires ; les exemplaires restent commandables ensuite |
-| Langues | Application en français et en anglais ; voix transcrite en 7 langues | Anglais et dix autres langues, dont le français, l'allemand, l'espagnol, l'italien et le néerlandais |
+| Langues | Application en 7 langues (français, anglais, espagnol, allemand, italien, portugais, chinois) ; dictée dans plus de 100 langues et variantes | Anglais et dix autres langues, dont le français, l'allemand, l'espagnol, l'italien et le néerlandais |
 | Pour offrir | Carte cadeau à imprimer, reçue par e-mail juste après l'achat ; aucun e-mail n'est envoyé au destinataire | E-mail cadeau envoyé tout de suite ou à la date choisie ; carte cadeau à imprimer avec QR code |
 | Début de la période | À l'activation du code par le destinataire | À l'activation du cadeau par le destinataire |
 | Version numérique | PDF et ePub dans toutes les formules | PDF (indiqué dans la formule Premium) |
@@ -63,7 +63,7 @@ Informations MyStories au 26 septembre 2026 (articles du centre d'aide et page d
 
 **Rien à installer, rien à retenir.** Le narrateur MyStories peut se contenter de répondre à l'e-mail de la semaine, et se connecte par un lien à usage unique, sans mot de passe. Avec Life Story AI, on répond dans l'application, sur un téléphone, une tablette ou un ordinateur.
 
-**Davantage de langues.** MyStories annonce dix langues en plus de l'anglais, dont le danois, le finnois, le norvégien et le suédois. L'application Life Story AI existe en français et en anglais, même si elle transcrit la voix en sept langues. Utile si une partie de la famille vit en Scandinavie ; indifférent si tout le monde parle français.
+**Davantage de langues.** MyStories annonce dix langues en plus de l'anglais, dont le danois, le finnois, le norvégien et le suédois. L'application Life Story AI existe en sept langues, avec une dictée dans plus de 100 langues et variantes. Utile si une partie de la famille vit en Scandinavie ; indifférent si tout le monde parle français.
 
 **Une formule imprimée moins chère.** La formule Basic à 79 $ comprend un livre relié en noir et blanc. Chez Life Story AI, la première formule avec livre imprimé est à 99 € ; celle à 49 € est numérique.
 
@@ -81,7 +81,7 @@ Informations MyStories au 26 septembre 2026 (articles du centre d'aide et page d
 
 **Des prix en euros, une entreprise française.** Life Story AI facture en euros sur son site français. Le centre d'aide de MyStories donne ses prix en dollars.
 
-**Commencer pour moins cher.** La formule Découverte à 49 € donne six mois pour écrire et exporter le livre en PDF ou ePub ; un exemplaire imprimé peut être commandé ensuite pour 59 €, plus 9,90 € de livraison.
+**Commencer pour moins cher.** La formule Livre numérique à 49 € donne six mois pour écrire et exporter le livre en PDF ou ePub ; un exemplaire imprimé peut être commandé ensuite pour 59 €, plus 9,90 € de livraison.
 
 **Plus de temps si nécessaire.** La formule à 199 € donne deux ans. MyStories envoie des questions pendant un an.
 

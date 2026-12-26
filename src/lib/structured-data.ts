@@ -3,7 +3,7 @@
  * prices in the markup always match the prices on the page. No rating is
  * marked up: the Trustpilot score comes from another site.
  */
-import type { BlogLocale, Locale } from '../content/types';
+import type { SourceLocale, Locale } from '../content/types';
 import { imageManifest } from '../content/images';
 import { planAmount, productFacts, type PlanKey } from '../content/product-facts';
 import { footerSocials } from '../content/site.shared';
@@ -11,20 +11,20 @@ import { translatedPages } from '../content/translated-pages';
 import { absoluteSiteUrl, localePath } from './i18n';
 import { languages } from './languages';
 
-const planCopy: Record<BlogLocale, Record<PlanKey, { name: string; description: string }>> = {
+const planCopy: Record<SourceLocale, Record<PlanKey, { name: string; description: string }>> = {
   en: {
-    starter: { name: 'Life Story AI – Starter', description: `Digital book, ${productFacts.plans.starter.access.en} of access, no printed book.` },
-    author: { name: 'Life Story AI – Author', description: `One printed color book, ${productFacts.plans.author.access.en} of access, free worldwide shipping.` },
+    starter: { name: 'Life Story AI – Digital', description: `Digital book, ${productFacts.plans.starter.access.en} of access, no printed book.` },
+    author: { name: 'Life Story AI – Printed book', description: `One printed color book, ${productFacts.plans.author.access.en} of access, free worldwide shipping.` },
     family: { name: 'Life Story AI – Family', description: `Five printed color books, ${productFacts.plans.family.access.en} of access, up to ${productFacts.plans.family.contributors} participants.` },
   },
   fr: {
-    starter: { name: 'Life Story AI – Découverte', description: `Livre numérique, accès ${productFacts.plans.starter.access.fr}, sans livre imprimé.` },
-    author: { name: 'Life Story AI – Auteur', description: `Un livre couleur imprimé, accès ${productFacts.plans.author.access.fr}, livraison offerte dans le monde entier.` },
+    starter: { name: 'Life Story AI – Livre numérique', description: `Livre numérique, accès ${productFacts.plans.starter.access.fr}, sans livre imprimé.` },
+    author: { name: 'Life Story AI – Livre imprimé', description: `Un livre couleur imprimé, accès ${productFacts.plans.author.access.fr}, livraison offerte dans le monde entier.` },
     family: { name: 'Life Story AI – Famille', description: `Cinq livres couleur imprimés, accès ${productFacts.plans.family.access.fr}, jusqu’à ${productFacts.plans.family.contributors} participants.` },
   },
 };
 
-const productDescription: Record<BlogLocale, string> = {
+const productDescription: Record<SourceLocale, string> = {
   en: 'Guided biography: answer one question a week by voice or text, an AI biographer turns the answers into chapters, and you receive a printed book.',
   fr: 'Biographie guidée : répondez à une question par semaine à l’oral ou par écrit, une biographe IA en fait des chapitres, et vous recevez un livre imprimé.',
 };
