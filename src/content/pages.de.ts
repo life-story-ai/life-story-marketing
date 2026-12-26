@@ -107,7 +107,7 @@ export const de: TranslatedPages = {
     seoTitle: 'Nutzungsbedingungen | Life Story AI',
     seoDescription: 'Lesen Sie die Bedingungen, die für die Nutzung der Produkte und Dienste von Life Story AI gelten.',
     heroTitle: 'Nutzungsbedingungen',
-    heroSubtitle: 'Zuletzt aktualisiert: 25. Dezember 2026',
+    heroSubtitle: 'Zuletzt aktualisiert: 26. Dezember 2026',
     html: `
             <p>Vielen Dank, dass Sie unsere Produkte und Dienste nutzen. Die Dienste werden angeboten von Florian Noirbent, Einzelunternehmer (entrepreneur individuel), 5 bis rue des Perrais, 41100 Naveil, Frankreich.</p>
             <h3>1. Annahme der Bedingungen</h3>
@@ -125,6 +125,7 @@ export const de: TranslatedPages = {
             <h3>6. Erstattungen</h3>
             <p>Wir erstatten Ihnen den vollen Preis Ihres Pakets, wenn Sie dies innerhalb von 30 Tagen nach dem Kauf verlangen und noch kein Buch gedruckt wurde. Ein Buch, das bereits gedruckt wurde, können wir nicht erstatten. War das Paket ein Geschenk, kann nur die Person die Erstattung verlangen, die es gekauft hat.</p>
             <p>Um eine Erstattung zu verlangen, schreiben Sie uns per E-Mail oder über den Chat und nennen Sie uns die E-Mail-Adresse, die beim Kauf verwendet wurde. Diese Garantie gilt zusätzlich zu Ihren gesetzlichen Rechten als Verbraucher.</p>
+            <p>Wenn Sie in der iPhone-App bezahlt haben, gilt die 30-Tage-Garantie nicht: Nur Apple kann Ihnen das Geld erstatten, nach eigenen Regeln. Beantragen Sie die Erstattung auf <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Wenn Sie in der Android-App bezahlt haben, gilt die Garantie wie oben beschrieben: Schreiben Sie uns.</p>
             <h3>7. Gewährleistungsausschluss</h3>
             <p>Unsere Dienste werden in ihrer jeweils vorliegenden Form („as is“) bereitgestellt. Soweit gesetzlich zulässig, schließen wir jede ausdrückliche oder stillschweigende Gewährleistung aus.</p>
             <h3>8. Haftungsbeschränkung</h3>
