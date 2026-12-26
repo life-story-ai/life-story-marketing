@@ -1,0 +1,29 @@
+---
+/** Every page under /es, /de, /it, /pt and /zh but the home page: landing variants, impact, team, vision, terms, privacy, legal notice. */
+import ImpactPage from '../../components/ImpactPage.astro';
+import StaticPage from '../../components/StaticPage.astro';
+import VariantLandingPage from '../../components/VariantLandingPage.astro';
+import { getImpactPageContent } from '../../content/impact';
+import { landingVariantPath, landingVariantPaths } from '../../content/landing-paths';
+import { getStaticPageContent, staticPageKeys } from '../../content/static-pages';
+import type { LandingVariantKey } from '../../content/types';
+import { translatedLocales } from '../../lib/languages';
+
+export function getStaticPaths() {
+  return translatedLocales.flatMap((locale) => [
+    { params: { locale, page: 'impact' }, props: { impact: getImpactPageContent(locale) } },
+    ...staticPageKeys.map((page) => ({ params: { locale, page }, props: { content: getStaticPageContent(locale, page) } })),
+    ...(Object.keys(landingVariantPaths) as LandingVariantKey[]).map((variant) => ({
+      params: { locale, page: landingVariantPath(variant, locale).split('/').pop() },
+      props: { variant },
+    })),
+  ]);
+}
+
+const { locale } = Astro.params;
+const { impact, content, variant } = Astro.props;
+---
+
+{impact && <ImpactPage content={impact} />}
+{content && <StaticPage content={content} />}
+{variant && <VariantLandingPage variant={variant} locale={locale} />}

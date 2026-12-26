@@ -1,6 +1,11 @@
 import type { LandingPageContent, LandingVariantKey, Locale } from './types';
 import { enContent } from './site.en';
 import { frContent } from './site.fr';
+import { esContent } from './site.es';
+import { deContent } from './site.de';
+import { itContent } from './site.it';
+import { ptContent } from './site.pt';
+import { zhContent } from './site.zh';
 import { getLandingPageVariantContent as buildLandingPageVariantContent } from './landing-variants';
 import { frenchTypography } from '../lib/text';
 import { applyCampaign } from '../campaigns';
@@ -9,6 +14,11 @@ import { applyCampaign } from '../campaigns';
 export const landingPageContent: Record<Locale, LandingPageContent> = {
   en: enContent,
   fr: frContent,
+  es: esContent,
+  de: deContent,
+  it: itContent,
+  pt: ptContent,
+  zh: zhContent,
 };
 
 function typeset(content: LandingPageContent) {

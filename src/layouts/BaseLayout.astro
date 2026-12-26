@@ -1,7 +1,8 @@
 ---
 import { imageManifest } from '../content/images';
 import type { AlternateLink, Locale } from '../content/types';
-import { absoluteSiteUrl, localePath, withSitePath } from '../lib/i18n';
+import { absoluteSiteUrl, hreflangLinks, localePath, pathsInEveryLanguage, withSitePath } from '../lib/i18n';
+import { languages } from '../lib/languages';
 import { getCampaignDocumentAttributes } from '../campaigns';
 import CampaignGuard from '../components/CampaignGuard.astro';
 import montserratLatinUrl from '../assets/fonts/montserrat-latin.woff2?url';
@@ -49,25 +50,21 @@ const trackingLinksScriptSrc = withSitePath('/scripts/tracking-links.js');
 const languagePickerScriptSrc = withSitePath('/scripts/language-picker.js');
 const headerDrawerScriptSrc = withSitePath('/scripts/header-drawer.js');
 const faqScriptSrc = withSitePath('/scripts/faq.js');
-const resolvedAlternateLinks =
-  alternateLinks?.map((link) => ({
-    ...link,
-    href: absoluteSiteUrl(link.href),
-  })) ?? [
-    { hreflang: 'en', href: absoluteSiteUrl(localePath('en')) },
-    { hreflang: 'fr', href: absoluteSiteUrl(localePath('fr')) },
-    { hreflang: 'x-default', href: absoluteSiteUrl(localePath('en')) },
-  ];
+// Without links of its own, a page is a home page.
+const resolvedAlternateLinks = (alternateLinks ?? hreflangLinks(pathsInEveryLanguage('/'))).map((link) => ({
+  ...link,
+  href: absoluteSiteUrl(link.href),
+}));
 // Campaign theme (data-campaign-theme + CSS custom properties) and end dates for the date guard.
 const campaignAttributes = getCampaignDocumentAttributes(locale);
 // Page-specific structured data only: the former site-wide WebApplication block carried a
 // Trustpilot rating that is not shown on the page, which Google's review rules forbid.
 const structuredDataItems = structuredData ? (Array.isArray(structuredData) ? structuredData : [structuredData]) : [];
-const ogLocale = locale === 'fr' ? 'fr_FR' : 'en_US';
+const { tag, openGraph } = languages[locale];
 ---
 
 <!doctype html>
-<html lang={locale} {...campaignAttributes}>
+<html lang={tag} {...campaignAttributes}>
   <head>
     <meta charset="utf-8" />
     <meta http-equiv="x-ua-compatible" content="ie=edge" />
@@ -79,7 +76,7 @@ const ogLocale = locale === 'fr' ? 'fr_FR' : 'en_US';
     <meta property="og:description" content={description} />
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content="Life Story AI" />
-    <meta property="og:locale" content={ogLocale} />
+    <meta property="og:locale" content={openGraph} />
     {!noindex && <meta property="og:url" content={canonical} />}
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />

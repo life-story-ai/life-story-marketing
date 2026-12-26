@@ -2,8 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { staticPageKeys } from '../content/static-pages';
 import { landingVariantPaths } from '../content/landing-paths';
 import type { Locale } from '../content/types';
-
-const rootStaticPageKeys = staticPageKeys.filter((page) => page !== 'mentions-legales');
+import { localeRoot, locales, translatedLocales } from './languages';
 
 interface SitePage {
   path: string;
@@ -13,25 +12,30 @@ interface SitePage {
 
 const landingSources = (locale: Locale) => [`src/content/site.${locale}.ts`, 'src/content/product-facts.ts', 'src/campaigns/config.ts'];
 
+const isTranslated = (locale: Locale) => (translatedLocales as readonly Locale[]).includes(locale);
+const variantSource = (locale: Locale) => (isTranslated(locale) ? `src/content/landing-variants.${locale}.ts` : 'src/content/landing-variants.ts');
+
 function sitePages(): SitePage[] {
   const variants = Object.values(landingVariantPaths).flatMap((paths) =>
     (Object.entries(paths) as Array<[Locale, string]>).map(([locale, path]) => ({
       path,
-      sources: [...landingSources(locale), 'src/content/landing-variants.ts'],
+      sources: [...landingSources(locale), variantSource(locale)],
     })),
   );
 
   return [
-    { path: '/', sources: landingSources('en') },
-    { path: '/fr', sources: landingSources('fr') },
+    ...locales.map((locale) => ({ path: localeRoot(locale), sources: landingSources(locale) })),
     ...variants,
     { path: '/impact', sources: ['src/content/impact.ts'] },
     { path: '/fr/impact', sources: ['src/content/impact.ts'] },
     { path: '/blog', sources: ['src/content/blog/en'] },
     { path: '/fr/blog', sources: ['src/content/blog/fr'] },
     { path: '/press-kit', sources: ['src/pages/press-kit.astro'] },
-    ...rootStaticPageKeys.map((page) => ({ path: `/${page}`, sources: ['src/content/static-pages.ts'] })),
+    ...staticPageKeys.map((page) => ({ path: `/${page}`, sources: ['src/content/static-pages.ts'] })),
     ...staticPageKeys.map((page) => ({ path: `/fr/${page}`, sources: ['src/content/static-pages.ts'] })),
+    ...translatedLocales.flatMap((locale) =>
+      ['impact', ...staticPageKeys].map((page) => ({ path: `/${locale}/${page}`, sources: [`src/content/pages.${locale}.ts`] })),
+    ),
   ];
 }
 

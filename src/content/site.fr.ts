@@ -19,7 +19,7 @@ const frFaq: FaqItem[] = [
     id: 'what-am-i-buying',
     question: "Qu'est-ce que j'achète au final ?",
     answer:
-      `Le produit final est un vrai livre pouvant contenir jusqu'à ${productFacts.printedBookMaxColorPages} pages, imprimé et envoyé par courrier. Vous pouvez choisir le style de votre biographie, personnaliser la couverture et éditer ou supprimer des chapitres à votre guise. Sur l'offre Découverte, vous achetez uniquement la version numérique.`,
+      `Le produit final est un vrai livre pouvant contenir jusqu'à ${productFacts.printedBookMaxColorPages} pages, imprimé et envoyé par courrier. Vous pouvez choisir le style de votre biographie, personnaliser la couverture et éditer ou supprimer des chapitres à votre guise. Sur l'offre Livre numérique, vous achetez uniquement la version numérique.`,
   },
   {
     id: 'lisa',
@@ -35,7 +35,7 @@ const frFaq: FaqItem[] = [
   {
     id: 'participants',
     question: "Combien de personnes peuvent participer à la rédaction d'un livre ?",
-    answer: "Cela dépend de votre offre : solo sur l'offre Découverte, duo sur l'offre Auteur, jusqu'à 10 participants sur l'offre Famille.",
+    answer: "Cela dépend de votre offre : solo sur l'offre Livre numérique, duo sur l'offre Livre imprimé, jusqu'à 10 participants sur l'offre Famille. Toutes les personnes qui écrivent comptent, propriétaire compris. Les intervieweurs et les lecteurs ne comptent pas.",
   },
   {
     id: 'time-to-write',
@@ -71,7 +71,7 @@ const frFaq: FaqItem[] = [
     id: 'access-start',
     question: "Quand commence la période d'accès ?",
     answer:
-      `À l'activation du code, et non le jour de l'achat. Un cadeau acheté en décembre et activé en janvier donne accès à partir de janvier : ${plans.author.access.fr} avec l'offre Auteur, ${plans.starter.access.fr} avec l'offre Découverte et ${plans.family.access.fr} avec l'offre Famille.`,
+      `À l'activation du code, et non le jour de l'achat. Un cadeau acheté en décembre et activé en janvier donne accès à partir de janvier : ${plans.author.access.fr} avec l'offre Livre imprimé, ${plans.starter.access.fr} avec l'offre Livre numérique et ${plans.family.access.fr} avec l'offre Famille.`,
   },
   {
     id: 'print-time',
@@ -165,8 +165,6 @@ export const frContent: LandingPageContent = {
     ],
     authCtas: [{ label: 'Connexion', href: 'https://app.life-story.ai/sign_in?locale=fr' }],
     buyCta: { label: `Commencer mon livre – ${authorPrice}`, href: startHref, primary: true },
-    currentLanguage: 'FR',
-    alternateLanguage: { label: 'English', href: '/' },
   },
   hero: {
     titleHtml: "Racontez une vie avec une biographe IA, <span class='highlight'>et recevez-en le livre imprimé</span>",
@@ -224,7 +222,7 @@ export const frContent: LandingPageContent = {
       {
         title: 'Le livre imprimé',
         description:
-          "Ajoutez des photos et choisissez la couverture. Quand l'histoire est prête, le livre inclus dans les offres Auteur et Famille est livré gratuitement partout dans le monde.",
+          "Ajoutez des photos et choisissez la couverture. Quand l'histoire est prête, le livre inclus dans les offres Livre imprimé et Famille est livré gratuitement partout dans le monde.",
       },
     ],
   },
@@ -407,23 +405,23 @@ export const frContent: LandingPageContent = {
     featuredBadge: 'Le plus choisi',
     plans: [
       {
-        name: 'DÉCOUVERTE',
+        name: 'LIVRE NUMÉRIQUE',
         description: 'Sécurisez vos mémoires en numérique. Imprimez plus tard.',
         price: planPrice('starter', 'fr'),
-        cta: { label: 'Choisir Découverte', href: registrationHref({ locale: 'fr', product: 'digital' }) },
+        cta: { label: 'Choisir « Livre numérique »', href: registrationHref({ locale: 'fr', product: 'digital' }) },
       },
       {
-        name: 'AUTEUR',
+        name: 'LIVRE IMPRIMÉ',
         description: 'Transformez vos souvenirs en un magnifique livre.',
         price: authorPrice,
         featured: true,
-        cta: { label: 'Choisir Auteur', href: startHref, primary: true },
+        cta: { label: 'Choisir « Livre imprimé »', href: startHref, primary: true },
       },
       {
         name: 'FAMILLE',
         description: `Le projet familial ultime. Invitez tout le monde à participer pendant ${plans.family.access.fr}.`,
         price: planPrice('family', 'fr'),
-        cta: { label: 'Choisir Famille', href: registrationHref({ locale: 'fr', product: 'premium' }) },
+        cta: { label: 'Choisir « Famille »', href: registrationHref({ locale: 'fr', product: 'premium' }) },
       },
     ],
     rows: [
@@ -450,7 +448,7 @@ export const frContent: LandingPageContent = {
       },
       {
         label: 'Participants',
-        tooltip: "Le nombre d'auteurs ou d'interviewers qui auront accès à l'application",
+        tooltip: "Le nombre de personnes qui écrivent dans le livre, vous compris. Vous pouvez inviter autant d'intervieweurs et de lecteurs que vous voulez",
         values: [
           `Solo ${plans.starter.contributors} auteur`,
           '👥 <strong>Duo (vous + 1 invité)</strong>',
@@ -460,7 +458,7 @@ export const frContent: LandingPageContent = {
       {
         label: 'Biographe IA',
         tooltip: "Transcription audio, questions personnalisées, aide à l'écriture et mise en page, et bien plus encore",
-        values: ['Inclus', 'Inclus', 'Inclus'],
+        values: ['Inclus', 'Inclus, <strong>limite quotidienne d’IA doublée</strong>', 'Inclus, <strong>limite quotidienne d’IA doublée</strong>'],
       },
       {
         label: "Durée d'accès",
@@ -497,7 +495,7 @@ export const frContent: LandingPageContent = {
   },
   privacy: {
     title: 'Nous respectons votre vie privée',
-    description: "Vos données sont protégées et ne sont pas transférées à d'autres individus ou entreprises.",
+    descriptionHtml: 'Vos données sont protégées et ne sont jamais vendues. Les entreprises qui nous aident à fournir le service sont indiquées dans notre <a href="/fr/privacy-policy/">politique de confidentialité</a>.',
   },
   finalCta: {
     title: 'Préservez maintenant les histoires qui comptent',
@@ -513,8 +511,6 @@ export const frContent: LandingPageContent = {
   footer: {
     lines: ['© 2026 Life Story AI', '', 'florian.noirbent@gmail.com', 'Fabriqué en France'],
     socialLinks: [...footerSocials],
-    currentLanguage: 'Français',
-    alternateLanguage: { label: 'English', href: '/' },
     legalLinks: [
       {
         links: [

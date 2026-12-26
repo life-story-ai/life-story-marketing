@@ -1,4 +1,7 @@
-import type { Locale, StaticPageContent, TeamMemberContent } from './types';
+import type { BlogLocale, Locale, StaticPageContent, TeamMemberContent } from './types';
+import { pathsInEveryLanguage } from '../lib/i18n';
+import type { TranslatedLocale } from '../lib/languages';
+import { translatedPages } from './translated-pages';
 
 export const staticPageKeys = ['team', 'vision', 'terms-of-service', 'privacy-policy', 'mentions-legales'] as const;
 
@@ -31,7 +34,7 @@ const visionHtmlFr = paragraphs([
   'Avec le désir que cela la rende meilleure',
 ]);
 
-const teamMembers: Record<Locale, TeamMemberContent[]> = {
+const teamMembers: Record<BlogLocale, TeamMemberContent[]> = {
   en: [
     {
       name: 'Florian Noirbent',
@@ -116,13 +119,12 @@ const teamMembers: Record<Locale, TeamMemberContent[]> = {
   ],
 };
 
-const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
+const staticPages: Record<BlogLocale, Record<StaticPageKey, StaticPageContent>> = {
   en: {
     team: {
       kind: 'team',
       locale: 'en',
       path: '/team',
-      alternatePath: '/fr/team',
       title: 'Team',
       description: 'Meet the humans and AI behind Life Story AI.',
       seoTitle: 'Team | Life Story AI',
@@ -136,7 +138,6 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       kind: 'rich',
       locale: 'en',
       path: '/vision',
-      alternatePath: '/fr/vision',
       title: 'Vision',
       description: 'Our vision for preserving stories across generations.',
       seoTitle: 'Vision | Life Story AI',
@@ -148,13 +149,12 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       kind: 'rich',
       locale: 'en',
       path: '/terms-of-service',
-      alternatePath: '/fr/terms-of-service',
       title: 'Terms of Service',
       description: 'Terms governing the use of Life Story AI services.',
       seoTitle: 'Terms of Service | Life Story AI',
       seoDescription: 'Read the terms of service governing the use of Life Story AI products and services.',
       heroTitle: 'Terms of Service',
-      heroSubtitle: 'Last updated: October 31, 2026',
+      heroSubtitle: 'Last updated: December 26, 2026',
       sections: [
         {
           html: `
@@ -171,15 +171,19 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
             <p><strong>License Granted to Life Story AI:</strong> By submitting content, you grant Life Story AI a limited license to use, host, and store this content in the provision of our Services.</p>
             <h3>5. Modification and Termination of Our Services</h3>
             <p>We reserve the right to modify or discontinue a Service at any time. You are free to stop using our Services at any time.</p>
-            <h3>6. Warranty Disclaimer</h3>
+            <h3>6. Refunds</h3>
+            <p>You can get a full refund of your plan if you ask for it within 30 days of the purchase, as long as no book has been printed. We cannot refund a book that has already been printed. If the plan was a gift, only the person who bought it can ask for the refund.</p>
+            <p>To ask for a refund, write to us by email or through the chat, and tell us the email address used for the purchase. This guarantee is in addition to the rights that the law gives you as a consumer.</p>
+            <p>If you paid in the iPhone app, the 30-day guarantee does not apply: only Apple can refund you, under its own rules. Ask for the refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. If you paid in the Android app, the guarantee applies as described above: write to us.</p>
+            <h3>7. Warranty Disclaimer</h3>
             <p>Our Services are provided "as is." To the extent permitted by law, we exclude all warranties, express or implied.</p>
-            <h3>7. Limitation of Liability</h3>
+            <h3>8. Limitation of Liability</h3>
             <p>Life Story AI shall not be held liable for indirect losses resulting from the use of our Services.</p>
-            <h3>8. Revision of Terms</h3>
+            <h3>9. Revision of Terms</h3>
             <p>We may revise these terms in the future. Changes will not be retroactive.</p>
-            <h3>9. Jurisdiction</h3>
+            <h3>10. Jurisdiction</h3>
             <p>Any dispute related to these Terms or the Services will be governed by the laws of France.</p>
-            <h3>10. Contact Us</h3>
+            <h3>11. Contact Us</h3>
             <p>For any questions regarding these Terms, please contact us at <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a>.</p>
           `,
         },
@@ -189,7 +193,6 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       kind: 'rich',
       locale: 'en',
       path: '/privacy-policy',
-      alternatePath: '/fr/privacy-policy',
       title: 'Privacy Policy',
       description: 'Privacy practices for Life Story AI.',
       seoTitle: 'Privacy Policy | Life Story AI',
@@ -223,6 +226,7 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
             <p><strong>Conversations with Lisa:</strong> When you talk with Lisa, we send OpenAI's models your messages and her replies, the notes of the book, and what she needs to answer you: the details of the book, the stories she reads, the page that is open, a summary of the recent activity of the book, your name, and the names and roles of the people who take part in the book. Our team can read a conversation when it is needed to help you or to fix a problem. If you ask Lisa to pass a question on to our team, she sends us a short summary of it.</p>
             <p><strong>Your Photos:</strong> So that Lisa and the summaries of your stories know what your photos show, we send OpenAI's models the photos placed in your stories and the photo of your cover. The AI describes each one in words, and we keep this description with the photo. It is told never to say or guess who the people are. The description can contain mistakes. It is deleted with the photo.</p>
             <p><strong>Dictation:</strong> When you dictate, your browser sends the sound from your microphone directly to Deepgram, which sends back the text. We do not receive or keep the sound.</p>
+            <p><strong>Manuscripts and recordings:</strong> When you send Lisa photos of pages or recordings to make stories from them, OpenAI receives the photos of the pages and the text, and Deepgram receives the recordings. The files pass through Cloudinary, which stores our files. We delete them once they are read, after a week at the latest, and keep their text with your conversation.</p>
             <p><strong>Copies We Keep:</strong> We keep a copy of each request sent to the AI and of its answer in our own database, to check quality and costs. We also keep a technical log of these requests with our statistics provider, PostHog (model used, duration, size). This log can contain a copy of the text sent to the AI, including passages of your stories.</p>
             <p>OpenAI and Deepgram process this data under their own terms and privacy commitments.</p>
             <h3>5. Connected AI Assistants (ChatGPT, Claude)</h3>
@@ -233,7 +237,7 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
             <p>We do not sell your personal information. We share it only as described in this policy, with the companies that help us run the service. Each one receives only what it needs:</p>
             <ul>
               <li><strong>OpenAI</strong> (writing help and conversations with Lisa): text of your stories, questions, answers, details of the book, your conversations with Lisa, the notes of the book, and the photos of your stories and of your cover.</li>
-              <li><strong>Deepgram</strong> (dictation): the sound from your microphone.</li>
+              <li><strong>Deepgram</strong> (dictation and recordings): the sound from your microphone, and the recordings you send to Lisa.</li>
               <li><strong>OVHcloud</strong> (hosting of the app and its database, in France): all the data of the app.</li>
               <li><strong>Google</strong>: sign-in with Google if you choose it; storage of our encrypted backups (Google Drive); Google Tag Manager and Google Analytics on the website and in the app (pages visited, device, IP address, cookie identifiers). Google Tag Manager can also load tags that measure the results of our advertising campaigns.</li>
               <li><strong>GitHub</strong> (hosting of the life-story.ai website): technical connection data, such as your IP address.</li>
@@ -259,7 +263,7 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
             <p><strong>Measurement and Other Services:</strong> PostHog sets a cookie, shared between the website and the app, to recognise your browser from one page to the next. Google Tag Manager and the tools it loads, such as Google Analytics, can set their own cookies. Stripe uses cookies to prevent fraud, and tawk.to uses cookies where the support chat is displayed.</p>
             <p>You can block or delete cookies in the settings of your browser. Without the sign-in cookie, you cannot use the app.</p>
             <h3>9. Data Retention</h3>
-            <p>We keep your account and your books for as long as your account is open. We do not delete inactive accounts automatically. We also keep earlier versions of your stories, so that a text can be restored. Your conversations with Lisa, the notes, and the activity log are kept in the same way, for as long as the account and the book. Clearing a conversation with "Start over" removes it from your screen; it is deleted with your account.</p>
+            <p>We keep your account and your books for as long as your account is open. We do not delete inactive accounts automatically. We also keep earlier versions of your stories, so that a text can be restored. Your conversations with Lisa, the notes, and the activity log are kept in the same way, for as long as the account and the book.</p>
             <p>You can delete your account at any time, with the "Delete account" button where the app offers it, or by writing to us. Deleting an account closes it at once: nobody can sign in to it or open its books. For 30 days we can give it back to you on request. After 30 days, your profile and your books are permanently deleted, together with your conversations with Lisa, the notes of your books, and their activity logs.</p>
             <p>Two things are kept after that: the records of paid orders, for as long as accounting rules require, and the texts, photos, or notes you added to a book that belongs to someone else, which stay in that book with the record of what was done in it. Deleted data then disappears from our encrypted backups as they expire, which takes up to about two months.</p>
             <p>The technical records linked to your account (sign-ins, emails sent, AI requests) are kept as long as the account. We keep the records of paid orders for as long as accounting rules require. The companies listed above keep the data they receive for the periods set out in their own policies.</p>
@@ -280,7 +284,6 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       kind: 'rich',
       locale: 'en',
       path: '/mentions-legales',
-      alternatePath: '/fr/mentions-legales',
       title: 'Legal Notice',
       description: 'Publisher and hosting information for Life Story AI.',
       seoTitle: 'Legal Notice | Life Story AI',
@@ -301,9 +304,9 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
             <h3>Contact</h3>
             <p>Contact person: Florian Noirbent<br>Email address: <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a></p>
             <h3>Hosting</h3>
-            <p>Heroku<br>415 Mission Street<br>Suite 300<br>San Francisco, CA<br>94105</p>
+            <p>Application and its data: OVH SAS (OVHcloud), 2 rue Kellermann, 59100 Roubaix, France<br>Website: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States</p>
             <h3>Other</h3>
-            <p>Terms of service<br>Privacy policy</p>
+            <p><a href="/terms-of-service/">Terms of service</a><br><a href="/privacy-policy/">Privacy policy</a></p>
           `,
         },
       ],
@@ -314,7 +317,6 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       kind: 'team',
       locale: 'fr',
       path: '/fr/team',
-      alternatePath: '/team',
       title: 'L’équipe',
       description: 'Rencontrez les humains et l’IA derrière Life Story AI.',
       seoTitle: 'L’équipe | Life Story AI',
@@ -328,7 +330,6 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       kind: 'rich',
       locale: 'fr',
       path: '/fr/vision',
-      alternatePath: '/vision',
       title: 'Notre vision',
       description: 'Notre vision pour préserver les histoires entre les générations.',
       seoTitle: 'Notre vision | Life Story AI',
@@ -340,13 +341,12 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       kind: 'rich',
       locale: 'fr',
       path: '/fr/terms-of-service',
-      alternatePath: '/terms-of-service',
       title: 'Conditions d’utilisation',
       description: 'Conditions qui encadrent l’utilisation des services Life Story AI.',
       seoTitle: 'Conditions d’utilisation | Life Story AI',
       seoDescription: 'Consultez les conditions d’utilisation applicables aux produits et services Life Story AI.',
       heroTitle: 'Conditions d’utilisation',
-      heroSubtitle: 'Dernière mise à jour : 31 octobre 2026',
+      heroSubtitle: 'Dernière mise à jour : 26 décembre 2026',
       sections: [
         {
           html: `
@@ -363,15 +363,19 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
             <p><strong>Licence accordée à Life Story AI :</strong> en soumettant du contenu, vous accordez à Life Story AI une licence limitée afin d’utiliser, d’héberger et de stocker ce contenu dans le cadre de la fourniture des Services.</p>
             <h3>5. Modification et interruption des services</h3>
             <p>Nous nous réservons le droit de modifier ou d’interrompre un Service à tout moment. Vous êtes libre d’arrêter d’utiliser nos Services à tout moment.</p>
-            <h3>6. Exclusion de garantie</h3>
+            <h3>6. Remboursements</h3>
+            <p>Vous pouvez obtenir le remboursement intégral de votre formule si vous le demandez dans les 30 jours qui suivent l’achat, tant qu’aucun livre n’a été imprimé. Nous ne pouvons pas rembourser un livre déjà imprimé. Si la formule était un cadeau, seule la personne qui l’a achetée peut demander le remboursement.</p>
+            <p>Pour demander un remboursement, écrivez-nous par e-mail ou par chat, en indiquant l’adresse e-mail utilisée pour l’achat. Ce droit au remboursement s’ajoute aux droits que la loi vous donne en tant que consommateur.</p>
+            <p>Si vous avez payé dans l’application iPhone, ce droit au remboursement sous 30 jours ne s’applique pas : seul Apple peut vous rembourser, selon ses propres règles. Faites la demande sur <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Si vous avez payé dans l’application Android, ce droit s’applique comme décrit ci-dessus : écrivez-nous.</p>
+            <h3>7. Exclusion de garantie</h3>
             <p>Nos Services sont fournis « en l’état ». Dans les limites permises par la loi, nous excluons toute garantie, expresse ou implicite.</p>
-            <h3>7. Limitation de responsabilité</h3>
+            <h3>8. Limitation de responsabilité</h3>
             <p>Life Story AI ne pourra pas être tenu responsable des pertes indirectes résultant de l’utilisation de nos Services.</p>
-            <h3>8. Révision des conditions</h3>
+            <h3>9. Révision des conditions</h3>
             <p>Nous pourrons réviser ces conditions à l’avenir. Les changements ne seront pas rétroactifs.</p>
-            <h3>9. Juridiction</h3>
+            <h3>10. Juridiction</h3>
             <p>Tout litige relatif à ces conditions ou aux Services sera régi par le droit français.</p>
-            <h3>10. Contact</h3>
+            <h3>11. Contact</h3>
             <p>Pour toute question concernant ces conditions, vous pouvez nous contacter à <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a>.</p>
           `,
         },
@@ -381,7 +385,6 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       kind: 'rich',
       locale: 'fr',
       path: '/fr/privacy-policy',
-      alternatePath: '/privacy-policy',
       title: 'Politique de confidentialité',
       description: 'Pratiques de confidentialité de Life Story AI.',
       seoTitle: 'Politique de confidentialité | Life Story AI',
@@ -415,6 +418,7 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
             <p><strong>Conversations avec Lisa :</strong> quand vous discutez avec Lisa, nous envoyons aux modèles d’OpenAI vos messages et ses réponses, les notes du livre, et ce dont elle a besoin pour vous répondre : les informations sur le livre, les histoires qu’elle lit, la page qui est ouverte, un résumé de l’activité récente du livre, votre nom, ainsi que le nom et le rôle des personnes qui participent au livre. Notre équipe peut lire une conversation quand c’est nécessaire pour vous aider ou pour corriger un problème. Si vous demandez à Lisa de transmettre une question à notre équipe, elle nous en envoie un court résumé.</p>
             <p><strong>Vos photos :</strong> pour que Lisa et les résumés de vos histoires sachent ce que montrent vos photos, nous envoyons aux modèles d’OpenAI les photos placées dans vos histoires et la photo de votre couverture. L’IA décrit chacune avec des mots, et nous gardons cette description avec la photo. Elle a pour consigne de ne jamais dire ni deviner qui sont les personnes. La description peut contenir des erreurs. Elle est supprimée avec la photo.</p>
             <p><strong>Dictée :</strong> quand vous dictez, votre navigateur envoie le son de votre micro directement à Deepgram, qui renvoie le texte. Nous ne recevons pas ce son et nous ne le conservons pas.</p>
+            <p><strong>Manuscrits et enregistrements :</strong> quand vous envoyez à Lisa des photos de pages ou des enregistrements pour en faire des histoires, OpenAI reçoit les photos des pages et le texte, et Deepgram reçoit les enregistrements. Les fichiers passent par Cloudinary, qui stocke nos fichiers. Nous les supprimons une fois lus, au plus tard après une semaine, et gardons leur texte avec votre conversation.</p>
             <p><strong>Les copies que nous gardons :</strong> nous gardons une copie de chaque demande envoyée à l’IA et de sa réponse dans notre propre base de données, pour contrôler la qualité et les coûts. Nous tenons aussi un journal technique de ces demandes chez notre prestataire de statistiques, PostHog (modèle utilisé, durée, taille). Ce journal peut contenir une copie du texte envoyé à l’IA, y compris des passages de vos histoires.</p>
             <p>OpenAI et Deepgram traitent ces données selon leurs propres conditions et leurs propres engagements de confidentialité.</p>
             <h3>5. Assistants IA connectés (ChatGPT, Claude)</h3>
@@ -425,7 +429,7 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
             <p>Nous ne vendons pas vos informations personnelles. Nous ne les partageons qu’aux conditions décrites dans cette politique, avec les entreprises qui nous aident à faire fonctionner le service. Chacune ne reçoit que ce dont elle a besoin :</p>
             <ul>
               <li><strong>OpenAI</strong> (aide à l’écriture et conversations avec Lisa) : le texte de vos histoires, les questions, les réponses, les informations sur le livre, vos conversations avec Lisa, les notes du livre, ainsi que les photos de vos histoires et de votre couverture.</li>
-              <li><strong>Deepgram</strong> (dictée) : le son de votre micro.</li>
+              <li><strong>Deepgram</strong> (dictée et enregistrements) : le son de votre micro, et les enregistrements que vous envoyez à Lisa.</li>
               <li><strong>OVHcloud</strong> (hébergement de l’application et de sa base de données, en France) : toutes les données de l’application.</li>
               <li><strong>Google</strong> : la connexion avec Google si vous la choisissez ; le stockage de nos sauvegardes chiffrées (Google Drive) ; Google Tag Manager et Google Analytics sur le site et dans l’application (pages visitées, appareil, adresse IP, identifiants de cookies). Google Tag Manager peut aussi charger des balises qui mesurent les résultats de nos campagnes publicitaires.</li>
               <li><strong>GitHub</strong> (hébergement du site life-story.ai) : des données techniques de connexion, comme votre adresse IP.</li>
@@ -451,7 +455,7 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
             <p><strong>Mesure et autres services :</strong> PostHog dépose un cookie, commun au site et à l’application, pour reconnaître votre navigateur d’une page à l’autre. Google Tag Manager et les outils qu’il charge, comme Google Analytics, peuvent déposer leurs propres cookies. Stripe utilise des cookies pour prévenir la fraude, et tawk.to en utilise là où le chat d’assistance est affiché.</p>
             <p>Vous pouvez bloquer ou supprimer les cookies dans les réglages de votre navigateur. Sans le cookie de connexion, vous ne pouvez pas utiliser l’application.</p>
             <h3>9. Conservation des données</h3>
-            <p>Nous conservons votre compte et vos livres tant que votre compte est ouvert. Nous ne supprimons pas automatiquement les comptes inactifs. Nous gardons aussi les versions précédentes de vos histoires, afin de pouvoir rétablir un texte. Vos conversations avec Lisa, les notes et le journal d’activité sont conservés de la même façon, tant que le compte et le livre existent. Effacer une conversation avec « Recommencer » la retire de votre écran ; elle est supprimée avec votre compte.</p>
+            <p>Nous conservons votre compte et vos livres tant que votre compte est ouvert. Nous ne supprimons pas automatiquement les comptes inactifs. Nous gardons aussi les versions précédentes de vos histoires, afin de pouvoir rétablir un texte. Vos conversations avec Lisa, les notes et le journal d’activité sont conservés de la même façon, tant que le compte et le livre existent.</p>
             <p>Vous pouvez supprimer votre compte à tout moment, avec le bouton « Supprimer mon compte » là où l’application le propose, ou en nous écrivant. La suppression ferme le compte immédiatement : plus personne ne peut s’y connecter ni ouvrir ses livres. Pendant 30 jours, nous pouvons vous le rendre sur demande. Après 30 jours, votre profil et vos livres sont définitivement supprimés, ainsi que vos conversations avec Lisa, les notes de vos livres et leurs journaux d’activité.</p>
             <p>Deux éléments sont conservés ensuite : les justificatifs des commandes payées, aussi longtemps que les règles comptables l’exigent, et les textes, photos ou notes que vous avez ajoutés à un livre appartenant à quelqu’un d’autre, qui restent dans ce livre avec la trace de ce qui y a été fait. Les données supprimées disparaissent ensuite de nos sauvegardes chiffrées à mesure que celles-ci expirent, ce qui prend jusqu’à deux mois environ.</p>
             <p>Les traces techniques liées à votre compte (connexions, e-mails envoyés, demandes à l’IA) sont conservées aussi longtemps que le compte. Nous conservons les traces des commandes payées aussi longtemps que les règles comptables l’exigent. Les entreprises citées ci-dessus conservent les données qu’elles reçoivent pendant les durées prévues par leurs propres politiques.</p>
@@ -472,7 +476,6 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
       kind: 'rich',
       locale: 'fr',
       path: '/fr/mentions-legales',
-      // French legal notice only: /mentions-legales redirects here, so no English alternate.
       title: 'Mentions légales',
       description: 'Informations sur l’éditeur et l’hébergement de Life Story AI.',
       seoTitle: 'Mentions légales | Life Story AI',
@@ -493,9 +496,9 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
             <h3>Contact</h3>
             <p>Personne à contacter : Florian Noirbent<br>Adresse e-mail : <a href="mailto:florian.noirbent@gmail.com">florian.noirbent@gmail.com</a></p>
             <h3>Hébergement</h3>
-            <p>Heroku<br>415 Mission Street<br>Suite 300<br>San Francisco, CA<br>94105</p>
+            <p>Application et ses données : OVH SAS (OVHcloud), 2 rue Kellermann, 59100 Roubaix, France<br>Site Web : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis</p>
             <h3>Autres</h3>
-            <p>Conditions d’utilisation du site<br>Politique de confidentialité</p>
+            <p><a href="/fr/terms-of-service/">Conditions d’utilisation du site</a><br><a href="/fr/privacy-policy/">Politique de confidentialité</a></p>
           `,
         },
       ],
@@ -503,10 +506,38 @@ const staticPages: Record<Locale, Record<StaticPageKey, StaticPageContent>> = {
   },
 };
 
-export function getStaticPageContent(locale: Locale, page: string): StaticPageContent {
-  if (!staticPageKeys.includes(page as StaticPageKey)) {
-    throw new Error(`Static page content is not configured for "${page}".`);
+/** The pages of a language written in pages.<locale>.ts. */
+function translatedStaticPages(locale: TranslatedLocale): Record<StaticPageKey, StaticPageContent> {
+  const pages = translatedPages[locale];
+  const base = (page: StaticPageKey) => ({ locale, path: `/${locale}/${page}` });
+  const { members, ...team } = pages.team;
+  const { subtitle, html, ...vision } = pages.vision;
+  const { html: termsHtml, ...terms } = pages.terms;
+  const { html: privacyHtml, ...privacy } = pages.privacy;
+  const { html: legalHtml, ...legal } = pages.legalNotice;
+  const texts = [members.florian, members.chaib, members.lisa, members.noemie];
+
+  return {
+    team: {
+      ...team,
+      ...base('team'),
+      kind: 'team',
+      members: teamMembers.en.map((member, index) => ({ ...member, ...texts[index] })),
+      sections: [{ title: vision.title, subtitle, html }],
+    },
+    vision: { ...vision, ...base('vision'), kind: 'rich', sections: [{ html }] },
+    'terms-of-service': { ...terms, ...base('terms-of-service'), kind: 'rich', sections: [{ html: termsHtml }] },
+    'privacy-policy': { ...privacy, ...base('privacy-policy'), kind: 'rich', sections: [{ html: privacyHtml }] },
+    'mentions-legales': { ...legal, ...base('mentions-legales'), kind: 'rich', sections: [{ html: legalHtml }] },
+  };
+}
+
+export function getStaticPageContent(locale: Locale, page: StaticPageKey): StaticPageContent {
+  const pages = locale === 'en' || locale === 'fr' ? staticPages[locale] : translatedStaticPages(locale);
+  const content = pages[page];
+  if (!content) {
+    throw new Error(`Static page content is not configured for "${page}" in ${locale}.`);
   }
 
-  return staticPages[locale][page as StaticPageKey];
+  return { ...content, languagePaths: pathsInEveryLanguage(`/${page}`) };
 }
