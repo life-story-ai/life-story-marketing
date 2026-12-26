@@ -6,6 +6,7 @@
  */
 import type { Locale } from '../content/types';
 import { getCampaignView } from '../campaigns';
+import { translatedPages } from '../content/translated-pages';
 import AnnouncementBar from './AnnouncementBar.astro';
 import CampaignSwap from './CampaignSwap.astro';
 
@@ -15,11 +16,12 @@ interface Props {
 
 const { locale } = Astro.props;
 const view = getCampaignView(locale);
+const announcementLabel = locale === 'en' ? 'Announcement' : locale === 'fr' ? 'Annonce' : translatedPages[locale].announcement;
 ---
 
 {view && (
   <CampaignSwap until={view.endsAt}>
-    <aside class="announcement" aria-label={locale === 'fr' ? 'Annonce' : 'Announcement'}>
+    <aside class="announcement" aria-label={announcementLabel}>
       {view.offerAnnouncement && view.offer ? (
         <CampaignSwap until={view.offer.endsAt}>
           <AnnouncementBar content={view.offerAnnouncement} locale={locale} />

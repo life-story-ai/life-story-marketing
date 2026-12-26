@@ -75,7 +75,7 @@ Informations Meminto au 29 août 2026 (page d'accueil archivée ce jour-là), sa
 
 **Écrire à plusieurs.** Deux personnes peuvent travailler sur un livre à 99 €, et jusqu'à dix sur un livre à 199 €, comme co-auteurs ou comme intervieweurs qui envoient des questions.
 
-**Commencer pour moins cher.** La formule Découverte à 49 € donne six mois pour écrire et exporter le livre en PDF ou ePub ; un exemplaire imprimé peut être commandé ensuite pour 59 €, plus 9,90 € de livraison.
+**Commencer pour moins cher.** La formule Livre numérique à 49 € donne six mois pour écrire et exporter le livre en PDF ou ePub ; un exemplaire imprimé peut être commandé ensuite pour 59 €, plus 9,90 € de livraison.
 
 ## Combien coûte le même livre, livré en France ?
 

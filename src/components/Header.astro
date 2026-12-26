@@ -2,7 +2,8 @@
 import { Image } from 'astro:assets';
 import type { LandingPageContent, Locale } from '../content/types';
 import { imageManifest } from '../content/images';
-import { withSitePath } from '../lib/i18n';
+import { otherLanguages, withSitePath } from '../lib/i18n';
+import { languages } from '../lib/languages';
 import { normalizeSiteHref, withConfiguredSiteHref } from '../lib/site-links.js';
 import CampaignAnnouncement from './CampaignAnnouncement.astro';
 import CampaignSwap from './CampaignSwap.astro';
@@ -17,7 +18,7 @@ interface Props {
 }
 
 const { content, locale, homeHref, anchorHrefPrefix = '' } = Astro.props;
-const alternateLanguageHref = withConfiguredSiteHref(content.alternateLanguage.href);
+const languageLinks = otherLanguages(locale, content.languagePaths).map((link) => ({ ...link, href: withConfiguredSiteHref(link.href) }));
 // When a campaign replaced the buy button, the date guard restores this one after the end date.
 const fallback = content.campaignFallback;
 
@@ -45,14 +46,14 @@ function resolveHref(href: string) {
       <div class="languagePicker headerLP js-language-picker">
         <ul class="options" style="background-color:rgb(255, 255, 255)">
           <li class="arrow-up" style="border-bottom-color:rgb(255, 255, 255)"></li>
-          <li class="option">
-            <a style="color:#222" href={alternateLanguageHref}>
-              {content.alternateLanguage.label}
-            </a>
-          </li>
+          {languageLinks.map((link) => (
+            <li class="option">
+              <a style="color:#222" href={link.href} hreflang={link.tag} lang={link.tag}>{link.label}</a>
+            </li>
+          ))}
         </ul>
         <button class="activeLanguage link js-language-trigger" type="button">
-          <span>{content.currentLanguage}</span>
+          <span>{languages[locale].short}</span>
           <UiIcon name="chevron-down" />
         </button>
       </div>
@@ -73,10 +74,10 @@ function resolveHref(href: string) {
   <noscript>
     <!-- Without JavaScript the Menu button cannot open the drawer: show a compact link row instead. -->
     <style>@media only screen and (max-width: 1139px) { #header .burger { display: none !important; } #header .header__noscriptNav { display: flex; } }</style>
-    <nav class="header__noscriptNav" aria-label={locale === 'fr' ? 'Menu' : 'Menu'}>
+    <nav class="header__noscriptNav" aria-label="Menu">
       {content.links.map((link) => <a href={resolveHref(link.href)}>{link.label}</a>)}
       {content.authCtas.map((cta) => <a href={withSitePath(cta.href)}>{cta.label}</a>)}
-      <a href={alternateLanguageHref} hreflang={locale === 'fr' ? 'en' : 'fr'}>{content.alternateLanguage.label}</a>
+      {languageLinks.map((link) => <a href={link.href} hreflang={link.tag} lang={link.tag}>{link.label}</a>)}
     </nav>
   </noscript>
   <div class="headerMenu">
@@ -118,10 +119,14 @@ function resolveHref(href: string) {
           </CampaignSwap>
         </li>
         <li>
-          <a href={alternateLanguageHref} class="drawerLink drawerLink--language" hreflang={locale === 'fr' ? 'en' : 'fr'}>
+          <div class="drawerLanguages">
             <UiIcon name="globe" />
-            <span>{content.alternateLanguage.label}</span>
-          </a>
+            <ul>
+              {languageLinks.map((link) => (
+                <li><a href={link.href} hreflang={link.tag} lang={link.tag}>{link.label}</a></li>
+              ))}
+            </ul>
+          </div>
         </li>
       </ul>
     </div>

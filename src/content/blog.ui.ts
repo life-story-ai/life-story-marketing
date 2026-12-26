@@ -1,4 +1,4 @@
-import type { Locale } from './types';
+import type { BlogLocale } from './types';
 
 export type BlogCtaVariant = 'gift' | 'product';
 
@@ -23,7 +23,7 @@ export interface BlogUiContent {
   cta: Record<BlogCtaVariant, BlogCtaContent>;
 }
 
-const blogUiContent: Record<Locale, BlogUiContent> = {
+const blogUiContent: Record<BlogLocale, BlogUiContent> = {
   en: {
     indexTitle: 'All about biography, autobiography, memoir and life stories',
     indexDescription: 'Biography tips, practical guides, and product insights.',
@@ -84,6 +84,6 @@ const blogUiContent: Record<Locale, BlogUiContent> = {
   },
 };
 
-export function getBlogUiContent(locale: Locale) {
+export function getBlogUiContent(locale: BlogLocale) {
   return blogUiContent[locale];
 }

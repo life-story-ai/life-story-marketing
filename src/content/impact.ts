@@ -1,10 +1,11 @@
-import type { ImpactPageContent, Locale } from './types';
+import type { BlogLocale, ImpactPageContent, Locale } from './types';
+import { pathsInEveryLanguage } from '../lib/i18n';
+import { translatedPages } from './translated-pages';
 
-const impactContent: Record<Locale, ImpactPageContent> = {
+const impactContent: Record<BlogLocale, ImpactPageContent> = {
   en: {
     locale: 'en',
     path: '/impact',
-    alternatePath: '/fr/impact',
     title: 'Impact',
     description:
       "Writing one's story, whether it's an autobiography, a family memoir, a diary, a travelogue or the story of a birth or encounter, has many documented benefits for mental health, social ties and the preservation of cultural heritage.",
@@ -66,7 +67,6 @@ const impactContent: Record<Locale, ImpactPageContent> = {
   fr: {
     locale: 'fr',
     path: '/fr/impact',
-    alternatePath: '/impact',
     title: 'Impact',
     description:
       "Écrire son histoire – qu'il s'agisse d'une autobiographie, de mémoires familiales, d'un journal intime, d'un carnet de voyage ou de l'histoire d'une naissance ou d'une rencontre – présente de nombreux avantages documentés, qu'il s'agisse de santé mentale, de lien social ou de préservation du patrimoine culturel.",
@@ -128,6 +128,18 @@ const impactContent: Record<Locale, ImpactPageContent> = {
   },
 };
 
-export function getImpactPageContent(locale: Locale) {
-  return impactContent[locale];
+export function getImpactPageContent(locale: Locale): ImpactPageContent {
+  const languagePaths = pathsInEveryLanguage('/impact');
+  if (locale === 'en' || locale === 'fr') return { ...impactContent[locale], languagePaths };
+
+  const english = impactContent.en;
+  const { impact } = translatedPages[locale];
+  return {
+    ...impact,
+    locale,
+    path: languagePaths[locale]!,
+    languagePaths,
+    benefits: english.benefits.map((benefit, index) => ({ ...impact.benefits[index], image: benefit.image })),
+    cta: { ...impact.cta, href: english.cta.href },
+  };
 }

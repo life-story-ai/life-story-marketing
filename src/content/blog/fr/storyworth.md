@@ -69,7 +69,7 @@ Informations Storyworth telles que publiées sur storyworth.com au 1er décembre
 
 **En français.** L'application Life Story AI et les questions de Lisa sont disponibles en français, avec des prix en euros. Storyworth n'existe qu'en anglais et en espagnol.
 
-**Un premier pas moins cher.** La formule Starter à 49 € donne six mois pour écrire et exporter le livre en PDF ou en ePub ; vous pouvez commander des exemplaires imprimés plus tard (59 € l'unité).
+**Un premier pas moins cher.** La formule Livre numérique à 49 € donne six mois pour écrire et exporter le livre en PDF ou en ePub ; vous pouvez commander des exemplaires imprimés plus tard (59 € l'unité).
 
 **Différents types de livres.** À la création du livre, vous choisissez son sujet (histoire de famille, récit de toute une vie, mémoires personnels, livre de naissance, récits de voyage, grandes étapes de la vie, parcours professionnel ou journal, entre autres) et les questions s'y adaptent.
 

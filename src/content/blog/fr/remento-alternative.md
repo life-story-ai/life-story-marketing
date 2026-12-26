@@ -72,7 +72,7 @@ Informations Remento telles que publiées sur remento.co au 1er décembre 2026.
 
 **En français.** L'application et les questions de Lisa existent en français, avec des prix en euros.
 
-**Un premier pas plus modeste.** La formule Starter à 49 € permet d'écrire et d'exporter un livre numérique (PDF ou ePub) et d'imprimer plus tard.
+**Un premier pas plus modeste.** La formule Livre numérique à 49 € permet d'écrire et d'exporter un livre numérique (PDF ou ePub) et d'imprimer plus tard.
 
 ## Lequel convient à votre famille ?
 

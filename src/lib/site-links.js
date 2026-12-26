@@ -1,3 +1,5 @@
+import { blogLocale, localeRoot } from './languages.ts';
+
 const LEGACY_ORIGIN = 'https://life-story.ai';
 const configuredSiteUrl = process.env.SITE_URL ?? 'https://life-story.ai/';
 const siteUrl = new URL(configuredSiteUrl);
@@ -37,10 +39,6 @@ function withConfiguredSitePath(path) {
   return withTrailingSlash(path === '/' ? `${pathPrefix}/` : `${pathPrefix}${path}`);
 }
 
-function localeRoot(locale) {
-  return locale === 'fr' ? '/fr' : '/';
-}
-
 function localePath(locale, path) {
   const root = localeRoot(locale);
   return root === '/' ? path : `${root}${path}`;
@@ -49,7 +47,7 @@ function localePath(locale, path) {
 function localizeGenericPath(locale, path) {
   const blogMatch = path.match(/^\/blog\/(.+)$/);
   if (blogMatch) {
-    return localePath(locale, `/blog/${blogMatch[1]}`);
+    return localePath(blogLocale(locale), `/blog/${blogMatch[1]}`);
   }
 
   const explicitFrBlogMatch = path.match(/^\/fr\/blog\/(.+)$/);
@@ -63,7 +61,7 @@ function localizeGenericPath(locale, path) {
     case '/fr':
       return '/fr';
     case '/blog':
-      return localePath(locale, '/blog');
+      return localePath(blogLocale(locale), '/blog');
     case '/team':
     case '/fr/team':
       return localePath(locale, '/team');

@@ -70,7 +70,7 @@ Remento facts as published on remento.co on December 1, 2026.
 
 **Several writers in one book.** A co-author can add and edit stories in the same book, which suits couples or siblings telling a shared family story. With Remento, each additional storyteller costs $99 and gets a separate book.
 
-**A smaller first step.** The $49 Starter plan lets you write and export a digital book (PDF or ePub) and print later.
+**A smaller first step.** The $49 Digital plan lets you write and export a digital book (PDF or ePub) and print later.
 
 ## Which one fits your family?
 

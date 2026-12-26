@@ -1,0 +1,53 @@
+---
+/**
+ * For the English home page only: sends a visitor on to the home page in the language of their browser, or in the one
+ * they last chose in a language menu (language-picker.js remembers it).
+ *
+ * Nobody is sent on from a page of ours, so "English" in a language menu always works. Google's crawler asks for
+ * English, and finds the other languages with the hreflang links: this page is their x-default. Goes first in <head>:
+ * the page stays hidden and the statistics off (window.lifeStoryLeaving) until the browser leaves.
+ */
+import { localePath, locales, withSitePath } from '../lib/i18n';
+
+const homes = Object.fromEntries(locales.map((locale) => [locale, withSitePath(localePath(locale))]));
+const trackingLinksScriptSrc = withSitePath('/scripts/tracking-links.js');
+---
+
+<style is:inline>html[data-leaving] { visibility: hidden; }</style>
+<script is:inline define:vars={{ homes, trackingLinksScriptSrc }}>
+  (function () {
+    function known(language) {
+      var code = String(language || '').slice(0, 2).toLowerCase();
+      return Object.prototype.hasOwnProperty.call(homes, code) ? code : '';
+    }
+
+    var chosen = '';
+    try {
+      if (document.referrer && /(^|\.)life-story\.ai$/.test(new URL(document.referrer).hostname)) return;
+      if (document.referrer && new URL(document.referrer).hostname === window.location.hostname) return;
+      chosen = known(window.localStorage.getItem('life-story:language'));
+    } catch (error) {}
+    var preferred = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+    var language = chosen || preferred.map(known).filter(Boolean)[0] || 'en';
+    if (language === 'en') return;
+
+    var page = document.documentElement;
+    window.lifeStoryLeaving = true;
+    page.setAttribute('data-leaving', '');
+    // Only when the next page does not answer.
+    setTimeout(function () { page.removeAttribute('data-leaving'); }, 4000);
+
+    var left = false;
+    function leave() {
+      if (left) return;
+      left = true;
+      window.location.replace(homes[language] + window.location.search + window.location.hash);
+    }
+    // Records where the visit comes from first, as RedirectPage does.
+    var script = document.createElement('script');
+    script.src = trackingLinksScriptSrc;
+    script.onload = script.onerror = leave;
+    document.head.appendChild(script);
+    setTimeout(leave, 1500); // when the script is slow
+  })();
+</script>

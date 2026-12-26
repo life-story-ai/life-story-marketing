@@ -75,7 +75,7 @@ const campaign = content.campaign;
     alt={content.customization.alt}
     iconStyle="circle"
   />
-  <TitleBandSection id="privacy" title={content.privacy.title} description={content.privacy.description} waveTop />
+  <TitleBandSection id="privacy" title={content.privacy.title} descriptionHtml={content.privacy.descriptionHtml} waveTop />
   <CampaignSwap until={campaign?.until}>
     <HeroSection content={content.finalCta} id="final-cta" centered />
     {campaign && <HeroSection slot="fallback" content={campaign.fallback.finalCta} id="final-cta" centered />}

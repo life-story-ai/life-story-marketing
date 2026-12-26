@@ -21,7 +21,7 @@ export interface CampaignOffer {
   pricePlan: PlanKey;
   percentOff: number;
   /** Code shown on pages of each locale and appended to checkout links as `promo=<code>`. */
-  codes: Record<Locale, string>;
+  codes: Partial<Record<Locale, string>>;
   /** ISO date-time. Defaults to the campaign end. */
   endsAt?: string;
 }
@@ -63,7 +63,7 @@ export interface CampaignDefinition {
   /** ISO date-time with an explicit zone. The campaign is off from this instant. */
   endsAt: string;
   theme: CampaignTheme;
-  copy: Record<Locale, CampaignCopy>;
+  copy: Partial<Record<Locale, CampaignCopy>>;
   offer?: CampaignOffer;
 }
 

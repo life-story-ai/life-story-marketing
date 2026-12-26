@@ -2,6 +2,7 @@
 import { unified } from '@astrojs/markdown-remark';
 import { defineConfig } from 'astro/config';
 import { normalizeSiteHref } from './src/lib/site-links.js';
+import { locales } from './src/lib/languages.ts';
 import { withActiveOfferPromo } from './src/campaigns/index.ts';
 
 const site = process.env.SITE_URL ?? 'https://life-story.ai/';
@@ -63,7 +64,7 @@ export default defineConfig({
   },
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'fr'],
+    locales,
     routing: {
       prefixDefaultLocale: false,
     },

@@ -81,7 +81,7 @@ Informations MyStories au 26 septembre 2026 (articles du centre d'aide et page d
 
 **Des prix en euros, une entreprise française.** Life Story AI facture en euros sur son site français. Le centre d'aide de MyStories donne ses prix en dollars.
 
-**Commencer pour moins cher.** La formule Découverte à 49 € donne six mois pour écrire et exporter le livre en PDF ou ePub ; un exemplaire imprimé peut être commandé ensuite pour 59 €, plus 9,90 € de livraison.
+**Commencer pour moins cher.** La formule Livre numérique à 49 € donne six mois pour écrire et exporter le livre en PDF ou ePub ; un exemplaire imprimé peut être commandé ensuite pour 59 €, plus 9,90 € de livraison.
 
 **Plus de temps si nécessaire.** La formule à 199 € donne deux ans. MyStories envoie des questions pendant un an.
 

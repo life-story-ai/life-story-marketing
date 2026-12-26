@@ -73,7 +73,7 @@ Meminto facts as of August 29, 2026 (its homepage as archived that day), unless 
 
 **Several people in one book.** Two people can work on a $99 book and up to ten on a $199 book, as co-authors or as interviewers who send questions.
 
-**A cheaper start.** The $49 Starter plan gives six months to write and export the book as a PDF or ePub; a printed copy can be ordered later for $59, plus €9.90 shipping.
+**A cheaper start.** The $49 Digital plan gives six months to write and export the book as a PDF or ePub; a printed copy can be ordered later for $59, plus €9.90 shipping.
 
 ## What the same book costs
 

@@ -1,0 +1,25 @@
+---
+/** Home page of the languages that have no files of their own in src/pages. */
+import LandingPage from '../../components/LandingPage.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getLandingPageContent } from '../../content/site';
+import { localePath } from '../../lib/i18n';
+import { translatedLocales } from '../../lib/languages';
+import { landingStructuredData } from '../../lib/structured-data';
+
+export function getStaticPaths() {
+  return translatedLocales.map((locale) => ({ params: { locale } }));
+}
+
+const { locale } = Astro.params;
+const content = getLandingPageContent(locale);
+---
+
+<BaseLayout
+  locale={locale}
+  title={content.meta.title}
+  description={content.meta.description}
+  structuredData={landingStructuredData(locale, localePath(locale), { home: true })}
+>
+  <LandingPage content={content} />
+</BaseLayout>

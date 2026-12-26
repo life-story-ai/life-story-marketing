@@ -1,4 +1,7 @@
-export type Locale = 'en' | 'fr';
+export type Locale = 'en' | 'fr' | 'es' | 'de' | 'it' | 'pt' | 'zh';
+export type BlogLocale = 'en' | 'fr';
+/** Where a page exists: its path in each language that has it. */
+export type LocalePaths = Partial<Record<Locale, string>>;
 export type LandingVariantKey = 'gift' | 'autobiography' | 'motherBiography' | 'grandmotherBiography' | 'childhoodBook';
 /** Every page built from LandingPage: the home page or one of its variants. */
 export type LandingPageKind = 'home' | LandingVariantKey;
@@ -177,8 +180,8 @@ export interface LandingPageContent {
     links: LinkItem[];
     authCtas: CtaItem[];
     buyCta: CtaItem;
-    currentLanguage: string;
-    alternateLanguage: LinkItem;
+    /** The page in the other languages, for the language menu; the home pages where there is none. */
+    languagePaths?: LocalePaths;
     /** Set when a campaign replaced `buyCta`: the regular button, restored by the date guard after `until`. */
     campaignFallback?: { until: string; buyCta: CtaItem };
   };
@@ -260,7 +263,7 @@ export interface LandingPageContent {
   };
   privacy: {
     title: string;
-    description: string;
+    descriptionHtml: string;
   };
   finalCta: {
     title: string;
@@ -276,8 +279,8 @@ export interface LandingPageContent {
     items: FaqItem[];
   };
   footer: FooterContent & {
-    currentLanguage: string;
-    alternateLanguage: LinkItem;
+    /** The page in the other languages, for the language menu; the home pages where there is none. */
+    languagePaths?: LocalePaths;
   };
   /** Set when a seasonal campaign changed this page (see src/campaigns). */
   campaign?: LandingCampaignInfo;
@@ -303,8 +306,8 @@ export interface StaticContentSection {
 export interface StaticPageBase {
   locale: Locale;
   path: string;
-  /** The same page in the other language; omit when there is no translation. */
-  alternatePath?: string;
+  /** The page in every language that has it, itself included; omit when there is no translation. */
+  languagePaths?: LocalePaths;
   title: string;
   description: string;
   seoTitle: string;
@@ -356,6 +359,56 @@ export interface ImpactPageContent extends StaticPageBase {
     label: string;
     href: string;
   };
+}
+
+/** Wording shared by every landing variant of a language. */
+export interface VariantChrome {
+  /** Title of the footer group whose links go to the other variants. */
+  seeAlsoTitle: string;
+  variantLinks: Partial<Record<LandingVariantKey, LinkItem>>;
+  impact: LinkItem;
+  productTruth: {
+    customizationDescription: string;
+    photoTitle: string;
+    photoDescription: string;
+    /** The labels of these two rows are those of the pricing table in site.<locale>.ts. */
+    printedRowLabel: string;
+    printedTooltip: string;
+    photoRowLabel: string;
+    photoValue: string;
+  };
+}
+
+interface TranslatedPage {
+  title: string;
+  description: string;
+  seoTitle: string;
+  seoDescription: string;
+  heroTitle: string;
+  heroSubtitle?: string;
+}
+
+/** The pages beside the landing pages, in a language that has its own file (pages.<locale>.ts). */
+export interface TranslatedPages {
+  chrome: VariantChrome;
+  impact: TranslatedPage & {
+    introHtml: string;
+    /** In the order of the English page: the pictures are the same. */
+    benefits: Array<{ title: string; description: string; alt: string }>;
+    bodyHtml: string;
+    /** The article is only in English: the label says so. */
+    cta: { title: string; subtitle: string; label: string };
+  };
+  team: TranslatedPage & { members: Record<'florian' | 'chaib' | 'lisa' | 'noemie', { role: string; description: string }> };
+  vision: TranslatedPage & { subtitle: string; html: string };
+  terms: TranslatedPage & { html: string };
+  privacy: TranslatedPage & { html: string };
+  legalNotice: TranslatedPage & { html: string };
+  /** Name and description of each plan for search engines, and of the product. */
+  structuredData: { plans: Record<'starter' | 'author' | 'family', { name: string; description: string }>; product: string };
+  notFound: { title: string; text: string; home: string; gift: string };
+  /** For screen readers. */
+  announcement: string;
 }
 
 export type StaticPageContent = RichStaticPageContent | FaqPageContent | TeamPageContent;

@@ -55,8 +55,9 @@ function resolveOffer(campaign: CampaignDefinition, locale: Locale, at: Date): A
   const offer = campaign.offer;
   if (!offer?.enabled) return undefined;
   const endsAt = offer.endsAt ?? campaign.endsAt;
-  if (!isRunning(campaign.startsAt, endsAt, at)) return undefined;
-  return { code: offer.codes[locale], percentOff: offer.percentOff, pricePlan: offer.pricePlan, endsAt };
+  const code = offer.codes[locale];
+  if (!code || !isRunning(campaign.startsAt, endsAt, at)) return undefined;
+  return { code, percentOff: offer.percentOff, pricePlan: offer.pricePlan, endsAt };
 }
 
 /** Replaces {code}, {percent} and {date} in every string of `value`. */
@@ -73,12 +74,13 @@ function fillPlaceholders<T>(value: T, values: Record<string, string>): T {
   return value;
 }
 
-/** The active campaign resolved for one locale, or undefined when none runs. */
+/** The active campaign resolved for one locale, or undefined when none runs or it has no copy in that language. */
 export function getCampaignView(locale: Locale, at: Date = now): CampaignView | undefined {
   const campaign = getActiveCampaign(at);
   if (!campaign) return undefined;
 
   const copy = campaign.copy[locale];
+  if (!copy) return undefined;
   const offer = resolveOffer(campaign, locale, at);
   const placeholders = offer
     ? {
@@ -135,7 +137,7 @@ export function getCampaignDocumentAttributes(locale: Locale, at: Date = now): R
  */
 export function withActiveOfferPromo(href: string, at: Date = now) {
   if (!isCheckoutHref(href)) return href;
-  const locale: Locale = new URL(href).searchParams.get('locale') === 'fr' ? 'fr' : 'en';
+  const locale = new URL(href).searchParams.get('locale') as Locale;
   const offer = getCampaignView(locale, at)?.offer;
   return offer ? withQueryParam(href, 'promo', offer.code) : href;
 }

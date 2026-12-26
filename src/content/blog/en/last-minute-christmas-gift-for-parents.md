@@ -93,8 +93,8 @@ It suits a parent who likes to tell stories and who is comfortable with email on
 
 | Plan | Price | What the family gets |
 | --- | --- | --- |
-| Starter | $49 | Six months of access and the book as a PDF or ePub. No printed copy included; one can be ordered later for $59, plus €9.90 shipping. |
-| Author | $99 | One year of access, one printed color book, room for one other person to take part. Extra copies $39 each. |
+| Digital | $49 | Six months of access and the book as a PDF or ePub. No printed copy included; one can be ordered later for $59, plus €9.90 shipping. |
+| Printed book | $99 | One year of access, one printed color book, room for one other person to take part. Extra copies $39 each. |
 | Family | $199 | Two years of access, five printed color books, up to ten participants. Extra copies $29 each. |
 
 Shipping of the books included in a plan is free worldwide. The printed book is a full-color A5 paperback of up to 250 pages.
@@ -116,7 +116,7 @@ This is the right worry to have about any gift that asks something of the person
 
 **It is a poor fit when** the gift will be handed over and never mentioned again, or when the recipient feels they are being asked to write an essay. Tell them they can simply talk.
 
-**If your parent will not do it alone,** do it with them. You can be the interviewer: you sit beside them (or call them), ask the questions and record the answers. On the Author plan two people can work on the same book, and the afternoons spent doing it are a gift of their own.
+**If your parent will not do it alone,** do it with them. You can be the interviewer: you sit beside them (or call them), ask the questions and record the answers. On the Printed book plan two people can work on the same book, and the afternoons spent doing it are a gift of their own.
 
 **If it does not work out,** the purchase can be refunded in full within 30 days of the purchase date. Only the buyer can ask for the refund, and a book that has already been printed cannot be refunded. For a gift bought on December 20, that window closes on January 19, so it is worth helping them start in the first weeks of January.
 

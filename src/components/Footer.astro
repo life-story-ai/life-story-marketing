@@ -1,5 +1,7 @@
 ---
 import type { LandingPageContent, Locale } from '../content/types';
+import { otherLanguages } from '../lib/i18n';
+import { languages } from '../lib/languages';
 import { normalizeSiteHref, withConfiguredSiteHref } from '../lib/site-links.js';
 import SocialIcon from './SocialIcon.astro';
 import UiIcon from './UiIcon.astro';
@@ -11,7 +13,7 @@ interface Props {
 }
 
 const { content, locale, anchorHrefPrefix = '' } = Astro.props;
-const alternateLanguageHref = withConfiguredSiteHref(content.alternateLanguage.href);
+const languageLinks = otherLanguages(locale, content.languagePaths).map((link) => ({ ...link, href: withConfiguredSiteHref(link.href) }));
 const [companyLine = '', addressLine = '', emailLine = '', ...detailLines] = content.lines;
 
 function resolveHref(href: string) {
@@ -35,7 +37,7 @@ function isThirdParty(href: string) {
         <span>
           {companyLine}<br />
           {addressLine && <>{addressLine}<br /></>}
-          Email: <strong><a href={`mailto:${emailLine}`}>{emailLine}</a></strong>
+          {languages[locale].email}: <strong><a href={`mailto:${emailLine}`}>{emailLine}</a></strong>
           {detailLines.map((line) => (
             <>
               <br />
@@ -56,15 +58,15 @@ function isThirdParty(href: string) {
           <div class="languagePicker footerLP js-language-picker">
             <ul class="options" style="background-color:rgb(255, 255, 255)">
               <li class="arrow-down" style="border-top-color:rgb(255, 255, 255)"></li>
-              <li class="option">
-                <a style="color:#222" href={alternateLanguageHref}>
-                  {content.alternateLanguage.label}
-                </a>
-              </li>
+              {languageLinks.map((link) => (
+                <li class="option">
+                  <a style="color:#222" href={link.href} hreflang={link.tag} lang={link.tag}>{link.label}</a>
+                </li>
+              ))}
             </ul>
             <button class="activeLanguage link js-language-trigger" type="button">
               <UiIcon name="globe" />
-              <span>{content.currentLanguage}</span>
+              <span>{languages[locale].name}</span>
             </button>
           </div>
         </nav>
