@@ -154,7 +154,7 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
       seoTitle: 'Terms of Service | Life Story AI',
       seoDescription: 'Read the terms of service governing the use of Life Story AI products and services.',
       heroTitle: 'Terms of Service',
-      heroSubtitle: 'Last updated: December 25, 2026',
+      heroSubtitle: 'Last updated: December 26, 2026',
       sections: [
         {
           html: `
@@ -174,6 +174,7 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
             <h3>6. Refunds</h3>
             <p>You can get a full refund of your plan if you ask for it within 30 days of the purchase, as long as no book has been printed. We cannot refund a book that has already been printed. If the plan was a gift, only the person who bought it can ask for the refund.</p>
             <p>To ask for a refund, write to us by email or through the chat, and tell us the email address used for the purchase. This guarantee is in addition to the rights that the law gives you as a consumer.</p>
+            <p>If you paid in the iPhone app, the 30-day guarantee does not apply: only Apple can refund you, under its own rules. Ask for the refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. If you paid in the Android app, the guarantee applies as described above: write to us.</p>
             <h3>7. Warranty Disclaimer</h3>
             <p>Our Services are provided "as is." To the extent permitted by law, we exclude all warranties, express or implied.</p>
             <h3>8. Limitation of Liability</h3>
@@ -344,7 +345,7 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
       seoTitle: 'Conditions d’utilisation | Life Story AI',
       seoDescription: 'Consultez les conditions d’utilisation applicables aux produits et services Life Story AI.',
       heroTitle: 'Conditions d’utilisation',
-      heroSubtitle: 'Dernière mise à jour : 25 décembre 2026',
+      heroSubtitle: 'Dernière mise à jour : 26 décembre 2026',
       sections: [
         {
           html: `
@@ -364,6 +365,7 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
             <h3>6. Remboursements</h3>
             <p>Vous pouvez obtenir le remboursement intégral de votre formule si vous le demandez dans les 30 jours qui suivent l’achat, tant qu’aucun livre n’a été imprimé. Nous ne pouvons pas rembourser un livre déjà imprimé. Si la formule était un cadeau, seule la personne qui l’a achetée peut demander le remboursement.</p>
             <p>Pour demander un remboursement, écrivez-nous par e-mail ou par chat, en indiquant l’adresse e-mail utilisée pour l’achat. Ce droit au remboursement s’ajoute aux droits que la loi vous donne en tant que consommateur.</p>
+            <p>Si vous avez payé dans l’application iPhone, ce droit au remboursement sous 30 jours ne s’applique pas : seul Apple peut vous rembourser, selon ses propres règles. Faites la demande sur <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Si vous avez payé dans l’application Android, ce droit s’applique comme décrit ci-dessus : écrivez-nous.</p>
             <h3>7. Exclusion de garantie</h3>
             <p>Nos Services sont fournis « en l’état ». Dans les limites permises par la loi, nous excluons toute garantie, expresse ou implicite.</p>
             <h3>8. Limitation de responsabilité</h3>

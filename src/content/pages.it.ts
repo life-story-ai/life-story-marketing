@@ -107,7 +107,7 @@ export const it: TranslatedPages = {
     seoTitle: 'Condizioni d’uso | Life Story AI',
     seoDescription: 'Legga le condizioni d’uso che regolano l’utilizzo dei prodotti e dei servizi di Life Story AI.',
     heroTitle: 'Condizioni d’uso',
-    heroSubtitle: 'Ultimo aggiornamento: 25 dicembre 2026',
+    heroSubtitle: 'Ultimo aggiornamento: 26 dicembre 2026',
     html: `
             <p>Grazie per aver scelto i nostri prodotti e servizi. I Servizi sono forniti da Florian Noirbent, imprenditore individuale (entrepreneur individuel), con sede in 5 bis rue des Perrais, 41100 Naveil, Francia.</p>
             <h3>1. Accettazione delle condizioni</h3>
@@ -125,6 +125,7 @@ export const it: TranslatedPages = {
             <h3>6. Rimborsi</h3>
             <p>Può ottenere il rimborso completo del suo piano se lo chiede entro 30 giorni dall’acquisto, purché nessun libro sia stato stampato. Non possiamo rimborsare un libro già stampato. Se il piano era un regalo, solo chi lo ha acquistato può chiedere il rimborso.</p>
             <p>Per chiedere un rimborso, ci scriva via email o tramite la chat, indicando l’indirizzo email usato per l’acquisto. Questo diritto al rimborso si aggiunge ai diritti che la legge le riconosce come consumatore.</p>
+            <p>Se ha pagato nell’app per iPhone, questo diritto al rimborso entro 30 giorni non si applica: solo Apple può rimborsarla, secondo le proprie regole. Faccia la richiesta su <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Se ha pagato nell’app per Android, questo diritto si applica come descritto sopra: ci scriva.</p>
             <h3>7. Esclusione di garanzie</h3>
             <p>I nostri Servizi sono forniti “così come sono”. Nella misura consentita dalla legge, escludiamo ogni garanzia, espressa o implicita.</p>
             <h3>8. Limitazione di responsabilità</h3>
