@@ -306,7 +306,7 @@ export const ptContent: LandingPageContent = {
       },
       {
         label: 'Participantes',
-        tooltip: 'O número de autores ou entrevistadores que podem acessar o aplicativo',
+        tooltip: 'O número de pessoas que escrevem no livro, incluindo você. Você pode convidar quantos entrevistadores e leitores quiser',
         values: [
           `Individual, ${plans.starter.contributors} autor`,
           '👥 <strong>Dupla (você + 1 pessoa)</strong>',
@@ -316,7 +316,7 @@ export const ptContent: LandingPageContent = {
       {
         label: 'Biógrafa de IA',
         tooltip: 'Transcrição de áudio, perguntas personalizadas, ajuda com a escrita e a organização das páginas, e muito mais',
-        values: ['Incluída', 'Incluída', 'Incluída'],
+        values: ['Incluída', 'Incluída, <strong>limite diário de IA em dobro</strong>', 'Incluída, <strong>limite diário de IA em dobro</strong>'],
       },
       {
         label: 'Tempo de acesso',
@@ -391,7 +391,7 @@ export const ptContent: LandingPageContent = {
       {
         id: 'participants',
         question: 'Quantas pessoas podem participar da escrita de um livro?',
-        answer: 'Depende do seu plano: uma pessoa no Essencial, duas no Autor e até 10 participantes no Família.',
+        answer: 'Depende do seu plano: uma pessoa no Essencial, duas no Autor e até 10 participantes no Família. Contam todas as pessoas que escrevem, incluindo o proprietário. Entrevistadores e leitores não contam.',
       },
       {
         id: 'time-to-write',

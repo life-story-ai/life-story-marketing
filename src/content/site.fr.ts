@@ -35,7 +35,7 @@ const frFaq: FaqItem[] = [
   {
     id: 'participants',
     question: "Combien de personnes peuvent participer à la rédaction d'un livre ?",
-    answer: "Cela dépend de votre offre : solo sur l'offre Découverte, duo sur l'offre Auteur, jusqu'à 10 participants sur l'offre Famille.",
+    answer: "Cela dépend de votre offre : solo sur l'offre Découverte, duo sur l'offre Auteur, jusqu'à 10 participants sur l'offre Famille. Toutes les personnes qui écrivent comptent, propriétaire compris. Les intervieweurs et les lecteurs ne comptent pas.",
   },
   {
     id: 'time-to-write',
@@ -448,7 +448,7 @@ export const frContent: LandingPageContent = {
       },
       {
         label: 'Participants',
-        tooltip: "Le nombre d'auteurs ou d'interviewers qui auront accès à l'application",
+        tooltip: "Le nombre de personnes qui écrivent dans le livre, vous compris. Vous pouvez inviter autant d'intervieweurs et de lecteurs que vous voulez",
         values: [
           `Solo ${plans.starter.contributors} auteur`,
           '👥 <strong>Duo (vous + 1 invité)</strong>',
@@ -458,7 +458,7 @@ export const frContent: LandingPageContent = {
       {
         label: 'Biographe IA',
         tooltip: "Transcription audio, questions personnalisées, aide à l'écriture et mise en page, et bien plus encore",
-        values: ['Inclus', 'Inclus', 'Inclus'],
+        values: ['Inclus', 'Inclus, <strong>limite quotidienne d’IA doublée</strong>', 'Inclus, <strong>limite quotidienne d’IA doublée</strong>'],
       },
       {
         label: "Durée d'accès",
