@@ -149,6 +149,12 @@ export const itContent: LandingPageContent = {
           'Lisa conosce il suo libro. Può chiederle che cosa raccontare adesso, farle rileggere una storia o farle spostare un capitolo. Lisa le mostra che cosa cambierebbe, e la decisione resta a lei.',
       },
       {
+        icon: 'edit',
+        title: 'Contano anche le vecchie lettere e le registrazioni',
+        description:
+          'Invii a Lisa la foto di una pagina scritta a mano, o una registrazione. Lisa ne ricava il testo, lei lo controlla e, dopo il suo sì, diventa una storia del libro.',
+      },
+      {
         icon: 'collaboration',
         title: 'Con un intervistatore o in piena autonomia',
         description:
@@ -463,6 +469,12 @@ export const itContent: LandingPageContent = {
         id: 'own-texts',
         question: 'Posso scrivere testi o storie miei?',
         answer: 'Sì. I consigli e le domande di Lisa sono facoltativi: può raccontare la storia che vuole.',
+      },
+      {
+        id: 'old-letters',
+        question: 'Ho già delle lettere, un diario o delle registrazioni. Posso usarli?',
+        answer:
+          'Sì. Invii a Lisa le foto delle pagine, scritte a mano o a macchina, oppure i file audio. Lisa ne ricava il testo e le chiede come lo desidera: una storia o più di una, le sue parole così come sono o corrette. La scrittura a mano è difficile da leggere e qualche errore può restare, perciò legga prima il testo. Niente viene aggiunto al libro prima del suo sì.',
       },
       { id: 'question-limit', question: 'C’è un limite al numero di domande?', answer: 'No. Può rispondere a tutte le domande che vuole.' },
       {

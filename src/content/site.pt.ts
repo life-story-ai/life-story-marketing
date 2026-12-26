@@ -149,6 +149,12 @@ export const ptContent: LandingPageContent = {
           'A Lisa conhece seu livro. Pergunte o que contar em seguida, peça que releia uma história ou que mude um capítulo de lugar. Ela mostra o que mudaria, e quem decide é você.',
       },
       {
+        icon: 'edit',
+        title: 'Cartas antigas e gravações também contam',
+        description:
+          'Envie à Lisa a foto de uma página manuscrita ou uma gravação. Ela transforma em texto, você confere e, depois do seu sim, ele vira uma história do livro.',
+      },
+      {
         icon: 'collaboration',
         title: 'Com sua ajuda ou com total autonomia',
         description:
@@ -463,6 +469,12 @@ export const ptContent: LandingPageContent = {
         id: 'own-texts',
         question: 'Posso escrever meus próprios textos ou histórias?',
         answer: 'Sim. As orientações e as perguntas da Lisa são opcionais: você conta a história que quiser contar.',
+      },
+      {
+        id: 'old-letters',
+        question: 'Já tenho cartas, um diário ou gravações. Posso usar?',
+        answer:
+          'Sim. Envie à Lisa fotos das páginas, manuscritas ou digitadas, ou seus arquivos de áudio. Ela transforma tudo em texto e pergunta como você quer: uma história ou várias, suas palavras como estão ou corrigidas. Letra manuscrita é difícil de ler e alguns erros podem ficar, por isso leia o texto antes. Nada é adicionado ao livro antes do seu sim.',
       },
       { id: 'question-limit', question: 'Há um limite de perguntas?', answer: 'Não. Você pode responder a quantas perguntas quiser.' },
       {

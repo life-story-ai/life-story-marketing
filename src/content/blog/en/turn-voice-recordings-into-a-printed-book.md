@@ -6,7 +6,7 @@ title: "How to Turn Voice Recordings Into a Printed Book"
 description: "Turn family voice recordings into a printed book in 6 steps: gather, transcribe, edit lightly, build chapters, add photos, print. With an editing example."
 excerpt: "Voice recordings hold priceless stories, but few families ever listen to hours of audio. Here are six steps to turn them into a book people will actually read, with an example of how to edit a spoken answer."
 publishDate: 2026-07-06
-updatedDate: 2026-12-01
+updatedDate: 2026-12-25
 author: Life Story AI
 cover: ../../../assets/blog/product-news-july-2025.png
 coverAlt: Cover image for turning voice recordings into a book
@@ -56,14 +56,15 @@ Choose a book format, a cover photo and a title, then proofread a PDF before ord
 
 ## Doing it with Life Story AI
 
-Life Story AI is designed for new recordings rather than old files:
+Life Story AI takes the recordings you already have, and helps you make new ones:
 
+- **You send your sound files to Lisa**, the AI biographer. She writes them down, you check the text, and she makes one or several stories of it once you say yes. See [how old recordings become stories](/blog/old-letters-and-recordings).
 - **The storyteller speaks in the app** and the answer is transcribed. They can also type.
-- **Lisa, the AI biographer, asks the questions** and can rewrite a spoken answer into clearer prose while keeping the storyteller's tone. You can edit every word or keep the original.
+- **Lisa asks the questions** and can rewrite a spoken answer into clearer prose while keeping the storyteller's tone. You can edit every word or keep the original.
 - **Stories are organised into chapters**, with titles, a table of contents, unlimited photos and captions.
 - **You print a colour book** of up to 250 pages, and relatives can order their own copies from a link.
 
-Life Story AI does not import existing audio files. If you already have transcripts, you can paste them in as stories and continue with new recorded questions. And it keeps text only: if you want each chapter to carry a QR code that plays the original audio, a service such as Remento does that; see our [Remento comparison](/blog/remento-alternative).
+If you already have transcripts, you can paste them in as stories and continue with new recorded questions. Life Story AI keeps text only: if you want each chapter to carry a QR code that plays the original audio, a service such as Remento does that; see our [Remento comparison](/blog/remento-alternative).
 
 If you are creating a book from your own memories, start with the [autobiography page](/autobiography) or our guide on [how to write an autobiography](/blog/how-to-write-an-autobiography). If the recordings belong to a parent or grandparent and the project is a gift, the [gift page](/gift) is the better place to begin.
 

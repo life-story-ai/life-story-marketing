@@ -36,6 +36,12 @@ Se acabaron los formularios largos. Lisa le saluda, le hace unas preguntas senci
 
 [Más información: empezar un libro con Lisa](/blog/start-your-book-with-lisa)
 
+## Sus cartas antiguas y sus grabaciones se convierten en historias
+
+Una carta en un cajón, el cuaderno de una abuela, una voz en un móvil: envíe a Lisa la foto de la página o la grabación. Ella la pasa a texto, usted lo comprueba y, cuando dice que sí, se convierte en una historia de su libro.
+
+[Más información: cartas antiguas y grabaciones en su libro](/blog/old-letters-and-recordings)
+
 ## Varias fotos en la misma historia
 
 Antes, cada historia tenía una sola foto, en una página aparte. Ahora puede tener todas las que quiera, entre los párrafos, justo donde corresponde.

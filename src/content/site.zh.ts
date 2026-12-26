@@ -149,6 +149,12 @@ export const zhContent: LandingPageContent = {
           'Lisa 了解您的书。可以问她接下来讲什么，请她再读一遍某个故事，或让她移动一个章节。她会先给您看她想怎么改，由您来决定。',
       },
       {
+        icon: 'edit',
+        title: '旧信和录音也用得上',
+        description:
+          '把手写书页的照片或一段录音发给 Lisa。她转成文字，您来核对，等您同意后，就成了书里的一个故事。',
+      },
+      {
         icon: 'collaboration',
         title: '陪着提问，或让父母自己来',
         description:
@@ -463,6 +469,12 @@ export const zhContent: LandingPageContent = {
         id: 'own-texts',
         question: '我可以写自己的文字或故事吗？',
         answer: '可以。Lisa 的引导和问题都不是必须的，您想讲什么故事都可以。',
+      },
+      {
+        id: 'old-letters',
+        question: '我已经有信件、日记或录音，可以用吗？',
+        answer:
+          '可以。把书页的照片（手写或打印的都行）或录音文件发给 Lisa。她会转成文字，并问您想怎么写：一个故事还是几个，保留原话还是改正错误。手写字不好认，可能会留下几处错误，所以请先读一遍文字。您同意之前，什么都不会加进书里。',
       },
       { id: 'question-limit', question: '问题的数量有限制吗？', answer: '没有。您想回答多少个问题都可以。' },
       {

@@ -36,6 +36,12 @@ Lange Formulare gibt es nicht mehr. Lisa begrüßt Sie, stellt ein paar einfache
 
 [Mehr dazu: Ein Buch mit Lisa beginnen](/blog/start-your-book-with-lisa)
 
+## Aus alten Briefen und Aufnahmen werden Geschichten
+
+Ein Brief in der Schublade, das Heft der Großmutter, eine Stimme auf dem Telefon: Senden Sie Lisa das Foto der Seite oder die Aufnahme. Sie macht Text daraus, Sie prüfen ihn, und nach Ihrem Ja wird er zu einer Geschichte in Ihrem Buch.
+
+[Mehr dazu: Alte Briefe und Aufnahmen in Ihrem Buch](/blog/old-letters-and-recordings)
+
 ## Mehrere Fotos in derselben Geschichte
 
 Bisher hatte eine Geschichte ein einziges Foto, auf einer eigenen Seite. Jetzt können es so viele sein, wie Sie möchten, zwischen den Absätzen, zu denen sie gehören.

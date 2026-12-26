@@ -35,6 +35,8 @@ Ecco alcune frasi che funzionano bene:
 - “Mi intervisti sul mio primo lavoro.”
 - “Come ordino il mio libro?”
 
+Può anche inviarle [vecchie lettere e registrazioni](/blog/old-letters-and-recordings): ne farete insieme delle storie.
+
 ## L’ultima parola è sempre sua
 
 Quando Lisa ha un’idea per un testo, le mostra il testo com’è ora e la versione che propone, uno sotto l’altra. Prema **Applica** per accettare, oppure **No, grazie** per tenere il suo testo.

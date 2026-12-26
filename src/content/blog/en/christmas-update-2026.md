@@ -36,6 +36,12 @@ There are no more long forms to fill in. Lisa says hello, asks a few simple ques
 
 [Read more: start a book with Lisa](/blog/start-your-book-with-lisa)
 
+## Your old letters and recordings become stories
+
+A letter in a drawer, a grandmother’s notebook, a voice on a phone: send a photo of the page or the recording to Lisa. She turns it into text, you check it, and it becomes a story in your book once you say yes.
+
+[Read more: old letters and recordings in your book](/blog/old-letters-and-recordings)
+
 ## Several photos in the same story
 
 A story used to have one photo, on a page of its own. It can now have as many as you like, placed between the paragraphs where they belong.

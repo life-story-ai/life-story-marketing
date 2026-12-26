@@ -150,6 +150,12 @@ export const esContent: LandingPageContent = {
           'Lisa conoce su libro. Pregúntele qué contar ahora, pídale que relea una historia o que cambie un capítulo de sitio. Le enseña lo que cambiaría, y usted decide.',
       },
       {
+        icon: 'edit',
+        title: 'Las cartas antiguas y las grabaciones también cuentan',
+        description:
+          'Envíe a Lisa la foto de una página manuscrita o una grabación. Ella la pasa a texto, usted lo comprueba y, cuando dice que sí, se convierte en una historia del libro.',
+      },
+      {
         icon: 'collaboration',
         title: 'En compañía o con total autonomía',
         description:
@@ -465,6 +471,12 @@ export const esContent: LandingPageContent = {
         id: 'own-texts',
         question: '¿Puedo escribir mis propios textos o historias?',
         answer: 'Sí. Los consejos y las preguntas de Lisa son opcionales: usted cuenta la historia que quiere contar.',
+      },
+      {
+        id: 'old-letters',
+        question: 'Ya tengo cartas, un diario o grabaciones. ¿Puedo usarlos?',
+        answer:
+          'Sí. Envíe a Lisa fotos de las páginas, manuscritas o escritas a máquina, o sus archivos de audio. Ella los pasa a texto y le pregunta cómo lo quiere: una historia o varias, sus palabras tal cual o corregidas. La letra manuscrita es difícil de leer y pueden quedar algunos errores, así que lea antes el texto. No se añade nada al libro hasta que usted diga que sí.',
       },
       { id: 'question-limit', question: '¿Hay un límite de preguntas?', answer: 'No. Puede responder a todas las preguntas que quiera.' },
       {

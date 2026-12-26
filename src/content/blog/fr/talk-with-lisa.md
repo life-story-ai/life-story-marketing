@@ -35,6 +35,8 @@ Voici des phrases qui marchent bien :
 - « Interviewez-moi sur mon premier métier. »
 - « Comment commander mon livre ? »
 
+Vous pouvez aussi lui envoyer [de vieilles lettres et des enregistrements](/blog/old-letters-and-recordings), et elle en fait des histoires avec vous.
+
 ## C’est vous qui avez le dernier mot
 
 Quand Lisa a une idée pour un texte, elle vous montre votre version et la sienne, l’une sous l’autre. Appuyez sur **Appliquer** pour accepter, ou sur **Non merci** pour garder la vôtre.

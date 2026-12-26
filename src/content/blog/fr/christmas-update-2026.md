@@ -36,6 +36,12 @@ Finis les longs formulaires. Lisa vous dit bonjour, vous pose quelques questions
 
 [En savoir plus : commencer un livre avec Lisa](/blog/start-your-book-with-lisa)
 
+## Vos vieilles lettres et vos enregistrements deviennent des histoires
+
+Une lettre dans un tiroir, le cahier d’une grand-mère, une voix sur un téléphone : envoyez à Lisa la photo de la page ou l’enregistrement. Elle en fait un texte, vous le vérifiez, et il devient une histoire de votre livre après votre accord.
+
+[En savoir plus : vos lettres et vos enregistrements dans le livre](/blog/old-letters-and-recordings)
+
 ## Plusieurs photos dans la même histoire
 
 Une histoire n’avait qu’une photo, sur une page à part. Elle peut maintenant en avoir autant que vous le souhaitez, placées entre les paragraphes, là où vous en parlez.

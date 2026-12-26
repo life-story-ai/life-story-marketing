@@ -36,6 +36,12 @@ Niente più lunghi moduli da compilare. Lisa saluta, fa qualche domanda semplice
 
 [Per saperne di più: iniziare un libro con Lisa](/blog/start-your-book-with-lisa)
 
+## Le vecchie lettere e le registrazioni diventano storie
+
+Una lettera in un cassetto, il quaderno di una nonna, una voce su un telefono: invii a Lisa la foto della pagina o la registrazione. Lisa ne ricava il testo, lei lo controlla e, dopo il suo sì, diventa una storia del libro.
+
+[Per saperne di più: vecchie lettere e registrazioni nel libro](/blog/old-letters-and-recordings)
+
 ## Più foto nella stessa storia
 
 Prima una storia aveva una sola foto, su una pagina a parte. Ora può averne quante ne vuole, tra un paragrafo e l’altro, proprio dove servono.

@@ -35,6 +35,8 @@ Here are some sentences that work well:
 - "Interview me about my first job."
 - "How do I order my book?"
 
+You can also send her [old letters and recordings](/blog/old-letters-and-recordings), and she makes stories of them with you.
+
 ## You keep the last word
 
 When Lisa has an idea for a text, she shows you your version and hers, one under the other. Press **Apply** to accept, or **No thanks** to keep yours.

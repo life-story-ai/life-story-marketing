@@ -149,6 +149,12 @@ export const enContent: LandingPageContent = {
           'Lisa knows your book. Ask her what to tell next, ask her to read a story again or to move a chapter. She shows you what she would change, and you decide.',
       },
       {
+        icon: 'edit',
+        title: 'Old letters and recordings count too',
+        description:
+          'Send Lisa a photo of a handwritten page, or a recording. She turns it into text, you check it, and it becomes a story in the book once you say yes.',
+      },
+      {
         icon: 'collaboration',
         title: 'Interviewer mode or full autonomy',
         description:
@@ -463,6 +469,12 @@ export const enContent: LandingPageContent = {
         id: 'own-texts',
         question: 'Can I write my own texts or stories?',
         answer: "Yes. Lisa's guidance and questions are optional, so you can tell the story you want to tell.",
+      },
+      {
+        id: 'old-letters',
+        question: 'I already have letters, a diary or recordings. Can I use them?',
+        answer:
+          'Yes. Send Lisa photos of the pages, handwritten or typed, or your sound files. She turns them into text and asks how you want it: one story or several, your words as they are or corrected. Handwriting is hard to read and a few mistakes can remain, so read the text first. Nothing is added to the book before you say yes.',
       },
       { id: 'question-limit', question: 'Is there a limit to the number of questions?', answer: 'No. You can answer as many questions as you like.' },
       {

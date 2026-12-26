@@ -103,6 +103,12 @@ const frFaq: FaqItem[] = [
     answer: "Oui, les conseils et questions de Lisa sont optionnels ; vous pouvez raconter l'histoire de votre choix.",
   },
   {
+    id: 'old-letters',
+    question: 'J’ai déjà des lettres, un journal ou des enregistrements. Puis-je les utiliser ?',
+    answer:
+      'Oui. Envoyez à Lisa des photos des pages, manuscrites ou tapées, ou vos fichiers audio. Elle en fait un texte et vous demande ce que vous voulez : une histoire ou plusieurs, vos mots tels quels ou corrigés. Une écriture manuscrite est difficile à lire et quelques erreurs peuvent rester : relisez d’abord le texte. Rien n’est ajouté au livre avant votre accord.',
+  },
+  {
     id: 'question-limit',
     question: 'Y a-t-il une limite de questions ?',
     answer: 'Non, vous pouvez répondre à autant de questions que vous le souhaitez.',
@@ -300,6 +306,12 @@ export const frContent: LandingPageContent = {
         title: 'Parlez-lui comme à une personne',
         description:
           "Lisa connaît votre livre. Demandez-lui quoi raconter ensuite, de relire une histoire ou de déplacer un chapitre. Elle vous montre ce qu'elle changerait, et c'est vous qui décidez.",
+      },
+      {
+        icon: 'edit',
+        title: 'Vos vieilles lettres et vos enregistrements comptent aussi',
+        description:
+          'Envoyez à Lisa la photo d’une page manuscrite, ou un enregistrement. Elle en fait un texte, vous le vérifiez, et il devient une histoire du livre après votre accord.',
       },
       {
         icon: 'collaboration',

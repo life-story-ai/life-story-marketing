@@ -35,6 +35,8 @@ Aqui estão algumas frases que funcionam bem:
 - “Faça uma entrevista comigo sobre meu primeiro emprego.”
 - “Como faço para pedir meu livro?”
 
+Você também pode enviar a ela [cartas antigas e gravações](/blog/old-letters-and-recordings), e ela faz histórias com você.
+
 ## A última palavra é sua
 
 Quando a Lisa tem uma ideia para um texto, ela mostra sua versão e a dela, uma embaixo da outra. Clique em **Aplicar** para aceitar ou em **Deixar como está** para manter a sua.

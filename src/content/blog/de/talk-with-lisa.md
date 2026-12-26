@@ -35,6 +35,8 @@ Diese Sätze funktionieren zum Beispiel gut:
 - „Interviewen Sie mich zu meiner ersten Arbeitsstelle.“
 - „Wie bestelle ich mein Buch?“
 
+Sie können ihr auch [alte Briefe und Aufnahmen](/blog/old-letters-and-recordings) senden, und sie macht mit Ihnen Geschichten daraus.
+
 ## Das letzte Wort haben Sie
 
 Wenn Lisa eine Idee für einen Text hat, zeigt sie Ihnen Ihre Fassung und darunter ihre eigene. Klicken Sie auf **Übernehmen**, wenn sie Ihnen gefällt, oder auf **Nein danke**, wenn Sie Ihre behalten möchten.

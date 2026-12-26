@@ -149,6 +149,12 @@ export const deContent: LandingPageContent = {
           'Lisa kennt Ihr Buch. Fragen Sie sie, was Sie als Nächstes erzählen könnten, oder bitten Sie sie, eine Geschichte noch einmal zu lesen oder ein Kapitel zu verschieben. Sie zeigt Ihnen, was sie ändern würde, und Sie entscheiden.',
       },
       {
+        icon: 'edit',
+        title: 'Auch alte Briefe und Aufnahmen zählen',
+        description:
+          'Senden Sie Lisa das Foto einer handgeschriebenen Seite oder eine Aufnahme. Sie macht Text daraus, Sie prüfen ihn, und nach Ihrem Ja wird er zu einer Geschichte im Buch.',
+      },
+      {
         icon: 'collaboration',
         title: 'Gemeinsam oder ganz selbstständig',
         description:
@@ -464,6 +470,12 @@ export const deContent: LandingPageContent = {
         id: 'own-texts',
         question: 'Kann ich eigene Texte oder Geschichten schreiben?',
         answer: 'Ja. Lisas Hilfe und ihre Fragen sind freiwillig. Sie erzählen die Geschichte, die Sie erzählen möchten.',
+      },
+      {
+        id: 'old-letters',
+        question: 'Ich habe schon Briefe, ein Tagebuch oder Aufnahmen. Kann ich sie verwenden?',
+        answer:
+          'Ja. Senden Sie Lisa Fotos der Seiten, handgeschrieben oder getippt, oder Ihre Tonaufnahmen. Sie macht Text daraus und fragt, wie Sie ihn möchten: eine Geschichte oder mehrere, Ihre Worte unverändert oder korrigiert. Handschrift ist schwer zu lesen, und ein paar Fehler können bleiben. Lesen Sie den Text deshalb zuerst. Nichts kommt in das Buch, bevor Sie Ja sagen.',
       },
       { id: 'question-limit', question: 'Ist die Zahl der Fragen begrenzt?', answer: 'Nein. Sie können so viele Fragen beantworten, wie Sie möchten.' },
       {
