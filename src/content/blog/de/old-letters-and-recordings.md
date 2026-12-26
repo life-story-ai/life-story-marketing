@@ -57,13 +57,16 @@ Bei Aufnahmen gilt das Gleiche, besonders wenn mehrere Personen durcheinanderspr
 - Halten Sie das Telefon gerade darüber.
 - Machen Sie für jede Seite ein eigenes Foto, auf dem alle vier Ränder zu sehen sind.
 
+## Auch Ihre Fotos
+
+Die Büroklammer ist auch für Fotos von Menschen, Orten oder Gegenständen da. Sagen Sie, was Sie möchten, zum Beispiel „Fügen Sie dieses Foto in meine Geschichte über die Bäckerei ein“, oder senden Sie es einfach: Lisa schaut, was darauf zu sehen ist, und fragt nach, wenn sie nicht sicher ist. Ein Brief oder eine Postkarte kann den Text, das Bild oder beides liefern. Sehen Sie auch, [wie Fotos in Ihren Geschichten aussehen](/blog/photos-inside-your-stories).
+
 ## Gut zu wissen
 
 - **Fotos:** JPEG oder PNG, höchstens 10 MB. **Aufnahmen:** MP3, M4A, WAV und andere gängige Formate, höchstens 100 MB. PDF- und Word-Dateien liest Lisa nicht.
 - **Kassetten** müssen zuerst auf einen Computer oder ein Telefon überspielt werden. Viele Fotogeschäfte bieten das an.
 - **Energie:** Seiten lesen und Geschichten schreiben verbraucht Lisas tägliche Energie. Aufnahmen anhören nicht, bis zu fünf Stunden Ton am Tag.
-- **Bewahren Sie die Originale auf.** Die gesendeten Dateien werden gelöscht, sobald Lisa sie gelesen hat, oder nach einer Woche, wenn sie eine nicht lesen konnte. Nur der Text bleibt, in Ihrem Gespräch. In unserer [Datenschutzerklärung](/de/privacy-policy) steht, wer die Dateien verarbeitet.
-- **Wenn der Brief selbst im Buch zu sehen sein soll,** fügen Sie sein Foto in die Geschichte ein, [wie jedes andere Foto](/blog/photos-inside-your-stories).
+- **Bewahren Sie die Originale auf.** Eine Aufnahme wird gelöscht, sobald Lisa sie gelesen hat, ein Foto nach einer Woche. Der Text bleibt in Ihrem Gespräch, und ein Foto in einer Geschichte bleibt dort. In unserer [Datenschutzerklärung](/de/privacy-policy) steht, wer die Dateien verarbeitet.
 - **In einem ganz neuen Buch** erscheint die Büroklammer, sobald Lisas erste Fragen beantwortet sind.
 
 Sie wissen nicht, womit Sie anfangen sollen? Nehmen Sie den kürzesten Brief aus der Schachtel, und senden Sie ihn noch heute an Lisa.

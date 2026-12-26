@@ -57,13 +57,16 @@ Recordings deserve the same care, especially when several people talk at once.
 - Hold the phone straight above it.
 - Take one page per photo, with all four edges in the picture.
 
+## Your photos too
+
+The paper clip also takes photos of people, places or objects. Say what you want, for example “Add this photo to my story about the bakery”, or simply send it: Lisa looks at what it shows, and asks when she is not sure. A letter or a postcard can give its text, its picture, or both. See also [how photos look in your stories](/blog/photos-inside-your-stories).
+
 ## Good to know
 
 - **Photos:** JPEG or PNG, 10 MB at most. **Recordings:** MP3, M4A, WAV and other common kinds, 100 MB at most. Lisa does not read PDF or Word files.
 - **Cassettes** must first be copied to a computer or a phone. Many photo shops do it.
 - **Energy:** reading pages and writing stories uses Lisa’s daily energy. Listening to recordings does not, up to five hours of sound a day.
-- **Keep your originals.** The files you send are deleted once Lisa has read them, or after a week if she could not read one. Only their text stays, in your conversation. Our [privacy policy](/privacy-policy) says who handles them.
-- **To show the letter itself in the book,** add its photo to the story, [like any other photo](/blog/photos-inside-your-stories).
+- **Keep your originals.** A recording is deleted once Lisa has read it, a photo after a week. Their text stays in your conversation, and a photo placed in a story stays there. Our [privacy policy](/privacy-policy) says who handles them.
 - **In a brand new book,** the paper clip appears once Lisa’s first questions are done.
 
 Not sure where to begin? Take the shortest letter in the box, and send it to Lisa today.

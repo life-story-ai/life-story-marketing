@@ -57,13 +57,16 @@ Le registrazioni meritano la stessa attenzione, soprattutto quando più persone 
 - Tenga il telefono proprio sopra.
 - Scatti una foto per ogni pagina, con tutti e quattro i bordi nell’immagine.
 
+## Anche le sue foto
+
+La graffetta serve anche per le foto di persone, luoghi o oggetti. Dica che cosa desidera, per esempio “Aggiunga questa foto alla mia storia sul forno”, oppure la invii semplicemente: Lisa guarda che cosa mostra e chiede quando non è sicura. Una lettera o una cartolina può dare il testo, l’immagine o entrambi. Veda anche [come appaiono le foto nelle storie](/blog/photos-inside-your-stories).
+
 ## Buono a sapersi
 
 - **Foto:** JPEG o PNG, al massimo 10 MB. **Registrazioni:** MP3, M4A, WAV e altri formati comuni, al massimo 100 MB. Lisa non legge file PDF o Word.
 - **Le cassette** vanno prima copiate su un computer o su un telefono. Molti negozi di fotografia lo fanno.
 - **Energia:** leggere pagine e scrivere storie consuma l’energia quotidiana di Lisa. Ascoltare registrazioni no, fino a cinque ore di audio al giorno.
-- **Conservi gli originali.** I file inviati vengono eliminati una volta che Lisa li ha letti, o dopo una settimana se non è riuscita a leggerli. Resta solo il testo, nella conversazione. La nostra [informativa sulla privacy](/it/privacy-policy) spiega chi li tratta.
-- **Per mostrare nel libro la lettera stessa,** aggiunga la sua foto alla storia, [come qualsiasi altra foto](/blog/photos-inside-your-stories).
+- **Conservi gli originali.** Una registrazione viene eliminata una volta che Lisa l’ha letta, una foto dopo una settimana. Il testo resta nella conversazione, e una foto messa in una storia vi resta. La nostra [informativa sulla privacy](/it/privacy-policy) spiega chi li tratta.
 - **In un libro appena creato,** la graffetta compare dopo le prime domande di Lisa.
 
 Non sa da dove cominciare? Prenda la lettera più corta della scatola e la invii oggi stesso a Lisa.

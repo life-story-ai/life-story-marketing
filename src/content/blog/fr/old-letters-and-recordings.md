@@ -57,13 +57,16 @@ Les enregistrements méritent la même attention, surtout quand plusieurs person
 - Tenez le téléphone juste au-dessus.
 - Prenez une seule page par photo, avec les quatre bords dans l’image.
 
+## Vos photos aussi
+
+Le trombone sert aussi pour des photos de personnes, de lieux ou d’objets. Dites ce que vous voulez, par exemple « Ajoutez cette photo à mon histoire sur la boulangerie », ou envoyez-la simplement : Lisa regarde ce qu’elle montre, et vous demande quand elle n’est pas sûre. Une lettre ou une carte postale peut donner son texte, son image, ou les deux. Voyez aussi [à quoi ressemblent les photos dans vos histoires](/blog/photos-inside-your-stories).
+
 ## Bon à savoir
 
 - **Photos :** JPEG ou PNG, 10 Mo au maximum. **Enregistrements :** MP3, M4A, WAV et d’autres formats courants, 100 Mo au maximum. Lisa ne lit pas les fichiers PDF ou Word.
 - **Les cassettes** doivent d’abord être copiées sur un ordinateur ou un téléphone. Beaucoup de magasins de photo le font.
 - **L’énergie :** lire des pages et écrire des histoires consomme l’énergie quotidienne de Lisa. Écouter des enregistrements n’en consomme pas, jusqu’à cinq heures de son par jour.
-- **Gardez vos originaux.** Les fichiers envoyés sont supprimés une fois que Lisa les a lus, ou après une semaine si elle n’a pas pu les lire. Seul leur texte reste, dans votre conversation. Notre [politique de confidentialité](/fr/politique-de-confidentialite) dit qui les traite.
-- **Pour montrer la lettre elle-même dans le livre,** ajoutez sa photo à l’histoire, [comme n’importe quelle photo](/blog/photos-inside-your-stories).
+- **Gardez vos originaux.** Un enregistrement est supprimé une fois que Lisa l’a lu, une photo après une semaine. Leur texte reste dans votre conversation, et une photo placée dans une histoire y reste. Notre [politique de confidentialité](/fr/politique-de-confidentialite) dit qui les traite.
 - **Dans un livre tout neuf,** le trombone apparaît après les premières questions de Lisa.
 
 Vous ne savez pas par où commencer ? Prenez la lettre la plus courte de la boîte, et envoyez-la à Lisa aujourd’hui.

@@ -57,13 +57,16 @@ As gravações merecem o mesmo cuidado, ainda mais quando várias pessoas falam 
 - Segure o celular bem em cima dela.
 - Tire uma foto por página, com as quatro bordas na imagem.
 
+## Suas fotos também
+
+O clipe também serve para fotos de pessoas, lugares ou objetos. Diga o que você quer, por exemplo “Adicione esta foto à minha história sobre a padaria”, ou simplesmente envie: a Lisa vê o que a foto mostra e pergunta quando não tem certeza. Uma carta ou um cartão-postal pode dar o texto, a imagem ou os dois. Veja também [como as fotos ficam nas suas histórias](/blog/photos-inside-your-stories).
+
 ## Bom saber
 
 - **Fotos:** JPEG ou PNG, no máximo 10 MB. **Gravações:** MP3, M4A, WAV e outros formatos comuns, no máximo 100 MB. A Lisa não lê arquivos PDF nem Word.
 - **Fitas cassete** precisam primeiro ser copiadas para um computador ou celular. Muitas lojas de fotografia fazem isso.
 - **Energia:** ler páginas e escrever histórias gasta a energia diária da Lisa. Ouvir gravações não gasta, até cinco horas de som por dia.
-- **Guarde seus originais.** Os arquivos enviados são excluídos depois que a Lisa os lê, ou depois de uma semana se ela não conseguir ler. Só o texto fica, na sua conversa. Nossa [política de privacidade](/pt/privacy-policy) explica quem trata esses arquivos.
-- **Para mostrar a própria carta no livro,** adicione a foto dela à história, [como qualquer outra foto](/blog/photos-inside-your-stories).
+- **Guarde seus originais.** Uma gravação é excluída depois que a Lisa a lê, uma foto após uma semana. O texto delas fica na sua conversa, e uma foto colocada em uma história continua nela. Nossa [política de privacidade](/pt/privacy-policy) explica quem trata esses arquivos.
 - **Em um livro recém-criado,** o clipe aparece depois das primeiras perguntas da Lisa.
 
 Não sabe por onde começar? Pegue a carta mais curta da caixa e envie hoje mesmo para a Lisa.
