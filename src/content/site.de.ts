@@ -1,5 +1,5 @@
 import type { LandingPageContent } from './types';
-import { extraBookPrice, planPrice, productFacts } from './product-facts';
+import { extraBookPrice, giftByPostPrice, planPrice, productFacts } from './product-facts';
 import { footerSocials } from './site.shared';
 import { registrationHref } from '../lib/app-links';
 
@@ -71,7 +71,7 @@ export const deContent: LandingPageContent = {
       {
         title: 'Für Sie oder als Geschenk',
         description:
-          'Beginnen Sie Ihr eigenes Buch, oder verschenken Sie es: Eine Geschenkkarte zum Ausdrucken mit Ihrer Nachricht kommt gleich nach dem Kauf per E-Mail.',
+          'Beginnen Sie Ihr eigenes Buch, oder verschenken Sie es: Eine Geschenkkarte zum Ausdrucken mit Ihrer Nachricht kommt gleich nach dem Kauf per E-Mail. Auf Wunsch schicken wir auch eine Karte oder ein Willkommensbuch per Post.',
       },
       {
         title: 'Eine Frage pro Woche',
@@ -429,13 +429,13 @@ export const deContent: LandingPageContent = {
         id: 'gift',
         question: 'Kann ich Life Story verschenken?',
         answer:
-          'Ja. Gleich nach dem Kauf erhalten Sie per E-Mail eine Geschenkkarte zum Ausdrucken mit dem Namen der beschenkten Person und Ihrer Nachricht sowie den Aktivierungscode, den sie für den Anfang braucht.',
+          `Ja. Gleich nach dem Kauf erhalten Sie per E-Mail eine Geschenkkarte zum Ausdrucken mit dem Namen der beschenkten Person und Ihrer Nachricht sowie den Aktivierungscode, den sie für den Anfang braucht. Dazu können Sie eine gedruckte Karte (+ ${giftByPostPrice('card', 'de')}) oder ein Willkommensbuch (+ ${giftByPostPrice('book', 'de')}) wählen, die wir per Post schicken, Versand inklusive.`,
       },
       {
         id: 'gift-day',
         question: 'Was bekommt die beschenkte Person am Tag des Geschenks, zum Beispiel zu Weihnachten?',
         answer:
-          'Die Geschenkkarte zum Ausdrucken mit ihrem Namen und Ihrer Nachricht und ihren Aktivierungscode. Beides kommt gleich nach dem Kauf per E-Mail zu Ihnen, es muss also nichts verschickt werden: Drucken Sie die Karte aus, oder leiten Sie sie per E-Mail weiter. Wenn die beschenkte Person so weit ist, erstellt sie auf app.life-story.ai ein Konto, gibt den Code ein und beantwortet Lisas erste Fragen. Das gedruckte Buch folgt später, wenn ihre Geschichte geschrieben ist.',
+          'Die Geschenkkarte zum Ausdrucken mit ihrem Namen und Ihrer Nachricht und ihren Aktivierungscode. Beides kommt gleich nach dem Kauf per E-Mail zu Ihnen, Sie müssen also auf keine Lieferung warten: Drucken Sie die Karte aus, oder leiten Sie sie per E-Mail weiter. Eine gedruckte Karte oder ein Willkommensbuch schicken wir per Post an die Adresse Ihrer Wahl: Rechnen Sie mit 1 bis 2 Wochen für die Karte und 2 bis 3 Wochen für das Buch, in fernen Ländern mit mehr. Wenn die beschenkte Person so weit ist, erstellt sie auf app.life-story.ai ein Konto, gibt den Code ein und beantwortet Lisas erste Fragen. Das gedruckte Buch folgt später, wenn ihre Geschichte geschrieben ist.',
       },
       {
         id: 'gift-follow',

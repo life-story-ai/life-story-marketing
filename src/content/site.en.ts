@@ -1,5 +1,5 @@
 import type { LandingPageContent } from './types';
-import { planPrice, productFacts } from './product-facts';
+import { giftByPostPrice, planPrice, productFacts } from './product-facts';
 import { footerSocials } from './site.shared';
 import { registrationHref } from '../lib/app-links';
 
@@ -71,7 +71,7 @@ export const enContent: LandingPageContent = {
       {
         title: 'Start it or give it',
         description:
-          'Start your own book, or give it: a printable gift card with your message arrives by email right after checkout.',
+          'Start your own book, or give it: a printable gift card with your message arrives by email right after checkout. You can also have a card or a welcome book sent by post.',
       },
       {
         title: 'Answer one question a week',
@@ -428,13 +428,13 @@ export const enContent: LandingPageContent = {
         id: 'gift',
         question: 'Can I gift Life Story to someone?',
         answer:
-          "Yes. Right after checkout you receive by email a printable gift card with the recipient's name and your message, and the activation code they will need to start.",
+          `Yes. Right after checkout you receive by email a printable gift card with the recipient's name and your message, and the activation code they will need to start. You can also add a printed card (+ ${giftByPostPrice('card', 'en')}) or a welcome book (+ ${giftByPostPrice('book', 'en')}), sent by post with delivery included.`,
       },
       {
         id: 'gift-day',
         question: 'What does the recipient get on the day of the gift, for example on Christmas Day?',
         answer:
-          "The printable gift card with their name and your message, and their activation code. Both reach your inbox right after checkout, so nothing has to be shipped: print the card or forward it by email. When they are ready, they create an account at app.life-story.ai, enter the code and start answering Lisa's questions. The printed book comes later, once their story is written.",
+          "The printable gift card with their name and your message, and their activation code. Both reach your inbox right after checkout, so there is no delivery to wait for: print the card or forward it by email. If you add a printed card or a welcome book, it goes by post to the address you choose: allow 1 to 2 weeks for the card and 2 to 3 weeks for the book, longer in distant countries. When they are ready, they create an account at app.life-story.ai, enter the code and start answering Lisa's questions. The printed book comes later, once their story is written.",
       },
       {
         id: 'gift-follow',

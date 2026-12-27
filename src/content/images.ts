@@ -1,5 +1,5 @@
 import type { ImageMetadata } from 'astro';
-import type { AppScreenKey, VideoKey } from './types';
+import type { AppScreenKey, GiftPictureKey, VideoKey } from './types';
 
 import bookBirthBook from '../assets/landing/book-birth-book.jpg';
 import bookFamilyHistory from '../assets/landing/book-family-history.jpg';
@@ -36,7 +36,14 @@ const appScreens = byName(
 ) as Record<AppScreenKey | `voiceDemoPoster-${string}`, ImageMetadata>;
 const appVideos = byName(import.meta.glob<string>('../assets/landing/app/*.mp4', { eager: true, import: 'default', query: '?url' })) as Record<VideoKey, string>;
 
+const giftPictures = Object.fromEntries(
+  Object.entries(byName(import.meta.glob<ImageMetadata>('../assets/landing/gifts/*.webp', { eager: true, import: 'default' }))).map(
+    ([name, file]) => [`gift-${name}`, file],
+  ),
+) as Record<GiftPictureKey, ImageMetadata>;
+
 export const imageManifest = {
+  ...giftPictures,
   ...appScreens,
   logo,
   logoLarge,

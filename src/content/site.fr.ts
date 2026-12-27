@@ -1,5 +1,5 @@
 import type { FaqItem, LandingPageContent } from './types';
-import { planPrice, productFacts } from './product-facts';
+import { giftByPostPrice, planPrice, productFacts } from './product-facts';
 import { footerSocials } from './site.shared';
 import { registrationHref } from '../lib/app-links';
 
@@ -59,13 +59,13 @@ const frFaq: FaqItem[] = [
     id: 'gift',
     question: "Puis-je offrir Life Story à quelqu'un ?",
     answer:
-      "Oui. Dès le paiement, vous recevez par e-mail une carte cadeau à imprimer, avec le nom de la personne et votre message, ainsi que le code d'activation dont elle aura besoin pour commencer.",
+      `Oui. Dès le paiement, vous recevez par e-mail une carte cadeau à imprimer, avec le nom de la personne et votre message, ainsi que le code d'activation dont elle aura besoin pour commencer. Vous pouvez aussi ajouter une carte imprimée (+ ${giftByPostPrice('card', 'fr')}) ou un livre de bienvenue (+ ${giftByPostPrice('book', 'fr')}), envoyés par la poste, livraison incluse.`,
   },
   {
     id: 'gift-day',
     question: 'Que reçoit la personne le jour du cadeau, par exemple à Noël ?',
     answer:
-      "La carte cadeau à imprimer, avec son nom et votre message, et son code d'activation. Les deux arrivent dans votre boîte mail dès le paiement : rien à expédier, il suffit d'imprimer la carte ou de la transférer par e-mail. Quand elle le souhaite, la personne crée son compte sur app.life-story.ai, saisit le code et commence à répondre aux questions de Lisa. Le livre imprimé vient ensuite, une fois son histoire écrite.",
+      "La carte cadeau à imprimer, avec son nom et votre message, et son code d'activation. Les deux arrivent dans votre boîte mail dès le paiement : aucune livraison à attendre, il suffit d'imprimer la carte ou de la transférer par e-mail. Si vous ajoutez une carte imprimée ou un livre de bienvenue, il part par la poste à l'adresse de votre choix : comptez 1 à 2 semaines pour la carte et 2 à 3 semaines pour le livre, davantage dans les pays lointains. Quand elle le souhaite, la personne crée son compte sur app.life-story.ai, saisit le code et commence à répondre aux questions de Lisa. Le livre imprimé vient ensuite, une fois son histoire écrite.",
   },
   {
     id: 'gift-follow',
@@ -230,7 +230,7 @@ export const frContent: LandingPageContent = {
       {
         title: 'Pour vous ou en cadeau',
         description:
-          "Commencez votre propre livre, ou offrez-le : une carte cadeau à imprimer, avec votre message, arrive par e-mail dès le paiement.",
+          "Commencez votre propre livre, ou offrez-le : une carte cadeau à imprimer, avec votre message, arrive par e-mail dès le paiement. Vous pouvez aussi faire envoyer une carte ou un livre de bienvenue par la poste.",
       },
       {
         title: 'Une question par semaine',

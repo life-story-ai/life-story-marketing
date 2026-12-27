@@ -46,7 +46,7 @@ Meminto facts as of August 29, 2026 (its homepage as archived that day), unless 
 | Photos | Unlimited on every plan | 100 on Essential, unlimited on Complete and Premium |
 | Languages | App in 7 languages (English, French, Spanish, German, Italian, Portuguese, Chinese); dictation in more than 100 languages and variants | Site in English, German, Portuguese and Spanish; "Speak in any language" for speech-to-text; questions can be machine-translated into a language picked from a list |
 | Before you commit | 30-day refund | Nine-question mini book (August 29 homepage), described as free on the pricing page archived September 26; 30-day money-back guarantee |
-| Gift | Printable gift card by email right after checkout | E-card that can be scheduled, printable gift card, or a gift box (homepage archived August 12) |
+| Gift | Printable gift card by email right after checkout; printed card (+ $15) or welcome book (+ $29) by post | E-card that can be scheduled, printable gift card, or a gift box (homepage archived August 12) |
 | Kinds of book | Autobiography, biography of a relative, free-form story | Life story, plus childhood, love story, memorial, wedding, travel, family yearbook and blank books |
 
 ## Where Meminto is stronger

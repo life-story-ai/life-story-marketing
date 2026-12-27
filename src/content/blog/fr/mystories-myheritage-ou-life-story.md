@@ -47,7 +47,7 @@ Informations MyStories au 26 septembre 2026 (articles du centre d'aide et page d
 | Qui participe | 1, 2 ou jusqu'à 10 participants selon la formule | Un narrateur par abonnement ; l'acheteur peut ajouter, modifier et réordonner les questions |
 | Durée | 6 mois, 1 an ou 2 ans selon la formule | Un an de questions hebdomadaires ; les exemplaires restent commandables ensuite |
 | Langues | Application en 7 langues (français, anglais, espagnol, allemand, italien, portugais, chinois) ; dictée dans plus de 100 langues et variantes | Anglais et dix autres langues, dont le français, l'allemand, l'espagnol, l'italien et le néerlandais |
-| Pour offrir | Carte cadeau à imprimer, reçue par e-mail juste après l'achat ; aucun e-mail n'est envoyé au destinataire | E-mail cadeau envoyé tout de suite ou à la date choisie ; carte cadeau à imprimer avec QR code |
+| Pour offrir | Carte cadeau à imprimer, reçue par e-mail juste après l'achat ; carte imprimée (+ 15 €) ou livre de bienvenue (+ 29 €) par la poste ; aucun e-mail n'est envoyé au destinataire | E-mail cadeau envoyé tout de suite ou à la date choisie ; carte cadeau à imprimer avec QR code |
 | Début de la période | À l'activation du code par le destinataire | À l'activation du cadeau par le destinataire |
 | Version numérique | PDF et ePub dans toutes les formules | PDF (indiqué dans la formule Premium) |
 | Options | Aucune | Livre audio à 39 $, lu par une voix de synthèse ou par un clone IA de la voix du narrateur |
@@ -59,7 +59,7 @@ Informations MyStories au 26 septembre 2026 (articles du centre d'aide et page d
 
 **La voix reste dans le livre.** Avec la formule Premium, chaque récit enregistré peut recevoir un QR code : on le scanne, on entend l'enregistrement. S'y ajoute un livre audio à 39 $. Life Story AI transforme la voix en texte et ne garde pas d'audio dans le livre.
 
-**Un cadeau mieux orchestré.** MyStories peut envoyer l'e-mail au destinataire à la date voulue, pour un anniversaire ou le matin de Noël, et vous remet une carte à imprimer dont le QR code active le cadeau. Avec Life Story AI, vous recevez une carte cadeau à imprimer par e-mail et vous la remettez vous-même ; rien n'est envoyé au destinataire à une date choisie.
+**Un cadeau mieux orchestré.** MyStories peut envoyer l'e-mail au destinataire à la date voulue, pour un anniversaire ou le matin de Noël, et vous remet une carte à imprimer dont le QR code active le cadeau. Avec Life Story AI, vous recevez une carte cadeau à imprimer par e-mail et vous la remettez vous-même, ou vous faites envoyer une carte imprimée ou un livre de bienvenue par la poste ; rien n'est envoyé au destinataire à une date choisie.
 
 **Rien à installer, rien à retenir.** Le narrateur MyStories peut se contenter de répondre à l'e-mail de la semaine, et se connecte par un lien à usage unique, sans mot de passe. Avec Life Story AI, on répond dans l'application, sur un téléphone, une tablette ou un ordinateur.
 

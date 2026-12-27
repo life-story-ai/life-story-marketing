@@ -67,7 +67,7 @@ Memowrite is the one to read carefully. Its headline $94 buys three months; if t
 
 | Service | Ways to answer | Voice in the printed book | Gift email on a chosen date |
 | --- | --- | --- | --- |
-| Life Story AI | In the app, by voice or typing; an AI biographer asks follow-ups and drafts chapters | No, voice becomes text | No, printable gift card by email |
+| Life Story AI | In the app, by voice or typing; an AI biographer asks follow-ups and drafts chapters | No, voice becomes text | No, printable gift card by email; printed card or welcome book by post as an extra |
 | Storyworth | Email reply, website, or phone calls, "even a landline" | A QR code on the last page opens the stories and recordings | Yes |
 | Remento | Each answer starts as an audio or video recording; the written version can then be edited and extended | QR code in each chapter | Yes |
 | StoryKeeper | Writing, dictation, audio, video, automated phone calls | QR codes to the recordings | Yes (French page, Oct 11) |

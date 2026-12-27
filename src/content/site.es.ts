@@ -1,5 +1,5 @@
 import type { LandingPageContent } from './types';
-import { extraBookPrice, planPrice, productFacts } from './product-facts';
+import { extraBookPrice, giftByPostPrice, planPrice, productFacts } from './product-facts';
 import { footerSocials } from './site.shared';
 import { registrationHref } from '../lib/app-links';
 
@@ -71,7 +71,7 @@ export const esContent: LandingPageContent = {
       {
         title: 'Para usted o para regalar',
         description:
-          'Empiece su propio libro o regálelo: justo después del pago, recibirá por correo electrónico una tarjeta regalo para imprimir con su mensaje.',
+          'Empiece su propio libro o regálelo: justo después del pago, recibirá por correo electrónico una tarjeta regalo para imprimir con su mensaje. También puede hacer que enviemos una tarjeta o un libro de bienvenida por correo postal.',
       },
       {
         title: 'Una pregunta por semana',
@@ -430,13 +430,13 @@ export const esContent: LandingPageContent = {
         id: 'gift',
         question: '¿Puedo regalar Life Story?',
         answer:
-          'Sí. Justo después del pago, recibirá por correo electrónico una tarjeta regalo para imprimir, con el nombre de la persona y el mensaje de usted, y el código de activación que esa persona necesitará para empezar.',
+          `Sí. Justo después del pago, recibirá por correo electrónico una tarjeta regalo para imprimir, con el nombre de la persona y el mensaje de usted, y el código de activación que esa persona necesitará para empezar. También puede añadir una tarjeta impresa (+ ${giftByPostPrice('card', 'es')}) o un libro de bienvenida (+ ${giftByPostPrice('book', 'es')}), que enviamos por correo postal con el envío incluido.`,
       },
       {
         id: 'gift-day',
         question: '¿Qué recibe la persona el día del regalo, por ejemplo en Navidad?',
         answer:
-          'La tarjeta regalo para imprimir, con el nombre de esa persona y el mensaje que usted haya escrito, y el código de activación. Las dos cosas le llegan a usted por correo electrónico justo después del pago, así que no hay que esperar ningún envío: imprima la tarjeta o reenvíela por correo electrónico. Cuando lo desee, la persona crea una cuenta en app.life-story.ai, introduce el código y empieza a responder a las preguntas de Lisa. El libro impreso llega más adelante, una vez escrita su historia.',
+          'La tarjeta regalo para imprimir, con el nombre de esa persona y el mensaje que usted haya escrito, y el código de activación. Las dos cosas le llegan a usted por correo electrónico justo después del pago, así que no hay que esperar ningún envío: imprima la tarjeta o reenvíela por correo electrónico. Si añade una tarjeta impresa o un libro de bienvenida, lo enviamos por correo postal a la dirección que usted elija: calcule de 1 a 2 semanas para la tarjeta y de 2 a 3 para el libro, más en los países lejanos. Cuando lo desee, la persona crea una cuenta en app.life-story.ai, introduce el código y empieza a responder a las preguntas de Lisa. El libro impreso llega más adelante, una vez escrita su historia.',
       },
       {
         id: 'gift-follow',

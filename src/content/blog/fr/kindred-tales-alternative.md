@@ -45,7 +45,7 @@ Informations Kindred Tales telles que publiées sur kindredtales.net au 1er déc
 | Photos | Illimitées | Illimitées |
 | Livraison des livres inclus | Gratuite dans le monde entier | Gratuite aux États-Unis ; tarif international indiqué à la commande |
 | Version numérique | PDF et ePub dans toutes les formules | PDF avec les deux éditions ; livre numérique en option payante |
-| Cadeau | Carte cadeau à imprimer avec un message personnel | E-mail de bienvenue envoyé à la date choisie, et mot à imprimer |
+| Cadeau | Carte cadeau par e-mail, à imprimer, avec un message personnel ; carte imprimée (+ 15 €) ou livre de bienvenue (+ 29 €) par la poste | E-mail de bienvenue envoyé à la date choisie, et mot à imprimer |
 | Remboursement | 30 jours, si aucun livre n'a été imprimé | Remboursement intégral sous 30 jours si aucun livre n'a été imprimé |
 
 ## Là où Kindred Tales fait mieux

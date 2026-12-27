@@ -40,6 +40,11 @@ export const productFacts = {
       extraBookEur: 29,
     },
   },
+  /** Sent by post on top of a gift, delivery included. Same prices as in the app. */
+  giftsByPost: {
+    card: { priceUsd: 15, priceEur: 15 },
+    book: { priceUsd: 29, priceEur: 29 },
+  },
 } as const;
 
 export type PlanKey = keyof typeof productFacts.plans;
@@ -72,6 +77,11 @@ export function discountedPlanPrice(plan: PlanKey, locale: Locale, percentOff: n
 
 export function planPrice(plan: PlanKey, locale: Locale) {
   return formatPrice(planAmount(plan, locale), locale);
+}
+
+export function giftByPostPrice(gift: keyof typeof productFacts.giftsByPost, locale: Locale) {
+  const { priceUsd, priceEur } = productFacts.giftsByPost[gift];
+  return formatPrice(amountIn(locale, { usd: priceUsd, eur: priceEur }), locale);
 }
 
 /** Price of one more printed copy with a plan. */

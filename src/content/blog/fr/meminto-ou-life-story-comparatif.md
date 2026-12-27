@@ -46,7 +46,7 @@ Informations Meminto au 29 août 2026 (page d'accueil archivée ce jour-là), sa
 | Durée | 6 mois, 1 an ou 2 ans selon la formule | Jusqu'à 2 ans ; 6 mois de plus pour 25,90 $ |
 | Photos | Illimitées dans toutes les formules | 100 en Essential, illimitées en Complete et Premium |
 | Avant de s'engager | Remboursement sous 30 jours | Mini-livre gratuit de neuf questions ; remboursement sous 30 jours |
-| Pour offrir | Carte cadeau à imprimer, reçue par e-mail juste après l'achat | Carte électronique programmable, carte cadeau à imprimer ou coffret (page d'accueil archivée le 12 août) |
+| Pour offrir | Carte cadeau à imprimer, reçue par e-mail juste après l'achat ; carte imprimée (+ 15 €) ou livre de bienvenue (+ 29 €) par la poste | Carte électronique programmable, carte cadeau à imprimer ou coffret (page d'accueil archivée le 12 août) |
 | Types de livres | Autobiographie, biographie d'un proche, récit libre | Récit de vie, mais aussi enfance, histoire d'amour, hommage, mariage, voyage, album de l'année et livre vierge |
 
 ## Là où Meminto fait mieux

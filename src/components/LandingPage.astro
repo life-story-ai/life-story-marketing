@@ -7,6 +7,7 @@ import HeroSection from './HeroSection.astro';
 import TrustpilotSection from './TrustpilotSection.astro';
 import TestimonialsSection from './TestimonialsSection.astro';
 import HowItWorksSection from './HowItWorksSection.astro';
+import GiftOptionsSection from './GiftOptionsSection.astro';
 import GalleryCardsSection from './GalleryCardsSection.astro';
 import FeatureSplitSection from './FeatureSplitSection.astro';
 import ZigzagSection from './ZigzagSection.astro';
@@ -37,6 +38,7 @@ const campaign = content.campaign;
   <TestimonialsSection content={content.testimonials} />
   <ExampleGallerySection content={content.examples} />
   <HowItWorksSection content={content.howItWorks} />
+  {content.giftOptions && <GiftOptionsSection content={content.giftOptions} locale={content.locale} />}
   <PricingSection content={content.pricing} />
   <TitleBandSection id="guarantee" title={content.guarantee.title} description={content.guarantee.description} waveTop />
   <StripeSection id="stripe-top" topPadding="36px" />

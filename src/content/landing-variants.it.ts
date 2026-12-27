@@ -30,7 +30,7 @@ export const itVariants: Record<LandingVariantKey, LandingVariantFactory> = {
             `Regali a un genitore, a un nonno o a una nonna una biografa IA personale. Basta rispondere a una domanda a settimana, a voce o per iscritto, per ricevere il libro stampato della propria vita, con le proprie foto, fino a ${maxPages} pagine.`,
           cta: { label: `Regala Life Story – ${links.price}`, href: links.gift, primary: true },
           secondaryCta: { label: 'È per me', href: links.start },
-          info: 'Carta regalo da stampare, via email subito dopo il pagamento · L’accesso inizia con l’attivazione',
+          info: 'Carta regalo via email subito dopo il pagamento, oppure biglietto o libro di benvenuto per posta · L’accesso inizia con l’attivazione',
           image: 'exampleGift',
           alt: 'Una famiglia legge i suoi libri Life Story stampati durante una cena di festa',
         },
@@ -40,7 +40,7 @@ export const itVariants: Record<LandingVariantKey, LandingVariantFactory> = {
             {
               title: 'Lei regala la carta',
               description:
-                'Subito dopo il pagamento riceve via email una carta regalo da stampare, con il nome della persona, il messaggio che lei ha scritto e il codice di attivazione. La stampi o la inoltri.',
+                'Subito dopo il pagamento riceve via email una carta regalo da stampare, con il nome della persona, il messaggio che lei ha scritto e il codice di attivazione. La stampi o la inoltri. Può anche far spedire per posta un biglietto stampato o un libro di benvenuto.',
             },
             {
               title: 'La persona racconta la sua storia',

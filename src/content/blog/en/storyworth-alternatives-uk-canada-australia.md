@@ -91,7 +91,7 @@ We would rather you chose the right service than ours. Here is where the others 
 - **The voice in the book.** StoryKeeper, MyStories, Remento and Meminto print QR codes that play the original recordings. Life Story AI turns voice into text and keeps no audio in the book.
 - **Answering by phone.** Storyworth, StoryKeeper and Meminto offer ways to tell stories over a phone call. Life Story AI does not; answers are recorded in the app.
 - **Your own currency.** Storyworth and StoryKeeper charge in pounds, Canadian dollars or Australian dollars. Life Story AI's English site charges in US dollars.
-- **Gift email on a chosen date.** Storyworth, MyStories, Remento, My Life in a Book and StoryKeeper (per its French page archived October 11) can deliver the gift by email on a date you choose. Life Story AI emails you a printable gift card to hand over yourself.
+- **Gift email on a chosen date.** Storyworth, MyStories, Remento, My Life in a Book and StoryKeeper (per its French page archived October 11) can deliver the gift by email on a date you choose. Life Story AI emails you a printable gift card to hand over yourself, and can post a printed card (+ $15, not to Canada) or a welcome book (+ $29), but not on a chosen date.
 - **Track record.** On December 1, 2026, Storyworth had more than 65,000 reviews on Trustpilot, Remento about 1,800 and StoryKeeper about 1,100. Life Story AI had 23, with a score of 4.4.
 
 ## Where Life Story AI is stronger

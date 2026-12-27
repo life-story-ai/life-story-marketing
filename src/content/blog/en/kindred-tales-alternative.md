@@ -45,7 +45,7 @@ Kindred Tales facts as published on kindredtales.net on December 1, 2026.
 | Photos | Unlimited | Unlimited |
 | Shipping of included books | Free worldwide | Free in the US; international shipping priced at checkout |
 | Digital copy | PDF and ePub on every plan | PDF with both editions; eBook as a paid add-on |
-| Gift | Printable gift card with a personal message | Welcome email on the date you choose, plus a printable gift note |
+| Gift | Gift card by email to print, with a personal message; printed card (+ $15) or welcome book (+ $29) by post | Welcome email on the date you choose, plus a printable gift note |
 | Refund | 30 days, if no book has been printed | Full refund within 30 days if no book has been printed |
 
 ## Where Kindred Tales is stronger

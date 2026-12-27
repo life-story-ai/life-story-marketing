@@ -45,7 +45,7 @@ MyStories facts as of September 26, 2026 (help-center articles and homepage arch
 | Who takes part | 1, 2 or up to 10 participants depending on the plan | One storyteller per membership; the buyer can add, edit and reorder questions |
 | Time to finish | 6 months, 1 year or 2 years depending on the plan | One year of weekly questions; copies can still be ordered after it ends |
 | Languages | App in 7 languages (English, French, Spanish, German, Italian, Portuguese, Chinese); dictation in more than 100 languages and variants | English plus Danish, Dutch, Finnish, French, German, Italian, Norwegian, Portuguese (Brazil), Spanish and Swedish |
-| Gift | Printable gift card by email right after checkout; no email is sent to the recipient | Gift email sent now or on a date you choose; printable gift card with a QR code |
+| Gift | Printable gift card by email right after checkout; printed card (+ $15) or welcome book (+ $29) by post; no email is sent to the recipient | Gift email sent now or on a date you choose; printable gift card with a QR code |
 | When the clock starts | When the recipient activates the code | When the recipient activates the gift |
 | Digital copy | PDF and ePub on every plan | PDF (listed under Premium) |
 | Extras | None | Audiobook for $39, read by an AI narrator or an AI clone of the storyteller's voice |
@@ -57,7 +57,7 @@ MyStories facts as of September 26, 2026 (help-center articles and homepage arch
 
 **The voice stays in the book.** On Premium, each recorded story can carry a QR code, and scanning it plays the recording. There is also a $39 audiobook. Life Story AI turns voice into text and keeps no audio in the book.
 
-**Gifting is more polished.** MyStories can email the recipient on the date you choose, and gives you a printable card with a QR code that activates the gift. With Life Story AI, you receive a printable gift card by email and hand it over yourself; nothing is sent to the recipient on a chosen date.
+**Gifting is more polished.** MyStories can email the recipient on the date you choose, and gives you a printable card with a QR code that activates the gift. With Life Story AI, you receive a printable gift card by email and hand it over yourself, or have a printed card or a welcome book posted; nothing is sent to the recipient on a chosen date.
 
 **Nothing to install, nothing to remember.** A MyStories storyteller can simply reply to the weekly email, and logs in with a one-time link instead of a password. Life Story AI's storyteller answers in the app, on a phone, tablet or computer.
 

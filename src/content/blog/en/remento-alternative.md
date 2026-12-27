@@ -45,7 +45,7 @@ Remento facts as published on remento.co on December 1, 2026.
 | Languages | App in 7 languages (English, French, Spanish, German, Italian, Portuguese, Chinese); dictation in more than 100 languages and variants | Speech-to-Story in English and Spanish |
 | Shipping of included books | Free worldwide | Free in the US; 32 other countries from $10 |
 | After the first period | Access for 6 months, 1 year or 2 years depending on the plan | Renewal at $99 a year or $12 a month to keep recording |
-| Gift | Printable gift card with a personal message | Gift email sent on the date you choose, or a printable card |
+| Gift | Gift card by email to print, with a personal message; printed card (+ $15) or welcome book (+ $29) by post | Gift email sent on the date you choose, or a printable card |
 | Refund | 30 days, if no book has been printed | 30-day money-back guarantee |
 
 ## Where Remento is stronger
@@ -58,7 +58,7 @@ Remento facts as published on remento.co on December 1, 2026.
 
 **Video.** Remento accepts video answers. Life Story AI handles voice and text.
 
-**Gifting on a date.** Remento can email the recipient on the date you choose. With Life Story AI, you print or forward the gift card yourself.
+**Gifting on a date.** Remento can email the recipient on the date you choose. With Life Story AI, you print or forward the gift card yourself, or have a printed card or a welcome book posted, without choosing the day.
 
 ## Where Life Story AI is stronger
 

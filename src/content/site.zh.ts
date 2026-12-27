@@ -1,5 +1,5 @@
 import type { LandingPageContent } from './types';
-import { extraBookPrice, planPrice, productFacts } from './product-facts';
+import { extraBookPrice, giftByPostPrice, planPrice, productFacts } from './product-facts';
 import { footerSocials } from './site.shared';
 import { registrationHref } from '../lib/app-links';
 
@@ -71,7 +71,7 @@ export const zhContent: LandingPageContent = {
       {
         title: '自己写，或送给亲友',
         description:
-          '您可以开始写自己的书，也可以把它送给别人：付款后，您会马上通过邮件收到一张可打印的礼品卡，上面有您的赠言。',
+          '您可以开始写自己的书，也可以把它送给别人：付款后，您会马上通过邮件收到一张可打印的礼品卡，上面有您的赠言。您也可以让我们邮寄一张贺卡或一本欢迎手册。',
       },
       {
         title: '每周回答一个问题',
@@ -428,13 +428,13 @@ export const zhContent: LandingPageContent = {
         id: 'gift',
         question: '我可以把 Life Story 送给别人吗？',
         answer:
-          '可以。付款后，您会马上通过邮件收到一张可打印的礼品卡，上面有收礼人的名字和您的赠言，还有对方开始使用时需要的激活码。',
+          `可以。付款后，您会马上通过邮件收到一张可打印的礼品卡，上面有收礼人的名字和您的赠言，还有对方开始使用时需要的激活码。您还可以加一张纸质贺卡（+ ${giftByPostPrice('card', 'zh')}）或一本欢迎手册（+ ${giftByPostPrice('book', 'zh')}），由我们邮寄，已含运费。`,
       },
       {
         id: 'gift-day',
         question: '送礼当天（比如圣诞节），收礼人会收到什么？',
         answer:
-          '一张可打印的礼品卡，上面有对方的名字和您的赠言，还有对方的激活码。付款后，两者会马上发到您的邮箱，不需要等待配送：把礼品卡打印出来，或用邮件转发即可。对方准备好后，在 app.life-story.ai 创建账户，输入激活码，就可以开始回答 Lisa 的问题。纸质书要等故事写好之后才会印刷。',
+          '一张可打印的礼品卡，上面有对方的名字和您的赠言，还有对方的激活码。付款后，两者会马上发到您的邮箱，不需要等待配送：把礼品卡打印出来，或用邮件转发即可。如果您加选了纸质贺卡或欢迎手册，我们会邮寄到您指定的地址：贺卡通常 1 至 2 周送达，手册通常 2 至 3 周，较远的国家需要更长时间。对方准备好后，在 app.life-story.ai 创建账户，输入激活码，就可以开始回答 Lisa 的问题。纸质书要等故事写好之后才会印刷。',
       },
       {
         id: 'gift-follow',

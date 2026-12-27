@@ -30,7 +30,7 @@ export const deVariants: Record<LandingVariantKey, LandingVariantFactory> = {
             `Schenken Sie Ihren Eltern oder Großeltern eine eigene KI-Biografin. Jede Woche beantworten sie eine Frage, mündlich oder schriftlich, und am Ende erhalten sie ihre Lebensgeschichte als gedrucktes Buch mit ihren Fotos und bis zu ${maxPages} Seiten.`,
           cta: { label: `Life Story schenken – ${links.price}`, href: links.gift, primary: true },
           secondaryCta: { label: 'Für mich selbst', href: links.start },
-          info: 'Geschenkkarte zum Ausdrucken sofort nach dem Kauf per E-Mail · Zugang erst ab dem Einlösen',
+          info: 'Geschenkkarte sofort nach dem Kauf per E-Mail, auf Wunsch Karte oder Willkommensbuch per Post · Zugang erst ab dem Einlösen',
           image: 'exampleGift',
           alt: 'Eine Familie liest beim Festessen in ihren gedruckten Life-Story-Büchern',
         },
@@ -40,7 +40,7 @@ export const deVariants: Record<LandingVariantKey, LandingVariantFactory> = {
             {
               title: 'Sie schenken die Karte',
               description:
-                'Gleich nach dem Kauf kommt per E-Mail eine Geschenkkarte zum Ausdrucken, mit dem Namen der beschenkten Person, Ihrer Nachricht und dem Aktivierungscode. Drucken Sie sie aus, oder leiten Sie sie weiter.',
+                'Gleich nach dem Kauf kommt per E-Mail eine Geschenkkarte zum Ausdrucken, mit dem Namen der beschenkten Person, Ihrer Nachricht und dem Aktivierungscode. Drucken Sie sie aus, oder leiten Sie sie weiter. Auf Wunsch schicken wir auch eine gedruckte Karte oder ein Willkommensbuch per Post.',
             },
             {
               title: 'Die Geschichte entsteht',

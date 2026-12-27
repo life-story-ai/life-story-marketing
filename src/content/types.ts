@@ -30,10 +30,15 @@ export type ImageKey =
   | 'exampleGift'
   | 'exampleAutobiography'
   | 'exampleFamilyStory'
-  | AppScreenKey;
+  | AppScreenKey
+  | GiftPictureKey;
 
 /** Pictures of the app, one per language: src/assets/landing/app/<screen>-<locale>.webp */
 export type AppScreenKey = `${'lisa' | 'weeklyQuestion' | 'rewrite' | 'cover'}-${Locale}`;
+
+/** Pictures of the gifts, one per language: src/assets/landing/gifts/<kind>-<locale>.webp */
+export type GiftKind = 'digital' | 'card' | 'book';
+export type GiftPictureKey = `gift-${GiftKind}-${Locale}`;
 
 export type VideoKey = `voiceDemo-${Locale}`;
 
@@ -109,6 +114,14 @@ export interface FaqItem {
 export interface HowItWorksStep {
   title: string;
   description: string;
+}
+
+export interface GiftOptionsContent {
+  title: string;
+  description: string;
+  items: Array<{ kind: GiftKind; name: string; price: string; description: string; detail: string; arrival?: string }>;
+  /** Where the gifts are not sent. */
+  note: string;
 }
 
 /** Line of text with an optional link, used by the announcement bar. */
@@ -211,6 +224,8 @@ export interface LandingPageContent {
     title: string;
     steps: HowItWorksStep[];
   };
+  /** Only on the gift pages. */
+  giftOptions?: GiftOptionsContent;
   roles: {
     titleHtml: string;
     description: string;

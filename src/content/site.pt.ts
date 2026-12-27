@@ -1,5 +1,5 @@
 import type { LandingPageContent } from './types';
-import { extraBookPrice, planPrice, productFacts } from './product-facts';
+import { extraBookPrice, giftByPostPrice, planPrice, productFacts } from './product-facts';
 import { footerSocials } from './site.shared';
 import { registrationHref } from '../lib/app-links';
 
@@ -428,13 +428,13 @@ export const ptContent: LandingPageContent = {
         id: 'gift',
         question: 'Posso dar o Life Story de presente?',
         answer:
-          'Sim. Logo após o pagamento, você recebe por e-mail um cartão-presente para imprimir, com o nome da pessoa e sua mensagem, e o código de ativação de que ela vai precisar para começar.',
+          `Sim. Logo após o pagamento, você recebe por e-mail um cartão-presente para imprimir, com o nome da pessoa e sua mensagem, e o código de ativação de que ela vai precisar para começar. Você também pode adicionar um cartão impresso (+ ${giftByPostPrice('card', 'pt')}) ou um livro de boas-vindas (+ ${giftByPostPrice('book', 'pt')}), enviados pelo correio com frete incluído. Ainda não os enviamos para o Brasil.`,
       },
       {
         id: 'gift-day',
         question: 'O que a pessoa recebe no dia do presente, por exemplo, no dia de Natal?',
         answer:
-          'O cartão-presente para imprimir, com o nome dela e sua mensagem, e o código de ativação. Os dois chegam ao seu e-mail logo após o pagamento, então nada precisa ser enviado pelo correio: imprima o cartão ou encaminhe-o por e-mail. Quando quiser, a pessoa cria uma conta em app.life-story.ai, digita o código e começa a responder às perguntas da Lisa. O livro impresso vem depois, quando a história estiver escrita.',
+          'O cartão-presente para imprimir, com o nome dela e sua mensagem, e o código de ativação. Os dois chegam ao seu e-mail logo após o pagamento, então não há entrega a esperar: imprima o cartão ou encaminhe-o por e-mail. Se você adicionar um cartão impresso ou um livro de boas-vindas, ele vai pelo correio para o endereço que você escolher, fora do Brasil: conte de 1 a 2 semanas para o cartão e de 2 a 3 para o livro, mais em países distantes. Quando quiser, a pessoa cria uma conta em app.life-story.ai, digita o código e começa a responder às perguntas da Lisa. O livro impresso vem depois, quando a história estiver escrita.',
       },
       {
         id: 'gift-follow',

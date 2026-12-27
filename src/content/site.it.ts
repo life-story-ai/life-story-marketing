@@ -1,5 +1,5 @@
 import type { LandingPageContent } from './types';
-import { extraBookPrice, planPrice, productFacts } from './product-facts';
+import { extraBookPrice, giftByPostPrice, planPrice, productFacts } from './product-facts';
 import { footerSocials } from './site.shared';
 import { registrationHref } from '../lib/app-links';
 
@@ -71,7 +71,7 @@ export const itContent: LandingPageContent = {
       {
         title: 'Per sé o come regalo',
         description:
-          'Inizi il suo libro, oppure lo regali: subito dopo il pagamento riceve via email una carta regalo da stampare, con il suo messaggio.',
+          'Inizi il suo libro, oppure lo regali: subito dopo il pagamento riceve via email una carta regalo da stampare, con il suo messaggio. Può anche far spedire per posta un biglietto o un libro di benvenuto.',
       },
       {
         title: 'Una domanda a settimana',
@@ -428,13 +428,13 @@ export const itContent: LandingPageContent = {
         id: 'gift',
         question: 'Posso regalare Life Story a qualcuno?',
         answer:
-          'Sì. Subito dopo il pagamento riceve via email una carta regalo da stampare, con il nome della persona e il messaggio che lei ha scritto, e il codice di attivazione che servirà per iniziare.',
+          `Sì. Subito dopo il pagamento riceve via email una carta regalo da stampare, con il nome della persona e il messaggio che lei ha scritto, e il codice di attivazione che servirà per iniziare. Può anche aggiungere un biglietto stampato (+ ${giftByPostPrice('card', 'it')}) o un libro di benvenuto (+ ${giftByPostPrice('book', 'it')}), spediti per posta, con la spedizione inclusa.`,
       },
       {
         id: 'gift-day',
         question: 'Che cosa riceve la persona il giorno del regalo, per esempio a Natale?',
         answer:
-          'La carta regalo da stampare, con il nome della persona e il messaggio che lei ha scritto, e il codice di attivazione. Entrambi arrivano a lei, nella sua casella email, subito dopo il pagamento, quindi non c’è nulla da spedire: stampi la carta o la inoltri via email. Quando vuole, la persona crea un account su app.life-story.ai, inserisce il codice e inizia a rispondere alle domande di Lisa. Il libro stampato arriva più tardi, quando la storia è scritta.',
+          'La carta regalo da stampare, con il nome della persona e il messaggio che lei ha scritto, e il codice di attivazione. Entrambi arrivano a lei, nella sua casella email, subito dopo il pagamento, quindi non c’è nessuna consegna da aspettare: stampi la carta o la inoltri via email. Se aggiunge un biglietto stampato o un libro di benvenuto, lo spediamo per posta all’indirizzo che preferisce: calcoli da 1 a 2 settimane per il biglietto e da 2 a 3 per il libro, di più nei paesi lontani. Quando vuole, la persona crea un account su app.life-story.ai, inserisce il codice e inizia a rispondere alle domande di Lisa. Il libro stampato arriva più tardi, quando la storia è scritta.',
       },
       {
         id: 'gift-follow',
