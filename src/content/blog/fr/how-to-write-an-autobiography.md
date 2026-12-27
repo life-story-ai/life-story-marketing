@@ -32,7 +32,7 @@ On confond souvent ces trois mots. La différence compte, car elle change ce que
 | Mémoires (ou récit de vie) | La personne elle-même | Une période, un thème ou une relation : une carrière, une maladie, une expatriation |
 | Biographie | Quelqu'un d'autre | La vie d'une autre personne, par exemple [la biographie de sa grand-mère](/blog/write-your-grandmothers-biography) |
 
-Si vous ne voulez raconter qu'une partie de votre histoire, vous écrivez plutôt des mémoires. La plupart des étapes restent valables.
+Si vous ne voulez raconter qu'une partie de votre histoire, vous écrivez plutôt des mémoires. La plupart des étapes restent valables. Pour aller plus loin, lisez [la définition de l'autobiographie, avec dix exemples](/blog/autobiographie-definition-exemples).
 
 ## Étape 1 : décider pour qui vous écrivez
 

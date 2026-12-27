@@ -111,6 +111,6 @@ Yes. Depending on the plan, up to 10 people can take part in a Life Story AI boo
 
 ## More ideas for the family
 
-Looking for a gift for a father or grandfather? Read our ideas for a [life story gift for Dad, Grandpa or parents](/blog/gift-for-dad-grandpa-parents). If your project is about your grandmother, see [how to write your grandmother's biography](/blog/write-your-grandmothers-biography).
+Looking for a gift for a father or grandfather? Read our ideas for a [life story gift for Dad, Grandpa or parents](/blog/gift-for-dad-grandpa-parents). In the UK, see our ideas for [Mothering Sunday on 7 March 2027](/blog/mothers-day-gift-uk). If your project is about your grandmother, see [how to write your grandmother's biography](/blog/write-your-grandmothers-biography).
 
 Whatever you choose, the best gift is one that honors her story and the family she helped create.

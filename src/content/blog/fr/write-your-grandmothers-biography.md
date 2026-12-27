@@ -122,6 +122,6 @@ Quelle que soit la forme choisie, l'essentiel est que son histoire soit préserv
 - Ses réponses orales sont transcrites et peuvent être réécrites en chapitres agréables à lire, que vous pouvez modifier.
 - Vous ajoutez autant de photos que vous voulez, puis vous imprimez un livre couleur de 250 pages maximum, avec des exemplaires supplémentaires pour la famille.
 
-Pour d'autres idées, lisez aussi [offrir son histoire en livre à papa, papi ou ses parents](/blog/gift-for-dad-grandpa-parents).
+Pour d'autres idées, lisez nos [cadeaux pour la fête des grands-mères](/blog/cadeau-fete-des-grands-meres) et [offrir son histoire en livre à papa, papi ou ses parents](/blog/gift-for-dad-grandpa-parents).
 
 Écrire la biographie de votre grand-mère est un projet de famille, et aussi l'occasion de passer du temps ensemble, de rire et de recueillir des histoires qui, sinon, se perdraient.

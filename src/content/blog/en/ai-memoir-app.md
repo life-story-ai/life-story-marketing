@@ -79,4 +79,4 @@ After a month you will have several stories, a first structure, and a habit. Tha
 
 Life stories are emotional. They include joy, routine, mistakes, turning points and people we miss. Technology should make those memories easier to keep, not flatten them into generic text.
 
-If you are ready to start your own book, the [autobiography page](/autobiography) shows how Life Story AI helps you write, revise and print it. If you have recordings of a relative already, see [how to turn voice recordings into a printed book](/blog/turn-voice-recordings-into-a-printed-book).
+If you are ready to start your own book, the [autobiography page](/autobiography) shows how Life Story AI helps you write, revise and print it. If the book is for somebody else, compare the [four kinds of AI book gift](/blog/ai-book-gift). If you have recordings of a relative already, see [how to turn voice recordings into a printed book](/blog/turn-voice-recordings-into-a-printed-book).
