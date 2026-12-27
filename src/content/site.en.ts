@@ -540,6 +540,8 @@ export const enContent: LandingPageContent = {
         links: [
           { label: 'Storyworth vs. Life Story AI', href: '/blog/storyworth' },
           { label: 'How to Write an Autobiography', href: '/blog/how-to-write-an-autobiography' },
+          { label: 'Life Story Book Template', href: '/blog/life-story-book' },
+          { label: 'AI Book Gifts Compared', href: '/blog/ai-book-gift' },
         ],
       },
     ],

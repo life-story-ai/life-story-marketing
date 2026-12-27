@@ -87,6 +87,6 @@ If he likes talking more than writing, our guide to [recording family stories by
 
 ## Other ideas for the family
 
-Looking for a mother or grandmother instead? Read our [gift ideas for moms](/blog/unique-gifts-for-moms-from-parents), the guide to [writing your grandmother's biography](/blog/write-your-grandmothers-biography), or see the [mother biography](/mother-biography) and [grandmother biography](/grandmother-biography) pages. Comparing services? See our honest comparison of [Storyworth and Life Story AI](/blog/storyworth).
+Looking for a mother or grandmother instead? Read our [gift ideas for moms](/blog/unique-gifts-for-moms-from-parents), the guide to [writing your grandmother's biography](/blog/write-your-grandmothers-biography), or see the [mother biography](/mother-biography) and [grandmother biography](/grandmother-biography) pages. Curious about books written with AI? Read [which AI book gifts are worth giving](/blog/ai-book-gift). Comparing services? See our honest comparison of [Storyworth and Life Story AI](/blog/storyworth).
 
 The best gifts start a conversation. A life story book gives your father or grandfather permission to talk about memories he may never have thought to write down, and the whole family keeps the result.
