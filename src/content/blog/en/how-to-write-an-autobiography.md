@@ -32,7 +32,7 @@ These three words are often mixed up. The difference matters because it changes 
 | Memoir | The person whose life it is | One period, theme or relationship (a career, an illness, a move abroad) |
 | Biography | Someone else | Another person's life, for example a [grandmother's biography](/blog/write-your-grandmothers-biography) |
 
-If you only want to tell part of your story, you are writing a memoir, and most of the steps below still apply.
+If you only want to tell part of your story, you are writing a memoir, and most of the steps below still apply. If you want photos to count as much as text, look at our [life story book template](/blog/life-story-book).
 
 ## Step 1: Decide who the book is for
 

@@ -122,6 +122,6 @@ Writing a grandmother's biography is rewarding, but it takes time, and it is eas
 - Her spoken answers are transcribed and can be rewritten into readable chapters, which you can edit.
 - Add unlimited photos, then print a colour book of up to 250 pages, with extra copies for the family.
 
-It also makes a thoughtful present: see the [gift page](/gift), or our ideas for a [life story gift for dad, grandpa or parents](/blog/gift-for-dad-grandpa-parents).
+For a ready-made list of chapters, use the template in our guide to [making a life story book](/blog/life-story-book). It also makes a thoughtful present: see the [gift page](/gift), or our ideas for a [life story gift for dad, grandpa or parents](/blog/gift-for-dad-grandpa-parents).
 
 Writing your grandmother's biography is a family project, and also a chance to spend time together, laugh and collect stories that might otherwise be lost.

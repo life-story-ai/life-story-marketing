@@ -575,7 +575,10 @@ export const frContent: LandingPageContent = {
       {
         links: [
           { label: 'Storyworth vs Life Story AI', href: '/fr/blog/storyworth' },
+          { label: 'StoryKeeper ou Life Story AI', href: '/fr/blog/storykeeper-ou-life-story-comparatif' },
+          { label: 'Storyworth en français', href: '/fr/blog/alternatives-storyworth-en-francais' },
           { label: 'Comment écrire une autobiographie', href: '/fr/blog/how-to-write-an-autobiography' },
+          { label: 'Autobiographie : définition et exemples', href: '/fr/blog/autobiographie-definition-exemples' },
         ],
       },
     ],

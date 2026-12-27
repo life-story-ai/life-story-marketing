@@ -108,7 +108,7 @@ Elles changent chaque semaine : prenez cette liste comme une note datée. Storyw
 1. Notez le nombre d'exemplaires voulus et la longueur probable du récit : ces deux chiffres pèsent plus que le prix de la formule.
 2. Vérifiez la langue des questions et des écrans avant tout le reste.
 3. Regardez ce qui se passe si votre proche a besoin de plus de temps que prévu.
-4. Pour aller plus loin, lisez nos comparatifs détaillés : [Storyworth](/blog/storyworth), [les alternatives à Storyworth en français](/blog/alternatives-storyworth-en-francais), [Meminto](/blog/meminto-ou-life-story-comparatif), [MyStories](/blog/mystories-myheritage-ou-life-story), [Remento](/blog/remento-alternative) et [Kindred Tales](/blog/kindred-tales-alternative).
+4. Pour aller plus loin, lisez nos comparatifs détaillés : [Storyworth](/blog/storyworth), [les alternatives à Storyworth en français](/blog/alternatives-storyworth-en-francais), [Meminto](/blog/meminto-ou-life-story-comparatif), [MyStories](/blog/mystories-myheritage-ou-life-story), [Remento](/blog/remento-alternative), [StoryKeeper](/blog/storykeeper-ou-life-story-comparatif) et [Kindred Tales](/blog/kindred-tales-alternative).
 
 Si Life Story AI vous convient, vous pouvez [acheter la formule à 99 € avec un livre imprimé](https://app.life-story.ai/registrations/new?product=standard&locale=fr), voir comment [l'offrir](/fr-cadeau-biographie), ou partir de la page [autobiographie](/autobiographie) si le récit est le vôtre.
 

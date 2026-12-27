@@ -81,7 +81,7 @@ Posez-vous trois questions :
 2. **Quelle longueur pour le livre ?** Au-delà de 250 pages, ou si vous tenez à une couverture rigide, Storyworth convient mieux.
 3. **Combien de personnes et d'exemplaires ?** Si plusieurs proches participent, ou s'il vous faut cinq exemplaires ou plus, Life Story AI revient généralement moins cher, même avec 9,90 € de livraison sur les commandes suivantes.
 
-Si vous comparez encore, lisez nos comparatifs honnêtes avec [Remento](/blog/remento-alternative) et [Kindred Tales](/blog/kindred-tales-alternative), ou découvrez comment fonctionne [le cadeau Life Story AI](/fr-cadeau-biographie).
+Si vous comparez encore, lisez nos comparatifs honnêtes avec [Remento](/blog/remento-alternative), [StoryKeeper](/blog/storykeeper-ou-life-story-comparatif) et [Kindred Tales](/blog/kindred-tales-alternative), ou découvrez comment fonctionne [le cadeau Life Story AI](/fr-cadeau-biographie). Pour un service en français, voyez aussi [les alternatives à Storyworth livrées en France](/blog/alternatives-storyworth-en-francais).
 
 ## Sources
 

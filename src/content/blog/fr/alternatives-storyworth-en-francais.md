@@ -56,7 +56,7 @@ Les prix en dollars sont convertis par votre banque, qui peut ajouter des frais.
 
 ### StoryKeeper
 
-Site en français, prix en euros, livraison gratuite en France. Le 11 octobre, sa page française affichait 59 € en un seul paiement pour deux exemplaires reliés du même livre, jusqu'à 500 pages chacun, avec l'enregistrement par téléphone, les QR codes vers les enregistrements d'origine et une garantie de 60 jours qui démarre à la réception de l'e-mail cadeau. C'était l'offre la moins chère de ce comparatif.
+Site en français, prix en euros, livraison gratuite en France. Le 11 octobre, sa page française affichait 59 € en un seul paiement pour deux exemplaires reliés du même livre, jusqu'à 500 pages chacun, avec l'enregistrement par téléphone, les QR codes vers les enregistrements d'origine et une garantie de 60 jours qui démarre à la réception de l'e-mail cadeau. C'était l'offre la moins chère de ce comparatif. Voir notre [comparatif StoryKeeper ou Life Story AI](/blog/storykeeper-ou-life-story-comparatif).
 
 ### MyStories
 

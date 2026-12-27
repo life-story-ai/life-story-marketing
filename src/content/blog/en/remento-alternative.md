@@ -94,7 +94,7 @@ Remento facts as published on remento.co on December 1, 2026.
 - Will brothers, sisters or grandchildren take part?
 - How long do you need: a few months, or several years?
 
-If you are converting recordings you already have, our guide on [turning voice recordings into a printed book](/blog/turn-voice-recordings-into-a-printed-book) explains the steps. You can also compare with [Storyworth](/blog/storyworth) and [Kindred Tales](/blog/kindred-tales-alternative).
+If you are converting recordings you already have, our guide on [turning voice recordings into a printed book](/blog/turn-voice-recordings-into-a-printed-book) explains the steps. You can also compare with [Storyworth](/blog/storyworth), [StoryKeeper](/blog/storykeeper-alternative) and [Kindred Tales](/blog/kindred-tales-alternative).
 
 To give Life Story AI to a parent or grandparent, start with the [gift page](/gift). To write your own story, see the [autobiography page](/autobiography).
 

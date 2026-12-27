@@ -89,6 +89,6 @@ Pour la Fête des pères, un anniversaire ou Noël, la carte cadeau s'imprime d�
 
 ## D'autres idées pour la famille
 
-Vous cherchez plutôt pour une mère ou une grand-mère ? Lisez nos [idées de cadeaux pour maman](/blog/unique-gifts-for-moms-from-parents), le guide pour [écrire la biographie de sa grand-mère](/blog/write-your-grandmothers-biography), ou découvrez la page [biographie de sa mère](/fr-biographie-mere). Vous comparez les services ? Consultez notre comparatif honnête entre [Storyworth et Life Story AI](/blog/storyworth).
+Vous cherchez plutôt pour une mère ou une grand-mère ? Lisez nos [idées de cadeaux pour maman](/blog/unique-gifts-for-moms-from-parents), nos [cadeaux pour la fête des grands-mères](/blog/cadeau-fete-des-grands-meres), le guide pour [écrire la biographie de sa grand-mère](/blog/write-your-grandmothers-biography), ou découvrez la page [biographie de sa mère](/fr-biographie-mere). Vous comparez les services ? Consultez notre comparatif honnête entre [Storyworth et Life Story AI](/blog/storyworth).
 
 Les plus beaux cadeaux ouvrent une conversation. Un livre de vie donne à votre père ou à votre grand-père l'occasion de raconter des souvenirs qu'il n'aurait jamais pensé à écrire, et toute la famille en garde le résultat.
