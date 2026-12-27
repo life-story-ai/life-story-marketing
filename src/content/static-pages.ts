@@ -173,7 +173,7 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
             <p>We reserve the right to modify or discontinue a Service at any time. You are free to stop using our Services at any time.</p>
             <h3>6. Refunds</h3>
             <p>You can get a full refund of your plan if you ask for it within 30 days of the purchase, as long as no book has been printed. We cannot refund a book that has already been printed. If the plan was a gift, only the person who bought it can ask for the refund.</p>
-            <p>To ask for a refund, write to us by email or from the Contact us page of the app, and tell us the email address used for the purchase. This guarantee is in addition to the rights that the law gives you as a consumer.</p>
+            <p>To ask for a refund, write to us by email or from the Contact us page in the app, and tell us the email address used for the purchase. This guarantee is in addition to the rights that the law gives you as a consumer.</p>
             <p>If you paid in the iPhone app, the 30-day guarantee does not apply: only Apple can refund you, under its own rules. Ask for the refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. If you paid in the Android app, the guarantee applies as described above: write to us.</p>
             <h3>7. Warranty Disclaimer</h3>
             <p>Our Services are provided "as is." To the extent permitted by law, we exclude all warranties, express or implied.</p>
