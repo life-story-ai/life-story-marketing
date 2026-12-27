@@ -75,7 +75,7 @@ We make the fourth kind. Here are our own answers to the seven questions.
 - **Payment?** Once. No renewal.
 - **Refund?** Within 30 days of purchase, if no book has been printed.
 
-You can see the plans on the [gift page](/gift). If you would like to compare, we wrote honest comparisons with [Storyworth](/blog/storyworth), [Remento](/blog/remento-alternative) and [StoryKeeper](/blog/storykeeper-alternative).
+You can see the plans on the [gift page](/gift). If you would like to compare, we wrote honest comparisons with [Storyworth](/blog/storyworth) and [Remento](/blog/remento-alternative).
 
 ## Which AI book for whom?
 

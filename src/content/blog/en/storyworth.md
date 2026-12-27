@@ -77,7 +77,7 @@ Ask three questions:
 2. **How long will the book be?** If you expect more than 250 pages, or you want a hardcover, Storyworth fits better.
 3. **How many people and copies?** If several relatives will contribute, or you need five copies or more, Life Story AI usually costs less, even with its €9.90 shipping on later orders.
 
-If you are still comparing, read our honest comparisons with [Remento](/blog/remento-alternative), [StoryKeeper](/blog/storykeeper-alternative) and [Kindred Tales](/blog/kindred-tales-alternative), or see how the [Life Story AI gift](/gift) works.
+If you are still comparing, read our honest comparisons with [Remento](/blog/remento-alternative) and [Kindred Tales](/blog/kindred-tales-alternative), or see how the [Life Story AI gift](/gift) works.
 
 ## Sources
 

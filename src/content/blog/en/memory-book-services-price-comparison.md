@@ -126,7 +126,7 @@ Discounts change weekly, so treat this as a dated note, not a price list: Storyw
 1. Write down the number of copies you need and the likely length. Those two numbers move the total more than the plan price.
 2. Check whether the plan renews, and what happens if the storyteller needs longer than planned.
 3. If the book is going abroad, read our guide to [Storyworth alternatives in the UK, Canada and Australia](/blog/storyworth-alternatives-uk-canada-australia).
-4. For a closer look at one service, see our comparisons with [Storyworth](/blog/storyworth), [Remento](/blog/remento-alternative), [StoryKeeper](/blog/storykeeper-alternative), [Kindred Tales](/blog/kindred-tales-alternative), [Meminto](/blog/meminto-vs-life-story) and [MyStories](/blog/mystories-vs-life-story).
+4. For a closer look at one service, see our comparisons with [Storyworth](/blog/storyworth), [Remento](/blog/remento-alternative), [Kindred Tales](/blog/kindred-tales-alternative), [Meminto](/blog/meminto-vs-life-story) and [MyStories](/blog/mystories-vs-life-story).
 
 If Life Story AI is the right fit, you can [buy the $99 plan with one printed book](https://app.life-story.ai/registrations/new?product=standard&locale=en), or see how it works as a present on the [gift page](/gift) and for your own story on the [autobiography page](/autobiography).
 

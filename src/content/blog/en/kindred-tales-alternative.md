@@ -80,7 +80,7 @@ Start from the storyteller, not the feature list:
 - **Will several relatives want copies, or do they live outside the US?** Life Story AI's Family plan includes five books shipped free worldwide; for one or two extra copies in the US, the prices are close.
 - **Will children or grandchildren ask questions too?** Life Story AI's interviewer role is designed for that.
 
-You can also compare with [Storyworth](/blog/storyworth), [Remento](/blog/remento-alternative) and [StoryKeeper](/blog/storykeeper-alternative). If the book is a gift for a parent, start with the [gift page](/gift); for a mother or a grandmother, see the [mother biography](/mother-biography) and [grandmother biography](/grandmother-biography) pages.
+You can also compare with [Storyworth](/blog/storyworth) and [Remento](/blog/remento-alternative). If the book is a gift for a parent, start with the [gift page](/gift); for a mother or a grandmother, see the [mother biography](/mother-biography) and [grandmother biography](/grandmother-biography) pages.
 
 ## Sources
 
