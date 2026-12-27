@@ -154,7 +154,7 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
       seoTitle: 'Terms of Service | Life Story AI',
       seoDescription: 'Read the terms of service governing the use of Life Story AI products and services.',
       heroTitle: 'Terms of Service',
-      heroSubtitle: 'Last updated: December 26, 2026',
+      heroSubtitle: 'Last updated: December 27, 2026',
       sections: [
         {
           html: `
@@ -173,7 +173,7 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
             <p>We reserve the right to modify or discontinue a Service at any time. You are free to stop using our Services at any time.</p>
             <h3>6. Refunds</h3>
             <p>You can get a full refund of your plan if you ask for it within 30 days of the purchase, as long as no book has been printed. We cannot refund a book that has already been printed. If the plan was a gift, only the person who bought it can ask for the refund.</p>
-            <p>To ask for a refund, write to us by email or through the chat, and tell us the email address used for the purchase. This guarantee is in addition to the rights that the law gives you as a consumer.</p>
+            <p>To ask for a refund, write to us by email or from the Contact us page of the app, and tell us the email address used for the purchase. This guarantee is in addition to the rights that the law gives you as a consumer.</p>
             <p>If you paid in the iPhone app, the 30-day guarantee does not apply: only Apple can refund you, under its own rules. Ask for the refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. If you paid in the Android app, the guarantee applies as described above: write to us.</p>
             <h3>7. Warranty Disclaimer</h3>
             <p>Our Services are provided "as is." To the extent permitted by law, we exclude all warranties, express or implied.</p>
@@ -213,7 +213,7 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
             <p><strong>Your Conversations with Lisa and Her Notes:</strong> The messages you exchange with Lisa, the assistant of the app, and the notes that she or you keep about a book. They are stored with your account and your book. Your conversation is visible to you alone in the app; the notes are shared by the people who write the book.</p>
             <p><strong>The Activity Log of a Book:</strong> What was done in a book, by whom, and when: for example a story created or changed, the number of words added, a photo added, a chapter moved, a person invited. This log can contain the title of a story, never its text.</p>
             <p><strong>People You Invite:</strong> The email address of the people you invite to read, write, or ask questions in a book. We use it only to send them the invitation and to give them access. Please make sure these people are happy for you to share it.</p>
-            <p><strong>Automatically Collected Information:</strong> The pages you visit, the links and buttons you click on, the time you spend, your type of device and browser, your IP address, the site you came from and, if you came from an advertisement, the click identifier given by the advertising network (Google, Meta, or TikTok). When you sign in, we record the date, the device, and the approximate place (country, region, city) deduced from your IP address. We also keep a record of the emails we send you and, if you use the support chat, of your messages.</p>
+            <p><strong>Automatically Collected Information:</strong> The pages you visit, the links and buttons you click on, the time you spend, your type of device and browser, your IP address, the site you came from and, if you came from an advertisement, the click identifier given by the advertising network (Google, Meta, or TikTok). When you sign in, we record the date, the device, and the approximate place (country, region, city) deduced from your IP address. We also keep a record of the emails we send you and, if you write to us, of your messages.</p>
             <h3>3. How We Use Your Information</h3>
             <p><strong>Service Provision:</strong> To create your account, help you write your book with the help of artificial intelligence, print and deliver it, take payments, and send you the emails of the service (sign-in links, invitations, questions to answer, purchase confirmations). We do this to perform our contract with you.</p>
             <p><strong>Measurement, Security &amp; Improvement:</strong> To measure the audience, understand how the service is used, know where our sales come from, find and fix errors, prevent fraud, invite buyers to leave a review, and develop new features. We do this on the basis of our legitimate interest in running and improving the service.</p>
@@ -345,7 +345,7 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
       seoTitle: 'Conditions d’utilisation | Life Story AI',
       seoDescription: 'Consultez les conditions d’utilisation applicables aux produits et services Life Story AI.',
       heroTitle: 'Conditions d’utilisation',
-      heroSubtitle: 'Dernière mise à jour : 26 décembre 2026',
+      heroSubtitle: 'Dernière mise à jour : 27 décembre 2026',
       sections: [
         {
           html: `
@@ -364,7 +364,7 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
             <p>Nous nous réservons le droit de modifier ou d’interrompre un Service à tout moment. Vous êtes libre d’arrêter d’utiliser nos Services à tout moment.</p>
             <h3>6. Remboursements</h3>
             <p>Vous pouvez obtenir le remboursement intégral de votre formule si vous le demandez dans les 30 jours qui suivent l’achat, tant qu’aucun livre n’a été imprimé. Nous ne pouvons pas rembourser un livre déjà imprimé. Si la formule était un cadeau, seule la personne qui l’a achetée peut demander le remboursement.</p>
-            <p>Pour demander un remboursement, écrivez-nous par e-mail ou par chat, en indiquant l’adresse e-mail utilisée pour l’achat. Ce droit au remboursement s’ajoute aux droits que la loi vous donne en tant que consommateur.</p>
+            <p>Pour demander un remboursement, écrivez-nous par e-mail ou depuis la page de contact de l’application, en indiquant l’adresse e-mail utilisée pour l’achat. Ce droit au remboursement s’ajoute aux droits que la loi vous donne en tant que consommateur.</p>
             <p>Si vous avez payé dans l’application iPhone, ce droit au remboursement sous 30 jours ne s’applique pas : seul Apple peut vous rembourser, selon ses propres règles. Faites la demande sur <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Si vous avez payé dans l’application Android, ce droit s’applique comme décrit ci-dessus : écrivez-nous.</p>
             <h3>7. Exclusion de garantie</h3>
             <p>Nos Services sont fournis « en l’état ». Dans les limites permises par la loi, nous excluons toute garantie, expresse ou implicite.</p>
@@ -404,7 +404,7 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
             <p><strong>Vos conversations avec Lisa et ses notes :</strong> les messages que vous échangez avec Lisa, l’assistante de l’application, et les notes qu’elle ou vous gardez à propos d’un livre. Ils sont conservés avec votre compte et votre livre. Dans l’application, votre conversation n’est visible que par vous ; les notes sont partagées entre les personnes qui écrivent le livre.</p>
             <p><strong>Le journal d’activité d’un livre :</strong> ce qui a été fait dans un livre, par qui et quand : par exemple une histoire créée ou modifiée, le nombre de mots ajoutés, une photo ajoutée, un chapitre déplacé, une personne invitée. Ce journal peut contenir le titre d’une histoire, jamais son texte.</p>
             <p><strong>Les personnes que vous invitez :</strong> l’adresse e-mail des personnes que vous invitez à lire, à écrire ou à poser des questions dans un livre. Nous l’utilisons uniquement pour leur envoyer l’invitation et leur donner accès. Assurez-vous que ces personnes sont d’accord pour que vous nous la communiquiez.</p>
-            <p><strong>Informations collectées automatiquement :</strong> les pages que vous visitez, les liens et les boutons sur lesquels vous cliquez, le temps que vous y passez, votre type d’appareil et de navigateur, votre adresse IP, le site d’où vous venez et, si vous venez d’une publicité, l’identifiant de clic fourni par la régie publicitaire (Google, Meta ou TikTok). Quand vous vous connectez, nous enregistrons la date, l’appareil et le lieu approximatif (pays, région, ville) déduit de votre adresse IP. Nous gardons aussi une trace des e-mails que nous vous envoyons et, si vous utilisez le chat d’assistance, de vos messages.</p>
+            <p><strong>Informations collectées automatiquement :</strong> les pages que vous visitez, les liens et les boutons sur lesquels vous cliquez, le temps que vous y passez, votre type d’appareil et de navigateur, votre adresse IP, le site d’où vous venez et, si vous venez d’une publicité, l’identifiant de clic fourni par la régie publicitaire (Google, Meta ou TikTok). Quand vous vous connectez, nous enregistrons la date, l’appareil et le lieu approximatif (pays, région, ville) déduit de votre adresse IP. Nous gardons aussi une trace des e-mails que nous vous envoyons et, si vous nous écrivez, de vos messages.</p>
             <h3>3. Comment nous utilisons vos informations</h3>
             <p><strong>Fourniture du service :</strong> pour créer votre compte, vous aider à écrire votre livre avec l’aide de l’intelligence artificielle, l’imprimer et le livrer, encaisser les paiements et vous envoyer les e-mails du service (liens de connexion, invitations, questions auxquelles répondre, confirmations d’achat). Nous le faisons pour exécuter le contrat qui nous lie à vous.</p>
             <p><strong>Mesure, sécurité et amélioration :</strong> pour mesurer l’audience, comprendre comment le service est utilisé, savoir d’où viennent nos ventes, trouver et corriger les erreurs, prévenir la fraude, inviter les acheteurs à laisser un avis et développer de nouvelles fonctionnalités. Nous le faisons sur la base de notre intérêt légitime à faire fonctionner et à améliorer le service.</p>

@@ -485,7 +485,7 @@ export const enContent: LandingPageContent = {
       { id: 'questions-per-week', question: 'Can I answer more than one question per week?', answer: 'Yes. You can answer as many questions per week as you want.' },
       { id: 'photo-limit', question: 'Is there a limit to the number of photos?', answer: `No. A story can hold as many photos as you like, as long as the book stays within ${productFacts.printedBookMaxColorPages} pages.` },
       { id: 'photo-color', question: 'Will the photos be printed in color?', answer: 'Yes.' },
-      { id: 'support', question: 'Do you offer customer support?', answer: 'Yes. If you run into an issue, you can contact us by email or chat.' },
+      { id: 'support', question: 'Do you offer customer support?', answer: 'Yes. If you run into an issue, you can contact us by email or from the Contact us page of the app.' },
       {
         id: 'refund',
         question: 'What is your return policy?',

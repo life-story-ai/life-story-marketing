@@ -107,7 +107,7 @@ export const pt: TranslatedPages = {
     seoTitle: 'Termos de uso | Life Story AI',
     seoDescription: 'Leia os termos de uso que regem a utilização dos produtos e serviços do Life Story AI.',
     heroTitle: 'Termos de uso',
-    heroSubtitle: 'Última atualização: 26 de dezembro de 2026',
+    heroSubtitle: 'Última atualização: 27 de dezembro de 2026',
     html: `
             <p>Agradecemos por usar nossos produtos e serviços. Os Serviços são fornecidos por Florian Noirbent, empresário individual (entrepreneur individuel), com endereço em 5 bis rue des Perrais, 41100 Naveil, França.</p>
             <h3>1. Aceitação dos termos</h3>
@@ -124,7 +124,7 @@ export const pt: TranslatedPages = {
             <p>Reservamo-nos o direito de modificar ou descontinuar um Serviço a qualquer momento. Você é livre para deixar de usar nossos Serviços a qualquer momento.</p>
             <h3>6. Reembolsos</h3>
             <p>Você pode receber o reembolso total do seu plano se fizer o pedido em até 30 dias após a compra, desde que nenhum livro tenha sido impresso. Não podemos reembolsar um livro que já foi impresso. Se o plano foi um presente, só a pessoa que o comprou pode pedir o reembolso.</p>
-            <p>Para pedir um reembolso, escreva para nós por e-mail ou pelo chat e informe o endereço de e-mail usado na compra. Este direito ao reembolso se soma aos direitos que a lei lhe dá como consumidor.</p>
+            <p>Para pedir um reembolso, escreva para nós por e-mail ou pela página de contato do aplicativo e informe o endereço de e-mail usado na compra. Este direito ao reembolso se soma aos direitos que a lei lhe dá como consumidor.</p>
             <p>Se você pagou no aplicativo para iPhone, este direito ao reembolso em até 30 dias não se aplica: só a Apple pode fazer o reembolso, de acordo com as regras dela. Faça o pedido em <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Se você pagou no aplicativo para Android, este direito se aplica como descrito acima: escreva para nós.</p>
             <h3>7. Isenção de garantias</h3>
             <p>Nossos Serviços são fornecidos “no estado em que se encontram”. Na medida permitida por lei, excluímos todas as garantias, expressas ou implícitas.</p>
@@ -157,7 +157,7 @@ export const pt: TranslatedPages = {
             <p><strong>Suas conversas com a Lisa e as notas dela:</strong> As mensagens que você troca com a Lisa, a assistente do aplicativo, e as notas que ela ou você mantém sobre um livro. Elas são armazenadas com sua conta e seu livro. No aplicativo, só você pode ver sua conversa; as notas são compartilhadas entre as pessoas que escrevem o livro.</p>
             <p><strong>O registro de atividades de um livro:</strong> O que foi feito em um livro, por quem e quando: por exemplo, uma história criada ou alterada, o número de palavras adicionadas, uma foto adicionada, um capítulo movido, uma pessoa convidada. Esse registro pode conter o título de uma história, nunca o texto dela.</p>
             <p><strong>Pessoas que você convida:</strong> O endereço de e-mail das pessoas que você convida para ler, escrever ou fazer perguntas em um livro. Nós o usamos somente para enviar o convite e dar acesso a elas. Certifique-se de que essas pessoas concordam que você o compartilhe.</p>
-            <p><strong>Informações coletadas automaticamente:</strong> As páginas que você visita, os links e botões em que clica, o tempo que passa nelas, seu tipo de aparelho e de navegador, seu endereço IP, o site de onde você veio e, se você veio de um anúncio, o identificador de clique fornecido pela rede de publicidade (Google, Meta ou TikTok). Quando você entra na sua conta, registramos a data, o aparelho e o local aproximado (país, região, cidade) deduzido do seu endereço IP. Também mantemos um registro dos e-mails que enviamos a você e, se você usa o chat de atendimento, das suas mensagens.</p>
+            <p><strong>Informações coletadas automaticamente:</strong> As páginas que você visita, os links e botões em que clica, o tempo que passa nelas, seu tipo de aparelho e de navegador, seu endereço IP, o site de onde você veio e, se você veio de um anúncio, o identificador de clique fornecido pela rede de publicidade (Google, Meta ou TikTok). Quando você entra na sua conta, registramos a data, o aparelho e o local aproximado (país, região, cidade) deduzido do seu endereço IP. Também mantemos um registro dos e-mails que enviamos a você e, se você escreve para nós, das suas mensagens.</p>
             <h3>3. Como usamos suas informações</h3>
             <p><strong>Prestação do serviço:</strong> Para criar sua conta, ajudar você a escrever seu livro com o apoio da inteligência artificial, imprimi-lo e entregá-lo, receber pagamentos e enviar a você os e-mails do serviço (links de acesso, convites, perguntas a responder, confirmações de compra). Fazemos isso para executar nosso contrato com você.</p>
             <p><strong>Medição, segurança e melhoria:</strong> Para medir a audiência, entender como o serviço é usado, saber de onde vêm nossas vendas, encontrar e corrigir erros, prevenir fraudes, convidar os compradores a deixar uma avaliação e desenvolver novas funcionalidades. Fazemos isso com base no nosso interesse legítimo em operar e melhorar o serviço.</p>

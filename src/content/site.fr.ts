@@ -136,7 +136,7 @@ const frFaq: FaqItem[] = [
   {
     id: 'support',
     question: 'Avez-vous un support client ?',
-    answer: 'Oui, si vous avez un problème, vous pouvez nous contacter par e-mail ou chat.',
+    answer: 'Oui, si vous avez un problème, vous pouvez nous contacter par e-mail ou depuis la page de contact de l’application.',
   },
   {
     id: 'refund',
