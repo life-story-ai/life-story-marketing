@@ -485,7 +485,7 @@ export const zhContent: LandingPageContent = {
       { id: 'questions-per-week', question: '一周可以回答不止一个问题吗？', answer: '可以。每周想回答多少个问题都可以。' },
       { id: 'photo-limit', question: '照片的数量有限制吗？', answer: `没有。一个故事想放多少张照片都可以，只要整本书不超过 ${productFacts.printedBookMaxColorPages} 页。` },
       { id: 'photo-color', question: '照片会印成彩色的吗？', answer: '会。' },
-      { id: 'support', question: '有客户支持吗？', answer: '有。如果遇到问题，您可以通过邮件或在线聊天联系我们。' },
+      { id: 'support', question: '有客户支持吗？', answer: '有。如果遇到问题，您可以通过邮件联系我们，登录后也可以在应用的“帮助”页面联系我们。' },
       {
         id: 'refund',
         question: '退款政策是怎样的？',

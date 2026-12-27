@@ -107,7 +107,7 @@ export const zh: TranslatedPages = {
     seoTitle: '服务条款 | Life Story AI',
     seoDescription: '阅读使用 Life Story AI 产品和服务所适用的服务条款。',
     heroTitle: '服务条款',
-    heroSubtitle: '最后更新：2026 年 12 月 26 日',
+    heroSubtitle: '最后更新：2026 年 12 月 27 日',
     html: `
             <p>感谢您使用我们的产品和服务。本服务由个体经营者（entrepreneur individuel）Florian Noirbent 提供，地址：5 bis rue des Perrais, 41100 Naveil, France（法国）。</p>
             <h3>1. 接受条款</h3>
@@ -124,7 +124,7 @@ export const zh: TranslatedPages = {
             <p>我们保留随时修改或停止某项服务的权利。您可以随时停止使用我们的服务。</p>
             <h3>6. 退款</h3>
             <p>只要还没有印刷任何书，您在购买后 30 天内提出申请，即可获得套餐的全额退款。已经印刷的书无法退款。如果套餐是礼物，只有购买人可以申请退款。</p>
-            <p>如需申请退款，请通过电子邮件或在线聊天联系我们，并注明购买时使用的邮箱。本保证是在法律赋予您的消费者权利之外另行提供的。</p>
+            <p>如需申请退款，请通过电子邮件或应用内的“联系我们”页面与我们联系，并注明购买时使用的邮箱。本保证是在法律赋予您的消费者权利之外另行提供的。</p>
             <p>如果您是在 iPhone 应用中付款的，则不适用 30 天退款保证：只有 Apple 可以按照其自身规则为您退款，请在 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> 申请。如果您是在 Android 应用中付款的，则适用上述退款保证，请与我们联系。</p>
             <h3>7. 免责声明</h3>
             <p>我们的服务“按现状”提供。在法律允许的范围内，我们排除一切明示或默示的保证。</p>
@@ -144,7 +144,7 @@ export const zh: TranslatedPages = {
     seoTitle: '隐私政策 | Life Story AI',
     seoDescription: '了解 Life Story AI 如何收集、使用、存储和保护个人信息。',
     heroTitle: '隐私政策',
-    heroSubtitle: '最后修改：2026 年 12 月 25 日',
+    heroSubtitle: '最后修改：2026 年 12 月 27 日',
     html: `
             <p>Life Story AI 由个体经营者（entrepreneur individuel）Florian Noirbent 发布，地址：5 bis rue des Perrais, 41100 Naveil, France（法国），SIREN 编号 990 168 957。他是本政策所述个人数据的控制者。</p>
             <h3>1. 引言</h3>
@@ -157,7 +157,7 @@ export const zh: TranslatedPages = {
             <p><strong>您与 Lisa 的对话和她的笔记：</strong>您与应用助手 Lisa 互发的消息，以及她或您为某本书记下的笔记。它们与您的账户和您的书一起存储。在应用中，只有您能看到您的对话；笔记则由共同写这本书的人共享。</p>
             <p><strong>书的活动记录：</strong>书中做过什么操作、由谁操作、何时操作：例如新建或修改了故事、增加了多少字、添加了照片、移动了章节、邀请了某人。这份记录可能包含故事的标题，但绝不包含故事的正文。</p>
             <p><strong>您邀请的人：</strong>您邀请来阅读、写作或提问的人的邮箱地址。我们只用它向他们发送邀请并授予访问权限。请确认这些人同意您提供他们的邮箱地址。</p>
-            <p><strong>自动收集的信息：</strong>您访问的页面、点击的链接和按钮、停留的时间、设备和浏览器的类型、IP 地址、您从哪个网站而来；如果您是通过广告而来，还包括广告网络（Google、Meta 或 TikTok）提供的点击标识符。您登录时，我们会记录日期、设备，以及根据 IP 地址推断的大致位置（国家、地区、城市）。我们还会保留发送给您的邮件的记录；如果您使用客服聊天，也会保留您的消息。</p>
+            <p><strong>自动收集的信息：</strong>您访问的页面、点击的链接和按钮、停留的时间、设备和浏览器的类型、IP 地址、您从哪个网站而来；如果您是通过广告而来，还包括广告网络（Google、Meta 或 TikTok）提供的点击标识符。您登录时，我们会记录日期、设备，以及根据 IP 地址推断的大致位置（国家、地区、城市）。我们还会保留发送给您的邮件的记录；如果您联系我们，也会保留您的消息。</p>
             <h3>3. 我们如何使用您的信息</h3>
             <p><strong>提供服务：</strong>为您创建账户，借助人工智能帮助您写书，印刷并配送您的书，收取款项，并向您发送与服务有关的邮件（登录链接、邀请、待回答的问题、购买确认）。我们这样做是为了履行与您的合同。</p>
             <p><strong>统计、安全与改进：</strong>统计访问量，了解服务的使用情况，了解销售来源，发现并修复错误，防止欺诈，邀请购买者留下评价，以及开发新功能。我们这样做的依据，是我们在运营和改进服务方面的合法利益。</p>
@@ -192,7 +192,6 @@ export const zh: TranslatedPages = {
               <li><strong>Twilio 和 WhatsApp</strong>（通过 WhatsApp 发送问题提醒，仅在此选项已启用且您向我们提供了电话号码时）：您的姓名、电话号码和问题。</li>
               <li><strong>PostHog</strong>（使用统计、错误报告和 AI 请求的技术日志，托管在欧盟境内）：访问的页面和点击、设备、购买记录；如果您已登录，还包括您的账户标识符、姓名、邮箱地址和语言。PostHog 还可能录制一次访问在屏幕上的过程，以便我们回放并了解问题；这种录制可能会显示页面上展示的内容。</li>
               <li><strong>Sentry</strong>（错误报告）：错误的技术细节，以及您的账户标识符和邮箱地址。</li>
-              <li><strong>tawk.to</strong>（客服聊天，在应用的部分页面上）：您的姓名、邮箱地址、电话号码、账户标识符、有关您使用应用情况的信息，以及您的消息。</li>
               <li><strong>Trustpilot</strong>（评价邀请）：购买后，购买者的姓名和邮箱地址。</li>
               <li><strong>IP2Location</strong>（登录时的大致位置）：您的 IP 地址。</li>
               <li><strong>Slack</strong>（我们的内部通知）：订购纸质书时，配送所需的姓名和地址；Lisa 把问题转给我们的团队时，该问题的摘要。</li>
@@ -201,10 +200,10 @@ export const zh: TranslatedPages = {
             <p><strong>您选择的人：</strong>您邀请参与某本书的人，可以根据您赋予的身份阅读这本书或添加内容。</p>
             <p><strong>出于法律原因：</strong>如果法律要求，或者我们善意地认为有必要保护我们的权利或他人的权利。</p>
             <h3>7. 数据的国际传输</h3>
-            <p>我们的应用及其数据库托管在法国。上述公司中有几家，例如 OpenAI、Deepgram、Google、Stripe、Cloudinary、Twilio、Sentry、Slack、GitHub、Lulu 和 tawk.to，总部设在美国，或在美国或欧盟以外的其他国家处理数据，因此您的数据可能会离开欧盟。这些公司按照各自的条款和数据保护承诺行事；向欧盟以外传输数据，必须具备《通用数据保护条例》（GDPR）规定的保障措施，例如充分性决定或标准合同条款。如需了解更多信息，您可以写信给我们。</p>
+            <p>我们的应用及其数据库托管在法国。上述公司中有几家，例如 OpenAI、Deepgram、Google、Stripe、Cloudinary、Twilio、Sentry、Slack、GitHub 和 Lulu，总部设在美国，或在美国或欧盟以外的其他国家处理数据，因此您的数据可能会离开欧盟。这些公司按照各自的条款和数据保护承诺行事；向欧盟以外传输数据，必须具备《通用数据保护条例》（GDPR）规定的保障措施，例如充分性决定或标准合同条款。如需了解更多信息，您可以写信给我们。</p>
             <h3>8. Cookie 和类似技术</h3>
             <p><strong>服务所必需：</strong>一个 Cookie 用来让您在应用中保持登录状态。您的浏览器还会存储一些偏好（例如您已经看过某段介绍）；在网站上，还会在您访问期间存储您的访问来源，以便我们了解每笔销售来自哪里。</p>
-            <p><strong>统计及其他服务：</strong>PostHog 会设置一个由网站和应用共用的 Cookie，用来在您从一个页面转到下一个页面时识别您的浏览器。Google Tag Manager 及其加载的工具（例如 Google Analytics）可能会设置自己的 Cookie。Stripe 使用 Cookie 防止欺诈，tawk.to 则在显示客服聊天的页面使用 Cookie。</p>
+            <p><strong>统计及其他服务：</strong>PostHog 会设置一个由网站和应用共用的 Cookie，用来在您从一个页面转到下一个页面时识别您的浏览器。Google Tag Manager 及其加载的工具（例如 Google Analytics）可能会设置自己的 Cookie。Stripe 使用 Cookie 防止欺诈。</p>
             <p>您可以在浏览器的设置中阻止或删除 Cookie。没有登录 Cookie，您将无法使用应用。</p>
             <h3>9. 数据保存期限</h3>
             <p>只要您的账户处于开通状态，我们就会保存您的账户和您的书。我们不会自动删除不活跃的账户。我们还会保留您的故事的早期版本，以便恢复文字。您与 Lisa 的对话、笔记和活动记录也以同样的方式保存，保存时间与账户和书相同。</p>

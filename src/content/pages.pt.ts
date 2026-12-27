@@ -107,7 +107,7 @@ export const pt: TranslatedPages = {
     seoTitle: 'Termos de uso | Life Story AI',
     seoDescription: 'Leia os termos de uso que regem a utilização dos produtos e serviços do Life Story AI.',
     heroTitle: 'Termos de uso',
-    heroSubtitle: 'Última atualização: 26 de dezembro de 2026',
+    heroSubtitle: 'Última atualização: 27 de dezembro de 2026',
     html: `
             <p>Agradecemos por usar nossos produtos e serviços. Os Serviços são fornecidos por Florian Noirbent, empresário individual (entrepreneur individuel), com endereço em 5 bis rue des Perrais, 41100 Naveil, França.</p>
             <h3>1. Aceitação dos termos</h3>
@@ -124,7 +124,7 @@ export const pt: TranslatedPages = {
             <p>Reservamo-nos o direito de modificar ou descontinuar um Serviço a qualquer momento. Você é livre para deixar de usar nossos Serviços a qualquer momento.</p>
             <h3>6. Reembolsos</h3>
             <p>Você pode receber o reembolso total do seu plano se fizer o pedido em até 30 dias após a compra, desde que nenhum livro tenha sido impresso. Não podemos reembolsar um livro que já foi impresso. Se o plano foi um presente, só a pessoa que o comprou pode pedir o reembolso.</p>
-            <p>Para pedir um reembolso, escreva para nós por e-mail ou pelo chat e informe o endereço de e-mail usado na compra. Este direito ao reembolso se soma aos direitos que a lei lhe dá como consumidor.</p>
+            <p>Para pedir um reembolso, escreva para nós por e-mail ou pela página “Fale conosco” do aplicativo e informe o endereço de e-mail usado na compra. Este direito ao reembolso se soma aos direitos que a lei lhe dá como consumidor.</p>
             <p>Se você pagou no aplicativo para iPhone, este direito ao reembolso em até 30 dias não se aplica: só a Apple pode fazer o reembolso, de acordo com as regras dela. Faça o pedido em <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Se você pagou no aplicativo para Android, este direito se aplica como descrito acima: escreva para nós.</p>
             <h3>7. Isenção de garantias</h3>
             <p>Nossos Serviços são fornecidos “no estado em que se encontram”. Na medida permitida por lei, excluímos todas as garantias, expressas ou implícitas.</p>
@@ -144,7 +144,7 @@ export const pt: TranslatedPages = {
     seoTitle: 'Política de privacidade | Life Story AI',
     seoDescription: 'Leia como o Life Story AI coleta, usa, armazena e protege as informações pessoais.',
     heroTitle: 'Política de privacidade',
-    heroSubtitle: 'Última modificação: 25 de dezembro de 2026',
+    heroSubtitle: 'Última modificação: 27 de dezembro de 2026',
     html: `
             <p>O Life Story AI é publicado por Florian Noirbent, empresário individual (entrepreneur individuel), com endereço em 5 bis rue des Perrais, 41100 Naveil, França (SIREN 990 168 957). Ele é o responsável pelo tratamento dos dados pessoais descritos nesta política.</p>
             <h3>1. Introdução</h3>
@@ -157,7 +157,7 @@ export const pt: TranslatedPages = {
             <p><strong>Suas conversas com a Lisa e as notas dela:</strong> As mensagens que você troca com a Lisa, a assistente do aplicativo, e as notas que ela ou você mantém sobre um livro. Elas são armazenadas com sua conta e seu livro. No aplicativo, só você pode ver sua conversa; as notas são compartilhadas entre as pessoas que escrevem o livro.</p>
             <p><strong>O registro de atividades de um livro:</strong> O que foi feito em um livro, por quem e quando: por exemplo, uma história criada ou alterada, o número de palavras adicionadas, uma foto adicionada, um capítulo movido, uma pessoa convidada. Esse registro pode conter o título de uma história, nunca o texto dela.</p>
             <p><strong>Pessoas que você convida:</strong> O endereço de e-mail das pessoas que você convida para ler, escrever ou fazer perguntas em um livro. Nós o usamos somente para enviar o convite e dar acesso a elas. Certifique-se de que essas pessoas concordam que você o compartilhe.</p>
-            <p><strong>Informações coletadas automaticamente:</strong> As páginas que você visita, os links e botões em que clica, o tempo que passa nelas, seu tipo de aparelho e de navegador, seu endereço IP, o site de onde você veio e, se você veio de um anúncio, o identificador de clique fornecido pela rede de publicidade (Google, Meta ou TikTok). Quando você entra na sua conta, registramos a data, o aparelho e o local aproximado (país, região, cidade) deduzido do seu endereço IP. Também mantemos um registro dos e-mails que enviamos a você e, se você usa o chat de atendimento, das suas mensagens.</p>
+            <p><strong>Informações coletadas automaticamente:</strong> As páginas que você visita, os links e botões em que clica, o tempo que passa nelas, seu tipo de aparelho e de navegador, seu endereço IP, o site de onde você veio e, se você veio de um anúncio, o identificador de clique fornecido pela rede de publicidade (Google, Meta ou TikTok). Quando você entra na sua conta, registramos a data, o aparelho e o local aproximado (país, região, cidade) deduzido do seu endereço IP. Também mantemos um registro dos e-mails que enviamos a você e, se você nos escrever, das suas mensagens.</p>
             <h3>3. Como usamos suas informações</h3>
             <p><strong>Prestação do serviço:</strong> Para criar sua conta, ajudar você a escrever seu livro com o apoio da inteligência artificial, imprimi-lo e entregá-lo, receber pagamentos e enviar a você os e-mails do serviço (links de acesso, convites, perguntas a responder, confirmações de compra). Fazemos isso para executar nosso contrato com você.</p>
             <p><strong>Medição, segurança e melhoria:</strong> Para medir a audiência, entender como o serviço é usado, saber de onde vêm nossas vendas, encontrar e corrigir erros, prevenir fraudes, convidar os compradores a deixar uma avaliação e desenvolver novas funcionalidades. Fazemos isso com base no nosso interesse legítimo em operar e melhorar o serviço.</p>
@@ -192,7 +192,6 @@ export const pt: TranslatedPages = {
               <li><strong>Twilio e WhatsApp</strong> (lembretes de perguntas no WhatsApp, quando essa opção está ativa e você nos deu seu número de telefone): seu nome, número de telefone e a pergunta.</li>
               <li><strong>PostHog</strong> (estatísticas de uso, relatórios de erros e o registro técnico das solicitações à IA, hospedados na União Europeia): páginas visitadas e cliques, aparelho, compras e, quando você entrou na sua conta, seu identificador de conta, nome, endereço de e-mail e idioma. A PostHog também pode gravar o que acontece na tela durante uma visita, para que possamos revê-la e entender um problema; essa gravação pode mostrar o que é exibido na página.</li>
               <li><strong>Sentry</strong> (relatórios de erros): detalhes técnicos do erro, com seu identificador de conta e endereço de e-mail.</li>
-              <li><strong>tawk.to</strong> (chat de atendimento, em algumas páginas do aplicativo): seu nome, endereço de e-mail, número de telefone, identificador de conta, informações sobre seu uso do aplicativo e suas mensagens.</li>
               <li><strong>Trustpilot</strong> (convites para deixar uma avaliação): o nome e o endereço de e-mail de quem comprou, após uma compra.</li>
               <li><strong>IP2Location</strong> (localização aproximada ao entrar na conta): seu endereço IP.</li>
               <li><strong>Slack</strong> (nossas notificações internas): no caso de um pedido de livros impressos, o nome e o endereço para a entrega; no caso de uma pergunta que a Lisa encaminha à nossa equipe, o resumo dela.</li>
@@ -201,10 +200,10 @@ export const pt: TranslatedPages = {
             <p><strong>Pessoas que você escolhe:</strong> As pessoas que você convida para um livro podem lê-lo ou adicionar conteúdo a ele, de acordo com a função que você dá a elas.</p>
             <p><strong>Por motivos legais:</strong> Se a lei exigir ou se acreditarmos, de boa-fé, que isso é necessário para proteger nossos direitos ou os direitos de outras pessoas.</p>
             <h3>7. Transferências internacionais de dados</h3>
-            <p>Nosso aplicativo e o banco de dados dele são hospedados na França. Várias das empresas listadas acima, como OpenAI, Deepgram, Google, Stripe, Cloudinary, Twilio, Sentry, Slack, GitHub, Lulu e tawk.to, têm sede nos Estados Unidos ou tratam dados nesse país ou em outros países fora da União Europeia; por isso, seus dados podem sair da União Europeia. Essas empresas atuam de acordo com seus próprios termos e compromissos de proteção de dados; uma transferência para fora da União Europeia deve ser coberta pelas garantias previstas no Regulamento Geral sobre a Proteção de Dados (RGPD, ou GDPR em inglês), como uma decisão de adequação ou cláusulas contratuais padrão. Você pode escrever para nós para saber mais.</p>
+            <p>Nosso aplicativo e o banco de dados dele são hospedados na França. Várias das empresas listadas acima, como OpenAI, Deepgram, Google, Stripe, Cloudinary, Twilio, Sentry, Slack, GitHub e Lulu, têm sede nos Estados Unidos ou tratam dados nesse país ou em outros países fora da União Europeia; por isso, seus dados podem sair da União Europeia. Essas empresas atuam de acordo com seus próprios termos e compromissos de proteção de dados; uma transferência para fora da União Europeia deve ser coberta pelas garantias previstas no Regulamento Geral sobre a Proteção de Dados (RGPD, ou GDPR em inglês), como uma decisão de adequação ou cláusulas contratuais padrão. Você pode escrever para nós para saber mais.</p>
             <h3>8. Cookies e tecnologias semelhantes</h3>
             <p><strong>Necessários para o serviço:</strong> Um cookie mantém sua sessão aberta no aplicativo. Seu navegador também armazena algumas preferências (por exemplo, que você já viu uma apresentação) e, no site, a origem da sua visita durante essa visita, para que saibamos de onde veio uma venda.</p>
-            <p><strong>Medição e outros serviços:</strong> A PostHog instala um cookie, compartilhado entre o site e o aplicativo, para reconhecer seu navegador de uma página para outra. O Google Tag Manager e as ferramentas que ele carrega, como o Google Analytics, podem instalar seus próprios cookies. A Stripe usa cookies para prevenir fraudes, e a tawk.to usa cookies onde o chat de atendimento é exibido.</p>
+            <p><strong>Medição e outros serviços:</strong> A PostHog instala um cookie, compartilhado entre o site e o aplicativo, para reconhecer seu navegador de uma página para outra. O Google Tag Manager e as ferramentas que ele carrega, como o Google Analytics, podem instalar seus próprios cookies. A Stripe usa cookies para prevenir fraudes.</p>
             <p>Você pode bloquear ou excluir cookies nas configurações do seu navegador. Sem o cookie de acesso à conta, não é possível usar o aplicativo.</p>
             <h3>9. Conservação dos dados</h3>
             <p>Guardamos sua conta e seus livros enquanto sua conta estiver aberta. Não excluímos automaticamente as contas inativas. Também guardamos versões anteriores das suas histórias, para que um texto possa ser recuperado. Suas conversas com a Lisa, as notas e o registro de atividades são guardados da mesma forma, enquanto existirem a conta e o livro.</p>
