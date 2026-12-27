@@ -16,7 +16,7 @@ related:
   - gift-for-dad-grandpa-parents
 ---
 
-In the UK, Mother's Day is Mothering Sunday, the fourth Sunday of Lent, so the date moves every year. **In 2027 it is Sunday 7 March.** The American one is on 9 May, which is why so many gift guides, and some delivery dates, are two months out.
+In the UK, Mother's Day is Mothering Sunday, the fourth Sunday of Lent, so the date moves every year. **In 2027 it is Sunday 7 March.** The American one is on 9 May, so check which one a gift guide is talking about.
 
 If your mum tells you not to buy anything, believe the second half of the sentence: she does not want another *thing*. The ideas below are made of time, attention and memory. They are sorted by how early you need to start, because the best ones cannot be ordered on 5 March.
 
@@ -87,12 +87,12 @@ Our English site charges in US dollars, so your bank converts the price and may 
 
 ### What to know before you buy
 
-- We do not print hardcovers, and the book has no audio in it.
+- We do not print hardbacks, and the book has no audio in it.
 - She needs an email address and a phone, tablet or computer. If she has neither, you can use the app beside her.
 - We do not email her on the day. You give her the card, or forward it.
 - You can ask for a refund within 30 days of the purchase if no book has been printed.
 
-If one of these is a problem, [our comparison for the UK, Canada and Australia](/blog/storyworth-alternatives-uk-canada-australia) lists services that charge in pounds and print hardcovers.
+If one of these is a problem, [our comparison for the UK, Canada and Australia](/blog/storyworth-alternatives-uk-canada-australia) lists services that charge in pounds and print hardbacks.
 
 ## 15 questions to ask your mum on Mothering Sunday
 

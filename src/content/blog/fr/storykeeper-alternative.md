@@ -3,7 +3,7 @@ locale: fr
 translationKey: storykeeper-alternative
 routeSlug: storykeeper-ou-life-story-comparatif
 title: "StoryKeeper ou Life Story AI : le comparatif honnête (2026)"
-description: "StoryKeeper : deux livres reliés pour 79 €, sans date limite. Life Story AI : une biographe IA et une formule à 49 €. Comparatif de décembre 2026."
+description: "StoryKeeper ou Life Story AI ? Prix, exemplaires, pages, délais, voix et aide à l'écriture comparés le 27 décembre 2026, avec les points forts de chacun."
 excerpt: "StoryKeeper et Life Story AI transforment tous deux les souvenirs d'un proche en livre imprimé. L'un donne plus de livre, l'autre plus d'aide pour l'écrire. Prix, pages, délais, voix et accompagnement comparés le 27 décembre 2026, y compris là où StoryKeeper fait mieux."
 publishDate: 2026-12-27
 author: Life Story AI
@@ -18,7 +18,7 @@ related:
 
 StoryKeeper et Life Story AI aboutissent au même résultat : un parent ou un grand-parent raconte ses souvenirs, et la famille reçoit un livre imprimé en couleur. La différence tient à ce que vous payez. Chez StoryKeeper, c'est surtout le livre. Chez Life Story AI, c'est surtout l'aide pour l'écrire.
 
-Nous éditons Life Story AI : notre intérêt est évident. Les informations sur StoryKeeper viennent de son propre site, lu le **27 décembre 2026**, et nous disons clairement où il est le meilleur choix. Nous avons comparé ce que chaque site annonce ; nous n'avons pas fait de livre avec StoryKeeper.
+Nous éditons Life Story AI : notre intérêt est évident. Les informations sur StoryKeeper viennent de son propre site et de son profil Trustpilot, lus le **27 décembre 2026**, et nous disons clairement où il est le meilleur choix. Nous avons comparé ce que chaque site annonce ; nous n'avons pas fait de livre avec StoryKeeper.
 
 ## En bref
 
@@ -35,13 +35,15 @@ Nous éditons Life Story AI : notre intérêt est évident. Les informations sur
 | Temps pour écrire | 6 mois, 1 an ou 2 ans selon la formule | Sans date limite |
 | Façons de répondre | Au clavier ou à la voix, dans l'application | Au clavier, à la voix, en audio, en vidéo, ou par un appel téléphonique enregistré et transcrit |
 | La voix | Transformée en texte, sans audio dans le livre | Conservée, avec des QR codes vers les enregistrements |
-| Aide à l'écriture | Lisa, biographe IA, relance, propose la suite et peut réécrire une réponse dans plusieurs styles | Une aide à la clarté du texte, qui garde le ton de l'auteur |
-| Vieilles lettres et enregistrements | Lisa transforme en texte les photos de pages et les fichiers audio | Non mentionné sur son site |
+| Aide à l'écriture | Lisa, biographe IA, relance, propose la suite et peut réécrire une réponse dans plusieurs styles | Des questions proposées chaque semaine, vos propres questions, et une aide à la rédaction qui suggère des formulations |
+| Vieilles lettres et enregistrements | Lisa transforme en texte les photos de pages et les fichiers audio | Non mentionné sur les pages que nous avons lues |
 | Personnes qui écrivent | 1, 2 ou jusqu'à 10 selon la formule ; intervieweurs et lecteurs sans limite | Sans limite |
 | Photos | Sans limite | Photos dans chaque récit, avec colorisation et amélioration |
-| Version numérique | PDF et ePub dans chaque formule | Non mentionnée sur sa page d'accueil |
+| Version numérique | PDF et ePub dans chaque formule | Espace privé en ligne avec accès à vie ; pas de PDF ni d'ePub mentionné |
 | Livraison | Gratuite dans le monde entier pour les livres compris | Gratuite en France et dans une vingtaine de pays |
 | Remboursement | 30 jours après l'achat, si aucun livre n'a été imprimé | 60 jours à partir de l'envoi de l'e-mail cadeau |
+
+**À propos du prix :** le 27 décembre, le site de StoryKeeper annonçait que son offre de Noël, deux exemplaires pour le prix d'un, se terminait le jour même. Vérifiez le prix et le nombre d'exemplaires avant de choisir.
 
 ## Là où StoryKeeper fait mieux
 
@@ -57,9 +59,9 @@ Nous éditons Life Story AI : notre intérêt est évident. Les informations sur
 
 ## Là où Life Story AI fait mieux
 
-**Quelqu'un à qui parler.** Le plus dur n'est pas toujours d'écrire, c'est de savoir quoi raconter. Lisa lit ce qui a déjà été dit et pose la question suivante à partir de là. Si votre père évoque une boulangerie, elle demande qui y travaillait. Elle aide ensuite à ranger les récits en chapitres. Voyez [comment se passe une conversation avec Lisa](/blog/talk-with-lisa).
+**Quelqu'un à qui parler.** Les deux services proposent une question chaque semaine. La différence vient ensuite : Lisa lit ce qui a déjà été dit et pose la question suivante à partir de là. Si votre père évoque une boulangerie, elle demande qui y travaillait. Elle aide ensuite à ranger les récits en chapitres. Voyez [comment se passe une conversation avec Lisa](/blog/talk-with-lisa).
 
-**Un texte que l'on choisit.** Lisa peut réécrire une réponse orale en une page agréable à lire, dans plusieurs styles. L'auteur accepte, modifie, ou garde ses propres mots.
+**Plusieurs styles au choix.** StoryKeeper suggère aussi des formulations, que l'on garde ou non. Lisa peut réécrire une réponse orale dans plusieurs styles ; l'auteur accepte, modifie, ou garde ses propres mots.
 
 **Ce que vous avez déjà.** Un cahier, un paquet de lettres, une vieille cassette numérisée : envoyez à Lisa les photos des pages ou les fichiers audio, et elle [en fait des histoires](/blog/old-letters-and-recordings). L'écriture manuscrite est difficile à lire : relisez le texte avant de le mettre dans le livre.
 
@@ -89,7 +91,7 @@ Non : c'est un paiement unique, sans renouvellement ni date limite. Life Story A
 
 ### Lequel est le moins cher ?
 
-Pour un ou deux exemplaires imprimés, StoryKeeper, à 79 €. Pour cinq exemplaires, notre formule Famille est à 199 €. Pour un livre numérique seul, notre formule est à 49 €.
+Aux prix du 27 décembre, pour un ou deux exemplaires imprimés, StoryKeeper, à 79 €. Pour cinq exemplaires, notre formule Famille est à 199 €. Pour un livre numérique seul, notre formule est à 49 €.
 
 ### StoryKeeper est-il disponible en français ?
 

@@ -31,7 +31,7 @@ The same three words are used for different things. Check which one you need.
 | **Life story book in dementia care** | The person, their family and the people who care for them | Identity, routines, likes and dislikes, easy to pick up and update |
 | **Life story book for an adopted child** | The child | A truthful, age-appropriate account of their early life |
 
-Most of this page is about the first kind. The other two have [their own section](#for-a-relative-with-dementia).
+Most of this page is about the first kind. The other two have their own sections: [dementia](#for-a-relative-with-dementia) and [adoption](#for-an-adopted-child).
 
 ## A template: 12 chapters
 
@@ -97,8 +97,8 @@ A few things change:
 - **Include the everyday.** First language, routines, favorite food and music, faith, what calms them down, what they dislike being called.
 - **Go at their pace.** Take one topic at a time, use photos as prompts, and avoid a stream of questions. It can take weeks or months.
 - **Let them decide.** What goes in, and who sees it, is their choice for as long as they can make it.
-- **Keep painful events apart.** Dementia UK suggests leaving traumatic events out of the main story and noting them separately for carers.
-- **Keep it easy to change.** A ring binder may serve better than a bound book, because a life story in care is never finished. Researchers at the University of York reached the same conclusion.
+- **Take care with painful events.** If they would cause distress, Dementia UK says you may want to avoid revisiting them, and that a separate document can explain them to family and carers.
+- **Keep it easy to change.** Researchers at the University of York say that a life story is never finished, and that it should be easy to add to and update. A ring binder can be more practical than a bound book.
 
 Dementia UK publishes a [free life story template](https://www.dementiauk.org/wp-content/uploads/dementia-uk-my-life-story-template.pdf) with sections for people, places, work, likes and wishes. Start there rather than with an app, ours included. If you also want a printed book for the grandchildren, the same conversations can feed both.
 
@@ -110,7 +110,7 @@ This is a different document, with its own rules. In England, the child's social
 
 ### How long should a life story book be?
 
-Long enough for the stories you have. Many family books are 80 to 150 pages with photos. A thin book that is finished gets read; a thick one that is planned does not.
+Long enough for the stories you have. There is no right number of pages. A thin book that is finished gets read; a thick one that is planned does not.
 
 ### Is a life story book the same as an autobiography?
 

@@ -65,7 +65,7 @@ Un musée, un salon de thé, le village où elle est née. Rien que vous et elle
 
 ### 9. Le livre de sa vie
 
-C'est celui que nous proposons. Votre grand-mère répond à une question par semaine, à l'oral ou au clavier. Lisa, une biographe IA, la relance et aide à faire de ses réponses des chapitres. Elle ajoute ses photos, et la famille reçoit un livre imprimé en couleur. Il convient à une grand-mère qui aime raconter. Si la vôtre déteste parler d'elle, préférez l'après-midi à deux.
+C'est celui que nous proposons. Votre grand-mère répond à une question par semaine, à l'oral ou au clavier. Lisa, une biographe IA, la relance et aide à transformer ses réponses en chapitres. Elle ajoute ses photos, et la famille reçoit un livre imprimé en couleur. Il convient à une grand-mère qui aime raconter. Si la vôtre déteste parler d'elle, préférez l'après-midi à deux.
 
 ## Offrir le livre de sa vie pour la fête des grands-mères
 
@@ -134,7 +134,7 @@ Oui. Avec toutes les formules, ils peuvent envoyer des questions et lire les ré
 
 ### Et la fête des grands-pères ?
 
-Elle a lieu le premier dimanche d'octobre, soit le 3 octobre 2027. Nos idées de [cadeaux pour papa, papi ou ses parents](/blog/gift-for-dad-grandpa-parents) vous donnent de l'avance.
+Elle a lieu le premier dimanche d'octobre, soit le 3 octobre 2027. Vous pouvez déjà lire nos idées de [cadeaux pour papa, papi ou ses parents](/blog/gift-for-dad-grandpa-parents).
 
 Pour voir les formules et la carte, rendez-vous sur la page [offrir une biographie](/fr-cadeau-biographie).
 

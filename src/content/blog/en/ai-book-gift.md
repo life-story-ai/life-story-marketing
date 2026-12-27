@@ -16,7 +16,7 @@ related:
   - ai-memoir-app
 ---
 
-You can now give somebody a book that an AI helped to write, with their name on the cover, for less than the price of a dinner. Some of these books are read ten times. Others are opened once, politely.
+You can now give somebody a book that an AI helped to write, with their name on the cover. Some of these books are read ten times. Others are opened once, politely.
 
 **The rule that separates them:** the more the book contains things only your family knows, the better the gift. AI is good at arranging, correcting and asking. It is bad at knowing what your grandfather said to the customs officer in 1962.
 
@@ -49,7 +49,7 @@ You describe a heroine, a town and a crime, and receive a novel. Choose it for a
 
 ### 4. A guided life story
 
-This one starts from the other end. Nothing is generated about the person. They are asked questions, they answer by voice or text, and the AI writes down, asks more, and helps arrange the result. The book is theirs, because the memories are theirs.
+This one starts from the other end. The AI does not make up the story. The person is asked questions and answers by voice or text. The AI writes the answers down, asks more, and helps arrange the result. The book is theirs, because the memories are theirs.
 
 It is also the slowest. On the day, they open a card, not a book. The book comes weeks or months later, and only if they enjoy telling stories.
 
@@ -89,7 +89,7 @@ You can see the plans on the [gift page](/gift). If you would like to compare, w
 
 ### Can I just use ChatGPT to make a book as a gift?
 
-Yes, for a short text. For a whole life, you will have to carry the questions, the memory of earlier answers, the layout and the printing yourself. We wrote about one Reddit user who tried, and [what went wrong](/blog/chat-gpt-vs-lifey-ai).
+Yes, for a short text. For a whole life, you will have to carry the questions, the memory of earlier answers, the layout and the printing yourself. We wrote about a Reddit user who waited more than two weeks for an illustrated children's book that ChatGPT never produced, and [what that teaches](/blog/chat-gpt-vs-lifey-ai).
 
 ### Should I say that the book was made with AI?
 
@@ -105,4 +105,4 @@ Prices vary widely between sites and change often. Ours are $49, $99 and $199, i
 
 ## Sources
 
-[AI Weekly's summary of the Wired article on AI picture books given by grandparents](https://aiweekly.co/alerts/wired-grandparents-are-gifting-ai-generated-kids-books), August 2026; [Six Colors on unauthorized AI biographies](https://sixcolors.com/link/2026/07/unauthorized-ai-biographies-are-all-over-amazon/), July 17, 2026, which links to the New York Times article; [BookFoundry's AI book gift page](https://bookfoundry.ai/ai-book-gift/), as an example of tributes, children's stories and custom novels. Read on December 27, 2026. Life Story AI facts come from our [plans and prices](/#new-pricing) and [FAQ](/faq).
+[AI Weekly's summary of the Wired article on AI picture books given by grandparents](https://aiweekly.co/alerts/wired-grandparents-are-gifting-ai-generated-kids-books), August 2026; [Six Colors on unauthorized AI biographies](https://sixcolors.com/link/2026/07/unauthorized-ai-biographies-are-all-over-amazon/), July 17, 2026, which links to the New York Times article; [BookFoundry's AI book gift page](https://bookfoundry.ai/ai-book-gift/), as an example of children's books, biographies and custom novels. Read on December 27, 2026. Life Story AI facts come from our [plans and prices](/#new-pricing) and [FAQ](/faq).

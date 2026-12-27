@@ -3,7 +3,7 @@ locale: fr
 translationKey: autobiographie-definition-exemples
 routeSlug: autobiographie-definition-exemples
 title: "Autobiographie : définition, caractéristiques et exemples"
-description: "Qu'est-ce qu'une autobiographie ? Définition simple, pacte autobiographique, différence avec les mémoires et la biographie, dix exemples de Rousseau à Sarraute."
+description: "Qu'est-ce qu'une autobiographie ? Définition simple, pacte autobiographique, différence avec les mémoires et la biographie, et dix exemples."
 excerpt: "Une autobiographie est le récit qu'une personne réelle fait de sa propre vie. Définition de Philippe Lejeune, critères pour la reconnaître, genres voisins, dix œuvres à connaître, et ce que ces livres apprennent à qui veut écrire la sienne."
 publishDate: 2026-12-27
 author: Life Story AI
@@ -53,7 +53,7 @@ Le pacte est un engagement envers le lecteur. L'auteur affirme, dans le titre, l
 | **Autofiction** | La personne elle-même | Sa vie mêlée à de la fiction | Après coup |
 | **Roman autobiographique** | Un romancier | Un personnage inspiré de lui, sous un autre nom | Libre |
 
-Dans une famille, la frontière est souple. Un grand-père qui dicte ses souvenirs à sa petite-fille fait à la fois l'une et l'autre : c'est ce qu'on appelle un **récit de vie**.
+Dans une famille, la frontière est souple. Quand un grand-père dicte ses souvenirs à sa petite-fille, le livre tient de l'autobiographie et de la biographie : on parle souvent de **récit de vie**.
 
 ## Dix exemples d'autobiographies
 
@@ -61,7 +61,7 @@ Dans une famille, la frontière est souple. Un grand-père qui dicte ses souveni
 | --- | --- | --- | --- |
 | *Les Confessions* | Saint Augustin | 397-401 | L'ancêtre du genre : une vie racontée comme une conversion |
 | *Les Confessions* | Jean-Jacques Rousseau | À partir de 1782 | Le modèle moderne : montrer « un homme dans toute la vérité de la nature » |
-| *Vie de Henry Brulard* | Stendhal | 1835-1836 | Un texte plein de doutes sur la mémoire |
+| *Vie de Henry Brulard* | Stendhal | 1835-1836 (écriture) | Un texte plein de doutes sur la mémoire |
 | *Si le grain ne meurt* | André Gide | 1926 | L'enfance et la jeunesse, racontées avec franchise |
 | *L'Âge d'homme* | Michel Leiris | 1939 | Un autoportrait par thèmes, et non dans l'ordre des dates |
 | *La Promesse de l'aube* | Romain Gary | 1960 | Le portrait d'une mère, aux frontières du roman |
@@ -107,7 +107,7 @@ Oui, à condition que le lecteur sache que ce « il » ou ce « elle » est l'au
 
 ### Faut-il être célèbre ?
 
-Non. La plupart des autobiographies sont écrites pour une famille. Vos petits-enfants chercheront votre voix, pas votre renommée.
+Non. Beaucoup de gens écrivent la leur pour leur famille. Vos petits-enfants chercheront votre voix, pas votre renommée.
 
 ### Quelle est la première autobiographie ?
 
