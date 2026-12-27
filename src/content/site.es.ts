@@ -495,7 +495,7 @@ export const esContent: LandingPageContent = {
           `Si la compra no le convence, solo tiene que enviarnos una solicitud de reembolso en los ${productFacts.refundDays} días siguientes a la compra. Le devolveremos el importe íntegro. No podemos reembolsar los libros que ya se han impreso. En el caso de los regalos, solo puede pedir el reembolso la persona que hizo la compra.`,
       },
       { id: 'format', question: '¿Qué formato tiene el libro impreso?', answer: 'El libro impreso mide 14,8 × 21 cm (A5, 5,8 × 8,3 pulgadas).' },
-      { id: 'delivery', question: '¿Dónde hacen entregas?', answer: 'Hacemos entregas en todo el mundo.' },
+      { id: 'delivery', question: '¿Dónde hacen entregas?', answer: 'Entregamos los libros impresos en todo el mundo. Los regalos por correo postal llegan a menos países: la página de compra se lo indica.' },
       {
         id: 'print-location',
         question: '¿Dónde se imprimen los libros?',

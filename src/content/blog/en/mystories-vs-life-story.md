@@ -48,7 +48,7 @@ MyStories facts as of September 26, 2026 (help-center articles and homepage arch
 | Gift | Printable gift card by email right after checkout; printed card (+ $15) or welcome book (+ $29) by post; no email is sent to the recipient | Gift email sent now or on a date you choose; printable gift card with a QR code |
 | When the clock starts | When the recipient activates the code | When the recipient activates the gift |
 | Digital copy | PDF and ePub on every plan | PDF (listed under Premium) |
-| Extras | None | Audiobook for $39, read by an AI narrator or an AI clone of the storyteller's voice |
+| Extras | Printed gift card ($15) or welcome book ($29) by post | Audiobook for $39, read by an AI narrator or an AI clone of the storyteller's voice |
 | Refund | 30 days | Not stated on the pages archived in September; see "What has changed" |
 
 ## Where MyStories is stronger

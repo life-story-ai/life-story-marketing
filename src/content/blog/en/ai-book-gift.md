@@ -70,7 +70,7 @@ We make the fourth kind. Here are our own answers to the seven questions.
 - **Whose words?** The storyteller's. Lisa, the AI biographer, asks a question a week and follow-up questions, and can rewrite an answer in a smoother style. They can refuse and keep their own words.
 - **Corrections?** Everything can be edited or removed until the book is ordered.
 - **Printed book?** One full-color A5 paperback of up to 250 pages with the $99 plan, five with the $199 plan. The $49 plan is digital only. We do not print hardcovers.
-- **On the day?** A gift card with their name and your message, which you receive by email after checkout and print yourself. For an extra charge we can post a printed card ($15) or a welcome book ($29) instead; allow one to three weeks. Access starts when they use the code, not when you pay.
+- **On the day?** A gift card with their name and your message, which you receive by email after checkout and print yourself. For an extra charge we can also post a printed card ($15) or a welcome book ($29); allow one to three weeks. Access starts when they use the code, not when you pay.
 - **Privacy?** Our [privacy policy](/privacy-policy) lists the companies that process the data, the AI providers included.
 - **Payment?** Once. No renewal.
 - **Refund?** Within 30 days of purchase, if no book has been printed.

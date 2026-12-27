@@ -39,7 +39,7 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: 'Usually arrives in 2 to 3 weeks',
       },
     ],
-    note: 'We post to most countries, and the purchase page tells you before you pay. To Canada, we send the welcome book but not the printed card.',
+    note: 'The welcome book goes to most countries, the printed card to fewer (not to Canada, for example). The purchase page tells you before you pay.',
   },
   fr: {
     title: "Trois façons de l'offrir",
@@ -69,7 +69,7 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: 'Arrive en général en 2 à 3 semaines',
       },
     ],
-    note: "Nous livrons dans la plupart des pays, et la page d'achat vous l'indique avant le paiement. Au Canada, nous envoyons le livre de bienvenue, mais pas la carte imprimée.",
+    note: "Nous envoyons le livre de bienvenue dans la plupart des pays, la carte imprimée dans un peu moins (pas au Canada, par exemple). La page d'achat vous l'indique avant le paiement.",
   },
   es: {
     title: 'Tres formas de regalarlo',
@@ -99,7 +99,7 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: 'Suele llegar en 2 o 3 semanas',
       },
     ],
-    note: 'Enviamos a la mayoría de los países, y la página de compra se lo indica antes de pagar.',
+    note: 'Enviamos el libro de bienvenida a la mayoría de los países y la tarjeta impresa a algunos menos. La página de compra se lo indica antes de pagar.',
   },
   de: {
     title: 'Drei Arten, es zu verschenken',
@@ -129,7 +129,7 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: 'Kommt meist nach 2 bis 3 Wochen an',
       },
     ],
-    note: 'Wir versenden in die meisten Länder. Ob Ihr Land dabei ist, sehen Sie auf der Kaufseite, bevor Sie bezahlen.',
+    note: 'Das Willkommensbuch versenden wir in die meisten Länder, die gedruckte Karte in etwas weniger. Auf der Kaufseite sehen Sie das, bevor Sie bezahlen.',
   },
   it: {
     title: 'Tre modi per regalarlo',
@@ -147,7 +147,7 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         name: 'Un biglietto stampato, per posta',
         price: `+ ${card('it')}`,
         description: 'Il suo messaggio e il codice, su un biglietto piegato in una busta, all’indirizzo che preferisce.',
-        detail: 'Spedizione e carta digitale incluse',
+        detail: 'Spedizione e carta regalo digitale incluse',
         arrival: 'Arriva di solito in 1-2 settimane',
       },
       {
@@ -155,11 +155,11 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         name: 'Un libro di benvenuto, per posta',
         price: `+ ${book('it')}`,
         description: 'Un libro in brossura di 60 pagine, con il nome di chi lo riceve in copertina: come iniziare, consigli per scrivere la storia di una vita e le istruzioni di Life Story.',
-        detail: 'Spedizione e carta digitale incluse',
+        detail: 'Spedizione e carta regalo digitale incluse',
         arrival: 'Arriva di solito in 2-3 settimane',
       },
     ],
-    note: 'Spediamo nella maggior parte dei paesi, e la pagina di acquisto lo indica prima del pagamento.',
+    note: 'Spediamo il libro di benvenuto nella maggior parte dei paesi e il biglietto stampato in un numero minore. La pagina di acquisto lo indica prima del pagamento.',
   },
   pt: {
     title: 'Três formas de presentear',
@@ -176,7 +176,7 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         kind: 'card',
         name: 'Um cartão impresso pelo correio',
         price: `+ ${card('pt')}`,
-        description: 'Sua mensagem e o código, em um cartão dobrado dentro de um envelope, no endereço que você escolher.',
+        description: 'Sua mensagem e o código, em um cartão dobrado dentro de um envelope, enviado para o endereço que você escolher.',
         detail: 'Frete e cartão digital incluídos',
         arrival: 'Costuma chegar em 1 a 2 semanas',
       },
@@ -189,7 +189,7 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: 'Costuma chegar em 2 a 3 semanas',
       },
     ],
-    note: 'Ainda não enviamos o cartão impresso nem o livro de boas-vindas para o Brasil. Enviamos para Portugal e para a maioria dos outros países, e a página de compra informa isso antes do pagamento.',
+    note: 'Ainda não enviamos o cartão impresso nem o livro de boas-vindas para o Brasil. Enviamos os dois para Portugal, o livro para a maioria dos outros países e o cartão para um número menor. A página de compra informa isso antes do pagamento.',
   },
   zh: {
     title: '三种送礼方式',

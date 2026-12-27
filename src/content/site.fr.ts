@@ -152,7 +152,7 @@ const frFaq: FaqItem[] = [
   {
     id: 'delivery',
     question: 'Où livrez-vous ?',
-    answer: 'Nous livrons partout dans le monde.',
+    answer: 'Nous livrons les livres de vie imprimés partout dans le monde. Les cadeaux envoyés par la poste vont dans moins de pays : la page d’achat vous l’indique.',
   },
   {
     id: 'print-location',

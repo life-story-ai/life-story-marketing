@@ -494,7 +494,7 @@ export const deContent: LandingPageContent = {
           `Wenn Sie mit Ihrem Kauf nicht zufrieden sind, beantragen Sie einfach innerhalb von ${productFacts.refundDays} Tagen nach dem Kauf eine Erstattung. Sie erhalten den vollen Betrag zurück. Bereits gedruckte Bücher können wir nicht erstatten. Bei Geschenken kann nur die Person, die gekauft hat, die Erstattung beantragen.`,
       },
       { id: 'format', question: 'Welches Format hat das gedruckte Buch?', answer: 'Das gedruckte Buch hat das Format A5 (14,8 × 21 cm, das sind 5,8 × 8,3 Zoll).' },
-      { id: 'delivery', question: 'Wohin liefern Sie?', answer: 'Wir liefern weltweit.' },
+      { id: 'delivery', question: 'Wohin liefern Sie?', answer: 'Die gedruckten Bücher liefern wir weltweit. Geschenke per Post versenden wir in weniger Länder: Die Kaufseite zeigt es Ihnen.' },
       {
         id: 'print-location',
         question: 'Wo werden die Bücher gedruckt?',

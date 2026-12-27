@@ -50,7 +50,7 @@ Informations MyStories au 26 septembre 2026 (articles du centre d'aide et page d
 | Pour offrir | Carte cadeau à imprimer, reçue par e-mail juste après l'achat ; carte imprimée (+ 15 €) ou livre de bienvenue (+ 29 €) par la poste ; aucun e-mail n'est envoyé au destinataire | E-mail cadeau envoyé tout de suite ou à la date choisie ; carte cadeau à imprimer avec QR code |
 | Début de la période | À l'activation du code par le destinataire | À l'activation du cadeau par le destinataire |
 | Version numérique | PDF et ePub dans toutes les formules | PDF (indiqué dans la formule Premium) |
-| Options | Aucune | Livre audio à 39 $, lu par une voix de synthèse ou par un clone IA de la voix du narrateur |
+| Options | Carte cadeau imprimée (15 €) ou livre de bienvenue (29 €) par la poste | Livre audio à 39 $, lu par une voix de synthèse ou par un clone IA de la voix du narrateur |
 | Remboursement | 30 jours | Non précisé sur les pages archivées en septembre ; voir « Ce qui a changé » |
 
 ## Là où MyStories fait mieux
