@@ -144,7 +144,7 @@ export const zh: TranslatedPages = {
     seoTitle: '隐私政策 | Life Story AI',
     seoDescription: '了解 Life Story AI 如何收集、使用、存储和保护个人信息。',
     heroTitle: '隐私政策',
-    heroSubtitle: '最后修改：2026 年 12 月 25 日',
+    heroSubtitle: '最后修改：2026 年 12 月 27 日',
     html: `
             <p>Life Story AI 由个体经营者（entrepreneur individuel）Florian Noirbent 发布，地址：5 bis rue des Perrais, 41100 Naveil, France（法国），SIREN 编号 990 168 957。他是本政策所述个人数据的控制者。</p>
             <h3>1. 引言</h3>
@@ -192,7 +192,6 @@ export const zh: TranslatedPages = {
               <li><strong>Twilio 和 WhatsApp</strong>（通过 WhatsApp 发送问题提醒，仅在此选项已启用且您向我们提供了电话号码时）：您的姓名、电话号码和问题。</li>
               <li><strong>PostHog</strong>（使用统计、错误报告和 AI 请求的技术日志，托管在欧盟境内）：访问的页面和点击、设备、购买记录；如果您已登录，还包括您的账户标识符、姓名、邮箱地址和语言。PostHog 还可能录制一次访问在屏幕上的过程，以便我们回放并了解问题；这种录制可能会显示页面上展示的内容。</li>
               <li><strong>Sentry</strong>（错误报告）：错误的技术细节，以及您的账户标识符和邮箱地址。</li>
-              <li><strong>tawk.to</strong>（客服聊天，在应用的部分页面上）：您的姓名、邮箱地址、电话号码、账户标识符、有关您使用应用情况的信息，以及您的消息。</li>
               <li><strong>Trustpilot</strong>（评价邀请）：购买后，购买者的姓名和邮箱地址。</li>
               <li><strong>IP2Location</strong>（登录时的大致位置）：您的 IP 地址。</li>
               <li><strong>Slack</strong>（我们的内部通知）：订购纸质书时，配送所需的姓名和地址；Lisa 把问题转给我们的团队时，该问题的摘要。</li>
@@ -201,10 +200,10 @@ export const zh: TranslatedPages = {
             <p><strong>您选择的人：</strong>您邀请参与某本书的人，可以根据您赋予的身份阅读这本书或添加内容。</p>
             <p><strong>出于法律原因：</strong>如果法律要求，或者我们善意地认为有必要保护我们的权利或他人的权利。</p>
             <h3>7. 数据的国际传输</h3>
-            <p>我们的应用及其数据库托管在法国。上述公司中有几家，例如 OpenAI、Deepgram、Google、Stripe、Cloudinary、Twilio、Sentry、Slack、GitHub、Lulu 和 tawk.to，总部设在美国，或在美国或欧盟以外的其他国家处理数据，因此您的数据可能会离开欧盟。这些公司按照各自的条款和数据保护承诺行事；向欧盟以外传输数据，必须具备《通用数据保护条例》（GDPR）规定的保障措施，例如充分性决定或标准合同条款。如需了解更多信息，您可以写信给我们。</p>
+            <p>我们的应用及其数据库托管在法国。上述公司中有几家，例如 OpenAI、Deepgram、Google、Stripe、Cloudinary、Twilio、Sentry、Slack、GitHub 和 Lulu，总部设在美国，或在美国或欧盟以外的其他国家处理数据，因此您的数据可能会离开欧盟。这些公司按照各自的条款和数据保护承诺行事；向欧盟以外传输数据，必须具备《通用数据保护条例》（GDPR）规定的保障措施，例如充分性决定或标准合同条款。如需了解更多信息，您可以写信给我们。</p>
             <h3>8. Cookie 和类似技术</h3>
             <p><strong>服务所必需：</strong>一个 Cookie 用来让您在应用中保持登录状态。您的浏览器还会存储一些偏好（例如您已经看过某段介绍）；在网站上，还会在您访问期间存储您的访问来源，以便我们了解每笔销售来自哪里。</p>
-            <p><strong>统计及其他服务：</strong>PostHog 会设置一个由网站和应用共用的 Cookie，用来在您从一个页面转到下一个页面时识别您的浏览器。Google Tag Manager 及其加载的工具（例如 Google Analytics）可能会设置自己的 Cookie。Stripe 使用 Cookie 防止欺诈，tawk.to 则在显示客服聊天的页面使用 Cookie。</p>
+            <p><strong>统计及其他服务：</strong>PostHog 会设置一个由网站和应用共用的 Cookie，用来在您从一个页面转到下一个页面时识别您的浏览器。Google Tag Manager 及其加载的工具（例如 Google Analytics）可能会设置自己的 Cookie。Stripe 使用 Cookie 防止欺诈。</p>
             <p>您可以在浏览器的设置中阻止或删除 Cookie。没有登录 Cookie，您将无法使用应用。</p>
             <h3>9. 数据保存期限</h3>
             <p>只要您的账户处于开通状态，我们就会保存您的账户和您的书。我们不会自动删除不活跃的账户。我们还会保留您的故事的早期版本，以便恢复文字。您与 Lisa 的对话、笔记和活动记录也以同样的方式保存，保存时间与账户和书相同。</p>

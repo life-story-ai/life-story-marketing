@@ -198,7 +198,7 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
       seoTitle: 'Privacy Policy | Life Story AI',
       seoDescription: 'Read how Life Story AI collects, uses, stores, and protects personal information.',
       heroTitle: 'Privacy Policy',
-      heroSubtitle: 'Last modified: December 25, 2026',
+      heroSubtitle: 'Last modified: December 27, 2026',
       sections: [
         {
           html: `
@@ -248,7 +248,6 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
               <li><strong>Twilio and WhatsApp</strong> (question reminders on WhatsApp, when this option is active and you gave us your phone number): your name, phone number, and the question.</li>
               <li><strong>PostHog</strong> (usage statistics, error reports, and the technical log of AI requests, hosted in the European Union): pages visited and clicks, device, purchases and, when you are signed in, your account identifier, name, email address, and language. PostHog can also record how a visit unfolds on screen so that we can replay it to understand a problem; such a recording can show what is displayed on the page.</li>
               <li><strong>Sentry</strong> (error reports): technical details of the error, with your account identifier and email address.</li>
-              <li><strong>tawk.to</strong> (support chat, on some pages of the app): your name, email address, phone number, account identifier, information about your use of the app, and your messages.</li>
               <li><strong>Trustpilot</strong> (review invitations): the name and email address of the buyer, after a purchase.</li>
               <li><strong>IP2Location</strong> (approximate location at sign-in): your IP address.</li>
               <li><strong>Slack</strong> (our internal notifications): for an order of printed books, the name and address for the delivery; for a question that Lisa passes on to our team, its summary.</li>
@@ -257,10 +256,10 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
             <p><strong>People You Choose:</strong> The people you invite to a book can read it or add to it, according to the role you give them.</p>
             <p><strong>For Legal Reasons:</strong> If required by law or if we believe in good faith that it is necessary to protect our rights or the rights of others.</p>
             <h3>7. International Data Transfers</h3>
-            <p>Our app and its database are hosted in France. Several of the companies listed above, such as OpenAI, Deepgram, Google, Stripe, Cloudinary, Twilio, Sentry, Slack, GitHub, Lulu, and tawk.to, are based in the United States or process data there or in other countries outside the European Union, so your data can leave the European Union. These companies act under their own terms and data protection commitments; a transfer outside the European Union has to be covered by the safeguards provided for by the GDPR, such as an adequacy decision or standard contractual clauses. You can write to us to know more.</p>
+            <p>Our app and its database are hosted in France. Several of the companies listed above, such as OpenAI, Deepgram, Google, Stripe, Cloudinary, Twilio, Sentry, Slack, GitHub, and Lulu, are based in the United States or process data there or in other countries outside the European Union, so your data can leave the European Union. These companies act under their own terms and data protection commitments; a transfer outside the European Union has to be covered by the safeguards provided for by the GDPR, such as an adequacy decision or standard contractual clauses. You can write to us to know more.</p>
             <h3>8. Cookies and Similar Technologies</h3>
             <p><strong>Needed for the Service:</strong> A cookie keeps you signed in to the app. Your browser also stores a few preferences (for example that you have already seen an introduction) and, on the website, the source of your visit for the duration of that visit, so that we know where a sale came from.</p>
-            <p><strong>Measurement and Other Services:</strong> PostHog sets a cookie, shared between the website and the app, to recognise your browser from one page to the next. Google Tag Manager and the tools it loads, such as Google Analytics, can set their own cookies. Stripe uses cookies to prevent fraud, and tawk.to uses cookies where the support chat is displayed.</p>
+            <p><strong>Measurement and Other Services:</strong> PostHog sets a cookie, shared between the website and the app, to recognise your browser from one page to the next. Google Tag Manager and the tools it loads, such as Google Analytics, can set their own cookies. Stripe uses cookies to prevent fraud.</p>
             <p>You can block or delete cookies in the settings of your browser. Without the sign-in cookie, you cannot use the app.</p>
             <h3>9. Data Retention</h3>
             <p>We keep your account and your books for as long as your account is open. We do not delete inactive accounts automatically. We also keep earlier versions of your stories, so that a text can be restored. Your conversations with Lisa, the notes, and the activity log are kept in the same way, for as long as the account and the book.</p>
@@ -390,7 +389,7 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
       seoTitle: 'Politique de confidentialité | Life Story AI',
       seoDescription: 'Consultez la manière dont Life Story AI collecte, utilise, conserve et protège les données personnelles.',
       heroTitle: 'Politique de confidentialité',
-      heroSubtitle: 'Dernière modification : 25 décembre 2026',
+      heroSubtitle: 'Dernière modification : 27 décembre 2026',
       sections: [
         {
           html: `
@@ -440,7 +439,6 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
               <li><strong>Twilio et WhatsApp</strong> (rappels de questions sur WhatsApp, lorsque cette option est active et que vous nous avez donné votre numéro de téléphone) : votre nom, votre numéro de téléphone et la question.</li>
               <li><strong>PostHog</strong> (statistiques d’utilisation, rapports d’erreur et journal technique des demandes à l’IA, hébergé dans l’Union européenne) : les pages visitées et les clics, l’appareil, les achats et, quand vous êtes connecté, l’identifiant de votre compte, votre nom, votre adresse e-mail et votre langue. PostHog peut aussi enregistrer le déroulement d’une visite à l’écran, pour que nous puissions la revoir et comprendre un problème ; un tel enregistrement peut montrer ce qui est affiché sur la page.</li>
               <li><strong>Sentry</strong> (rapports d’erreur) : les détails techniques de l’erreur, avec l’identifiant de votre compte et votre adresse e-mail.</li>
-              <li><strong>tawk.to</strong> (chat d’assistance, sur certaines pages de l’application) : votre nom, votre adresse e-mail, votre numéro de téléphone, l’identifiant de votre compte, des informations sur votre utilisation de l’application et vos messages.</li>
               <li><strong>Trustpilot</strong> (invitations à donner un avis) : le nom et l’adresse e-mail de l’acheteur, après un achat.</li>
               <li><strong>IP2Location</strong> (lieu approximatif lors de la connexion) : votre adresse IP.</li>
               <li><strong>Slack</strong> (nos notifications internes) : pour une commande de livres imprimés, le nom et l’adresse de livraison ; pour une question que Lisa transmet à notre équipe, son résumé.</li>
@@ -449,10 +447,10 @@ const staticPages: Record<SourceLocale, Record<StaticPageKey, StaticPageContent>
             <p><strong>Les personnes que vous choisissez :</strong> les personnes que vous invitez dans un livre peuvent le lire ou y contribuer, selon le rôle que vous leur donnez.</p>
             <p><strong>Pour des raisons légales :</strong> si la loi l’exige ou si nous pensons de bonne foi que cela est nécessaire pour protéger nos droits ou ceux d’autrui.</p>
             <h3>7. Transferts de données internationaux</h3>
-            <p>Notre application et sa base de données sont hébergées en France. Plusieurs des entreprises citées ci-dessus, comme OpenAI, Deepgram, Google, Stripe, Cloudinary, Twilio, Sentry, Slack, GitHub, Lulu et tawk.to, sont établies aux États-Unis ou y traitent des données, ou en traitent dans d’autres pays hors de l’Union européenne. Vos données peuvent donc quitter l’Union européenne. Ces entreprises agissent selon leurs propres conditions et leurs propres engagements de protection des données ; un transfert hors de l’Union européenne doit être encadré par les garanties prévues par le RGPD, comme une décision d’adéquation ou des clauses contractuelles types. Vous pouvez nous écrire pour en savoir plus.</p>
+            <p>Notre application et sa base de données sont hébergées en France. Plusieurs des entreprises citées ci-dessus, comme OpenAI, Deepgram, Google, Stripe, Cloudinary, Twilio, Sentry, Slack, GitHub et Lulu, sont établies aux États-Unis ou y traitent des données, ou en traitent dans d’autres pays hors de l’Union européenne. Vos données peuvent donc quitter l’Union européenne. Ces entreprises agissent selon leurs propres conditions et leurs propres engagements de protection des données ; un transfert hors de l’Union européenne doit être encadré par les garanties prévues par le RGPD, comme une décision d’adéquation ou des clauses contractuelles types. Vous pouvez nous écrire pour en savoir plus.</p>
             <h3>8. Cookies et technologies similaires</h3>
             <p><strong>Nécessaires au service :</strong> un cookie vous garde connecté à l’application. Votre navigateur conserve aussi quelques préférences (par exemple le fait que vous avez déjà vu une introduction) et, sur le site, la provenance de votre visite pendant la durée de cette visite, pour que nous sachions d’où vient une vente.</p>
-            <p><strong>Mesure et autres services :</strong> PostHog dépose un cookie, commun au site et à l’application, pour reconnaître votre navigateur d’une page à l’autre. Google Tag Manager et les outils qu’il charge, comme Google Analytics, peuvent déposer leurs propres cookies. Stripe utilise des cookies pour prévenir la fraude, et tawk.to en utilise là où le chat d’assistance est affiché.</p>
+            <p><strong>Mesure et autres services :</strong> PostHog dépose un cookie, commun au site et à l’application, pour reconnaître votre navigateur d’une page à l’autre. Google Tag Manager et les outils qu’il charge, comme Google Analytics, peuvent déposer leurs propres cookies. Stripe utilise des cookies pour prévenir la fraude.</p>
             <p>Vous pouvez bloquer ou supprimer les cookies dans les réglages de votre navigateur. Sans le cookie de connexion, vous ne pouvez pas utiliser l’application.</p>
             <h3>9. Conservation des données</h3>
             <p>Nous conservons votre compte et vos livres tant que votre compte est ouvert. Nous ne supprimons pas automatiquement les comptes inactifs. Nous gardons aussi les versions précédentes de vos histoires, afin de pouvoir rétablir un texte. Vos conversations avec Lisa, les notes et le journal d’activité sont conservés de la même façon, tant que le compte et le livre existent.</p>
