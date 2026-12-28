@@ -353,7 +353,7 @@ export const ptContent: LandingPageContent = {
   guarantee: {
     title: `🏆 Garantia de reembolso de ${productFacts.refundDays} dias`,
     description:
-      `Se você, sua mãe ou seu pai não gostar, ou se o presente nunca for usado, você pode pedir o reembolso total em até ${productFacts.refundDays} dias após a compra, desde que nenhum livro tenha sido impresso.`,
+      `Se você, sua mãe ou seu pai não gostar, ou se o presente nunca for usado, você pode pedir o reembolso total do seu plano em até ${productFacts.refundDays} dias após a compra, desde que nenhum livro tenha sido impresso.`,
   },
   examples: {
     title: 'Exemplos de livros',
@@ -490,7 +490,7 @@ export const ptContent: LandingPageContent = {
         id: 'refund',
         question: 'Qual é a política de reembolso?',
         answer:
-          `Se sua compra não agradar, basta enviar um pedido de reembolso em até ${productFacts.refundDays} dias após a compra. Você receberá o reembolso total. Não podemos reembolsar livros que já foram impressos. No caso de presentes, só quem fez a compra pode pedir o reembolso.`,
+          `Se sua compra não agradar, basta enviar um pedido de reembolso em até ${productFacts.refundDays} dias após a compra. Você receberá o reembolso total. Não podemos reembolsar livros que já foram impressos nem presentes já enviados pelo correio. No caso de presentes, só quem fez a compra pode pedir o reembolso.`,
       },
       { id: 'format', question: 'Qual é o formato do livro impresso?', answer: 'O livro impresso mede 14,8 × 21 cm (A5, 5,8 × 8,3 polegadas).' },
       { id: 'delivery', question: 'Onde vocês entregam?', answer: 'Entregamos os livros impressos em todo o mundo. Os presentes enviados pelo correio chegam a menos países, e ainda não ao Brasil.' },

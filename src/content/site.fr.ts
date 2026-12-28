@@ -142,7 +142,7 @@ const frFaq: FaqItem[] = [
     id: 'refund',
     question: 'Quelle est votre politique de retour ?',
     answer:
-      `Si vous n'êtes pas satisfait de votre achat, remplissez simplement un formulaire de demande de remboursement dans les ${productFacts.refundDays} jours après l'achat. Vous serez alors intégralement remboursé. Nous ne pouvons pas vous rembourser si le livre a déjà été imprimé. En cas de cadeau, seul l'acheteur peut faire la demande et être remboursé.`,
+      `Si vous n'êtes pas satisfait de votre achat, remplissez simplement un formulaire de demande de remboursement dans les ${productFacts.refundDays} jours après l'achat. Vous serez alors intégralement remboursé. Nous ne pouvons pas vous rembourser si le livre a déjà été imprimé. Les cadeaux envoyés par la poste ne sont plus remboursés une fois expédiés. En cas de cadeau, seul l'acheteur peut faire la demande et être remboursé.`,
   },
   {
     id: 'format',
@@ -513,7 +513,7 @@ export const frContent: LandingPageContent = {
   guarantee: {
     title: `🏆 Garantie satisfait ou remboursé de ${productFacts.refundDays} jours`,
     description:
-      `Si vous ou votre parent n'êtes pas satisfait, ou si le cadeau n'est finalement pas utilisé, vous êtes intégralement remboursé jusqu'à ${productFacts.refundDays} jours après l'achat, tant qu'aucun livre n'a été imprimé.`,
+      `Si vous ou votre parent n'êtes pas satisfait, ou si le cadeau n'est finalement pas utilisé, votre formule vous est intégralement remboursée jusqu'à ${productFacts.refundDays} jours après l'achat, tant qu'aucun livre n'a été imprimé.`,
   },
   examples: {
     title: 'Exemples de livres',

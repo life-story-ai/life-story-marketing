@@ -107,7 +107,7 @@ export const pt: TranslatedPages = {
     seoTitle: 'Termos de uso | Life Story AI',
     seoDescription: 'Leia os termos de uso que regem a utilização dos produtos e serviços do Life Story AI.',
     heroTitle: 'Termos de uso',
-    heroSubtitle: 'Última atualização: 27 de dezembro de 2026',
+    heroSubtitle: 'Última atualização: 28 de dezembro de 2026',
     html: `
             <p>Agradecemos por usar nossos produtos e serviços. Os Serviços são fornecidos por Florian Noirbent, empresário individual (entrepreneur individuel), com endereço em 5 bis rue des Perrais, 41100 Naveil, França.</p>
             <h3>1. Aceitação dos termos</h3>
@@ -124,6 +124,7 @@ export const pt: TranslatedPages = {
             <p>Reservamo-nos o direito de modificar ou descontinuar um Serviço a qualquer momento. Você é livre para deixar de usar nossos Serviços a qualquer momento.</p>
             <h3>6. Reembolsos</h3>
             <p>Você pode receber o reembolso total do seu plano se fizer o pedido em até 30 dias após a compra, desde que nenhum livro tenha sido impresso. Não podemos reembolsar um livro que já foi impresso. Se o plano foi um presente, só a pessoa que o comprou pode pedir o reembolso.</p>
+            <p>Os presentes enviados pelo correio (o cartão impresso e o livro de boas-vindas) ficam fora desta política de reembolso depois do envio: não reembolsamos o preço deles. O plano em si continua reembolsável, como descrito acima. O livro de boas-vindas não conta aqui como livro impresso.</p>
             <p>Para pedir um reembolso, escreva para nós por e-mail ou pela página “Fale conosco” do aplicativo e informe o endereço de e-mail usado na compra. Este direito ao reembolso se soma aos direitos que a lei lhe dá como consumidor.</p>
             <p>Se você pagou no aplicativo para iPhone, este direito ao reembolso em até 30 dias não se aplica: só a Apple pode fazer o reembolso, de acordo com as regras dela. Faça o pedido em <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Se você pagou no aplicativo para Android, este direito se aplica como descrito acima: escreva para nós.</p>
             <h3>7. Isenção de garantias</h3>

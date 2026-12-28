@@ -354,7 +354,7 @@ export const deContent: LandingPageContent = {
   guarantee: {
     title: `🏆 ${productFacts.refundDays} Tage Geld-zurück-Garantie`,
     description:
-      `Sie oder Ihre Eltern sind nicht zufrieden, oder das Geschenk wird nie genutzt? Dann können Sie innerhalb von ${productFacts.refundDays} Tagen nach dem Kauf die volle Erstattung verlangen, solange noch kein Buch gedruckt wurde.`,
+      `Sie oder Ihre Eltern sind nicht zufrieden, oder das Geschenk wird nie genutzt? Dann können Sie innerhalb von ${productFacts.refundDays} Tagen nach dem Kauf die volle Erstattung Ihres Pakets verlangen, solange noch kein Buch gedruckt wurde.`,
   },
   examples: {
     title: 'Beispiele für Bücher',
@@ -491,7 +491,7 @@ export const deContent: LandingPageContent = {
         id: 'refund',
         question: 'Kann ich mein Geld zurückbekommen?',
         answer:
-          `Wenn Sie mit Ihrem Kauf nicht zufrieden sind, beantragen Sie einfach innerhalb von ${productFacts.refundDays} Tagen nach dem Kauf eine Erstattung. Sie erhalten den vollen Betrag zurück. Bereits gedruckte Bücher können wir nicht erstatten. Bei Geschenken kann nur die Person, die gekauft hat, die Erstattung beantragen.`,
+          `Wenn Sie mit Ihrem Kauf nicht zufrieden sind, beantragen Sie einfach innerhalb von ${productFacts.refundDays} Tagen nach dem Kauf eine Erstattung. Sie erhalten den vollen Betrag zurück. Bereits gedruckte Bücher und bereits versandte Geschenke per Post können wir nicht erstatten. Bei Geschenken kann nur die Person, die gekauft hat, die Erstattung beantragen.`,
       },
       { id: 'format', question: 'Welches Format hat das gedruckte Buch?', answer: 'Das gedruckte Buch hat das Format A5 (14,8 × 21 cm, das sind 5,8 × 8,3 Zoll).' },
       { id: 'delivery', question: 'Wohin liefern Sie?', answer: 'Die gedruckten Bücher liefern wir weltweit. Geschenke per Post versenden wir in weniger Länder: Die Kaufseite zeigt es Ihnen.' },

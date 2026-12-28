@@ -39,6 +39,7 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: 'Usually arrives in 2 to 3 weeks',
       },
     ],
+    refund: 'Gifts sent by post are excluded from the refund policy once shipped.',
   },
   fr: {
     title: "Trois façons de l'offrir",
@@ -68,6 +69,7 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: 'Arrive en général en 2 à 3 semaines',
       },
     ],
+    refund: 'Les cadeaux envoyés par la poste sont exclus de la politique de remboursement une fois expédiés.',
   },
   es: {
     title: 'Tres formas de regalarlo',
@@ -97,6 +99,7 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: 'Suele llegar en 2 o 3 semanas',
       },
     ],
+    refund: 'Los regalos por correo postal quedan excluidos de la política de reembolso una vez enviados.',
   },
   de: {
     title: 'Drei Arten, es zu verschenken',
@@ -126,6 +129,7 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: 'Kommt meist nach 2 bis 3 Wochen an',
       },
     ],
+    refund: 'Geschenke per Post sind nach dem Versand von der Erstattung ausgeschlossen.',
   },
   it: {
     title: 'Tre modi per regalarlo',
@@ -155,6 +159,7 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: 'Arriva di solito in 2-3 settimane',
       },
     ],
+    refund: 'I regali per posta sono esclusi dalla politica di rimborso una volta spediti.',
   },
   pt: {
     title: 'Três formas de presentear',
@@ -184,6 +189,7 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: 'Costuma chegar em 2 a 3 semanas',
       },
     ],
+    refund: 'Os presentes enviados pelo correio ficam fora da política de reembolso depois do envio.',
   },
   zh: {
     title: '三种送礼方式',
@@ -213,5 +219,6 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: '通常 2 至 3 周送达',
       },
     ],
+    refund: '邮寄的礼物一经寄出，不再适用退款政策。',
   },
 };

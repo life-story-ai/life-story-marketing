@@ -353,7 +353,7 @@ export const enContent: LandingPageContent = {
   guarantee: {
     title: `🏆 ${productFacts.refundDays}-day money-back guarantee`,
     description:
-      `If you or your parent are not satisfied, or if the gift is never used, you can request a full refund within ${productFacts.refundDays} days of purchase, as long as no book has been printed yet.`,
+      `If you or your parent are not satisfied, or if the gift is never used, you can request a full refund of your plan within ${productFacts.refundDays} days of purchase, as long as no book has been printed yet.`,
   },
   examples: {
     title: 'Sample books',
@@ -490,7 +490,7 @@ export const enContent: LandingPageContent = {
         id: 'refund',
         question: 'What is your return policy?',
         answer:
-          `If you are not satisfied with your purchase, simply submit a refund request within ${productFacts.refundDays} days of purchase. You will receive a full refund. We cannot refund books that have already been printed. For gifts, only the purchaser can request the refund.`,
+          `If you are not satisfied with your purchase, simply submit a refund request within ${productFacts.refundDays} days of purchase. You will receive a full refund. We cannot refund books that have already been printed, or gifts sent by post once they have been shipped. For gifts, only the purchaser can request the refund.`,
       },
       { id: 'format', question: 'What is the format of the printed book?', answer: 'The printed book is 5.8 × 8.3 inches (A5, 14.8 × 21 cm).' },
       { id: 'delivery', question: 'Where do you deliver?', answer: 'We deliver printed life story books worldwide. Gifts sent by post go to fewer countries: the purchase page tells you.' },
