@@ -20,6 +20,8 @@ related:
 
 Ce guide explique ce qu'une telle application doit faire, ce qu'il faut vérifier avant de la choisir, et comment l'utiliser sans perdre votre voix. Nous éditons l'une de ces applications, Life Story AI, et nous la prenons comme exemple ; la grille de lecture vaut pour n'importe quel outil.
 
+Pour une bio courte ou la biographie d'un ancêtre, voyez plutôt [quelle IA choisir pour écrire une biographie](/blog/biographie-ia).
+
 ## Ce qu'une application IA pour mémoires doit faire
 
 Une bonne application n'écrit pas votre vie à votre place. Elle vous aide à **vous souvenir**, à **organiser** et à **terminer**, tandis que les mots restent les vôtres. Concrètement :

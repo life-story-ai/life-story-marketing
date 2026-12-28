@@ -578,6 +578,7 @@ export const frContent: LandingPageContent = {
           { label: 'Storyworth en français', href: '/fr/blog/alternatives-storyworth-en-francais' },
           { label: 'Comment écrire une autobiographie', href: '/fr/blog/how-to-write-an-autobiography' },
           { label: '120 questions à poser à ses parents', href: '/fr/blog/questions-a-poser-a-ses-parents-et-grands-parents' },
+          { label: 'Écrire une biographie avec une IA', href: '/fr/blog/biographie-ia' },
           { label: 'Biographie ou autobiographie ?', href: '/blog-biographie/difference-entre-biographie-et-autobiographie' },
           { label: 'Autobiographie : définition et exemples', href: '/fr/blog/autobiographie-definition-exemples' },
         ],

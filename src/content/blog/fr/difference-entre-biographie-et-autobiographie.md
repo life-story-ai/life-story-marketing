@@ -20,6 +20,16 @@ related:
 
 Pour retenir : *auto* veut dire « soi-même » en grec, *bio* « la vie », *graphie* « écrire ». Une autobiographie est une biographie de soi, par soi.
 
+## C'est quoi, une biographie ?
+
+Une biographie est le récit de la vie d'une personne réelle, écrit par quelqu'un d'autre. L'auteur, appelé biographe, s'appuie sur des lettres, des archives, des photos et des témoignages. Elle peut couvrir toute une vie ou une seule période, et tenir en une page ou en mille.
+
+On y trouve en général la naissance et la famille, l'enfance et les études, le travail et les rencontres, les événements marquants, puis ce que la personne a laissé.
+
+## C'est quoi, une autobiographie ?
+
+Une autobiographie est le récit de sa propre vie, écrit par la personne qui l'a vécue. L'auteur dit le plus souvent « je », choisit ses souvenirs et les raconte avec du recul.
+
 ## Le tableau des différences
 
 | | Biographie | Autobiographie |
