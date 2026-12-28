@@ -353,7 +353,7 @@ export const itContent: LandingPageContent = {
   guarantee: {
     title: `🏆 Soddisfatti o rimborsati entro ${productFacts.refundDays} giorni`,
     description:
-      `Se il libro non convince lei o la persona a cui l’ha regalato, o se il regalo non viene mai usato, può chiedere il rimborso completo entro ${productFacts.refundDays} giorni dall’acquisto, purché nessun libro sia già stato stampato.`,
+      `Se il libro non convince lei o la persona a cui l’ha regalato, o se il regalo non viene mai usato, può chiedere il rimborso completo del suo piano entro ${productFacts.refundDays} giorni dall’acquisto, purché nessun libro sia già stato stampato.`,
   },
   examples: {
     title: 'Esempi di libri',

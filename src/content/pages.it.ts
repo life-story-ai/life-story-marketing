@@ -124,7 +124,7 @@ export const it: TranslatedPages = {
             <p>Ci riserviamo il diritto di modificare o interrompere un Servizio in qualsiasi momento. Lei può liberamente smettere di utilizzare i nostri Servizi in qualsiasi momento.</p>
             <h3>6. Rimborsi</h3>
             <p>Può ottenere il rimborso completo del suo piano se lo chiede entro 30 giorni dall’acquisto, purché nessun libro sia stato stampato. Non possiamo rimborsare un libro già stampato. Se il piano era un regalo, solo chi lo ha acquistato può chiedere il rimborso.</p>
-            <p>I regali per posta (il biglietto stampato e il libro di benvenuto) sono esclusi da questa politica di rimborso una volta spediti: il loro prezzo non viene rimborsato. Il piano resta rimborsabile come descritto sopra.</p>
+            <p>I regali per posta (il biglietto stampato e il libro di benvenuto) sono esclusi da questa politica di rimborso una volta spediti: il loro prezzo non viene rimborsato. Il piano resta rimborsabile come descritto sopra. Il libro di benvenuto non conta qui come libro stampato.</p>
             <p>Per chiedere un rimborso, ci scriva via email o dalla pagina dei contatti dell’app, indicando l’indirizzo email usato per l’acquisto. Questo diritto al rimborso si aggiunge ai diritti che la legge le riconosce come consumatore.</p>
             <p>Se ha pagato nell’app per iPhone, questo diritto al rimborso entro 30 giorni non si applica: solo Apple può rimborsarla, secondo le proprie regole. Faccia la richiesta su <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Se ha pagato nell’app per Android, questo diritto si applica come descritto sopra: ci scriva.</p>
             <h3>7. Esclusione di garanzie</h3>

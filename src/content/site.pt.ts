@@ -353,7 +353,7 @@ export const ptContent: LandingPageContent = {
   guarantee: {
     title: `🏆 Garantia de reembolso de ${productFacts.refundDays} dias`,
     description:
-      `Se você, sua mãe ou seu pai não gostar, ou se o presente nunca for usado, você pode pedir o reembolso total em até ${productFacts.refundDays} dias após a compra, desde que nenhum livro tenha sido impresso.`,
+      `Se você, sua mãe ou seu pai não gostar, ou se o presente nunca for usado, você pode pedir o reembolso total do seu plano em até ${productFacts.refundDays} dias após a compra, desde que nenhum livro tenha sido impresso.`,
   },
   examples: {
     title: 'Exemplos de livros',

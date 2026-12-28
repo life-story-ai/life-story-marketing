@@ -353,7 +353,7 @@ export const enContent: LandingPageContent = {
   guarantee: {
     title: `🏆 ${productFacts.refundDays}-day money-back guarantee`,
     description:
-      `If you or your parent are not satisfied, or if the gift is never used, you can request a full refund within ${productFacts.refundDays} days of purchase, as long as no book has been printed yet.`,
+      `If you or your parent are not satisfied, or if the gift is never used, you can request a full refund of your plan within ${productFacts.refundDays} days of purchase, as long as no book has been printed yet.`,
   },
   examples: {
     title: 'Sample books',

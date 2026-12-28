@@ -354,7 +354,7 @@ export const deContent: LandingPageContent = {
   guarantee: {
     title: `🏆 ${productFacts.refundDays} Tage Geld-zurück-Garantie`,
     description:
-      `Sie oder Ihre Eltern sind nicht zufrieden, oder das Geschenk wird nie genutzt? Dann können Sie innerhalb von ${productFacts.refundDays} Tagen nach dem Kauf die volle Erstattung verlangen, solange noch kein Buch gedruckt wurde.`,
+      `Sie oder Ihre Eltern sind nicht zufrieden, oder das Geschenk wird nie genutzt? Dann können Sie innerhalb von ${productFacts.refundDays} Tagen nach dem Kauf die volle Erstattung Ihres Pakets verlangen, solange noch kein Buch gedruckt wurde.`,
   },
   examples: {
     title: 'Beispiele für Bücher',

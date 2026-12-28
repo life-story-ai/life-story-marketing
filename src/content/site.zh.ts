@@ -353,7 +353,7 @@ export const zhContent: LandingPageContent = {
   guarantee: {
     title: `🏆 ${productFacts.refundDays} 天退款保证`,
     description:
-      `如果您或您的父母不满意，或者礼物一直没有使用，您可以在购买后 ${productFacts.refundDays} 天内申请全额退款，前提是还没有印刷任何纸质书。`,
+      `如果您或您的父母不满意，或者礼物一直没有使用，您可以在购买后 ${productFacts.refundDays} 天内申请套餐的全额退款，前提是还没有印刷任何纸质书。`,
   },
   examples: {
     title: '样书',

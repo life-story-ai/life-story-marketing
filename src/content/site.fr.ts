@@ -513,7 +513,7 @@ export const frContent: LandingPageContent = {
   guarantee: {
     title: `🏆 Garantie satisfait ou remboursé de ${productFacts.refundDays} jours`,
     description:
-      `Si vous ou votre parent n'êtes pas satisfait, ou si le cadeau n'est finalement pas utilisé, vous êtes intégralement remboursé jusqu'à ${productFacts.refundDays} jours après l'achat, tant qu'aucun livre n'a été imprimé.`,
+      `Si vous ou votre parent n'êtes pas satisfait, ou si le cadeau n'est finalement pas utilisé, votre formule vous est intégralement remboursée jusqu'à ${productFacts.refundDays} jours après l'achat, tant qu'aucun livre n'a été imprimé.`,
   },
   examples: {
     title: 'Exemples de livres',

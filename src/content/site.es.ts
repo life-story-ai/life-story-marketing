@@ -355,7 +355,7 @@ export const esContent: LandingPageContent = {
   guarantee: {
     title: `🏆 Garantía de devolución de ${productFacts.refundDays} días`,
     description:
-      `Si el resultado no le convence, a usted o a su padre o su madre, o si el regalo no llega a usarse, puede pedir el reembolso íntegro en los ${productFacts.refundDays} días siguientes a la compra, siempre que todavía no se haya impreso ningún libro.`,
+      `Si el resultado no le convence, a usted o a su padre o su madre, o si el regalo no llega a usarse, puede pedir el reembolso íntegro de su plan en los ${productFacts.refundDays} días siguientes a la compra, siempre que todavía no se haya impreso ningún libro.`,
   },
   examples: {
     title: 'Ejemplos de libros',
