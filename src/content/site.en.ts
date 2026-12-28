@@ -541,6 +541,7 @@ export const enContent: LandingPageContent = {
           { label: 'Storyworth vs. Life Story AI', href: '/blog/storyworth' },
           { label: 'How to Write an Autobiography', href: '/blog/how-to-write-an-autobiography' },
           { label: '120 Questions to Ask Your Parents', href: '/blog/questions-to-ask-your-parents-and-grandparents' },
+          { label: 'Best Life Story Apps', href: '/blog/best-life-story-apps' },
           { label: 'AI Biography Generator', href: '/blog/ai-biography-generator' },
           { label: 'Life Story Book Template', href: '/blog/life-story-book' },
           { label: 'AI Book Gifts Compared', href: '/blog/ai-book-gift' },

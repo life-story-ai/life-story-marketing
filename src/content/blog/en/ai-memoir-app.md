@@ -18,7 +18,7 @@ related:
 
 Writing a memoir can feel too big to begin. You have years of memories, photos, places and people in your head, but no obvious first chapter. An AI memoir app helps by turning the blank page into a conversation: it asks a question, you answer, and the answers slowly build into a book.
 
-This guide explains what such an app should do, what to check before choosing one, and how to use it without losing your own voice. If you only need a short bio or an ancestor's story, see [which AI biography generator fits](/blog/ai-biography-generator). We make one of these apps, Life Story AI, and we use it as the example; the checklist applies to any tool.
+This guide explains what such an app should do, what to check before choosing one, and how to use it without losing your own voice. If you only need a short bio or an ancestor's story, see [which AI biography generator fits](/blog/ai-biography-generator). To see how the main ones differ, read our [comparison of five life story apps](/blog/best-life-story-apps). We make one of these apps, Life Story AI, and we use it as the example; the checklist applies to any tool.
 
 ## What an AI memoir app should do
 

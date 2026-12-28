@@ -19,7 +19,7 @@ related:
 
 Most memory book services advertise a price close to $99. What you end up paying depends on four things the headline does not show: how many pages are included, what an extra copy costs, whether the plan renews, and who pays for shipping.
 
-This page puts nine services side by side. We publish one of them, Life Story AI, so we have an obvious interest. Every competitor figure comes from that company's own pages, with the date of the page we read, and each row of the last table says what that service does better than ours.
+This page puts nine services side by side. For a shorter list by need, see [five life story apps compared](/blog/best-life-story-apps). We publish one of them, Life Story AI, so we have an obvious interest. Every competitor figure comes from that company's own pages, with the date of the page we read, and each row of the last table says what that service does better than ours.
 
 **Snapshot: November 2026. Prices last checked: December 1, 2026.** This comparison was compiled from pages archived by the Internet Archive where they exist, and from the live sites on December 1, 2026 where they do not. All prices are list prices in US dollars; holiday discounts are listed separately near the end.
 
@@ -53,7 +53,7 @@ Other plans from the same companies:
 | --- | --- | --- | --- | --- |
 | Life Story AI | No | 1 year ($99), 2 years ($199), 6 months ($49) | Free | Free worldwide for the included books |
 | Storyworth | $199 plan renews at $99 a year; $69 and $99 plans do not | 1 year of questions; order the book within 3 months or renew | Free economy | Charged; estimated with its calculator |
-| Remento | Optional: $99 a year or $12 a month to keep recording | 1 year | Free | 32 other countries, from $10 |
+| Remento | $99 a year or $12 a month to keep recording; its help page says annual plans renew unless you turn it off | 1 year | Free | 32 other countries, from $10 |
 | StoryKeeper | No | No time limit | Free | Free in 19 countries, local prices |
 | MyStories | No | 1 year | Free on Premium | Free on Premium, "over 100 countries" |
 | Meminto | No | 2 years; 6 more months for $25.90 | $9.99 | From $7.99 depending on country |
