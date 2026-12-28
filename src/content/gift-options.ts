@@ -39,7 +39,6 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: 'Usually arrives in 2 to 3 weeks',
       },
     ],
-    note: 'The welcome book goes to most countries, the printed card to fewer (not to Canada, for example). The purchase page tells you before you pay.',
   },
   fr: {
     title: "Trois façons de l'offrir",
@@ -69,7 +68,6 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: 'Arrive en général en 2 à 3 semaines',
       },
     ],
-    note: "Nous envoyons le livre de bienvenue dans la plupart des pays, la carte imprimée dans un peu moins (pas au Canada, par exemple). La page d'achat vous l'indique avant le paiement.",
   },
   es: {
     title: 'Tres formas de regalarlo',
@@ -99,7 +97,6 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: 'Suele llegar en 2 o 3 semanas',
       },
     ],
-    note: 'Enviamos el libro de bienvenida a la mayoría de los países y la tarjeta impresa a algunos menos. La página de compra se lo indica antes de pagar.',
   },
   de: {
     title: 'Drei Arten, es zu verschenken',
@@ -129,7 +126,6 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: 'Kommt meist nach 2 bis 3 Wochen an',
       },
     ],
-    note: 'Das Willkommensbuch versenden wir in die meisten Länder, die gedruckte Karte in etwas weniger. Auf der Kaufseite sehen Sie das, bevor Sie bezahlen.',
   },
   it: {
     title: 'Tre modi per regalarlo',
@@ -159,7 +155,6 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: 'Arriva di solito in 2-3 settimane',
       },
     ],
-    note: 'Spediamo il libro di benvenuto nella maggior parte dei paesi e il biglietto stampato in un numero minore. La pagina di acquisto lo indica prima del pagamento.',
   },
   pt: {
     title: 'Três formas de presentear',
@@ -189,7 +184,6 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: 'Costuma chegar em 2 a 3 semanas',
       },
     ],
-    note: 'Ainda não enviamos o cartão impresso nem o livro de boas-vindas para o Brasil. Enviamos os dois para Portugal, o livro para a maioria dos outros países e o cartão para um número menor. A página de compra informa isso antes do pagamento.',
   },
   zh: {
     title: '三种送礼方式',
@@ -219,6 +213,5 @@ export const giftOptions: Record<Locale, GiftOptionsContent> = {
         arrival: '通常 2 至 3 周送达',
       },
     ],
-    note: '欢迎手册可寄往中国大陆、香港、澳门和新加坡，纸质贺卡暂不寄往这些地区；两者都暂不寄往台湾。其他国家和地区能否寄送，付款前可在购买页面查看。',
   },
 };

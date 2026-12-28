@@ -120,8 +120,6 @@ export interface GiftOptionsContent {
   title: string;
   description: string;
   items: Array<{ kind: GiftKind; name: string; price: string; description: string; detail: string; arrival?: string }>;
-  /** Where the gifts are not sent. */
-  note: string;
 }
 
 /** Line of text with an optional link, used by the announcement bar. */

@@ -19,7 +19,7 @@ const { content, locale } = Astro.props;
     <ul class="gift-options__list">
       {content.items.map((item) => (
         <li class="gift-options__item">
-          <Image class="gift-options__image" src={imageManifest[`gift-${item.kind}-${locale}`]} alt="" widths={[210, 420]} sizes="(max-width: 750px) 104px, 210px" />
+          <Image class="gift-options__image" src={imageManifest[`gift-${item.kind}-${locale}`]} alt="" widths={[320, 640]} sizes="(max-width: 750px) 120px, 320px" />
           <div class="gift-options__text">
             <h3 class="gift-options__name color-1 font-title">{item.name}</h3>
             <p class="gift-options__price">{item.price}</p>
@@ -30,6 +30,5 @@ const { content, locale } = Astro.props;
         </li>
       ))}
     </ul>
-    <p class="gift-options__note">{content.note}</p>
   </div>
 </section>
