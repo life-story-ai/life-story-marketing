@@ -77,7 +77,7 @@ It suits a parent who likes to tell stories and who is comfortable with email on
 
 **Right after payment.** Two things arrive in your inbox: a confirmation with an activation code, and a gift card as a PDF with the recipient's name and your message on it. The confirmation page also shows the code and a button to download the card, so you do not have to wait for the email.
 
-**Before you wrap it.** Print the card on ordinary A4 or letter paper. It has a blank line for the activation code: write in the code from your confirmation email (it is also shown on the confirmation page). Put the card in an envelope, or wrap it with something small that fits the idea, such as an old family photo or a pen.
+**Before you wrap it.** Print the card on ordinary A4 or letter paper. It has a blank line for the activation code: write in the code from your confirmation email (it is also shown on the confirmation page). Put the card in an envelope, or wrap it with something small that fits the idea, such as an old family photo or a pen. If you are early, or happy for something to arrive after Christmas, we can also post a printed card ($15, one to two weeks) or a welcome book with their name on it ($29, two to three weeks), delivery included.
 
 **On Christmas Day.** They open a card, not a book. The book does not exist yet, because their stories are not written yet. That is worth saying out loud when they open it: "This is the start. The book comes when you have told it."
 
@@ -101,8 +101,8 @@ Shipping of the books included in a plan is free worldwide. The printed book is 
 
 ### What it is not
 
-- **It is not a book by Christmas.** Nothing physical arrives before the holidays except what you print yourself. A full book usually takes months; our own estimate is ten to twenty hours of telling.
-- **It does not send the gift for you.** There is no email to the recipient on a date you pick. You hand over the card, or forward the PDF yourself.
+- **It is not a book by Christmas.** Unless you ordered a card or a welcome book by post early enough, nothing physical arrives before the holidays except what you print yourself. A full book usually takes months; our own estimate is ten to twenty hours of telling.
+- **It does not email the gift for you.** There is no email to the recipient on a date you pick. Unless you choose a gift by post, you hand over the card or forward the PDF yourself.
 - **It is not a hardcover**, and the book does not contain QR codes that play the original recordings. Voice answers become text.
 - **It does not work over a landline.** The storyteller needs an email address and a phone, tablet or computer.
 
@@ -118,7 +118,7 @@ This is the right worry to have about any gift that asks something of the person
 
 **If your parent will not do it alone,** do it with them. You can be the interviewer: you sit beside them (or call them), ask the questions and record the answers. On the Printed book plan two people can work on the same book, and the afternoons spent doing it are a gift of their own.
 
-**If it does not work out,** the purchase can be refunded in full within 30 days of the purchase date. Only the buyer can ask for the refund, and a book that has already been printed cannot be refunded. For a gift bought on December 20, that window closes on January 19, so it is worth helping them start in the first weeks of January.
+**If it does not work out,** the plan can be refunded in full within 30 days of the purchase date. Only the buyer can ask for the refund, and a book that has already been printed cannot be refunded. A card or welcome book sent by post is not refunded once shipped. For a gift bought on December 20, that window closes on January 19, so it is worth helping them start in the first weeks of January.
 
 ## Twelve questions for the Christmas table
 

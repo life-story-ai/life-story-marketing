@@ -31,7 +31,7 @@ Pourquoi c'est un beau cadeau :
 - **Toute la famille participe.** Avec les formules les plus complètes, vous ou vos frères et sœurs pouvez rejoindre le livre comme coauteurs pour ajouter photos et détails, ou comme intervieweurs pour poser vos propres questions.
 - **Il dure.** Le livre s'exporte en PDF ou en ePub, et chacun peut en commander un exemplaire.
 
-Vous pouvez imprimer la carte cadeau (avec son prénom et votre message) juste après l'achat, et le code d'activation arrive par e-mail : ça marche même à la dernière minute. Formules et prix sur la page [offrir une biographie](/fr-cadeau-biographie).
+Vous pouvez imprimer la carte cadeau (avec son prénom et votre message) juste après l'achat, et le code d'activation arrive par e-mail : ça marche même à la dernière minute. Si vous avez quelques semaines devant vous, nous pouvons aussi lui envoyer par la poste une carte imprimée (15 €, une à deux semaines) ou un livre de bienvenue à son nom (29 €, deux à trois semaines), livraison comprise. Formules et prix sur la page [offrir une biographie](/fr-cadeau-biographie).
 
 ## 2. Un livre de recettes de famille
 

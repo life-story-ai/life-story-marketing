@@ -71,7 +71,7 @@ C'est celui que nous proposons. Votre grand-mère répond à une question par se
 
 Il y a deux façons de faire.
 
-**En surprise, le jour même.** Vous achetez en ligne et recevez par e-mail une carte cadeau avec son prénom et votre message. Imprimez-la, notez-y le code d'activation et glissez-la dans une enveloppe. Elle commence quand elle veut : la durée court à partir de l'activation du code, pas du paiement. Cela marche même le samedi soir.
+**En surprise, le jour même.** Vous achetez en ligne et recevez par e-mail une carte cadeau avec son prénom et votre message. Imprimez-la, notez-y le code d'activation et glissez-la dans une enveloppe. Elle commence quand elle veut : la durée court à partir de l'activation du code, pas du paiement. Cela marche même le samedi soir. En vous y prenant quelques semaines avant, vous pouvez aussi lui faire envoyer par la poste une carte imprimée (15 €, une à deux semaines) ou un livre de bienvenue à son nom (29 €, deux à trois semaines), livraison comprise.
 
 **Commencé en janvier, avec le livre en main.** Créez le livre vous-même et devenez l'intervieweur : quelques après-midi avec elle, sur place ou au téléphone. Un livre complet demande en général 10 à 20 heures de récit, puis environ deux semaines d'impression et de livraison. Si le texte est prêt à la mi-février, le livre peut arriver à temps. Un livre court sur un seul sujet, comme son enfance, est bien plus réaliste que toute sa vie. Vous perdez la surprise, vous gagnez les après-midi.
 
@@ -89,8 +89,8 @@ La livraison des livres compris dans la formule est gratuite. Ce sont des livres
 
 - Nous n'imprimons pas de livre relié, et le livre ne contient pas d'audio.
 - Il faut une adresse e-mail et un téléphone, une tablette ou un ordinateur. Si elle n'en a pas, vous pouvez utiliser l'application à côté d'elle.
-- Nous ne lui envoyons rien le jour de la fête : c'est vous qui remettez la carte, ou qui la transférez.
-- Le remboursement est possible dans les 30 jours suivant l'achat, si aucun livre n'a été imprimé.
+- Nous ne lui envoyons pas d'e-mail le jour de la fête : sauf cadeau envoyé par la poste, c'est vous qui remettez la carte, ou qui la transférez.
+- Le remboursement est possible dans les 30 jours suivant l'achat, si aucun livre n'a été imprimé. Une carte ou un livre de bienvenue envoyé par la poste n'est plus remboursé une fois expédié.
 
 Si l'un de ces points vous gêne, notre [comparatif des prix des livres de vie](/blog/comparatif-prix-livre-de-vie) présente des services qui impriment des livres reliés ou gardent la voix.
 

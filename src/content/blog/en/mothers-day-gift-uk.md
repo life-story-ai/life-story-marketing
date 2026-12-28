@@ -71,7 +71,7 @@ This is the one we make. She answers one question a week by voice or by typing. 
 
 There are two ways to do it.
 
-**As a surprise on the day.** You buy it online and receive a gift card by email, with her name and your message. Print it, write the activation code on it and put it in an envelope. She starts when she likes: the time to write begins when the code is used, not on the day you pay. This works even on the Saturday evening.
+**As a surprise on the day.** You buy it online and receive a gift card by email, with her name and your message. Print it, write the activation code on it and put it in an envelope. She starts when she likes: the time to write begins when the code is used, not on the day you pay. This works even on the Saturday evening. With a few weeks to spare, we can also post her a printed card ($15, one to two weeks) or a welcome book with her name on it ($29, two to three weeks), delivery included.
 
 **Started in January, with the book in her hands.** Create the book yourself, act as the interviewer, and see her or call her for a few afternoons. A complete book usually takes 10 to 20 hours of telling, and printing and delivery take about two weeks. If the text is finished by mid-February, the book can arrive in time. A shorter book on one subject, such as her childhood, is a much safer plan than her whole life. You lose the surprise and gain the afternoons.
 
@@ -89,8 +89,8 @@ Our English site charges in US dollars, so your bank converts the price and may 
 
 - We do not print hardbacks, and the book has no audio in it.
 - She needs an email address and a phone, tablet or computer. If she has neither, you can use the app beside her.
-- We do not email her on the day. You give her the card, or forward it.
-- You can ask for a refund within 30 days of the purchase if no book has been printed.
+- We do not email her on the day. Unless you choose a gift by post, you give her the card, or forward it.
+- You can ask for a refund within 30 days of the purchase if no book has been printed. A card or welcome book sent by post is not refunded once shipped.
 
 If one of these is a problem, [our comparison for the UK, Canada and Australia](/blog/storyworth-alternatives-uk-canada-australia) lists services that charge in pounds and print hardbacks.
 

@@ -30,7 +30,7 @@ Beaucoup de pères et de grands-pères ne sont pas non plus des écrivains dans 
 ## Comment fonctionne le cadeau avec Life Story AI
 
 1. **Vous choisissez une formule** sur la [page cadeau](/fr-cadeau-biographie) et vous payez en ligne.
-2. **Vous imprimez la carte cadeau** juste après l'achat. Elle porte son prénom et votre message personnel ; le code d'activation s'affiche après le paiement et vous est envoyé par e-mail. Vous pouvez remettre la carte et le code au dessert ou les glisser dans une enveloppe.
+2. **Vous imprimez la carte cadeau** juste après l'achat. Elle porte son prénom et votre message personnel ; le code d'activation s'affiche après le paiement et vous est envoyé par e-mail. Vous pouvez remettre la carte et le code au dessert ou les glisser dans une enveloppe. Nous pouvons aussi envoyer par la poste une carte imprimée (15 €) ou un livre de bienvenue à son nom (29 €), livraison comprise : comptez une à trois semaines.
 3. **Votre proche active le code** et Lisa, la biographe IA, commence à lui poser des questions. Une nouvelle question arrive chaque semaine par e-mail, et il peut en traiter davantage s'il le souhaite.
 4. **Il répond à l'oral ou par écrit.** Les réponses orales sont transcrites. Vous pouvez vous asseoir à côté de lui et utiliser l'application à sa place, ou lui montrer une fois et le laisser continuer seul.
 5. **La famille peut participer.** Selon la formule, vous rejoignez le livre comme coauteur pour ajouter photos et détails, ou comme intervieweur pour envoyer vos propres questions.
@@ -44,7 +44,7 @@ Beaucoup de pères et de grands-pères ne sont pas non plus des écrivains dans 
 | Un narrateur, un livre imprimé | Livre imprimé, 99 € : 1 livre couleur, 1 an, le narrateur plus un invité |
 | Plusieurs frères et sœurs, ou les deux parents, et un exemplaire pour chacun | Famille, 199 € : 5 livres couleur, 2 ans, jusqu'à 10 participants |
 
-Les exemplaires supplémentaires coûtent 59 €, 39 € ou 29 € selon la formule, Les livres inclus sont livrés gratuitement dans le monde entier ; les commandes suivantes, y compris celles des proches, paient 9,90 € de livraison par commande. Un livre imprimé compte jusqu'à 250 pages couleur, avec des photos en illimité. Si le cadeau n'est jamais utilisé, vous pouvez demander un remboursement dans les 30 jours suivant l'achat.
+Les exemplaires supplémentaires coûtent 59 €, 39 € ou 29 € selon la formule. Les livres inclus sont livrés gratuitement dans le monde entier ; les commandes suivantes, y compris celles des proches, paient 9,90 € de livraison par commande. Un livre imprimé compte jusqu'à 250 pages couleur, avec des photos en illimité. Si le cadeau n'est jamais utilisé, vous pouvez demander un remboursement dans les 30 jours suivant l'achat. Une carte ou un livre de bienvenue envoyé par la poste n'est plus remboursé une fois expédié.
 
 ## Un cadeau pour papa
 
