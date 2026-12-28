@@ -23,9 +23,11 @@ const { center = false } = Astro.props;
     -webkit-overflow-scrolling: touch;
   }
 
-  .post__content :global(th),
-  .post__content :global(td) {
-    min-width: 9rem;
+  @media (max-width: 767px) {
+    .post__content :global(th),
+    .post__content :global(td) {
+      min-width: 9rem;
+    }
   }
 
   .post__content :global(img) {

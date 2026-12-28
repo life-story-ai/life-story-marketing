@@ -32,8 +32,8 @@ This page compares Storyworth, Remento, Meminto, Ever Journal and Life Story AI.
 
 | | How you answer | Who writes the text | Printed book | Price |
 | --- | --- | --- | --- | --- |
-| [Life Story AI](/autobiography) | Voice or typing, in a browser | You, with an AI biographer | Color paperback, up to 250 pages | $49 digital, $99 with one book |
-| [Storyworth](https://welcome.storyworth.com/storyworth-pricing) | Email, website or phone call | You; calls are transcribed, or written up on the color plan | Hardcover, up to 480 pages | $69 black and white, $99 color |
+| [Life Story AI](/autobiography) | Voice or typing, in a browser | You, with an AI biographer | Color paperback, up to 250 pages | $49 digital, $99 with one book, extra books from $29 |
+| [Storyworth](https://welcome.storyworth.com/storyworth-pricing) | Email, website or phone call | You; phone calls are transcribed | Hardcover, up to 480 pages | $69 black and white, $99 color |
 | [Remento](https://www.remento.co/) | Voice or video recording | Software, from the recording | Color hardcover, 200 pages included | $99, then $99 a year or $12 a month to continue |
 | [Meminto](https://meminto.com/pricing/) | Text, voice or video | You; voice is transcribed | Color hardcover, 100 pages included | $99, plus shipping |
 | [Ever Journal](https://www.ever-journal.com) | Typing, or voice on the paid plan | AI, and you approve each change | No, PDF on the paid plan | Free version; $7.99 a month or $59.99 a year |
