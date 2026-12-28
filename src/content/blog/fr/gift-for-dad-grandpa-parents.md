@@ -78,6 +78,8 @@ Pour un couple, le livre de vie peut devenir un projet commun : deux voix, une h
 
 S'il préfère parler qu'écrire, notre guide pour [enregistrer les histoires de famille à l'oral](/blog/record-family-stories-by-voice) explique comment rendre ces moments faciles.
 
+D'autres idées : [120 questions à poser à ses parents et grands-parents](/blog/questions-a-poser-a-ses-parents-et-grands-parents), avec un PDF gratuit.
+
 ## Comment l'offrir
 
 - **Expliquez pourquoi.** Un petit mot aide : « On veut connaître tes histoires, et on veut que les petits-enfants les gardent. »

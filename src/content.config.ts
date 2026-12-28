@@ -10,6 +10,8 @@ const blog = defineCollection({
       locale: z.enum(Object.keys(languages) as [Locale, ...Locale[]]),
       translationKey: z.string(),
       routeSlug: z.string(),
+      // Full address of an article that keeps one from outside the blog; it then needs its own file in src/pages.
+      path: z.string().optional(),
       title: z.string(),
       description: z.string(),
       excerpt: z.string(),

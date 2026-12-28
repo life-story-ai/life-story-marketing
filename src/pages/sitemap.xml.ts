@@ -21,7 +21,7 @@ export const GET: APIRoute = async () => {
   const entries = [
     ...getCanonicalSitePages(),
     ...blogPosts.map((post) => ({
-      path: getBlogPostPath(post.data.locale, post.data.routeSlug),
+      path: getBlogPostPath(post),
       lastmod: getBlogPostModifiedDate(post).toISOString(),
     })),
   ].sort((left, right) => left.path.localeCompare(right.path));

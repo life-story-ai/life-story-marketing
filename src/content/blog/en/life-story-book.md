@@ -76,7 +76,7 @@ The second one is a made-up example, but it shows what to look for when you inte
 5. **Write it the way they say it.** Cut the repetitions, keep the expressions. Read it back to them and correct names and dates.
 6. **Lay it out and print it.** One copy for each household, and a digital copy kept somewhere safe.
 
-If you need questions, there are 25 in our guide to [a grandmother's biography](/blog/write-your-grandmothers-biography) and 30 in [how to write an autobiography](/blog/how-to-write-an-autobiography).
+If you need questions, print our free list of [120 questions to ask your parents and grandparents](/blog/questions-to-ask-your-parents-and-grandparents). There are also 25 in our guide to [a grandmother's biography](/blog/write-your-grandmothers-biography) and 30 in [how to write an autobiography](/blog/how-to-write-an-autobiography).
 
 ## Three ways to make one
 

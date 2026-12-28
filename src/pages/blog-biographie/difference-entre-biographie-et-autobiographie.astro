@@ -1,5 +1,9 @@
 ---
-import RedirectPage from '../../components/RedirectPage.astro';
+/** This article ranked on Google at this address on the previous site, so it stays here instead of under /fr/blog. */
+import BlogPostPage from '../../components/BlogPostPage.astro';
+import { getBlogPostPropsByPath } from '../../lib/blog';
+
+const props = await getBlogPostPropsByPath('/blog-biographie/difference-entre-biographie-et-autobiographie');
 ---
 
-<RedirectPage to={'/fr/blog/how-to-write-an-autobiography'} />
+<BlogPostPage {...props} />

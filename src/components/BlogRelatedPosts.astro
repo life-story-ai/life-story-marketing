@@ -19,7 +19,7 @@ const { posts, ui } = Astro.props;
       <ul class="blog-related__list">
         {posts.map((post) => (
           <li class="blog-related__item">
-            <a class="blog-related__link" href={withSitePath(getBlogPostPath(post.data.locale, post.data.routeSlug))}>
+            <a class="blog-related__link" href={withSitePath(getBlogPostPath(post))}>
               <Image src={post.data.cover} alt="" width={240} class="blog-related__image" />
               <span class="blog-related__name">{post.data.title}</span>
             </a>

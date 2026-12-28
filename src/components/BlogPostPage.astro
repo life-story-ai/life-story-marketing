@@ -30,7 +30,7 @@ const { Content } = await render(post);
 const { locale } = post.data;
 const ui = getBlogUiContent(locale);
 const landingContent = getLandingPageContent(locale);
-const canonicalPath = getBlogPostPath(locale, post.data.routeSlug);
+const canonicalPath = getBlogPostPath(post);
 // Without a translation, the menu goes to the blog of the other language.
 const languagePaths = { ...blogIndexPaths, ...articlePaths };
 const nav = {

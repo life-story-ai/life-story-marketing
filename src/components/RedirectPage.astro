@@ -6,6 +6,8 @@
  * it forwards the query string, so a visit from Google or an ad is not
  * recorded as Direct on the target page. Without JavaScript the meta refresh
  * still sends the visitor on immediately.
+ * Redirects inside the site have no noindex: Google then reads the refresh as
+ * a permanent redirect, a signal to show the new page instead of the old one.
  */
 import { withSitePath } from '../lib/i18n';
 
@@ -17,6 +19,8 @@ interface Props {
 const { to } = Astro.props;
 const target = to.startsWith('/') ? withSitePath(to) : to;
 const canonical = new URL(target, Astro.site ?? 'https://life-story.ai/').toString();
+// A canonical address has no #section.
+const canonicalHref = canonical.split('#')[0];
 const faviconIcoHref = withSitePath('/favicon.ico');
 const faviconPngHref = withSitePath('/favicon.png');
 const appleTouchIconHref = withSitePath('/apple-touch-icon.png');
@@ -28,8 +32,8 @@ const trackingLinksScriptSrc = withSitePath('/scripts/tracking-links.js');
   <head>
     <meta charset="utf-8" />
     <title>Redirecting…</title>
-    <meta name="robots" content="noindex" />
-    <link rel="canonical" href={canonical} />
+    {!to.startsWith('/') && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={canonicalHref} />
     <link rel="icon" href={faviconIcoHref} sizes="any" />
     <link rel="icon" type="image/png" href={faviconPngHref} />
     <link rel="apple-touch-icon" href={appleTouchIconHref} />
