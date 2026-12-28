@@ -11,8 +11,8 @@ export function getBlogIndexPath(locale: Locale) {
   return locale === 'en' ? '/blog' : `${localeRoot(locale)}/blog`;
 }
 
-export function getBlogPostPath(locale: Locale, slug: string) {
-  return `${getBlogIndexPath(locale)}/${slug}`;
+export function getBlogPostPath({ data: { locale, routeSlug, path } }: BlogPostEntry) {
+  return path ?? `${getBlogIndexPath(locale)}/${routeSlug}`;
 }
 
 export function sortBlogPosts(posts: BlogPostEntry[]) {
@@ -29,7 +29,7 @@ export function getArticlePaths(post: BlogPostEntry, posts: BlogPostEntry[]): Lo
   return Object.fromEntries(
     posts
       .filter((candidate) => candidate.data.translationKey === post.data.translationKey)
-      .map((candidate) => [candidate.data.locale, getBlogPostPath(candidate.data.locale, candidate.data.routeSlug)]),
+      .map((candidate) => [candidate.data.locale, getBlogPostPath(candidate)]),
   );
 }
 
@@ -80,19 +80,30 @@ export function getRelatedBlogPosts(post: BlogPostEntry, posts: BlogPostEntry[],
   return picked.slice(0, count);
 }
 
-/** Routes of the article pages of one language, with the props of BlogPostPage. */
+/** Props of BlogPostPage. */
+function getBlogPostProps(post: BlogPostEntry, allPosts: BlogPostEntry[]) {
+  return { post, articlePaths: getArticlePaths(post, allPosts), relatedPosts: getRelatedBlogPosts(post, allPosts) };
+}
+
+/** Props of BlogPostPage for the article that keeps the address `path`. */
+export async function getBlogPostPropsByPath(path: string) {
+  const allPosts = await getCollection('blog', ({ data }) => !data.draft);
+  const post = allPosts.find(({ data }) => data.path === path);
+  if (!post) {
+    throw new Error(`No article has the address ${path}.`);
+  }
+  return getBlogPostProps(post, allPosts);
+}
+
+/** Routes of the article pages under the blog of one language. */
 export async function getBlogPostStaticPaths(locale: Locale) {
   const allPosts = await getCollection('blog', ({ data }) => !data.draft);
 
   return allPosts
-    .filter((post) => post.data.locale === locale)
+    .filter((post) => post.data.locale === locale && !post.data.path)
     .map((post) => ({
       params: { slug: post.data.routeSlug },
-      props: {
-        post,
-        articlePaths: getArticlePaths(post, allPosts),
-        relatedPosts: getRelatedBlogPosts(post, allPosts),
-      },
+      props: getBlogPostProps(post, allPosts),
     }));
 }
 

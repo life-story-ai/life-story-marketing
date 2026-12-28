@@ -29,7 +29,7 @@ Start by building a fuller picture of your grandmother's life. Talk with relativ
 
 Open-ended questions invite richer answers. Keep sessions short (thirty to forty-five minutes is plenty), ask one question at a time and let silences last: the best memories often come after a pause. Record the conversation so you can listen again instead of taking notes. Our guide to [recording family stories by voice](/blog/record-family-stories-by-voice) has more tips on making these sessions relaxed.
 
-Here are 25 questions, grouped by period of her life.
+Here are 25 questions, grouped by period of her life. For more, print our free list of [120 questions to ask parents and grandparents](/blog/questions-to-ask-your-parents-and-grandparents).
 
 **Childhood**
 

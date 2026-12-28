@@ -29,7 +29,7 @@ Commencez par reconstituer la vie de votre grand-mère dans ses grandes lignes. 
 
 Les questions ouvertes appellent des réponses plus riches. Prévoyez des séances courtes (trente à quarante-cinq minutes suffisent), posez une seule question à la fois et laissez durer les silences : les plus beaux souvenirs arrivent souvent après une pause. Enregistrez la conversation pour pouvoir la réécouter au lieu de prendre des notes. Notre guide pour [enregistrer les histoires de famille à l'oral](/blog/record-family-stories-by-voice) donne d'autres conseils pour que ces moments restent détendus.
 
-Voici 25 questions, classées par période de sa vie.
+Voici 25 questions, classées par période de sa vie. Pour aller plus loin, imprimez notre liste gratuite de [120 questions à poser à ses parents et grands-parents](/blog/questions-a-poser-a-ses-parents-et-grands-parents).
 
 **L'enfance**
 

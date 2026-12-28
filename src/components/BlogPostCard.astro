@@ -11,7 +11,7 @@ interface Props {
 }
 
 const { post, ui } = Astro.props;
-const href = withSitePath(getBlogPostPath(post.data.locale, post.data.routeSlug));
+const href = withSitePath(getBlogPostPath(post));
 ---
 
 <article class="postItem" role="article">

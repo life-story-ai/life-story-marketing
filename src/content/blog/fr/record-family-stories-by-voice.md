@@ -50,7 +50,7 @@ Trente à quarante-cinq minutes suffisent. Les personnes âgées se fatiguent, e
 - Qu'as-tu emporté avec toi quand tu as déménagé ?
 - Quelle chanson te ramène tout droit à tes vingt ans ?
 
-Les questions précises transforment les souvenirs en récits, et chaque enregistrement reste assez court pour être mené au bout.
+Les questions précises transforment les souvenirs en récits, et chaque enregistrement reste assez court pour être mené au bout. Vous pouvez imprimer nos [120 questions à poser à ses parents et grands-parents](/blog/questions-a-poser-a-ses-parents-et-grands-parents) et garder la feuille près du téléphone.
 
 ## Ce sont les relances qui comptent
 

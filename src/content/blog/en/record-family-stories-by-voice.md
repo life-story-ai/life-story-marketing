@@ -50,7 +50,7 @@ Big questions like "Tell me your life story" are intimidating. Small, concrete o
 - What did you carry with you when you moved?
 - What song takes you straight back to your twenties?
 
-Specific questions make memories into stories, and they keep each recording short enough to finish.
+Specific questions make memories into stories, and they keep each recording short enough to finish. You can print our [120 questions to ask your parents and grandparents](/blog/questions-to-ask-your-parents-and-grandparents) and keep the sheet next to the phone.
 
 ## Follow-up questions matter most
 

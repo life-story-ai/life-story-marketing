@@ -78,6 +78,8 @@ For parents, a life story book can become a shared project: two voices and one f
 
 If he likes talking more than writing, our guide to [recording family stories by voice](/blog/record-family-stories-by-voice) explains how to make the sessions easy.
 
+More ideas: [120 questions to ask your parents and grandparents](/blog/questions-to-ask-your-parents-and-grandparents), with a free PDF.
+
 ## How to present the gift
 
 - **Explain why.** A short note helps: "We want to know your stories, and we want the grandchildren to have them."

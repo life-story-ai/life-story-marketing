@@ -95,7 +95,7 @@ Si vous préférez parler plutôt qu'écrire, nous éditons Life Story AI : Lisa
 
 ### Quelle est la différence entre une autobiographie et une biographie ?
 
-L'auteur. Dans une autobiographie, la personne raconte sa propre vie. Dans une biographie, quelqu'un d'autre la raconte. Si vous écrivez sur votre grand-mère, c'est [une biographie](/blog/write-your-grandmothers-biography).
+L'auteur. Dans une autobiographie, la personne raconte sa propre vie. Dans une biographie, quelqu'un d'autre la raconte. Voyez [le tableau des différences et des exemples](/blog-biographie/difference-entre-biographie-et-autobiographie). Si vous écrivez sur votre grand-mère, c'est [une biographie](/blog/write-your-grandmothers-biography).
 
 ### Une autobiographie dit-elle toujours la vérité ?
 
