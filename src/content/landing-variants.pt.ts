@@ -144,6 +144,8 @@ export const ptVariants: Record<LandingVariantKey, LandingVariantFactory> = {
         { label: 'Avó', href: '/pt/biografia-avo' },
         { label: 'Preços', href: '#new-pricing' },
       ],
+      buyCta: { label: `Dar de presente – ${links.price}`, href: links.gift, primary: true },
+      giftPlans: true,
       overrides: {
         meta: {
           title: 'Escrever a biografia da sua mãe – Life Story AI',
@@ -187,7 +189,7 @@ export const ptVariants: Record<LandingVariantKey, LandingVariantFactory> = {
           secondaryCta: { label: 'Vou escrever com ela', href: links.start },
           info: 'Você pode ajudá-la a escrever, entrevistá-la ou deixar que a Lisa a guie diretamente.',
         },
-        faq: faqSubset(base, ['for-someone-else', 'lisa', 'devices', 'participants', 'time-to-write', 'page-limit']),
+        faq: faqSubset(base, ['for-someone-else', 'gift', 'gift-follow', 'lisa', 'devices', 'participants', 'time-to-write', 'page-limit', 'refund']),
       },
     }),
 
@@ -199,6 +201,8 @@ export const ptVariants: Record<LandingVariantKey, LandingVariantFactory> = {
         { label: 'Para a mãe', href: '/pt/biografia-mae' },
         { label: 'Preços', href: '#new-pricing' },
       ],
+      buyCta: { label: `Dar de presente – ${links.price}`, href: links.gift, primary: true },
+      giftPlans: true,
       overrides: {
         meta: {
           title: 'Escrever a biografia da sua avó – Life Story AI',
@@ -242,7 +246,7 @@ export const ptVariants: Record<LandingVariantKey, LandingVariantFactory> = {
           secondaryCta: { label: 'Vou escrever com ela', href: links.start },
           info: 'Os familiares podem ajudar com as perguntas, as fotos e a edição.',
         },
-        faq: faqSubset(base, ['for-someone-else', 'lisa', 'devices', 'questions-per-week', 'participants', 'delivery']),
+        faq: faqSubset(base, ['for-someone-else', 'gift', 'gift-follow', 'lisa', 'devices', 'questions-per-week', 'participants', 'delivery', 'refund']),
       },
     }),
 

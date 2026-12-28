@@ -144,6 +144,8 @@ export const itVariants: Record<LandingVariantKey, LandingVariantFactory> = {
         { label: 'Per la nonna', href: '/it/biografia-nonna' },
         { label: 'Prezzi', href: '#new-pricing' },
       ],
+      buyCta: { label: `Regala Life Story – ${links.price}`, href: links.gift, primary: true },
+      giftPlans: true,
       overrides: {
         meta: {
           title: 'Scrivere la biografia della mamma – Life Story AI',
@@ -187,7 +189,7 @@ export const itVariants: Record<LandingVariantKey, LandingVariantFactory> = {
           secondaryCta: { label: 'Lo scriviamo insieme', href: links.start },
           info: 'Può aiutarla a scrivere, intervistarla, o lasciare che sia Lisa a guidarla.',
         },
-        faq: faqSubset(base, ['for-someone-else', 'lisa', 'devices', 'participants', 'time-to-write', 'page-limit']),
+        faq: faqSubset(base, ['for-someone-else', 'gift', 'gift-follow', 'lisa', 'devices', 'participants', 'time-to-write', 'page-limit', 'refund']),
       },
     }),
 
@@ -199,6 +201,8 @@ export const itVariants: Record<LandingVariantKey, LandingVariantFactory> = {
         { label: 'Per la mamma', href: '/it/biografia-madre' },
         { label: 'Prezzi', href: '#new-pricing' },
       ],
+      buyCta: { label: `Regala Life Story – ${links.price}`, href: links.gift, primary: true },
+      giftPlans: true,
       overrides: {
         meta: {
           title: 'Scrivere la biografia della nonna – Life Story AI',
@@ -242,7 +246,7 @@ export const itVariants: Record<LandingVariantKey, LandingVariantFactory> = {
           secondaryCta: { label: 'Lo scriviamo insieme', href: links.start },
           info: 'I familiari possono aiutare con le domande, le foto e le correzioni.',
         },
-        faq: faqSubset(base, ['for-someone-else', 'lisa', 'devices', 'questions-per-week', 'participants', 'delivery']),
+        faq: faqSubset(base, ['for-someone-else', 'gift', 'gift-follow', 'lisa', 'devices', 'questions-per-week', 'participants', 'delivery', 'refund']),
       },
     }),
 
