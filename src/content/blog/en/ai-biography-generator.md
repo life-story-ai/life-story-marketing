@@ -42,7 +42,7 @@ The last two sentences matter most: without them, a chatbot may fill gaps with i
 
 ## 2. The biography of an ancestor: free prompt
 
-[MyHeritage's AI Biographer](https://www.myheritage.com/help/en/articles/12852477-what-is-ai-biographer-and-how-do-i-use-it) writes a biography of a person in your family tree from the tree and matching historical records (its Enhanced version also uses the web), and emails it to you as a PDF. It only works for people who have died, and free use is limited.
+[MyHeritage's AI Biographer](https://www.myheritage.com/help/en/articles/12852477-what-is-ai-biographer-and-how-do-i-use-it) writes a biography of a person in your family tree and emails it to you as a PDF. The Standard version uses only the person's profile; the Enhanced version adds historical records, other family trees and information from the web. It only works for people who have died, and free use is limited.
 
 If you have your own notes, use this prompt:
 
@@ -115,7 +115,7 @@ Yes, if you supply the facts. If the person is not famous, the AI probably knows
 
 ### What is the difference between a biography and an autobiography?
 
-You write your own autobiography. A biography is written by someone else. If you interview your mother and the book says "I", it reads as her autobiography, even if you typed it.
+You write your own autobiography. A biography is written by someone else. If you interview your mother and the book says "I", it reads as her autobiography, even if you typed it. For more, see the [table of differences](/blog/difference-between-biography-and-autobiography).
 
 ### Can I write about a living relative?
 
