@@ -7,7 +7,7 @@ const book = (locale: Locale) => giftByPostPrice('book', locale);
 
 /**
  * The three ways to give Life Story, shown on the gift pages.
- * Their names, prices and countries are those of the purchase page of the app
+ * Their names and prices are those of the purchase page of the app
  * (`GiftDelivery` and `gift_post.*` there): change both together.
  */
 export const giftOptions: Record<Locale, GiftOptionsContent> = {
