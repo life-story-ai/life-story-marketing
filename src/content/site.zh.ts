@@ -490,7 +490,7 @@ export const zhContent: LandingPageContent = {
         id: 'refund',
         question: '退款政策是怎样的？',
         answer:
-          `如果您对购买不满意，只需在购买后 ${productFacts.refundDays} 天内提交退款申请，即可获得全额退款。已经印刷的书无法退款。如果是礼物，只有购买者可以申请退款。`,
+          `如果您对购买不满意，只需在购买后 ${productFacts.refundDays} 天内提交退款申请，即可获得全额退款。已经印刷的书和已经寄出的邮寄礼物无法退款。如果是礼物，只有购买者可以申请退款。`,
       },
       { id: 'format', question: '纸质书是什么尺寸？', answer: '纸质书为 A5 尺寸：14.8 × 21 厘米（5.8 × 8.3 英寸）。' },
       { id: 'delivery', question: '可以配送到哪些地方？', answer: '写好的纸质书可配送到世界各地。邮寄的礼物可寄往的国家和地区较少，购买页面会说明。' },

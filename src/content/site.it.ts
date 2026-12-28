@@ -490,7 +490,7 @@ export const itContent: LandingPageContent = {
         id: 'refund',
         question: 'Qual è la vostra politica di rimborso?',
         answer:
-          `Se l’acquisto non la soddisfa, basta inviare una richiesta di rimborso entro ${productFacts.refundDays} giorni dall’acquisto. Riceverà un rimborso completo. Non possiamo rimborsare i libri già stampati. Per i regali, solo chi ha effettuato l’acquisto può chiedere il rimborso.`,
+          `Se l’acquisto non la soddisfa, basta inviare una richiesta di rimborso entro ${productFacts.refundDays} giorni dall’acquisto. Riceverà un rimborso completo. Non possiamo rimborsare i libri già stampati né i regali per posta già spediti. Per i regali, solo chi ha effettuato l’acquisto può chiedere il rimborso.`,
       },
       { id: 'format', question: 'Qual è il formato del libro stampato?', answer: 'Il libro stampato è in formato A5 (14,8 × 21 cm).' },
       { id: 'delivery', question: 'Dove consegnate?', answer: 'Consegniamo i libri stampati in tutto il mondo. I regali per posta arrivano in meno paesi: lo indica la pagina di acquisto.' },

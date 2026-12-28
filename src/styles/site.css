@@ -1097,6 +1097,14 @@ a:not(.btn):hover {
   font-weight: 600;
 }
 
+.gift-options__refund {
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.5;
+  margin: 20px 0 0;
+  text-align: center;
+}
+
 @media only screen and (max-width: 750px) {
   .gift-options__list {
     grid-template-columns: 1fr;

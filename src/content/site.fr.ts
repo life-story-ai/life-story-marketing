@@ -142,7 +142,7 @@ const frFaq: FaqItem[] = [
     id: 'refund',
     question: 'Quelle est votre politique de retour ?',
     answer:
-      `Si vous n'êtes pas satisfait de votre achat, remplissez simplement un formulaire de demande de remboursement dans les ${productFacts.refundDays} jours après l'achat. Vous serez alors intégralement remboursé. Nous ne pouvons pas vous rembourser si le livre a déjà été imprimé. En cas de cadeau, seul l'acheteur peut faire la demande et être remboursé.`,
+      `Si vous n'êtes pas satisfait de votre achat, remplissez simplement un formulaire de demande de remboursement dans les ${productFacts.refundDays} jours après l'achat. Vous serez alors intégralement remboursé. Nous ne pouvons pas vous rembourser si le livre a déjà été imprimé. Les cadeaux envoyés par la poste ne sont plus remboursés une fois expédiés. En cas de cadeau, seul l'acheteur peut faire la demande et être remboursé.`,
   },
   {
     id: 'format',

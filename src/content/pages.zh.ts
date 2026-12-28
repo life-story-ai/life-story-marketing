@@ -107,7 +107,7 @@ export const zh: TranslatedPages = {
     seoTitle: '服务条款 | Life Story AI',
     seoDescription: '阅读使用 Life Story AI 产品和服务所适用的服务条款。',
     heroTitle: '服务条款',
-    heroSubtitle: '最后更新：2026 年 12 月 27 日',
+    heroSubtitle: '最后更新：2026 年 12 月 28 日',
     html: `
             <p>感谢您使用我们的产品和服务。本服务由个体经营者（entrepreneur individuel）Florian Noirbent 提供，地址：5 bis rue des Perrais, 41100 Naveil, France（法国）。</p>
             <h3>1. 接受条款</h3>
@@ -124,6 +124,7 @@ export const zh: TranslatedPages = {
             <p>我们保留随时修改或停止某项服务的权利。您可以随时停止使用我们的服务。</p>
             <h3>6. 退款</h3>
             <p>只要还没有印刷任何书，您在购买后 30 天内提出申请，即可获得套餐的全额退款。已经印刷的书无法退款。如果套餐是礼物，只有购买人可以申请退款。</p>
+            <p>邮寄的礼物（纸质贺卡和欢迎手册）一经寄出，不再适用本退款政策，其费用不予退还。套餐本身仍可按上述规定退款。</p>
             <p>如需申请退款，请通过电子邮件或应用内的“联系我们”页面与我们联系，并注明购买时使用的邮箱。本保证是在法律赋予您的消费者权利之外另行提供的。</p>
             <p>如果您是在 iPhone 应用中付款的，则不适用 30 天退款保证：只有 Apple 可以按照其自身规则为您退款，请在 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> 申请。如果您是在 Android 应用中付款的，则适用上述退款保证，请与我们联系。</p>
             <h3>7. 免责声明</h3>

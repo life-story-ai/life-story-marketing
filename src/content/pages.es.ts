@@ -107,7 +107,7 @@ export const es: TranslatedPages = {
     seoTitle: 'Condiciones de uso | Life Story AI',
     seoDescription: 'Lea las condiciones que rigen el uso de los productos y servicios de Life Story AI.',
     heroTitle: 'Condiciones de uso',
-    heroSubtitle: 'Última actualización: 27 de diciembre de 2026',
+    heroSubtitle: 'Última actualización: 28 de diciembre de 2026',
     html: `
             <p>Gracias por utilizar nuestros productos y servicios. Los Servicios los presta Florian Noirbent, empresario individual (entrepreneur individuel), con domicilio en 5 bis rue des Perrais, 41100 Naveil, Francia.</p>
             <h3>1. Aceptación de las condiciones</h3>
@@ -124,6 +124,7 @@ export const es: TranslatedPages = {
             <p>Nos reservamos el derecho de modificar o interrumpir un Servicio en cualquier momento. Usted es libre de dejar de utilizar nuestros Servicios en cualquier momento.</p>
             <h3>6. Reembolsos</h3>
             <p>Puede obtener el reembolso íntegro de su plan si lo solicita en los 30 días siguientes a la compra, siempre que no se haya impreso ningún libro. No podemos reembolsar un libro que ya se ha impreso. Si el plan era un regalo, solo la persona que lo compró puede pedir el reembolso.</p>
+            <p>Los regalos por correo postal (la tarjeta impresa y el libro de bienvenida) quedan excluidos de esta política de reembolso una vez enviados: no reembolsamos su precio. El plan en sí se puede seguir reembolsando como se describe arriba.</p>
             <p>Para pedir un reembolso, escríbanos por correo electrónico o desde la página de contacto de la aplicación e indíquenos la dirección de correo electrónico que usó para la compra. Este derecho de reembolso se suma a los derechos que la ley le reconoce como consumidor.</p>
             <p>Si pagó en la aplicación para iPhone, este derecho de reembolso de 30 días no se aplica: solo Apple puede hacerle el reembolso, según sus propias reglas. Pídalo en <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Si pagó en la aplicación para Android, este derecho se aplica tal como se describe más arriba: escríbanos.</p>
             <h3>7. Exclusión de garantías</h3>
