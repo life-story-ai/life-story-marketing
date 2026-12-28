@@ -78,22 +78,4 @@ Ever Journal is for writing your own story a little at a time, on the web, iPhon
 4. **Check what happens after a year:** does the plan renew, and can you still read and export the stories?
 5. **Try one question before you pay.** Ask your parent "What did your street look like when you were eight?" If they talk for ten minutes, the project will work. We have [120 questions to print](/blog/questions-to-ask-your-parents-and-grandparents) if you need more.
 
-## Common questions
-
-### Is there a free life story app?
-
-Ever Journal has a free version with a limited number of questions. The four services that print a book are paid.
-
-### Which life story app works on an ordinary phone?
-
-Storyworth takes answers by phone, landline included. Meminto offers storytelling by phone as a $35.90 add-on.
-
-### Can an app write my life story for me?
-
-It can turn your answers into readable chapters. It can't know what you haven't told it. Our guide to [AI memoir apps](/blog/ai-memoir-app) explains what to check.
-
-### How did you choose these apps?
-
-We picked three well-known services that print a book, and one app that works without printing. Nobody paid to be here. One disclosure: Ever Journal and Life Story AI agreed to list each other. If a price or a fact is out of date, write to us and we will correct it.
-
-*Prices and features read on the companies' own websites and help pages, December 26 to 28, 2026.*
+*Prices and features read on the companies' own websites and help pages, December 26 to 28, 2026. Ever Journal and Life Story AI agreed to list each other; nobody paid to be here.*
