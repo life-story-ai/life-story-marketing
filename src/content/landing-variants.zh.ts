@@ -144,6 +144,8 @@ export const zhVariants: Record<LandingVariantKey, LandingVariantFactory> = {
         { label: '奶奶外婆', href: '/zh/grandmother-biography' },
         { label: '价格', href: '#new-pricing' },
       ],
+      buyCta: { label: `赠送 Life Story – ${links.price}`, href: links.gift, primary: true },
+      giftPlans: true,
       overrides: {
         meta: {
           title: '为妈妈写一本传记 – Life Story AI',
@@ -187,7 +189,7 @@ export const zhVariants: Record<LandingVariantKey, LandingVariantFactory> = {
           secondaryCta: { label: '我和她一起写', href: links.start },
           info: '您可以帮她写，向她提问，也可以让 Lisa 直接引导她。',
         },
-        faq: faqSubset(base, ['for-someone-else', 'lisa', 'devices', 'participants', 'time-to-write', 'page-limit']),
+        faq: faqSubset(base, ['for-someone-else', 'gift', 'gift-follow', 'lisa', 'devices', 'participants', 'time-to-write', 'page-limit', 'refund']),
       },
     }),
 
@@ -199,6 +201,8 @@ export const zhVariants: Record<LandingVariantKey, LandingVariantFactory> = {
         { label: '送妈妈', href: '/zh/mother-biography' },
         { label: '价格', href: '#new-pricing' },
       ],
+      buyCta: { label: `赠送 Life Story – ${links.price}`, href: links.gift, primary: true },
+      giftPlans: true,
       overrides: {
         meta: {
           title: '为奶奶或外婆写传记 – Life Story AI',
@@ -242,7 +246,7 @@ export const zhVariants: Record<LandingVariantKey, LandingVariantFactory> = {
           secondaryCta: { label: '我和她一起写', href: links.start },
           info: '家人可以帮忙提问、添加照片和修改文字。',
         },
-        faq: faqSubset(base, ['for-someone-else', 'lisa', 'devices', 'questions-per-week', 'participants', 'delivery']),
+        faq: faqSubset(base, ['for-someone-else', 'gift', 'gift-follow', 'lisa', 'devices', 'questions-per-week', 'participants', 'delivery', 'refund']),
       },
     }),
 

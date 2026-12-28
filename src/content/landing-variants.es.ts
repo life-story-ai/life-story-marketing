@@ -144,6 +144,8 @@ export const esVariants: Record<LandingVariantKey, LandingVariantFactory> = {
         { label: 'Para la abuela', href: '/es/biografia-abuela' },
         { label: 'Precios', href: '#new-pricing' },
       ],
+      buyCta: { label: `Regalar Life Story – ${links.price}`, href: links.gift, primary: true },
+      giftPlans: true,
       overrides: {
         meta: {
           title: 'Escribir la biografía de su madre – Life Story AI',
@@ -187,7 +189,7 @@ export const esVariants: Record<LandingVariantKey, LandingVariantFactory> = {
           secondaryCta: { label: 'Lo escribiré con ella', href: links.start },
           info: 'Puede ayudarla a escribir, entrevistarla o dejar que Lisa la guíe directamente.',
         },
-        faq: faqSubset(base, ['for-someone-else', 'lisa', 'devices', 'participants', 'time-to-write', 'page-limit']),
+        faq: faqSubset(base, ['for-someone-else', 'gift', 'gift-follow', 'lisa', 'devices', 'participants', 'time-to-write', 'page-limit', 'refund']),
       },
     }),
 
@@ -199,6 +201,8 @@ export const esVariants: Record<LandingVariantKey, LandingVariantFactory> = {
         { label: 'Para mamá', href: '/es/biografia-madre' },
         { label: 'Precios', href: '#new-pricing' },
       ],
+      buyCta: { label: `Regalar Life Story – ${links.price}`, href: links.gift, primary: true },
+      giftPlans: true,
       overrides: {
         meta: {
           title: 'Escribir la biografía de su abuela – Life Story AI',
@@ -242,7 +246,7 @@ export const esVariants: Record<LandingVariantKey, LandingVariantFactory> = {
           secondaryCta: { label: 'Lo escribiré con ella', href: links.start },
           info: 'La familia puede ayudar con las preguntas, las fotos y la revisión de los textos.',
         },
-        faq: faqSubset(base, ['for-someone-else', 'lisa', 'devices', 'questions-per-week', 'participants', 'delivery']),
+        faq: faqSubset(base, ['for-someone-else', 'gift', 'gift-follow', 'lisa', 'devices', 'questions-per-week', 'participants', 'delivery', 'refund']),
       },
     }),
 

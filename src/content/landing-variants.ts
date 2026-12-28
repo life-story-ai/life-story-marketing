@@ -282,6 +282,8 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
           { label: 'Grandmother', href: '/grandmother-biography' },
           { label: 'Pricing', href: '#new-pricing' },
         ],
+        buyCta: { label: `Give Life Story – ${en.price}`, href: en.gift, primary: true },
+        giftPlans: true,
         overrides: {
           meta: {
             title: "Write Your Mother's Biography – Life Story AI",
@@ -325,7 +327,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
             secondaryCta: { label: "I'll write it with her", href: en.start },
             info: 'You can help her write, interview her, or let Lisa guide her directly.',
           },
-          faq: faqSubset(base, ['for-someone-else', 'lisa', 'devices', 'participants', 'time-to-write', 'page-limit']),
+          faq: faqSubset(base, ['for-someone-else', 'gift', 'gift-follow', 'lisa', 'devices', 'participants', 'time-to-write', 'page-limit', 'refund']),
         },
       }),
     fr: (base) =>
@@ -336,6 +338,8 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
           { label: 'Exemples', href: '#examples' },
           { label: 'Prix', href: '#new-pricing' },
         ],
+        buyCta: { label: `Offrir Life Story – ${fr.price}`, href: fr.gift, primary: true },
+        giftPlans: true,
         overrides: {
           meta: {
             title: 'Écrire la biographie de sa mère – Life Story AI',
@@ -379,7 +383,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
             secondaryCta: { label: "Je l'écris avec elle", href: fr.start },
             info: "Vous pouvez l'aider à écrire, l'interviewer, ou laisser Lisa la guider directement.",
           },
-          faq: faqSubset(base, ['for-someone-else', 'lisa', 'devices', 'participants', 'time-to-write', 'page-limit']),
+          faq: faqSubset(base, ['for-someone-else', 'gift', 'gift-follow', 'lisa', 'devices', 'participants', 'time-to-write', 'page-limit', 'refund']),
         },
       }),
   },
@@ -393,6 +397,8 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
           { label: 'For Mom', href: '/mother-biography' },
           { label: 'Pricing', href: '#new-pricing' },
         ],
+        buyCta: { label: `Give Life Story – ${en.price}`, href: en.gift, primary: true },
+        giftPlans: true,
         overrides: {
           meta: {
             title: "Write Your Grandmother's Biography – Life Story AI",
@@ -436,7 +442,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
             secondaryCta: { label: "I'll write it with her", href: en.start },
             info: 'Family members can help with questions, photos, and editing.',
           },
-          faq: faqSubset(base, ['for-someone-else', 'lisa', 'devices', 'questions-per-week', 'participants', 'delivery']),
+          faq: faqSubset(base, ['for-someone-else', 'gift', 'gift-follow', 'lisa', 'devices', 'questions-per-week', 'participants', 'delivery', 'refund']),
         },
       }),
   },
