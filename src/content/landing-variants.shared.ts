@@ -1,5 +1,6 @@
 /** What the landing variants of every language are built with (landing-variants.ts and landing-variants.<locale>.ts). */
 import type { GalleryCard, LandingPageContent, LandingVariantKey, LinkItem, Locale, VariantChrome } from './types';
+import { giftOptions } from './gift-options';
 import { planPrice, productFacts } from './product-facts';
 import { landingVariantPaths } from './landing-paths';
 import { isCheckoutHref, registrationHref, withQueryParam } from '../lib/app-links';
@@ -162,6 +163,7 @@ export function mergeBase(base: LandingPageContent, { current, nav, buyCta, gift
     ...base,
     ...truth,
     pricing,
+    ...(giftPlans ? { giftOptions: giftOptions[base.locale] } : {}),
     ...overrides,
     nav: { ...navigation, languagePaths },
     footer: { ...footer, languagePaths },

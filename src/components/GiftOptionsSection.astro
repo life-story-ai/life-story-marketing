@@ -1,0 +1,35 @@
+---
+/** The ways to give Life Story: the digital card, and the gifts sent by post. Gift pages only. */
+import { Image } from 'astro:assets';
+import type { GiftOptionsContent, Locale } from '../content/types';
+import { imageManifest } from '../content/images';
+
+interface Props {
+  content: GiftOptionsContent;
+  locale: Locale;
+}
+
+const { content, locale } = Astro.props;
+---
+
+<section id="gift-options" class="section section--center dark gift-options">
+  <div class="wr">
+    <h2 class="color-1 weight-title-h font-title section__title center">{content.title}</h2>
+    <p class="weight-text section__subtitle center">{content.description}</p>
+    <ul class="gift-options__list">
+      {content.items.map((item) => (
+        <li class="gift-options__item">
+          <Image class="gift-options__image" src={imageManifest[`gift-${item.kind}-${locale}`]} alt="" widths={[210, 420]} sizes="(max-width: 750px) 104px, 210px" />
+          <div class="gift-options__text">
+            <h3 class="gift-options__name color-1 font-title">{item.name}</h3>
+            <p class="gift-options__price">{item.price}</p>
+            <p>{item.description}</p>
+            <p class="gift-options__detail">{item.detail}</p>
+            {item.arrival && <p>{item.arrival}</p>}
+          </div>
+        </li>
+      ))}
+    </ul>
+    <p class="gift-options__note">{content.note}</p>
+  </div>
+</section>

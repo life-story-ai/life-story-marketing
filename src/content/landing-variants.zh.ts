@@ -30,7 +30,7 @@ export const zhVariants: Record<LandingVariantKey, LandingVariantFactory> = {
             `为父母或祖辈送上一位专属的 AI 传记作家。他们每周用语音或文字回答一个问题，就能收到一本印有自己照片的人生故事书，最多 ${maxPages} 页。`,
           cta: { label: `赠送 Life Story – ${links.price}`, href: links.gift, primary: true },
           secondaryCta: { label: '我自己用', href: links.start },
-          info: '付款后马上通过邮件收到可打印的礼品卡 · 使用期从对方激活时开始',
+          info: '付款后马上通过邮件收到礼品卡，也可以邮寄贺卡或欢迎手册 · 使用期从对方激活时开始',
           image: 'exampleGift',
           alt: '一家人在节日聚餐时阅读印好的 Life Story 书',
         },
@@ -40,7 +40,7 @@ export const zhVariants: Record<LandingVariantKey, LandingVariantFactory> = {
             {
               title: '您送出礼品卡',
               description:
-                '付款后，您会马上通过邮件收到可打印的礼品卡，上面有对方的名字和您的赠言，还有激活码。打印出来，或直接转发即可。',
+                '付款后，您会马上通过邮件收到可打印的礼品卡，上面有对方的名字和您的赠言，还有激活码。打印出来，或直接转发即可。您也可以让我们邮寄一张纸质贺卡或一本欢迎手册。',
             },
             {
               title: '对方讲述自己的故事',

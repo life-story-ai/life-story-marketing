@@ -40,7 +40,7 @@ export const ptVariants: Record<LandingVariantKey, LandingVariantFactory> = {
             {
               title: 'Você dá o cartão-presente',
               description:
-                'Logo após o pagamento, um cartão-presente para imprimir, com o nome da pessoa e sua mensagem, chega por e-mail com o código de ativação. Imprima-o ou encaminhe-o.',
+                'Logo após o pagamento, um cartão-presente para imprimir, com o nome da pessoa e sua mensagem, chega por e-mail com o código de ativação. Imprima-o ou encaminhe-o. Fora do Brasil, também podemos enviar um cartão impresso ou um livro de boas-vindas pelo correio.',
             },
             {
               title: 'A pessoa conta sua história',

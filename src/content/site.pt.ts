@@ -1,5 +1,5 @@
 import type { LandingPageContent } from './types';
-import { extraBookPrice, planPrice, productFacts } from './product-facts';
+import { extraBookPrice, giftByPostPrice, planPrice, productFacts } from './product-facts';
 import { footerSocials } from './site.shared';
 import { registrationHref } from '../lib/app-links';
 
@@ -428,13 +428,13 @@ export const ptContent: LandingPageContent = {
         id: 'gift',
         question: 'Posso dar o Life Story de presente?',
         answer:
-          'Sim. Logo após o pagamento, você recebe por e-mail um cartão-presente para imprimir, com o nome da pessoa e sua mensagem, e o código de ativação de que ela vai precisar para começar.',
+          `Sim. Logo após o pagamento, você recebe por e-mail um cartão-presente para imprimir, com o nome da pessoa e sua mensagem, e o código de ativação de que ela vai precisar para começar. Você também pode adicionar um cartão impresso (+ ${giftByPostPrice('card', 'pt')}) ou um livro de boas-vindas (+ ${giftByPostPrice('book', 'pt')}), enviados pelo correio com frete incluído. Ainda não os enviamos para o Brasil.`,
       },
       {
         id: 'gift-day',
         question: 'O que a pessoa recebe no dia do presente, por exemplo, no dia de Natal?',
         answer:
-          'O cartão-presente para imprimir, com o nome dela e sua mensagem, e o código de ativação. Os dois chegam ao seu e-mail logo após o pagamento, então nada precisa ser enviado pelo correio: imprima o cartão ou encaminhe-o por e-mail. Quando quiser, a pessoa cria uma conta em app.life-story.ai, digita o código e começa a responder às perguntas da Lisa. O livro impresso vem depois, quando a história estiver escrita.',
+          'O cartão-presente para imprimir, com o nome dela e sua mensagem, e o código de ativação. Os dois chegam ao seu e-mail logo após o pagamento, então não há entrega a esperar: imprima o cartão ou encaminhe-o por e-mail. Se você adicionar um cartão impresso ou um livro de boas-vindas, ele vai pelo correio para o endereço que você escolher, fora do Brasil: conte de 1 a 2 semanas para o cartão e de 2 a 3 para o livro, mais em países distantes. Quando quiser, a pessoa cria uma conta em app.life-story.ai, digita o código e começa a responder às perguntas da Lisa. O livro impresso vem depois, quando a história estiver escrita.',
       },
       {
         id: 'gift-follow',
@@ -493,7 +493,7 @@ export const ptContent: LandingPageContent = {
           `Se sua compra não agradar, basta enviar um pedido de reembolso em até ${productFacts.refundDays} dias após a compra. Você receberá o reembolso total. Não podemos reembolsar livros que já foram impressos. No caso de presentes, só quem fez a compra pode pedir o reembolso.`,
       },
       { id: 'format', question: 'Qual é o formato do livro impresso?', answer: 'O livro impresso mede 14,8 × 21 cm (A5, 5,8 × 8,3 polegadas).' },
-      { id: 'delivery', question: 'Onde vocês entregam?', answer: 'Entregamos em todo o mundo.' },
+      { id: 'delivery', question: 'Onde vocês entregam?', answer: 'Entregamos os livros impressos em todo o mundo. Os presentes enviados pelo correio chegam a menos países, e ainda não ao Brasil.' },
       {
         id: 'print-location',
         question: 'Onde os livros são impressos?',

@@ -45,7 +45,7 @@ Informations Remento telles que publiées sur remento.co au 1er décembre 2026.
 | Langues | Application en 7 langues (français, anglais, espagnol, allemand, italien, portugais, chinois) ; dictée dans plus de 100 langues et variantes | Speech-to-Story en anglais et en espagnol |
 | Livraison des livres inclus | Gratuite dans le monde entier | Gratuite aux États-Unis ; 32 autres pays à partir de 10 $ |
 | Après la première période | Accès de 6 mois, 1 an ou 2 ans selon la formule | Renouvellement à 99 $ par an ou 12 $ par mois pour continuer à enregistrer |
-| Cadeau | Carte cadeau à imprimer avec un message personnel | E-mail envoyé au destinataire à la date choisie, ou carte à imprimer |
+| Cadeau | Carte cadeau par e-mail, à imprimer, avec un message personnel ; carte imprimée (+ 15 €) ou livre de bienvenue (+ 29 €) par la poste | E-mail envoyé au destinataire à la date choisie, ou carte à imprimer |
 | Remboursement | 30 jours, si aucun livre n'a été imprimé | Satisfait ou remboursé pendant 30 jours |
 
 ## Là où Remento fait mieux
@@ -58,7 +58,7 @@ Informations Remento telles que publiées sur remento.co au 1er décembre 2026.
 
 **La vidéo.** Remento accepte des réponses en vidéo. Life Story AI gère la voix et l'écrit.
 
-**Offrir à date fixe.** Remento peut envoyer un e-mail au destinataire le jour choisi. Avec Life Story AI, vous imprimez ou transférez vous-même la carte cadeau.
+**Offrir à date fixe.** Remento peut envoyer un e-mail au destinataire le jour choisi. Avec Life Story AI, vous imprimez ou transférez vous-même la carte cadeau, ou vous faites envoyer une carte imprimée ou un livre de bienvenue par la poste, sans choisir le jour.
 
 ## Là où Life Story AI fait mieux
 

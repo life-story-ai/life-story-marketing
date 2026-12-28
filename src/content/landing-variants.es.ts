@@ -30,7 +30,7 @@ export const esVariants: Record<LandingVariantKey, LandingVariantFactory> = {
             `Regale a sus padres o abuelos su propia biógrafa de IA. Responden a una pregunta por semana, por voz o por escrito, y reciben el libro impreso de su vida, con sus fotos y hasta ${maxPages} páginas.`,
           cta: { label: `Regalar Life Story – ${links.price}`, href: links.gift, primary: true },
           secondaryCta: { label: 'Es para mí', href: links.start },
-          info: 'Tarjeta regalo para imprimir, por correo justo después del pago · El acceso empieza al activarla',
+          info: 'Tarjeta regalo por correo electrónico justo después del pago y, si lo desea, tarjeta impresa o libro de bienvenida por correo postal · El acceso empieza al activarla',
           image: 'exampleGift',
           alt: 'Una familia lee sus libros impresos de Life Story en una cena de fiesta',
         },
@@ -40,7 +40,7 @@ export const esVariants: Record<LandingVariantKey, LandingVariantFactory> = {
             {
               title: 'Usted entrega la tarjeta regalo',
               description:
-                'Justo después del pago, recibirá por correo electrónico una tarjeta regalo para imprimir, con el nombre de la persona, su mensaje y el código de activación. Imprímala o reenvíela.',
+                'Justo después del pago, recibirá por correo electrónico una tarjeta regalo para imprimir, con el nombre de la persona, su mensaje y el código de activación. Imprímala o reenvíela. También puede hacer que enviemos una tarjeta impresa o un libro de bienvenida por correo postal.',
             },
             {
               title: 'La persona cuenta su historia',

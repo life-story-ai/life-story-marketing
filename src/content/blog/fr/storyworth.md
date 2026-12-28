@@ -44,7 +44,7 @@ Informations Storyworth telles que publiées sur storyworth.com au 1er décembre
 | Langues | Application en 7 langues (français, anglais, espagnol, allemand, italien, portugais, chinois) ; dictée dans plus de 100 langues et variantes | Site en anglais et en espagnol ; récits rédigeables dans n'importe quelle langue ; enregistrements téléphoniques dans 35 langues |
 | Livraison des livres inclus | Gratuite dans le monde entier | Gratuite aux États-Unis ; payante à l'international |
 | Durée d'accès | 6 mois, 1 an ou 2 ans selon la formule | Un an de questions ; la formule à 199 $ se renouvelle à 99 $ par an |
-| Cadeau | Carte cadeau à imprimer avec un message personnel | Carte cadeau à imprimer, ou e-mail de cadeau envoyé à la date choisie |
+| Cadeau | Carte cadeau par e-mail, à imprimer, avec un message personnel ; carte imprimée (+ 15 €) ou livre de bienvenue (+ 29 €) par la poste | Carte cadeau à imprimer, ou e-mail de cadeau envoyé à la date choisie |
 | Remboursement | 30 jours, si aucun livre n'a été imprimé | 30 jours, si aucun livre n'a été imprimé |
 
 ## Là où Storyworth fait mieux
@@ -55,7 +55,7 @@ Informations Storyworth telles que publiées sur storyworth.com au 1er décembre
 
 **Réentendre la voix.** Storyworth ajoute au livre un QR code qui permet d'écouter l'appel enregistré. Life Story AI transforme la voix en texte et ne garde pas de lien vers l'audio dans le livre.
 
-**Offrir à date fixe.** Storyworth envoie l'e-mail de cadeau le jour que vous choisissez. Avec Life Story AI, vous imprimez la carte cadeau (ou transférez le PDF vous-même) et vous l'offrez.
+**Offrir à date fixe.** Storyworth envoie l'e-mail de cadeau le jour que vous choisissez. Avec Life Story AI, vous imprimez la carte cadeau (ou transférez le PDF vous-même) et vous l'offrez, ou vous faites envoyer une carte imprimée ou un livre de bienvenue par la poste, sans choisir le jour.
 
 **L'ancienneté.** La page d'accueil de Storyworth revendique plus de 50 000 avis cinq étoiles. Life Story AI est une entreprise bien plus petite, avec 22 avis sur Trustpilot au moment où nous écrivons.
 

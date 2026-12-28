@@ -42,7 +42,7 @@ Storyworth facts as published on storyworth.com on December 1, 2026.
 | Languages | App in 7 languages (English, French, Spanish, German, Italian, Portuguese, Chinese); dictation in more than 100 languages and variants | Site in English and Spanish; stories can be written in any language; phone recordings in 35 languages |
 | Shipping of included books | Free worldwide | Free in the US; international shipping is charged |
 | Access | 6 months, 1 year or 2 years depending on the plan | One year of questions; the $199 plan renews at $99 a year |
-| Gift | Printable gift card with a personal message | Printable gift card, or a gift email sent on a date you choose |
+| Gift | Gift card by email to print, with a personal message; printed card (+ $15) or welcome book (+ $29) by post | Printable gift card, or a gift email sent on a date you choose |
 | Refund | 30 days, if no book has been printed | 30 days, if no book has been printed |
 
 ## Where Storyworth is stronger
@@ -53,7 +53,7 @@ Storyworth facts as published on storyworth.com on December 1, 2026.
 
 **Hearing the voice again.** Storyworth adds a QR code to the book so readers can play the recorded call. Life Story AI turns the voice into text and does not keep a link to the audio in the book.
 
-**Gifting on a date.** Storyworth sends the gift email on the day you choose. With Life Story AI, you print the gift card (or send the PDF yourself) and hand it over.
+**Gifting on a date.** Storyworth sends the gift email on the day you choose. With Life Story AI, you print the gift card (or send the PDF yourself) and hand it over, or have a printed card or a welcome book posted, without choosing the day.
 
 **Track record.** Storyworth's homepage cites more than 50,000 five-star reviews. Life Story AI is a much smaller company, with 22 reviews on Trustpilot at the time of writing.
 

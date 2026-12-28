@@ -1,5 +1,5 @@
 import type { LandingPageContent } from './types';
-import { extraBookPrice, planPrice, productFacts } from './product-facts';
+import { extraBookPrice, giftByPostPrice, planPrice, productFacts } from './product-facts';
 import { footerSocials } from './site.shared';
 import { registrationHref } from '../lib/app-links';
 
@@ -71,7 +71,7 @@ export const zhContent: LandingPageContent = {
       {
         title: '自己写，或送给亲友',
         description:
-          '您可以开始写自己的书，也可以把它送给别人：付款后，您会马上通过邮件收到一张可打印的礼品卡，上面有您的赠言。',
+          '您可以开始写自己的书，也可以把它送给别人：付款后，您会马上通过邮件收到一张可打印的礼品卡，上面有您的赠言。您也可以让我们邮寄一张贺卡或一本欢迎手册。',
       },
       {
         title: '每周回答一个问题',
@@ -428,13 +428,13 @@ export const zhContent: LandingPageContent = {
         id: 'gift',
         question: '我可以把 Life Story 送给别人吗？',
         answer:
-          '可以。付款后，您会马上通过邮件收到一张可打印的礼品卡，上面有收礼人的名字和您的赠言，还有对方开始使用时需要的激活码。',
+          `可以。付款后，您会马上通过邮件收到一张可打印的礼品卡，上面有收礼人的名字和您的赠言，还有对方开始使用时需要的激活码。您还可以加一张纸质贺卡（+ ${giftByPostPrice('card', 'zh')}）或一本欢迎手册（+ ${giftByPostPrice('book', 'zh')}），由我们邮寄，已含运费。`,
       },
       {
         id: 'gift-day',
         question: '送礼当天（比如圣诞节），收礼人会收到什么？',
         answer:
-          '一张可打印的礼品卡，上面有对方的名字和您的赠言，还有对方的激活码。付款后，两者会马上发到您的邮箱，不需要等待配送：把礼品卡打印出来，或用邮件转发即可。对方准备好后，在 app.life-story.ai 创建账户，输入激活码，就可以开始回答 Lisa 的问题。纸质书要等故事写好之后才会印刷。',
+          '一张可打印的礼品卡，上面有对方的名字和您的赠言，还有对方的激活码。付款后，两者会马上发到您的邮箱，不需要等待配送：把礼品卡打印出来，或用邮件转发即可。如果您加选了纸质贺卡或欢迎手册，我们会邮寄到您指定的地址：贺卡通常 1 至 2 周送达，手册通常 2 至 3 周，较远的国家需要更长时间。对方准备好后，在 app.life-story.ai 创建账户，输入激活码，就可以开始回答 Lisa 的问题。纸质书要等故事写好之后才会印刷。',
       },
       {
         id: 'gift-follow',
@@ -493,7 +493,7 @@ export const zhContent: LandingPageContent = {
           `如果您对购买不满意，只需在购买后 ${productFacts.refundDays} 天内提交退款申请，即可获得全额退款。已经印刷的书无法退款。如果是礼物，只有购买者可以申请退款。`,
       },
       { id: 'format', question: '纸质书是什么尺寸？', answer: '纸质书为 A5 尺寸：14.8 × 21 厘米（5.8 × 8.3 英寸）。' },
-      { id: 'delivery', question: '可以配送到哪些地方？', answer: '我们配送到世界各地。' },
+      { id: 'delivery', question: '可以配送到哪些地方？', answer: '写好的纸质书可配送到世界各地。邮寄的礼物可寄往的国家和地区较少，购买页面会说明。' },
       {
         id: 'print-location',
         question: '书在哪里印刷？',

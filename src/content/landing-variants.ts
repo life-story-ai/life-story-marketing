@@ -37,7 +37,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
               `Give a parent or grandparent their own AI biographer. They answer one question a week, by voice or text, and receive a printed life story book with their photos, up to ${maxPages} pages.`,
             cta: { label: `Give Life Story – ${en.price}`, href: en.gift, primary: true },
             secondaryCta: { label: "It's for me", href: en.start },
-            info: 'Printable gift card by email right after checkout · Access starts when they activate it',
+            info: 'Gift card by email right after checkout, plus a printed card or welcome book by post if you wish · Access starts when they activate it',
             image: 'exampleGift',
             alt: 'Family reading their printed Life Story books at a holiday dinner',
           },
@@ -47,7 +47,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
               {
                 title: 'You give the gift card',
                 description:
-                  'Right after checkout, a printable gift card with their name and your message arrives by email, with the activation code. Print it or forward it.',
+                  'Right after checkout, a printable gift card with their name and your message arrives by email, with the activation code. Print it or forward it. You can also have a printed card or a welcome book sent to them by post.',
               },
               {
                 title: 'They tell their story',
@@ -114,7 +114,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
               `Offrir une biographie à un parent ou un grand-parent, c'est lui offrir sa propre biographe IA. Il répond à une question par semaine, à l'oral ou par écrit, et reçoit le livre imprimé de sa vie, avec ses photos, jusqu'à ${maxPages} pages.`,
             cta: { label: `Offrir Life Story – ${fr.price}`, href: fr.gift, primary: true },
             secondaryCta: { label: "C'est pour moi", href: fr.start },
-            info: "Carte cadeau à imprimer, reçue par e-mail dès le paiement · L'accès commence à l'activation",
+            info: "Carte cadeau par e-mail dès le paiement et, en option, carte imprimée ou livre de bienvenue par la poste · L'accès commence à l'activation",
             image: 'exampleGift',
             alt: 'Famille lisant ses livres Life Story imprimés lors d’un repas de fête',
           },
@@ -124,7 +124,7 @@ const variants: Record<LandingVariantKey, Partial<Record<Locale, LandingVariantF
               {
                 title: 'Vous offrez la carte cadeau',
                 description:
-                  "Dès le paiement, une carte cadeau à imprimer, avec son nom et votre message, arrive par e-mail avec le code d'activation. Imprimez-la ou transférez-la.",
+                  "Dès le paiement, une carte cadeau à imprimer, avec son nom et votre message, arrive par e-mail avec le code d'activation. Imprimez-la ou transférez-la. Vous pouvez aussi faire envoyer une carte imprimée ou un livre de bienvenue par la poste.",
               },
               {
                 title: 'Il raconte son histoire',
