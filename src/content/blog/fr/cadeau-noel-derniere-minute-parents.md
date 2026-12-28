@@ -79,7 +79,7 @@ Si vous hésitez avec un carnet à compléter, du type « Raconte-moi ton histoi
 
 **Juste après le paiement.** Vous recevez deux e-mails : une confirmation avec un code d'activation, et une carte cadeau en PDF portant le nom de votre proche et votre message. La page de confirmation affiche elle aussi le code et un bouton pour télécharger la carte : inutile d'attendre l'e-mail.
 
-**Avant de l'emballer.** Imprimez la carte sur une simple feuille A4. Elle comporte une ligne vierge pour le code d'activation : inscrivez-y le code reçu dans l'e-mail de confirmation (il figure aussi sur la page de confirmation). Glissez la carte dans une enveloppe, ou emballez-la avec un petit objet qui a du sens, une vieille photo de famille ou un beau stylo.
+**Avant de l'emballer.** Imprimez la carte sur une simple feuille A4. Elle comporte une ligne vierge pour le code d'activation : inscrivez-y le code reçu dans l'e-mail de confirmation (il figure aussi sur la page de confirmation). Glissez la carte dans une enveloppe, ou emballez-la avec un petit objet qui a du sens, une vieille photo de famille ou un beau stylo. Si vous vous y prenez tôt, ou si cela ne vous gêne pas que le cadeau arrive après Noël, nous pouvons aussi envoyer par la poste une carte imprimée (15 €, une à deux semaines) ou un livre de bienvenue à son nom (29 €, deux à trois semaines), livraison comprise.
 
 **Le jour de Noël.** Votre proche ouvre une carte, pas un livre. Le livre n'existe pas encore, puisque les souvenirs ne sont pas encore racontés. Autant le dire à voix haute au moment de l'ouverture : « C'est le début. Le livre viendra quand tu l'auras raconté. »
 
@@ -103,8 +103,8 @@ La livraison des livres inclus dans la formule est gratuite, partout dans le mon
 
 ### Ce que ce cadeau n'est pas
 
-- **Ce n'est pas un livre sous le sapin.** Rien de matériel n'arrive avant les fêtes, sauf la carte que vous imprimez. Un livre complet demande plusieurs mois ; nous estimons qu'il faut dix à vingt heures de récit.
-- **L'envoi au destinataire n'est pas automatique.** Aucun e-mail ne lui est adressé à une date choisie : c'est vous qui remettez la carte, ou qui transférez le PDF.
+- **Ce n'est pas un livre sous le sapin.** Sauf si vous avez commandé assez tôt une carte ou un livre de bienvenue par la poste, rien de matériel n'arrive avant les fêtes, à part la carte que vous imprimez. Un livre complet demande plusieurs mois ; nous estimons qu'il faut dix à vingt heures de récit.
+- **Nous n'envoyons pas d'e-mail au destinataire.** Aucun message ne lui est adressé à une date choisie : sauf cadeau envoyé par la poste, c'est vous qui remettez la carte, ou qui transférez le PDF.
 - **Ce n'est pas un livre relié à couverture rigide**, et il ne contient pas de QR codes pour réécouter les enregistrements. La voix devient du texte.
 - **Cela ne fonctionne pas avec un téléphone fixe.** Il faut une adresse e-mail et un téléphone portable, une tablette ou un ordinateur.
 
@@ -120,7 +120,7 @@ C'est la bonne question à se poser pour tout cadeau qui demande quelque chose �
 
 **S'il ne le fera pas seul,** faites-le avec lui. Vous pouvez tenir le rôle de l'intervieweur : assis à côté de lui (ou au téléphone), vous posez les questions et vous enregistrez ses réponses. Avec la formule Livre imprimé, deux personnes peuvent travailler sur le même livre, et les après-midi passés ainsi sont un cadeau en eux-mêmes.
 
-**Si cela ne prend pas,** l'achat est remboursé intégralement dans les 30 jours qui suivent la date d'achat. Seul l'acheteur peut demander le remboursement, et un livre déjà imprimé ne peut pas être remboursé. Pour un cadeau acheté le 20 décembre, ce délai s'arrête le 19 janvier : mieux vaut donc aider votre proche à démarrer dès les premières semaines de janvier.
+**Si cela ne prend pas,** la formule est remboursée intégralement dans les 30 jours qui suivent la date d'achat. Seul l'acheteur peut demander le remboursement, et un livre déjà imprimé ne peut pas être remboursé. Une carte ou un livre de bienvenue envoyé par la poste n'est plus remboursé une fois expédié. Pour un cadeau acheté le 20 décembre, ce délai s'arrête le 19 janvier : mieux vaut donc aider votre proche à démarrer dès les premières semaines de janvier.
 
 ## Douze questions à poser au réveillon
 

@@ -31,7 +31,7 @@ Why it works as a gift:
 - **It brings the family in.** On the larger plans, you or your siblings can join as co-authors to add photos and details, or as interviewers to ask your own questions.
 - **It lasts.** The book can be exported as PDF or ePub and extra copies can be ordered for everyone.
 
-You can print the gift card (with her name and your message) right after buying, and the activation code arrives by email, so it works even at the last minute. See the [gift page](/gift) for plans and prices.
+You can print the gift card (with her name and your message) right after buying, and the activation code arrives by email, so it works even at the last minute. With a few weeks to spare, we can also post her a printed card ($15, one to two weeks) or a welcome book with her name on it ($29, two to three weeks), delivery included. See the [gift page](/gift) for plans and prices.
 
 ## 2. A family recipe book
 
