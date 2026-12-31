@@ -145,14 +145,14 @@ export const zh: TranslatedPages = {
     seoTitle: '隐私政策 | Life Story AI',
     seoDescription: '了解 Life Story AI 如何收集、使用、存储和保护个人信息。',
     heroTitle: '隐私政策',
-    heroSubtitle: '最后修改：2026 年 12 月 27 日',
+    heroSubtitle: '最后修改：2026 年 12 月 31 日',
     html: `
             <p>Life Story AI 由个体经营者（entrepreneur individuel）Florian Noirbent 发布，地址：5 bis rue des Perrais, 41100 Naveil, France（法国），SIREN 编号 990 168 957。他是本政策所述个人数据的控制者。</p>
             <h3>1. 引言</h3>
-            <p>在 Life Story AI，我们尊重您的隐私，并致力于保护您的隐私。本隐私政策说明我们在网站（life-story.ai）和应用（app.life-story.ai）中收集哪些个人数据、为什么收集、哪些公司会收到这些数据、我们保存多久，以及您享有哪些权利。</p>
+            <p>在 Life Story AI，我们尊重您的隐私，并致力于保护您的隐私。本隐私政策说明我们在网站（life-story.ai）和应用（app.life-story.ai，以及我们的 iPhone 和 Android 应用）中收集哪些个人数据、为什么收集、哪些公司会收到这些数据、我们保存多久，以及您享有哪些权利。</p>
             <h3>2. 我们收集的信息</h3>
-            <p><strong>您的账户：</strong>您的姓名、邮箱地址、密码（如果您设置了密码，以哈希形式存储）、语言，以及您的电话号码（如果您提供）。如果您使用 Google 登录，Google 会告诉我们您的邮箱地址。</p>
-            <p><strong>您的购买：</strong>您购买的内容、金额、日期和您的激活码。如果是礼物：收礼人的姓名、您的姓名和您的个人赠言。如果礼物通过邮寄送出：还包括您为配送提供的姓名、邮寄地址和电话号码。如果是纸质书：配送所需的姓名、邮寄地址、邮箱地址和电话号码。您的银行卡信息是在我们的支付服务商 Stripe 处输入的：我们绝不会看到或存储您的卡号。</p>
+            <p><strong>您的账户：</strong>您的姓名、邮箱地址、密码（如果您设置了密码，以哈希形式存储）、语言，以及您的电话号码（如果您提供）。如果您使用 Google 登录，Google 会告诉我们您的邮箱地址。如果您使用 Apple 登录，Apple 会告诉我们您的邮箱地址；如果您选择隐藏邮箱，则会告诉我们 Apple 为您创建的转发地址；首次登录时，如果您同意分享，还会告诉我们您的名字。</p>
+            <p><strong>您的购买：</strong>您购买的内容、金额、日期和您的激活码。如果是礼物：收礼人的姓名、您的姓名和您的个人赠言。如果礼物通过邮寄送出：还包括您为配送提供的姓名、邮寄地址和电话号码。如果是纸质书：配送所需的姓名、邮寄地址、邮箱地址和电话号码。您的银行卡信息是在我们的支付服务商 Stripe 处输入的：我们绝不会看到或存储您的卡号。如果您在手机应用中购买套餐，您是向 Apple 或 Google 付款：我们只会收到购买凭证，绝不会收到您的银行卡信息。纸质书始终通过 Stripe 付款。</p>
             <p><strong>您的故事：</strong>您和您邀请的人添加到书中的文字、照片、问题和回答，以及讲述者的资料，例如姓名、性别和出生年份。人生故事常常会谈到其他人，也可能包含敏感信息（健康、信仰、家庭生活）：写什么由您决定。</p>
             <p><strong>您的声音：</strong>您使用语音输入时，麦克风录到的声音会被转成文字。我们不保留录音。</p>
             <p><strong>您与 Lisa 的对话和她的笔记：</strong>您与应用助手 Lisa 互发的消息，以及她或您为某本书记下的笔记。它们与您的账户和您的书一起存储。在应用中，只有您能看到您的对话；笔记则由共同写这本书的人共享。</p>
@@ -184,7 +184,8 @@ export const zh: TranslatedPages = {
               <li><strong>OpenAI</strong>（写作帮助和与 Lisa 的对话）：您的故事文字、问题、回答、书的资料、您与 Lisa 的对话、书的笔记、您故事里的照片和封面照片，以及您发给 Lisa 的照片。</li>
               <li><strong>Deepgram</strong>（语音输入和录音）：麦克风录到的声音，以及您发给 Lisa 的录音。</li>
               <li><strong>OVHcloud</strong>（在法国托管应用及其数据库）：应用的全部数据。</li>
-              <li><strong>Google</strong>：如果您选择，使用 Google 登录；存储我们的加密备份（Google Drive）；网站和应用中的 Google Tag Manager 和 Google Analytics（访问的页面、设备、IP 地址、Cookie 标识符）。Google Tag Manager 还可能加载用于衡量我们广告活动效果的标签。</li>
+              <li><strong>Google</strong>：如果您选择，使用 Google 登录；存储我们的加密备份（Google Drive）；Android 应用中的付款（Google Play），并附上您图书的技术标识符；Google 还会告知我们退款情况；网站和在浏览器中打开的应用（不包括手机应用）中的 Google Tag Manager 和 Google Analytics（访问的页面、设备、IP 地址、Cookie 标识符）。购买套餐时（包括在手机应用中购买），我们的服务器会向 Google Analytics 报告该笔销售（销售编号、产品、日期，以及已知的金额），但不包含您的姓名或邮箱地址。Google Tag Manager 还可能加载用于衡量我们广告活动效果的标签。</li>
+              <li><strong>Apple</strong>：如果您选择，使用 Apple 登录；iPhone 应用中的付款（App Store），并附上您图书的技术标识符；Apple 还会告知我们退款情况。</li>
               <li><strong>GitHub</strong>（托管 life-story.ai 网站）：技术性连接数据，例如您的 IP 地址。</li>
               <li><strong>Cloudinary</strong>（存储照片、封面和书的文件）。</li>
               <li><strong>Stripe</strong>（支付和防止欺诈）：您的付款信息、姓名、邮箱地址，以及有关您的设备和您在应用中浏览情况的信号。</li>
@@ -201,7 +202,7 @@ export const zh: TranslatedPages = {
             <p><strong>您选择的人：</strong>您邀请参与某本书的人，可以根据您赋予的身份阅读这本书或添加内容。</p>
             <p><strong>出于法律原因：</strong>如果法律要求，或者我们善意地认为有必要保护我们的权利或他人的权利。</p>
             <h3>7. 数据的国际传输</h3>
-            <p>我们的应用及其数据库托管在法国。上述公司中有几家，例如 OpenAI、Deepgram、Google、Stripe、Cloudinary、Twilio、Sentry、Slack、GitHub 和 Lulu，总部设在美国，或在美国或欧盟以外的其他国家处理数据，因此您的数据可能会离开欧盟。这些公司按照各自的条款和数据保护承诺行事；向欧盟以外传输数据，必须具备《通用数据保护条例》（GDPR）规定的保障措施，例如充分性决定或标准合同条款。如需了解更多信息，您可以写信给我们。</p>
+            <p>我们的应用及其数据库托管在法国。上述公司中有几家，例如 OpenAI、Deepgram、Google、Apple、Stripe、Cloudinary、Twilio、Sentry、Slack、GitHub 和 Lulu，总部设在美国，或在美国或欧盟以外的其他国家处理数据，因此您的数据可能会离开欧盟。这些公司按照各自的条款和数据保护承诺行事；向欧盟以外传输数据，必须具备《通用数据保护条例》（GDPR）规定的保障措施，例如充分性决定或标准合同条款。如需了解更多信息，您可以写信给我们。</p>
             <h3>8. Cookie 和类似技术</h3>
             <p><strong>服务所必需：</strong>一个 Cookie 用来让您在应用中保持登录状态。您的浏览器还会存储一些偏好（例如您已经看过某段介绍）；在网站上，还会在您访问期间存储您的访问来源，以便我们了解每笔销售来自哪里。</p>
             <p><strong>统计及其他服务：</strong>PostHog 会设置一个由网站和应用共用的 Cookie，用来在您从一个页面转到下一个页面时识别您的浏览器。Google Tag Manager 及其加载的工具（例如 Google Analytics）可能会设置自己的 Cookie。Stripe 使用 Cookie 防止欺诈。</p>
