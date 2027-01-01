@@ -1,0 +1,16 @@
+/* Rules of the 'new-year' theme that its tokens cannot express. */
+
+:root[data-campaign-theme='new-year'] {
+  --campaign-bar-pattern: url('../../assets/campaigns/new-year/pattern.svg');
+  --campaign-bar-visual: url('../../assets/campaigns/new-year/notebook.svg');
+  --campaign-bar-visual-display: block;
+  --campaign-chip-bg: #fdf8ef;
+  --campaign-chip-fg: #14213d;
+  --campaign-chip-border: #c8962e;
+  --campaign-bar-button-hover: #2b3a5e;
+  --campaign-offer-note: #7a5410;
+}
+
+[data-campaign-theme='new-year'] .announcement {
+  border-bottom: 3px solid #deb252;
+}

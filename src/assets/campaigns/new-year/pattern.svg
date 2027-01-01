@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="96" viewBox="0 0 240 96">
+  <defs>
+    <g id="b" fill="none" stroke="#deb252" stroke-width="1.6" stroke-linecap="round">
+      <path d="M0-6v-9M0 6v9M-6 0h-9M6 0h9M-4.300-4.300l-6.300-6.300M4.300 4.300l6.300 6.300M4.300-4.300l6.300-6.300M-4.300 4.300l-6.300 6.300"/>
+    </g>
+  </defs>
+  <g opacity="0.75">
+    <use href="#b" transform="translate(34 30)"/>
+    <use href="#b" transform="translate(108 66) scale(0.7)"/>
+    <use href="#b" transform="translate(176 26) scale(0.85)"/>
+    <use href="#b" transform="translate(222 74) scale(0.55)"/>
+  </g>
+  <g fill="#fdf8ef" opacity="0.45">
+    <circle cx="68" cy="14" r="1.600"/><circle cx="14" cy="74" r="1.800"/><circle cx="72" cy="52" r="1.300"/><circle cx="136" cy="18" r="1.500"/><circle cx="150" cy="82" r="1.700"/><circle cx="200" cy="50" r="1.400"/>
+  </g>
+</svg>

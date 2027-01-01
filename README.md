@@ -90,12 +90,31 @@ To add a language: its code in `Locale` (`src/content/types.ts`), its line in `s
 
 Shared page assembly lives in `src/components/LandingPage.astro`, and SEO, analytics, fonts, and global scripts are handled in `src/layouts/BaseLayout.astro`.
 
+## Promotions
+
+`src/campaigns/` runs seasonal promotions: banner, colors, changes on the landing pages and discount code.
+
+- `definitions/<name>.ts`: one file per promotion, with its dates, code, theme and texts
+- `offer-copy.ts`: wording of a discount in every language, shared by all promotions
+- `config.ts`: the list of promotions and the master switch
+- `src/styles/campaigns/<theme>.css` and `src/assets/campaigns/<theme>/`: drawings and rules of a theme
+
+To add one:
+
+1. Create the code in Stripe, without usage or product limits (the app refuses those), ending at the same instant as the promotion.
+2. Copy a definition, change its id, dates, code and texts, and add it to the list in `config.ts`. A language without texts shows no promotion.
+3. For a new theme, add its stylesheet and import it in `src/styles/site.css`.
+4. Look at it on any date: `CAMPAIGN_NOW=2027-01-20T12:00:00Z npm run build -- --force`.
+
+The dates shown are derived from `deadlines`. With several, the site announces the first, then says that the offer is extended to the next one. The daily build makes the change, usually shortly after 08:00 UTC. In Italian, "fino al" before the date has to be changed for a deadline on the 1st, 8th or 11th.
+
 ## Project Shape
 
 ```text
 .
 |-- src/
 |   |-- assets/landing/      # landing visuals, covers, screenshots, video
+|   |-- campaigns/           # seasonal promotions
 |   |-- components/          # reusable section components
 |   |-- content/             # typed marketing content, one file per language
 |   |-- layouts/             # page shell, meta tags, analytics

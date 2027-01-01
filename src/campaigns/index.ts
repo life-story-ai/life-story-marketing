@@ -1,6 +1,7 @@
 /**
  * Seasonal campaigns: the single place components ask "is a campaign running,
- * and what does it change?". Campaign definitions live in ./config.ts.
+ * and what does it change?". Campaigns live in ./definitions,
+ * are switched on in ./config.ts, and share the wording of ./offer-copy.ts.
  *
  * The site is static, so a campaign is selected when the site is built.
  * The deploy workflow rebuilds every morning (see .github/workflows/deploy_pages.yml),
@@ -9,12 +10,14 @@
  *
  * Set CAMPAIGN_NOW=2026-12-27T00:00:00Z at build time to preview another date.
  */
-import type { LandingPageContent, LandingPageKind, Locale } from '../content/types';
+import type { AnnouncementContent, LandingPageContent, LandingPageKind, Locale } from '../content/types';
 import { discountedPlanPrice, planPrice } from '../content/product-facts';
 import { isCheckoutHref, withQueryParam } from '../lib/app-links';
+import { languages } from '../lib/languages';
 import { frenchTypography } from '../lib/text';
 import { CAMPAIGNS_ENABLED, campaigns } from './config';
-import type { ActiveOffer, CampaignDefinition, CampaignView, LandingPatch } from './types';
+import { offerCopy } from './offer-copy';
+import type { ActiveOffer, CampaignCopy, CampaignDefinition, CampaignView, LandingPatch } from './types';
 
 export type { CampaignView } from './types';
 
@@ -36,11 +39,25 @@ function isRunning(startsAt: string, endsAt: string, at: Date) {
 // Dates must carry a zone (Z or +hh:mm) so the build machine's timezone never matters.
 const ZONED_DATE = /(Z|[+-]\d{2}:\d{2})$/;
 
+function offerDeadlines(campaign: CampaignDefinition) {
+  return campaign.offer?.deadlines ?? [campaign.endsAt];
+}
+
 function validate(campaign: CampaignDefinition) {
-  for (const value of [campaign.startsAt, campaign.endsAt, campaign.offer?.endsAt]) {
-    if (value !== undefined && (Number.isNaN(Date.parse(value)) || !ZONED_DATE.test(value))) {
+  const deadlines = offerDeadlines(campaign);
+  for (const value of [campaign.startsAt, campaign.endsAt, ...deadlines]) {
+    if (Number.isNaN(Date.parse(value)) || !ZONED_DATE.test(value)) {
       throw new Error(`Campaign "${campaign.id}" has an invalid date (ISO with Z or an offset expected): ${value}`);
     }
+  }
+  for (const [locale, copy] of Object.entries(campaign.copy)) {
+    if (campaign.offer?.enabled && !copy.offerName) {
+      throw new Error(`Campaign "${campaign.id}" has an offer without a name (offerName) in "${locale}".`);
+    }
+  }
+  const times = [campaign.startsAt, ...deadlines].map((value) => Date.parse(value));
+  if (!deadlines.length || times.some((time, index) => index > 0 && time <= times[index - 1]) || times[times.length - 1] > Date.parse(campaign.endsAt)) {
+    throw new Error(`Campaign "${campaign.id}": the deadlines of the offer must be in order, within the dates of the campaign.`);
   }
 }
 
@@ -52,15 +69,52 @@ export function getActiveCampaign(at: Date = now): CampaignDefinition | undefine
 }
 
 function resolveOffer(campaign: CampaignDefinition, locale: Locale, at: Date): ActiveOffer | undefined {
-  const offer = campaign.offer;
+  const { offer } = campaign;
   if (!offer?.enabled) return undefined;
-  const endsAt = offer.endsAt ?? campaign.endsAt;
-  const code = offer.codes[locale];
-  if (!code || !isRunning(campaign.startsAt, endsAt, at)) return undefined;
-  return { code, percentOff: offer.percentOff, pricePlan: offer.pricePlan, endsAt };
+  const code = typeof offer.code === 'string' ? offer.code : offer.code[locale];
+  const deadlines = offerDeadlines(campaign);
+  const current = deadlines.findIndex((deadline) => isRunning(campaign.startsAt, deadline, at));
+  if (!code || current === -1) return undefined;
+  return {
+    code,
+    percentOff: offer.percentOff,
+    pricePlan: offer.pricePlan,
+    endsAt: deadlines[deadlines.length - 1],
+    deadline: deadlines[current],
+    extended: current > 0,
+  };
 }
 
-/** Replaces {code}, {percent} and {date} in every string of `value`. */
+/**
+ * The last day of a deadline, e.g. "January 15". Deadlines fall at 08:00 UTC,
+ * which is midnight at UTC-8 ("Etc/GMT+8", whatever the season).
+ */
+function deadlineLabel(deadline: string, locale: Locale) {
+  const text = new Intl.DateTimeFormat(locale === 'en' ? 'en-US' : languages[locale].tag, {
+    day: 'numeric',
+    month: 'long',
+    timeZone: 'Etc/GMT+8',
+  }).format(new Date(Date.parse(deadline) - 1));
+  // First day of the month as an ordinal where the language wants it; the date stays on one line.
+  const label = locale === 'fr' ? text.replace(/^1 /, '1er ') : locale === 'pt' ? text.replace(/^1 /, '1º ') : text;
+  return label.replace(/ /g, '\u00a0');
+}
+
+/** The banner while an offer runs: the campaign's own opening, then the terms of the offer. */
+function offerAnnouncement(copy: CampaignCopy, locale: Locale, extended: boolean): AnnouncementContent {
+  const shared = offerCopy[locale];
+  const { text, shortText = text } = copy.offerLead ?? copy.announcement;
+  const terms = extended ? shared.extended : shared.current;
+  const join = (lead: string, line: string) => (locale === 'zh' ? `${lead}${line}` : `${lead} ${line}`);
+  return {
+    text: join(text, terms.announcement),
+    shortText: join(shortText, terms.shortAnnouncement),
+    link: copy.announcement.link,
+    offer: shared.chip,
+  };
+}
+
+/** Replaces the placeholders ({code}, {percent}, {date}...) in every string of `value`. */
 function fillPlaceholders<T>(value: T, values: Record<string, string>): T {
   if (typeof value === 'string') {
     return value.replace(/\{(\w+)\}/g, (match, key: string) => values[key] ?? match) as T;
@@ -82,11 +136,13 @@ export function getCampaignView(locale: Locale, at: Date = now): CampaignView | 
   const copy = campaign.copy[locale];
   if (!copy) return undefined;
   const offer = resolveOffer(campaign, locale, at);
-  const placeholders = offer
+  const terms = offer && (offer.extended ? offerCopy[locale].extended : offerCopy[locale].current);
+  const placeholders: Record<string, string> = offer
     ? {
         code: offer.code,
         percent: String(offer.percentOff),
-        date: copy.offerEndLabel ?? '',
+        offer: copy.offerName ?? '',
+        date: deadlineLabel(offer.deadline, locale),
         oldPrice: planPrice(offer.pricePlan, locale),
         newPrice: discountedPlanPrice(offer.pricePlan, locale, offer.percentOff),
       }
@@ -98,10 +154,10 @@ export function getCampaignView(locale: Locale, at: Date = now): CampaignView | 
       endsAt: campaign.endsAt,
       theme: campaign.theme,
       announcement: copy.announcement,
-      offerAnnouncement: offer ? copy.offerAnnouncement : undefined,
+      offerAnnouncement: offer ? offerAnnouncement(copy, locale, offer.extended) : undefined,
       offer,
-      pricingNotice: offer ? copy.offerNotice : undefined,
-      offerPriceNote: offer ? copy.offerPriceNote : undefined,
+      pricingNotice: terms?.notice,
+      offerPriceNote: offer ? offerCopy[locale].priceNote : undefined,
       pages: copy.pages ?? {},
       faqNotes: copy.faqNotes ?? {},
     },
