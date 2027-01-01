@@ -1,8 +1,9 @@
-@import './campaign-themes.css';
+@import './campaigns/christmas.css';
+@import './campaigns/new-year.css';
 
 /*
  * Campaign theme tokens. These are the regular (no campaign) values; an active
- * campaign overrides them on <html> (see src/campaigns/config.ts).
+ * campaign overrides them on <html> (see src/campaigns/definitions).
  */
 :root {
   --campaign-bar-bg: #1d1d1f;

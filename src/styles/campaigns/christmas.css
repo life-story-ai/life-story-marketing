@@ -1,9 +1,4 @@
-/*
- * Optional per-theme rules for seasonal campaigns. Colours belong in the
- * theme tokens of src/campaigns/config.ts; use this file only for what tokens
- * cannot express. Each block is scoped to its theme name, so it does nothing
- * while that campaign is not running.
- */
+/* Rules of the 'christmas' theme that its tokens cannot express. */
 
 [data-campaign-theme='christmas'] .highlight {
   background-image: linear-gradient(to right, rgba(222, 178, 82, 0.1), var(--campaign-highlight) 4%, rgba(222, 178, 82, 0.25));
@@ -11,8 +6,8 @@
 
 /* Christmas decoration: theme assets exposed as tokens the generic bar reads. */
 :root[data-campaign-theme='christmas'] {
-  --campaign-bar-pattern: url('../assets/campaigns/christmas/pattern.svg');
-  --campaign-bar-visual: url('../assets/campaigns/christmas/gift-card.svg');
+  --campaign-bar-pattern: url('../../assets/campaigns/christmas/pattern.svg');
+  --campaign-bar-visual: url('../../assets/campaigns/christmas/gift-card.svg');
   --campaign-bar-visual-display: block;
   --campaign-chip-bg: #fdf8ef;
   --campaign-chip-fg: #8f141c;

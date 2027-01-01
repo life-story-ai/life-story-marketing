@@ -20,10 +20,18 @@ export interface CampaignOffer {
   /** Plan whose price is shown before/after the discount ({oldPrice}/{newPrice}). */
   pricePlan: PlanKey;
   percentOff: number;
-  /** Code shown on pages of each locale and appended to checkout links as `promo=<code>`. */
-  codes: Partial<Record<Locale, string>>;
-  /** ISO date-time. Defaults to the campaign end. */
-  endsAt?: string;
+  /**
+   * Code shown on the pages and appended to checkout links as `promo=<code>`:
+   * one for every language, or one per language (none: no offer in that language).
+   */
+  code: string | Partial<Record<Locale, string>>;
+  /**
+   * End dates announced one after the other (ISO date-times, in order). The
+   * first is announced from the start; once it has passed, the next one is, as
+   * an extension. The offer runs until the last. Defaults to the campaign end.
+   * The dates shown are derived from these (see `deadlineLabel`).
+   */
+  deadlines?: string[];
 }
 
 /** Content a campaign may replace on one kind of landing page. */
@@ -35,22 +43,16 @@ export interface LandingPatch {
 }
 
 /**
- * Copy for one locale. Every string may use the placeholders {code},
- * {percent} and {date}; they are filled from the offer.
+ * Copy for one locale. The wording of the offer itself (percentage, code, date)
+ * is shared by every campaign: see ./offer-copy.ts.
  */
 export interface CampaignCopy {
+  /** Banner while no offer runs. */
   announcement: AnnouncementContent;
-  /** Replaces `announcement` while the offer is enabled and running. */
-  offerAnnouncement?: AnnouncementContent;
-  /** Shown above the pricing plans while the offer is enabled and running. */
-  offerNotice?: string;
-  /**
-   * Shown under the main buttons while the offer runs. Extra placeholders:
-   * {oldPrice} and {newPrice}, the main ($99) plan before and after the discount.
-   */
-  offerPriceNote?: string;
-  /** Human-readable offer end date used for {date}, e.g. "25 December". */
-  offerEndLabel?: string;
+  /** Name of the offer, above the prices, e.g. "New Year offer". */
+  offerName?: string;
+  /** Opens the banner while the offer runs, before the offer's terms. Defaults to the announcement's text. */
+  offerLead?: Pick<AnnouncementContent, 'text' | 'shortText'>;
   pages?: Partial<Record<LandingPageKind, LandingPatch>>;
   /** Sentences appended to FAQ answers (by FAQ id) while the campaign runs. */
   faqNotes?: Record<string, string>;
@@ -72,7 +74,12 @@ export interface ActiveOffer {
   code: string;
   percentOff: number;
   pricePlan: PlanKey;
+  /** When the code stops working. */
   endsAt: string;
+  /** The deadline announced now. */
+  deadline: string;
+  /** True once a first deadline has passed. */
+  extended: boolean;
 }
 
 /** The active campaign, resolved for one locale: what components render. */

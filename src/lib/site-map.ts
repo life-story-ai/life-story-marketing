@@ -11,7 +11,7 @@ interface SitePage {
   sources: string[];
 }
 
-const landingSources = (locale: Locale) => [`src/content/site.${locale}.ts`, 'src/content/product-facts.ts', 'src/campaigns/config.ts'];
+const landingSources = (locale: Locale) => [`src/content/site.${locale}.ts`, 'src/content/product-facts.ts', 'src/campaigns'];
 
 const isTranslated = (locale: Locale) => (translatedLocales as readonly Locale[]).includes(locale);
 const variantSource = (locale: Locale) => (isTranslated(locale) ? `src/content/landing-variants.${locale}.ts` : 'src/content/landing-variants.ts');
